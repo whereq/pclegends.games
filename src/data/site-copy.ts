@@ -140,6 +140,8 @@ export type SiteCopy = {
     runTitle: string;
     walkTitle: string;
     walkIntro: string;
+    /** The walkthrough's own notes: what the current release changed. */
+    walkNotes: {title: string; body: string}[];
     walk: {img: string; caption: string; portrait?: boolean}[];
     linksTitle: string;
     linksIntro: string;
@@ -338,6 +340,7 @@ const en: SiteCopy = {
           'You install the signed APK from the repository: turn on installs from outside the store, and fetch each new build yourself.',
           'It keeps a service running in the background the way a development build does, so it stays a little busy even after you set it down.',
           'Press Play and it runs — close to the metal, and happiest in the hands of someone who likes to look under the hood.',
+          'Game Mode lays a d-pad and mouse over the screen, and the green SAVE button in its top bar freezes the game into one of five save slots — each one stamped with the time it was made.',
           'Android 6.0 or newer. The checksum sits beside the file on GitHub Releases.',
         ],
         apk: 'Download the APK',
@@ -397,6 +400,23 @@ const en: SiteCopy = {
     walkTitle: 'A run through WhereQ-DOSBox',
     walkIntro:
       'The whole route in, on WhereQ-DOSBox 1.0.0.20, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a green SAVE button in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled.',
+    walkNotes: [
+      {
+        title: 'Game Mode is entered with a code, and left with another',
+        body:
+          'The pads come out when you type ↑ ↑ ↓ ↓ ← → ← → and then B and A on the on-screen keyboard. The reverse code — the same arrows, then X and Y — puts them away again, and it has to be typed on the gamepad’s D-pad, which only the Hybrid and Action profiles have. Point & click has no D-pad, so switch back to Hybrid before you leave.',
+      },
+      {
+        title: 'The SAVE button saves the game without leaving it',
+        body:
+          'The green SAVE chip in the top bar is new in 1.0.0.20. Tap it and the running machine is frozen straight into the first free slot — or into the oldest one when all five are full, so the four newest saves are the ones that survive. Hold it and the Save states sheet opens over the gamepad, with the game still running behind it, and a toast names the slot that took the save.',
+      },
+      {
+        title: 'Five slots, and the time on each of them',
+        body:
+          'There are five save slots now, not three. A save made today reads just now, 12 minutes ago or 3 hours ago; from yesterday on it carries the clock time as well — Yesterday 21:40, then Nov 25 09:12 — so two saves from the same day can be told apart by eye.',
+      },
+    ],
     walk: [
       {img: '/img/resources/01-files-panel-empty.png', caption: 'A fresh install: the Files panel is empty, and the gold “Install a bundle (.zip)” button starts the import.'},
       {img: '/img/resources/02-picker-download.png', caption: 'The Android file picker on Downloads, with tou-jin-zi.zip selected — the bundle the PC Legends page for 偷金子 (Lode Runner) links to.', portrait: true},
@@ -666,6 +686,7 @@ const zhCN: SiteCopy = {
           '以签名版 APK 的形式从仓库安装：需要允许来自商店之外的安装，每个新版本也要自己去取。',
           '它会像开发版那样在后台保持一个服务常驻，所以即便你放下它，它仍在悄悄忙活。',
           '按下开始就能跑——贴近底层，最适合喜欢掀开盖子看个究竟的人。',
+          '「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里那个绿色的 SAVE 键能把游戏冻进五个存档档位之一——每个档位都标着保存时的时间。',
           '需要 Android 6.0 或更新版本。校验值就在 GitHub Releases 的文件旁边。',
         ],
         apk: '下载 APK',
@@ -725,6 +746,23 @@ const zhCN: SiteCopy = {
     walkTitle: '走一遍 WhereQ-DOSBox',
     walkIntro:
       '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.20，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里还有一个绿色的 SAVE 按钮，而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。',
+    walkNotes: [
+      {
+        title: '游戏模式要用暗号进去，也要用暗号出来',
+        body:
+          '在屏幕键盘上敲 ↑ ↑ ↓ ↓ ← → ← →，再敲 B 和 A，手柄就出来了。反过来是同一串方向键、再敲 X 和 Y，手柄就收回去——但退出暗号必须打在手柄的方向键上，而只有 Hybrid 和 Action 档案有方向键。Point & click 没有方向键，所以要先切回 Hybrid 再退出。',
+      },
+      {
+        title: 'SAVE 键让你不离开游戏就能存档',
+        body:
+          '顶栏上那个绿色的 SAVE 键是 1.0.0.20 才有的。点一下，正在跑的机器立刻冻进第一个空档位；五个档位都满了，就进最旧的那个——活下来的自然是最近的四个。长按它，Save states 面板会浮在手柄上面，游戏还在后面跑着，同时会有一个 toast 告诉你存档进了哪个档位。',
+      },
+      {
+        title: '五个档位，每个都带着它自己的时间',
+        body:
+          '现在存档档位有五个，不是三个。今天做的存档写着「刚刚」「12 分钟前」或者「3 小时前」；从昨天开始，它还会带上钟点——Yesterday 21:40，再往前是 Nov 25 09:12——于是同一天做的两个存档，一眼就能分出先后。',
+      },
+    ],
     walk: [
       {img: '/img/resources/01-files-panel-empty.png', caption: '全新安装：文件面板是空的，金色的「Install a bundle (.zip)」按钮开始导入。'},
       {img: '/img/resources/02-picker-download.png', caption: 'Android 文件选择器停在「下载」文件夹，选中了 tou-jin-zi.zip——正是 PC Legends 上 偷金子（Lode Runner）页面所链接的那个游戏包。', portrait: true},

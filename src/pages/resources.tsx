@@ -117,6 +117,16 @@ export default function Resources(): React.JSX.Element {
           </h2>
           <p className={styles.para}>{res.walkIntro}</p>
 
+          {/* What the current release changed — the guide's own notes. */}
+          <div className={styles.walkNotes}>
+            {res.walkNotes.map((note) => (
+              <div key={note.title}>
+                <h3 className={styles.walkNoteTitle}>{note.title}</h3>
+                <p className={styles.walkNoteBody}>{note.body}</p>
+              </div>
+            ))}
+          </div>
+
           <ol className={styles.walk}>
             {res.walk.map((frame, index) => (
               <li
