@@ -128,7 +128,7 @@
   {
     "phase": "save-states",
     "file": "19-states-slot.png",
-    "caption": "the Save states sheet with three slots filled - Slot 1 · 12 minutes ago, and two saves made yesterday that read Yesterday 10:00 and Yesterday 20:00, so the newer one is obvious",
+    "caption": "the Save states sheet with three slots filled - Slot 1 · 2 minutes ago, and two saves made yesterday that read Yesterday 10:00 and Yesterday 20:00, so the newer one is obvious",
     "url": "app://states?game=tou-jin-zi",
     "orientation": "landscape"
   },

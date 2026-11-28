@@ -106,7 +106,7 @@ saw on the site.
 | `16-saves-offer.png` | the **Keep your saves safe?** prompt | 2400×1080 |
 | `17-folder-permission.png` | the Android access dialog for DOSSaves | 1080×2400 |
 | `18-files-panel-resume-slot.png` | **Resume tou-jin-zi · slot 1 · just now** | 2400×1080 |
-| `19-states-slot.png` | **Slot 1 · 12 minutes ago**, and two saves from yesterday with their clock times | 2400×1080 |
+| `19-states-slot.png` | **Slot 1 · 2 minutes ago**, and two saves from yesterday with their clock times | 2400×1080 |
 | `20-settings.png` | the Settings dialog | 2400×1080 |
 | `21-saves-folder.png` | the Saves folder dialog, with a folder set | 2400×1080 |
 | `22-saves-folder-unset.png` | the Saves folder dialog, with no folder set | 2400×1080 |

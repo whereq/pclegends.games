@@ -404,7 +404,7 @@ const en: SiteCopy = {
       {
         title: 'Game Mode is entered with a code, and left with another',
         body:
-          'The pads come out when you type ↑ ↑ ↓ ↓ ← → ← → and then B and A on the on-screen keyboard. The reverse code — the same arrows, then X and Y — puts them away again, and it has to be typed on the gamepad’s D-pad, which only the Hybrid and Action profiles have. Point & click has no D-pad, so switch back to Hybrid before you leave.',
+          'The pads come out when you type ↑ ↑ ↓ ↓ ← → ← → and then B and A on the on-screen keyboard — with Caps Lock on first, which is a double-tap on Shift: the code watches the case you actually type, so a lowercase "ba" just types "ba" into the DOS prompt. The reverse code — the same arrows, then X and Y — puts them away again, and it has to be typed on the gamepad’s D-pad, which only the Hybrid and Action profiles have. Point & click has no D-pad, so switch back to Hybrid before you leave — or press the phone’s Back button, which returns you to the keyboard from Game Mode.',
       },
       {
         title: 'The SAVE button saves the game without leaving it',
@@ -427,7 +427,7 @@ const en: SiteCopy = {
       {img: '/img/resources/07-dos-prompt.png', caption: 'The DOSBox banner and the C:\> prompt, with the on-screen keyboard below.'},
       {img: '/img/resources/08-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar a green SAVE button, which saves the game without leaving the gamepad.'},
       {img: '/img/resources/09-game-mode-profile-picker.png', caption: 'A long press on the gold profile button opens the picker: Hybrid, Action, Point & click, and Remap buttons…'},
-      {img: '/img/resources/10-game-mode-action.png', caption: 'The Action profile: the d-pad on the left, and the FIRE / JUMP / USE / ENT diamond on the right.'},
+      {img: '/img/resources/10-game-mode-action.png', caption: 'The Action profile: the 8-way d-pad on the left, and on the right Y, X, STR, ENT, USE, JUMP, the gold FIRE button, Fn and the digits 1 to 9.'},
       {img: '/img/resources/11-game-mode-point.png', caption: 'The Point & click profile: big LEFT and RIGHT mouse buttons instead of a d-pad, and the trackball.'},
       {img: '/img/resources/12-game-mode-remap.png', caption: 'Remap mode: the buttons you can change are outlined in gold, under a banner that says Tap a button to remap.'},
       {img: '/img/resources/13-game-mode-save-sheet.png', caption: 'The Save states sheet, opened from the gamepad’s green SAVE button and floating over the running game: five slots, and the gamepad still behind it.'},
@@ -436,7 +436,7 @@ const en: SiteCopy = {
       {img: '/img/resources/16-saves-offer.png', caption: 'After the first save, the app asks whether to keep a second copy of your saves in a folder of your own.'},
       {img: '/img/resources/17-folder-permission.png', caption: 'Android will not hand an app the whole Download folder, so the app asks for one of its own — and then for access to it.', portrait: true},
       {img: '/img/resources/18-files-panel-resume-slot.png', caption: 'The Files panel now carries a Resume line: tou-jin-zi · slot 1 · just now.'},
-      {img: '/img/resources/19-states-slot.png', caption: 'Slot 1 · 12 minutes ago, and two saves made yesterday that read Yesterday 10:00 and Yesterday 20:00 — so the newer one is obvious. Load puts the whole machine back exactly where it was.'},
+      {img: '/img/resources/19-states-slot.png', caption: 'Slot 1 · 2 minutes ago, and two saves made yesterday that read Yesterday 10:00 and Yesterday 20:00 — so the newer one is obvious. Load puts the whole machine back exactly where it was.'},
       {img: '/img/resources/20-settings.png', caption: 'The Settings dialog, and the Saves folder row that points at the folder you chose.'},
       {img: '/img/resources/21-saves-folder.png', caption: 'With a folder set, every save-state is mirrored there, compressed, next to the game itself.'},
       {img: '/img/resources/22-saves-folder-unset.png', caption: 'With no folder set, the saves live only inside the app — and go with it when you uninstall.'},
@@ -750,7 +750,7 @@ const zhCN: SiteCopy = {
       {
         title: '游戏模式要用暗号进去，也要用暗号出来',
         body:
-          '在屏幕键盘上敲 ↑ ↑ ↓ ↓ ← → ← →，再敲 B 和 A，手柄就出来了。反过来是同一串方向键、再敲 X 和 Y，手柄就收回去——但退出暗号必须打在手柄的方向键上，而只有 Hybrid 和 Action 档案有方向键。Point & click 没有方向键，所以要先切回 Hybrid 再退出。',
+          '在屏幕键盘上敲 ↑ ↑ ↓ ↓ ← → ← →，再敲 B 和 A，手柄就出来了——敲字母前先把 Caps Lock 打开，也就是双击 Shift：暗号看的是你实际敲出的大小写，小写的「ba」只会打进 DOS 提示符里。反过来是同一串方向键、再敲 X 和 Y，手柄就收回去——但退出暗号必须打在手柄的方向键上，而只有 Hybrid 和 Action 档案有方向键。Point & click 没有方向键，所以要先切回 Hybrid 再退出；当然，直接按手机的返回键，也能从游戏模式回到键盘。',
       },
       {
         title: 'SAVE 键让你不离开游戏就能存档',
@@ -773,7 +773,7 @@ const zhCN: SiteCopy = {
       {img: '/img/resources/07-dos-prompt.png', caption: 'DOSBox 的欢迎横幅与 C:\> 提示符，下方是屏幕键盘。'},
       {img: '/img/resources/08-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏里还有一个绿色的 SAVE 按钮，不离开手柄就能把游戏存下来。'},
       {img: '/img/resources/09-game-mode-profile-picker.png', caption: '长按那个金色档案按钮就打开选择器：Hybrid、Action、Point & click，还有 Remap buttons…'},
-      {img: '/img/resources/10-game-mode-action.png', caption: 'Action 档案：左边是方向键，右边是 FIRE / JUMP / USE / ENT 那一组面键。'},
+      {img: '/img/resources/10-game-mode-action.png', caption: 'Action 档案：左边是八向方向键，右边是 Y、X、STR、ENT、USE、JUMP、金色的 FIRE 按钮、Fn 和数字 1 到 9。'},
       {img: '/img/resources/11-game-mode-point.png', caption: 'Point & click 档案：没有方向键，换成大号的 LEFT 和 RIGHT 鼠标键，加上轨迹球。'},
       {img: '/img/resources/12-game-mode-remap.png', caption: '映射模式：可以改的按键镀着金色描边，顶部横幅写着 Tap a button to remap。'},
       {img: '/img/resources/13-game-mode-save-sheet.png', caption: '在手柄上按绿色 SAVE 按钮打开的存档面板，浮在正在运行的游戏上面：五个档位，手柄还在它后面。'},
@@ -782,7 +782,7 @@ const zhCN: SiteCopy = {
       {img: '/img/resources/16-saves-offer.png', caption: '第一次保存之后，应用会问你要不要把存档再存一份到你自己选的文件夹里。'},
       {img: '/img/resources/17-folder-permission.png', caption: 'Android 不会把整个「下载」文件夹交给一个应用，所以应用自己去建了一个，再向你要访问权。', portrait: true},
       {img: '/img/resources/18-files-panel-resume-slot.png', caption: '文件面板上多了一条 Resume：tou-jin-zi · slot 1 · just now。'},
-      {img: '/img/resources/19-states-slot.png', caption: '档位 1「12 分钟前」，另外两个昨天做的存档写着「Yesterday 10:00」和「Yesterday 20:00」——新旧一眼就分得出来。Load 会把整台机器放回它离开时的样子。'},
+      {img: '/img/resources/19-states-slot.png', caption: '档位 1「2 分钟前」，另外两个昨天做的存档写着「Yesterday 10:00」和「Yesterday 20:00」——新旧一眼就分得出来。Load 会把整台机器放回它离开时的样子。'},
       {img: '/img/resources/20-settings.png', caption: '设置对话框，以及指向你所选文件夹的那一行 Saves folder。'},
       {img: '/img/resources/21-saves-folder.png', caption: '选定了文件夹之后，每个存档都会被压缩一份进去，就放在游戏旁边。'},
       {img: '/img/resources/22-saves-folder-unset.png', caption: '没有选文件夹时，存档只留在应用自己的存储里——卸载应用，它们就一起没了。'},
