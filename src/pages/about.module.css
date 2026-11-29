@@ -265,7 +265,7 @@
   color: var(--pcl-body);
 }
 
-/* ── Outbound links (About's Resources, the playground's sources) ── */
+/* ── Outbound links (About's Resources) ──────────────────── */
 .resLinks {
   list-style: none;
   margin: 24px 0 0;

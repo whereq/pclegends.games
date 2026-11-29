@@ -151,10 +151,6 @@ export type SiteCopy = {
     /** The walkthrough's own notes: what the current release changed. */
     walkNotes: {title: string; body: string}[];
     walk: {img: string; caption: string; portrait?: boolean}[];
-    /** The Chinese archives the bundles are collected from. */
-    sourcesTitle: string;
-    sourcesIntro: (games: string) => string;
-    sources: {name: string; href: string; note: string}[];
   };
   /**
    * The /resources/ stub. That page became the playground, so this route
@@ -383,6 +379,31 @@ const en: SiteCopy = {
             href: 'https://www.mobygames.com/',
             note: 'A deep catalogue of game metadata, covers and credits for cross-checking a title.',
           },
+          {
+            name: 'rwv/chinese-dos-games',
+            href: 'https://github.com/rwv/chinese-dos-games',
+            note: 'A collection of Chinese DOS games, mirrored from the original discs with the file lists intact. The download script and the IPFS mirror are both in the repository.',
+          },
+          {
+            name: 'dos.lol',
+            href: 'https://dos.lol/',
+            note: '在线 DOS 游戏 — the same collection, playable in the browser. Every game runs on DOSBox without an install, and the full list sits at /games/.',
+          },
+          {
+            name: 'dos-bin.zczc.cz',
+            href: 'https://dos-bin.zczc.cz/',
+            note: 'A file host for that collection: the root path answers nothing, and each game is one .zip, addressed by its own name.',
+          },
+          {
+            name: 'CN DOS Games Wiki',
+            href: 'https://cn-dos-games.fandom.com/',
+            note: 'A wiki of the Chinese DOS catalogue, recording each game’s original English name, its year and its publisher beside it.',
+          },
+          {
+            name: '青衫之友交流網',
+            href: 'https://chiuinan.github.io/game/game/list-1.htm',
+            note: 'A long-running catalogue of the Chinese DOS games — the master list, 遊戲總表 — with each title’s English name, its publisher, and the notes of the players who have been through it.',
+          },
         ],
       },
       {
@@ -454,11 +475,11 @@ const en: SiteCopy = {
   playground: {
     title: 'Playground',
     description:
-      'Run the games with A-DOS or WhereQ-DOSBox, a full walkthrough of the emulator, and the Chinese DOS collections the bundles are gathered from.',
+      'The two players that run the games — A-DOS and WhereQ-DOSBox — set side by side, and a full walkthrough of WhereQ-DOSBox.',
     eyebrow: 'Players & playground',
-    heading: 'Running DOS games, and where they come from',
+    heading: 'Running DOS games',
     lead:
-      'A bundle from the archive is a DOS program; it needs a player. Here are the two from the WhereQ Universe, then the whole route into WhereQ-DOSBox, and lastly the Chinese collections the bundles themselves are gathered from.',
+      'A bundle from the archive is a DOS program; it needs a player. Here are the two from the WhereQ Universe, and then the whole route into WhereQ-DOSBox.',
     runTitle: 'Two ways to run these games',
     walkTitle: 'A run through WhereQ-DOSBox',
     walkIntro:
@@ -519,36 +540,6 @@ const en: SiteCopy = {
       {img: '/img/playground/31-running-in-background.png', caption: 'The “Playing tou-jin-zi — tap to return” notification: the service that keeps the machine resident while you are in another app.', portrait: true},
       {img: '/img/playground/32-tap-to-return.png', caption: 'Back in the game after tapping the notification. The emulator never stopped.'},
       {img: '/img/playground/33-narrow-18x9.png', caption: 'On an 18:9 screen the letter keys get tighter; the d-pad and the action keys keep their size.'},
-    ],
-    sourcesTitle: 'Where the bundles come from',
-    sourcesIntro: (games) =>
-      `All ${games} bundles on this site were gathered from the Chinese DOS collections below — the archives that mirror the original discs, keep the file lists, and publish the checksums the pages here quote. If you would rather have the whole set at once, or the games as they were meant to be played, these are the places to go.`,
-    sources: [
-      {
-        name: 'rwv/chinese-dos-games',
-        href: 'https://github.com/rwv/chinese-dos-games',
-        note: 'The collection this site is built from: Chinese DOS games mirrored from the original discs, with the file lists intact. The download script and the IPFS mirror are both in the repository.',
-      },
-      {
-        name: 'dos.lol',
-        href: 'https://dos.lol/',
-        note: 'The same collection, playable in the browser — 在线 DOS 游戏. Every game runs on DOSBox without an install, and the full list sits at /games/.',
-      },
-      {
-        name: 'dos-bin.zczc.cz',
-        href: 'https://dos-bin.zczc.cz/',
-        note: 'The file host every download button on this site points at. The root path answers nothing; each bundle is one .zip, addressed by its own name.',
-      },
-      {
-        name: 'CN DOS Games Wiki',
-        href: 'https://cn-dos-games.fandom.com/',
-        note: 'A wiki of the Chinese DOS catalogue, recording each game’s original English name, its year and its publisher beside it.',
-      },
-      {
-        name: '青衫之友交流網',
-        href: 'https://chiuinan.github.io/game/game/list-1.htm',
-        note: 'A long-running catalogue of the Chinese DOS games — the master list, 遊戲總表 — with each title’s English name, its publisher, and the notes of the players who have been through it.',
-      },
     ],
   },
   moved: {
@@ -774,6 +765,31 @@ const zhCN: SiteCopy = {
             href: 'https://www.mobygames.com/',
             note: '一个关于游戏元数据、封面与制作人员的深厚目录，便于核对一款游戏。',
           },
+          {
+            name: 'rwv/chinese-dos-games',
+            href: 'https://github.com/rwv/chinese-dos-games',
+            note: '一个中文 DOS 游戏合集，从原版光盘镜像而来，文件清单完好。下载脚本与 IPFS 镜像都在这个仓库里。',
+          },
+          {
+            name: 'dos.lol',
+            href: 'https://dos.lol/',
+            note: '在线 DOS 游戏——同一个合集，可以直接在浏览器里玩。每款游戏都由 DOSBox 运行，无需安装；完整清单在 /games/。',
+          },
+          {
+            name: 'dos-bin.zczc.cz',
+            href: 'https://dos-bin.zczc.cz/',
+            note: '那个合集的文件主机：根路径不返回任何东西；每款游戏就是一个 .zip，以它自己的名字寻址。',
+          },
+          {
+            name: 'CN DOS Games Wiki',
+            href: 'https://cn-dos-games.fandom.com/',
+            note: '一个关于中文 DOS 目录的维基，在旁边记着每款游戏最初的英文名、年份与出版商。',
+          },
+          {
+            name: '青衫之友交流網',
+            href: 'https://chiuinan.github.io/game/game/list-1.htm',
+            note: '一份经营多年的中文 DOS 游戏目录——遊戲總表——上面有每个名字的英文名、出版商，以及走过一遍的玩家们留下的笔记。',
+          },
         ],
       },
       {
@@ -845,11 +861,11 @@ const zhCN: SiteCopy = {
   playground: {
     title: '游乐场',
     description:
-      '运行这些游戏的两个播放器——A-DOS 与 WhereQ-DOSBox——并排放在一起，一份 WhereQ-DOSBox 的完整走查，以及中文 DOS 游戏包是从哪里收集来的。',
+      '运行这些游戏的两个播放器——A-DOS 与 WhereQ-DOSBox——并排放在一起，外加一份 WhereQ-DOSBox 的完整走查。',
     eyebrow: '播放器与游乐场',
-    heading: '怎么跑 DOS 游戏，以及它们从哪里来',
+    heading: '怎么跑 DOS 游戏',
     lead:
-      '归档里的游戏包是 DOS 程序，需要一个播放器。这里是 WhereQ 家族的两个，接着是走进 WhereQ-DOSBox 的完整路线，最后是这些游戏包真正被收集起来的那几个中文合集。',
+      '归档里的游戏包是 DOS 程序，需要一个播放器。这里是 WhereQ 家族的两个，接着是走进 WhereQ-DOSBox 的完整路线。',
     runTitle: '跑这些游戏的两种方式',
     walkTitle: '走一遍 WhereQ-DOSBox',
     walkIntro:
@@ -910,36 +926,6 @@ const zhCN: SiteCopy = {
       {img: '/img/playground/31-running-in-background.png', caption: '「Playing tou-jin-zi — tap to return」通知：让机器在你切到别的应用时仍驻留的那个服务。', portrait: true},
       {img: '/img/playground/32-tap-to-return.png', caption: '点通知回到游戏。模拟器一直没有停。'},
       {img: '/img/playground/33-narrow-18x9.png', caption: '在 18:9 的屏幕上，字母键会变窄；方向键和动作键还是原来的大小。'},
-    ],
-    sourcesTitle: '游戏包从哪里来',
-    sourcesIntro: (games) =>
-      `这里展示的 ${games} 个游戏包，每一个都收集自下面这些中文 DOS 合集——它们把原版光盘镜像下来，保留文件清单，也公布这里所引用的那些校验值。如果你想一次拿到整套，或者想看看这些游戏本来的样子，这些就是该去的地方。`,
-    sources: [
-      {
-        name: 'rwv/chinese-dos-games',
-        href: 'https://github.com/rwv/chinese-dos-games',
-        note: '本站所依据的那个合集：中文 DOS 游戏，从原版光盘镜像而来，文件清单完好。下载脚本与 IPFS 镜像都在这个仓库里。',
-      },
-      {
-        name: 'dos.lol',
-        href: 'https://dos.lol/',
-        note: '同一个合集，可以直接在浏览器里玩——在线 DOS 游戏。每款游戏都由 DOSBox 运行，无需安装；完整清单在 /games/。',
-      },
-      {
-        name: 'dos-bin.zczc.cz',
-        href: 'https://dos-bin.zczc.cz/',
-        note: '本站每个下载按钮所指向的那个文件主机。根路径不返回任何东西；每个游戏包就是一个 .zip，以它自己的名字寻址。',
-      },
-      {
-        name: 'CN DOS Games Wiki',
-        href: 'https://cn-dos-games.fandom.com/',
-        note: '一个关于中文 DOS 目录的维基，在旁边记着每款游戏最初的英文名、年份与出版商。',
-      },
-      {
-        name: '青衫之友交流網',
-        href: 'https://chiuinan.github.io/game/game/list-1.htm',
-        note: '一份经营多年的中文 DOS 游戏目录——遊戲總表——上面有每个名字的英文名、出版商，以及走过一遍的玩家们留下的笔记。',
-      },
     ],
   },
   moved: {

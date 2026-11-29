@@ -1,6 +1,5 @@
 import React from 'react';
 import Layout from '@theme/Layout';
-import {DOS_GAMES_COUNT} from '../data/dos-games-stats';
 import {useCopy} from '../hooks/useCopy';
 import styles from './about.module.css';
 
@@ -149,33 +148,6 @@ export default function Playground(): React.JSX.Element {
           </ol>
         </section>
 
-        {/* ── Where the bundles come from ─────────────────── */}
-        <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>
-            <span className={styles.sectionNum}>3.0</span>
-            {play.sourcesTitle}
-          </h2>
-          <p className={styles.para}>
-            {play.sourcesIntro(DOS_GAMES_COUNT.toLocaleString('en-US'))}
-          </p>
-
-          <ul className={styles.resLinks}>
-            {play.sources.map((source) => (
-              <li className={styles.resLink} key={source.href}>
-                <a
-                  className={styles.resLinkMain}
-                  href={source.href}
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  <span className={styles.resLinkName}>{source.name} ↗</span>
-                  <span className={styles.resLinkHref}>{hostOf(source.href)}</span>
-                </a>
-                <p className={styles.resLinkNote}>{source.note}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-
         <aside className={styles.notice}>
           <div className={styles.noticeTab}>
             <span className={styles.noticeKicker}>NOTICE</span>
@@ -186,13 +158,4 @@ export default function Playground(): React.JSX.Element {
       </main>
     </Layout>
   );
-}
-
-/** The bare host of a URL, for the mono sub-label under a link. */
-function hostOf(url: string): string {
-  try {
-    return new URL(url).host;
-  } catch {
-    return url;
-  }
 }
