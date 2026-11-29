@@ -74,7 +74,7 @@ for (const g of DOS_GAMES_INDEX) {
 // The main pages, ranked above the games so they surface for obvious queries.
 const PAGES: [string, string][] = [
   ['The DOS games catalogue', '/dos-games/'],
-  ['Resources — players & DOS links', '/resources/'],
+  ['Playground — players & the DOS walkthrough', '/playground/'],
   ['Played through', '/played/'],
   ['About', '/about/'],
   ['PC Legends — the DOS games archive', '/'],

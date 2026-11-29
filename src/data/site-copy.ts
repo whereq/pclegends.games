@@ -105,7 +105,15 @@ export type SiteCopy = {
     eyebrow: string;
     heading: string;
     lead: (games: string, gigabytes: string) => string;
-    sections: {title: string; paragraphs: string[]}[];
+    /**
+     * A section of the About page. `links` is optional: the Resources
+     * section carries a list of outbound links under its paragraphs.
+     */
+    sections: {
+      title: string;
+      paragraphs: string[];
+      links?: {name: string; href: string; note: string}[];
+    }[];
     compare: {
       title: string;
       intro: string;
@@ -127,11 +135,11 @@ export type SiteCopy = {
     channels: {label: string; value: string; href: string; note: string}[];
   };
   /**
-   * The /resources page. It renders the two-player comparison (reusing
-   * `about.compare`) and a set of outbound links to the wider world of DOS
-   * preservation.
+   * The /playground page: the two-player comparison (reusing
+   * `about.compare`), a full walkthrough of WhereQ-DOSBox, and the Chinese
+   * DOS collections the bundles themselves are gathered from.
    */
-  resources: {
+  playground: {
     title: string;
     description: string;
     eyebrow: string;
@@ -143,9 +151,21 @@ export type SiteCopy = {
     /** The walkthrough's own notes: what the current release changed. */
     walkNotes: {title: string; body: string}[];
     walk: {img: string; caption: string; portrait?: boolean}[];
-    linksTitle: string;
-    linksIntro: string;
-    links: {name: string; href: string; note: string}[];
+    /** The Chinese archives the bundles are collected from. */
+    sourcesTitle: string;
+    sourcesIntro: (games: string) => string;
+    sources: {name: string; href: string; note: string}[];
+  };
+  /**
+   * The /resources/ stub. That page became the playground, so this route
+   * only sends anyone still holding the old address to the new one.
+   */
+  moved: {
+    title: string;
+    eyebrow: string;
+    heading: string;
+    body: string;
+    cta: string;
   };
   notFound: {
     eyebrow: string;
@@ -319,7 +339,50 @@ const en: SiteCopy = {
         title: 'Running the games',
         paragraphs: [
           'A bundle is a DOS program, so it needs a player — and there are two, both from the WhereQ Universe. *A-DOS* is the finished app, on its way to Google Play: install it, open a bundle and it starts the entry point the page names, no setup to speak of. *WhereQ-DOSBox* is the open-source emulator these pages are written against, for anyone who would rather read the source or build it themselves.',
-          'A-DOS is the one most people will want — it installs from the Play Store, keeps itself up to date and stays out of the way. The [resources page](/resources/) sets the two side by side, and points on to the wider world of DOS preservation.',
+          'A-DOS is the one most people will want — it installs from the Play Store, keeps itself up to date and stays out of the way. The [playground](/playground/) sets the two side by side and walks through WhereQ-DOSBox from the first import to the last save state.',
+        ],
+      },
+      {
+        title: 'Resources',
+        paragraphs: [
+          'PC Legends is one shelf among many. These are the collections, stores and emulators the DOS community has built — good places to find a game that is not here, buy a polished re-release, or just play something in the browser.',
+        ],
+        links: [
+          {
+            name: 'GOG.com',
+            href: 'https://www.gog.com/',
+            note: 'DRM-free classics — many DOS-era games sold and patched to run cleanly on modern machines.',
+          },
+          {
+            name: 'Internet Archive — MS-DOS Games',
+            href: 'https://archive.org/details/softwarelibrary_msdos_games',
+            note: 'Thousands of MS-DOS games, preserved and playable right in the browser.',
+          },
+          {
+            name: 'DOSGames.com',
+            href: 'https://dosgames.com/',
+            note: 'Freeware and shareware DOS games, sorted by genre and still downloadable.',
+          },
+          {
+            name: 'Classic DOS Games',
+            href: 'https://www.classicdosgames.com/all.html',
+            note: 'A long-running index of the classic DOS catalogue.',
+          },
+          {
+            name: 'ClassicReload',
+            href: 'https://classicreload.com/',
+            note: 'DOS and other retro games emulated in the browser — nothing to install.',
+          },
+          {
+            name: 'DOSBox',
+            href: 'https://www.dosbox.com/',
+            note: 'The original desktop DOS emulator the WhereQ players are built on.',
+          },
+          {
+            name: 'MobyGames',
+            href: 'https://www.mobygames.com/',
+            note: 'A deep catalogue of game metadata, covers and credits for cross-checking a title.',
+          },
         ],
       },
       {
@@ -388,14 +451,14 @@ const en: SiteCopy = {
       },
     ],
   },
-  resources: {
-    title: 'Resources',
+  playground: {
+    title: 'Playground',
     description:
-      'The two players that run the games — A-DOS and WhereQ-DOSBox — set side by side, and a map of the wider world of DOS preservation: where to find, buy and play more DOS games.',
-    eyebrow: 'Players & resources',
-    heading: 'Running DOS games, and where to find more',
+      'Run the games with A-DOS or WhereQ-DOSBox, a full walkthrough of the emulator, and the Chinese DOS collections the bundles are gathered from.',
+    eyebrow: 'Players & playground',
+    heading: 'Running DOS games, and where they come from',
     lead:
-      'A bundle from the archive is a DOS program; it needs a player. Here are the two from the WhereQ Universe, and then the places worth knowing across the rest of the DOS world.',
+      'A bundle from the archive is a DOS program; it needs a player. Here are the two from the WhereQ Universe, then the whole route into WhereQ-DOSBox, and lastly the Chinese collections the bundles themselves are gathered from.',
     runTitle: 'Two ways to run these games',
     walkTitle: 'A run through WhereQ-DOSBox',
     walkIntro:
@@ -423,80 +486,77 @@ const en: SiteCopy = {
       },
     ],
     walk: [
-      {img: '/img/resources/01-files-panel-empty.png', caption: 'A fresh install: the Files panel is empty, and the gold “Install a bundle (.zip)” button starts the import.'},
-      {img: '/img/resources/02-picker-download.png', caption: 'The Android file picker on Downloads, with tou-jin-zi.zip selected — the bundle the PC Legends page for 偷金子 (Lode Runner) links to.', portrait: true},
-      {img: '/img/resources/03-bundle-installed.png', caption: 'Installed: its entry point LR.COM, its size, and the Play / States / Launch… / Remove buttons.'},
-      {img: '/img/resources/04-notification-permission.png', caption: 'Android asks once whether the app may send notifications — the foreground service needs them, and nothing else is asked.'},
-      {img: '/img/resources/05-game-running.png', caption: '偷金子 (Lode Runner) running inside WhereQ-DOSBox, framed by the on-screen keyboard.'},
-      {img: '/img/resources/06-files-panel-resume.png', caption: 'The Files panel over the running game, with a green Resume tou-jin-zi line above the list.'},
-      {img: '/img/resources/07-dos-prompt.png', caption: 'The DOSBox banner and the C:\> prompt, with the on-screen keyboard below.'},
-      {img: '/img/resources/08-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar the gold profile button carrying its letter H, a green save chip (the floppy-disk icon) that saves the game without leaving the gamepad, and the ESC chip.'},
-      {img: '/img/resources/09-game-mode-profile-picker.png', caption: 'A long press on the gold profile button opens the picker: H for Hybrid, A for Action, P for Point & click, and Remap buttons…'},
-      {img: '/img/resources/10-game-mode-action.png', caption: 'The Action profile: the 8-way d-pad on the left, and on the right Y, X, STR, ENT, USE, JUMP, the gold FIRE button, Fn and the digits 1 to 9. The profile button now shows its letter A.'},
-      {img: '/img/resources/11-game-mode-point.png', caption: 'The Point & click profile: big LEFT and RIGHT mouse buttons instead of a d-pad, and the trackball. The profile button now shows its letter P.'},
-      {img: '/img/resources/12-game-mode-remap.png', caption: 'Remap mode: the buttons you can change are outlined in gold, under a banner that says Tap a button to remap.'},
-      {img: '/img/resources/13-game-mode-save-sheet.png', caption: 'The Save states sheet, opened from the gamepad’s green save chip and floating over the running game: five slots, and the gamepad still behind it.'},
-      {img: '/img/resources/14-game-mode-off.png', caption: 'Back to the plain keyboard pads after the reverse Konami code — the game keeps running underneath.'},
-      {img: '/img/resources/15-states-empty.png', caption: 'The Save states sheet: five empty slots. Open it with States, next to the game.'},
-      {img: '/img/resources/16-saves-offer.png', caption: 'After the first save, the app asks whether to keep a second copy of your saves in a folder of your own.'},
-      {img: '/img/resources/17-folder-permission.png', caption: 'Android will not hand an app the whole Download folder, so the app asks for one of its own — and then for access to it.', portrait: true},
-      {img: '/img/resources/18-files-panel-resume-slot.png', caption: 'The Files panel now carries a Resume line: tou-jin-zi · slot 1 · just now.'},
-      {img: '/img/resources/19-states-slot.png', caption: 'Slot 1 · 2 minutes ago, and two saves made yesterday that read Yesterday 10:00 and Yesterday 20:00 — so the newer one is obvious. Load puts the whole machine back exactly where it was.'},
-      {img: '/img/resources/20-settings.png', caption: 'The Settings dialog, and the Saves folder row that points at the folder you chose.'},
-      {img: '/img/resources/21-saves-folder.png', caption: 'With a folder set, every save-state is mirrored there, compressed, next to the game itself.'},
-      {img: '/img/resources/22-saves-folder-unset.png', caption: 'With no folder set, the saves live only inside the app — and go with it when you uninstall.'},
-      {img: '/img/resources/23-durable-folder-contents.png', caption: 'The folder on the phone after the app was uninstalled. The game is still there, because it was never inside the app.', portrait: true},
-      {img: '/img/resources/24-restore-games-offer.png', caption: 'The app looks inside the folder and offers to bring back what is not installed.'},
-      {img: '/img/resources/25-games-restored.png', caption: 'Restored 1 game(s). Your saves are ready.'},
-      {img: '/img/resources/26-states-restored-slot.png', caption: 'The restored slots still say 4 minutes ago, Yesterday 10:00 and Yesterday 20:00. A save made before the reinstall still knows when it was made.'},
-      {img: '/img/resources/27-keyboard-symbols.png', caption: 'The punctuation layer of the on-screen keyboard, with the #+= key lit.'},
-      {img: '/img/resources/28-keyboard-functions.png', caption: 'The function layer, with the Fn key lit — F1 to F12.'},
-      {img: '/img/resources/29-launcher-home.png', caption: 'The WhereQ-DOSBox icon on the launcher, the way you find it after installing.', portrait: true},
-      {img: '/img/resources/30-app-info.png', caption: 'The Android App info page for WhereQ-DOSBox.', portrait: true},
-      {img: '/img/resources/31-running-in-background.png', caption: 'The “Playing tou-jin-zi — tap to return” notification: the service that keeps the machine resident while you are in another app.', portrait: true},
-      {img: '/img/resources/32-tap-to-return.png', caption: 'Back in the game after tapping the notification. The emulator never stopped.'},
-      {img: '/img/resources/33-narrow-18x9.png', caption: 'On an 18:9 screen the letter keys get tighter; the d-pad and the action keys keep their size.'},
+      {img: '/img/playground/01-files-panel-empty.png', caption: 'A fresh install: the Files panel is empty, and the gold “Install a bundle (.zip)” button starts the import.'},
+      {img: '/img/playground/02-picker-download.png', caption: 'The Android file picker on Downloads, with tou-jin-zi.zip selected — the bundle the PC Legends page for 偷金子 (Lode Runner) links to.', portrait: true},
+      {img: '/img/playground/03-bundle-installed.png', caption: 'Installed: its entry point LR.COM, its size, and the Play / States / Launch… / Remove buttons.'},
+      {img: '/img/playground/04-notification-permission.png', caption: 'Android asks once whether the app may send notifications — the foreground service needs them, and nothing else is asked.'},
+      {img: '/img/playground/05-game-running.png', caption: '偷金子 (Lode Runner) running inside WhereQ-DOSBox, framed by the on-screen keyboard.'},
+      {img: '/img/playground/06-files-panel-resume.png', caption: 'The Files panel over the running game, with a green Resume tou-jin-zi line above the list.'},
+      {img: '/img/playground/07-dos-prompt.png', caption: 'The DOSBox banner and the C:\> prompt, with the on-screen keyboard below.'},
+      {img: '/img/playground/08-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar the gold profile button carrying its letter H, a green save chip (the floppy-disk icon) that saves the game without leaving the gamepad, and the ESC chip.'},
+      {img: '/img/playground/09-game-mode-profile-picker.png', caption: 'A long press on the gold profile button opens the picker: H for Hybrid, A for Action, P for Point & click, and Remap buttons…'},
+      {img: '/img/playground/10-game-mode-action.png', caption: 'The Action profile: the 8-way d-pad on the left, and on the right Y, X, STR, ENT, USE, JUMP, the gold FIRE button, Fn and the digits 1 to 9. The profile button now shows its letter A.'},
+      {img: '/img/playground/11-game-mode-point.png', caption: 'The Point & click profile: big LEFT and RIGHT mouse buttons instead of a d-pad, and the trackball. The profile button now shows its letter P.'},
+      {img: '/img/playground/12-game-mode-remap.png', caption: 'Remap mode: the buttons you can change are outlined in gold, under a banner that says Tap a button to remap.'},
+      {img: '/img/playground/13-game-mode-save-sheet.png', caption: 'The Save states sheet, opened from the gamepad’s green save chip and floating over the running game: five slots, and the gamepad still behind it.'},
+      {img: '/img/playground/14-game-mode-off.png', caption: 'Back to the plain keyboard pads after the reverse Konami code — the game keeps running underneath.'},
+      {img: '/img/playground/15-states-empty.png', caption: 'The Save states sheet: five empty slots. Open it with States, next to the game.'},
+      {img: '/img/playground/16-saves-offer.png', caption: 'After the first save, the app asks whether to keep a second copy of your saves in a folder of your own.'},
+      {img: '/img/playground/17-folder-permission.png', caption: 'Android will not hand an app the whole Download folder, so the app asks for one of its own — and then for access to it.', portrait: true},
+      {img: '/img/playground/18-files-panel-resume-slot.png', caption: 'The Files panel now carries a Resume line: tou-jin-zi · slot 1 · just now.'},
+      {img: '/img/playground/19-states-slot.png', caption: 'Slot 1 · 2 minutes ago, and two saves made yesterday that read Yesterday 10:00 and Yesterday 20:00 — so the newer one is obvious. Load puts the whole machine back exactly where it was.'},
+      {img: '/img/playground/20-settings.png', caption: 'The Settings dialog, and the Saves folder row that points at the folder you chose.'},
+      {img: '/img/playground/21-saves-folder.png', caption: 'With a folder set, every save-state is mirrored there, compressed, next to the game itself.'},
+      {img: '/img/playground/22-saves-folder-unset.png', caption: 'With no folder set, the saves live only inside the app — and go with it when you uninstall.'},
+      {img: '/img/playground/23-durable-folder-contents.png', caption: 'The folder on the phone after the app was uninstalled. The game is still there, because it was never inside the app.', portrait: true},
+      {img: '/img/playground/24-restore-games-offer.png', caption: 'The app looks inside the folder and offers to bring back what is not installed.'},
+      {img: '/img/playground/25-games-restored.png', caption: 'Restored 1 game(s). Your saves are ready.'},
+      {img: '/img/playground/26-states-restored-slot.png', caption: 'The restored slots still say 4 minutes ago, Yesterday 10:00 and Yesterday 20:00. A save made before the reinstall still knows when it was made.'},
+      {img: '/img/playground/27-keyboard-symbols.png', caption: 'The punctuation layer of the on-screen keyboard, with the #+= key lit.'},
+      {img: '/img/playground/28-keyboard-functions.png', caption: 'The function layer, with the Fn key lit — F1 to F12.'},
+      {img: '/img/playground/29-launcher-home.png', caption: 'The WhereQ-DOSBox icon on the launcher, the way you find it after installing.', portrait: true},
+      {img: '/img/playground/30-app-info.png', caption: 'The Android App info page for WhereQ-DOSBox.', portrait: true},
+      {img: '/img/playground/31-running-in-background.png', caption: 'The “Playing tou-jin-zi — tap to return” notification: the service that keeps the machine resident while you are in another app.', portrait: true},
+      {img: '/img/playground/32-tap-to-return.png', caption: 'Back in the game after tapping the notification. The emulator never stopped.'},
+      {img: '/img/playground/33-narrow-18x9.png', caption: 'On an 18:9 screen the letter keys get tighter; the d-pad and the action keys keep their size.'},
     ],
-    linksTitle: 'More DOS, out in the world',
-    linksIntro:
-      'PC Legends is one shelf among many. These are the collections, stores and emulators the DOS community has built — good places to find a game that is not here, buy a polished re-release, or just play something in the browser.',
-    links: [
+    sourcesTitle: 'Where the bundles come from',
+    sourcesIntro: (games) =>
+      `All ${games} bundles on this site were gathered from the Chinese DOS collections below — the archives that mirror the original discs, keep the file lists, and publish the checksums the pages here quote. If you would rather have the whole set at once, or the games as they were meant to be played, these are the places to go.`,
+    sources: [
       {
-        name: 'GOG.com',
-        href: 'https://www.gog.com/',
-        note: 'DRM-free classics — many DOS-era games sold and patched to run cleanly on modern machines.',
+        name: 'rwv/chinese-dos-games',
+        href: 'https://github.com/rwv/chinese-dos-games',
+        note: 'The collection this site is built from: Chinese DOS games mirrored from the original discs, with the file lists intact. The download script and the IPFS mirror are both in the repository.',
       },
       {
-        name: 'Internet Archive — MS-DOS Games',
-        href: 'https://archive.org/details/softwarelibrary_msdos_games',
-        note: 'Thousands of MS-DOS games, preserved and playable right in the browser.',
+        name: 'dos.lol',
+        href: 'https://dos.lol/',
+        note: 'The same collection, playable in the browser — 在线 DOS 游戏. Every game runs on DOSBox without an install, and the full list sits at /games/.',
       },
       {
-        name: 'DOSGames.com',
-        href: 'https://dosgames.com/',
-        note: 'Freeware and shareware DOS games, sorted by genre and still downloadable.',
+        name: 'dos-bin.zczc.cz',
+        href: 'https://dos-bin.zczc.cz/',
+        note: 'The file host every download button on this site points at. The root path answers nothing; each bundle is one .zip, addressed by its own name.',
       },
       {
-        name: 'Classic DOS Games',
-        href: 'https://www.classicdosgames.com/all.html',
-        note: 'A long-running index of the classic DOS catalogue.',
+        name: 'CN DOS Games Wiki',
+        href: 'https://cn-dos-games.fandom.com/',
+        note: 'A wiki of the Chinese DOS catalogue, recording each game’s original English name, its year and its publisher beside it.',
       },
       {
-        name: 'ClassicReload',
-        href: 'https://classicreload.com/',
-        note: 'DOS and other retro games emulated in the browser — nothing to install.',
-      },
-      {
-        name: 'DOSBox',
-        href: 'https://www.dosbox.com/',
-        note: 'The original desktop DOS emulator the WhereQ players are built on.',
-      },
-      {
-        name: 'MobyGames',
-        href: 'https://www.mobygames.com/',
-        note: 'A deep catalogue of game metadata, covers and credits for cross-checking a title.',
+        name: '青衫之友交流網',
+        href: 'https://chiuinan.github.io/game/game/list-1.htm',
+        note: 'A long-running catalogue of the Chinese DOS games — the master list, 遊戲總表 — with each title’s English name, its publisher, and the notes of the players who have been through it.',
       },
     ],
+  },
+  moved: {
+    title: 'Moved',
+    eyebrow: 'Moved',
+    heading: 'This page is the playground now',
+    body: 'The resources page was renamed. Everything it held — the two players, the WhereQ-DOSBox walkthrough, and the Chinese collections the bundles are gathered from — lives on the playground now.',
+    cta: 'Open the playground',
   },
   notFound: {
     eyebrow: 'Page not found',
@@ -670,7 +730,50 @@ const zhCN: SiteCopy = {
         title: '怎么跑这些游戏',
         paragraphs: [
           '游戏包是 DOS 程序，所以需要一个播放器——而这样的播放器有两个，都来自 WhereQ 家族。*A-DOS* 是成品应用，正在上架 Google Play：装上它、打开一个游戏包，它就会启动页面所标明的入口文件，几乎不需要任何设置。*WhereQ-DOSBox* 则是这些页面所面向的开源模拟器，留给更愿意阅读源码、或自己动手构建的人。',
-          'A-DOS 是大多数人会想要的那一个——从 Play 商店安装，自动保持更新，并且从不碍事。[资源页面](/resources/)把这两者并排放在一起，并指向更广阔的 DOS 保存世界。',
+          'A-DOS 是大多数人会想要的那一个——从 Play 商店安装，自动保持更新，并且从不碍事。[游乐场](/playground/)把这两者并排放在一起，并从第一次导入走到最后一次存档。',
+        ],
+      },
+      {
+        title: '资源',
+        paragraphs: [
+          'PC Legends 只是众多书架中的一架。下面这些，是 DOS 社区多年来建起的合集、商店与模拟器——想找一款这里没有的游戏、买一个打磨过的复刻版，或者只是在浏览器里玩一玩，都是好去处。',
+        ],
+        links: [
+          {
+            name: 'GOG.com',
+            href: 'https://www.gog.com/',
+            note: '无 DRM 的经典游戏——其中许多 DOS 时代的游戏经过修补，可在现代机器上顺畅运行，并在此出售。',
+          },
+          {
+            name: 'Internet Archive —— MS-DOS Games',
+            href: 'https://archive.org/details/softwarelibrary_msdos_games',
+            note: '成千上万款 MS-DOS 游戏，经过保存，可直接在浏览器里游玩。',
+          },
+          {
+            name: 'DOSGames.com',
+            href: 'https://dosgames.com/',
+            note: '免费与共享版 DOS 游戏，按类型分好，仍可下载。',
+          },
+          {
+            name: 'Classic DOS Games',
+            href: 'https://www.classicdosgames.com/all.html',
+            note: '一份经营多年的经典 DOS 游戏索引。',
+          },
+          {
+            name: 'ClassicReload',
+            href: 'https://classicreload.com/',
+            note: 'DOS 及其他复古游戏在浏览器中模拟运行——无需安装。',
+          },
+          {
+            name: 'DOSBox',
+            href: 'https://www.dosbox.com/',
+            note: 'WhereQ 的播放器所基于的那个最初的桌面 DOS 模拟器。',
+          },
+          {
+            name: 'MobyGames',
+            href: 'https://www.mobygames.com/',
+            note: '一个关于游戏元数据、封面与制作人员的深厚目录，便于核对一款游戏。',
+          },
         ],
       },
       {
@@ -739,14 +842,14 @@ const zhCN: SiteCopy = {
       },
     ],
   },
-  resources: {
-    title: '资源',
+  playground: {
+    title: '游乐场',
     description:
-      '运行这些游戏的两个播放器——A-DOS 与 WhereQ-DOSBox——并排放在一起，以及一张通往更广阔 DOS 保存世界的地图：在哪里寻找、购买与游玩更多 DOS 游戏。',
-    eyebrow: '播放器与资源',
-    heading: '怎么跑 DOS 游戏，以及去哪里找更多',
+      '运行这些游戏的两个播放器——A-DOS 与 WhereQ-DOSBox——并排放在一起，一份 WhereQ-DOSBox 的完整走查，以及中文 DOS 游戏包是从哪里收集来的。',
+    eyebrow: '播放器与游乐场',
+    heading: '怎么跑 DOS 游戏，以及它们从哪里来',
     lead:
-      '归档里的游戏包是 DOS 程序，需要一个播放器。这里是 WhereQ 家族的两个，接着是 DOS 世界里其余那些值得知道的地方。',
+      '归档里的游戏包是 DOS 程序，需要一个播放器。这里是 WhereQ 家族的两个，接着是走进 WhereQ-DOSBox 的完整路线，最后是这些游戏包真正被收集起来的那几个中文合集。',
     runTitle: '跑这些游戏的两种方式',
     walkTitle: '走一遍 WhereQ-DOSBox',
     walkIntro:
@@ -774,80 +877,77 @@ const zhCN: SiteCopy = {
       },
     ],
     walk: [
-      {img: '/img/resources/01-files-panel-empty.png', caption: '全新安装：文件面板是空的，金色的「Install a bundle (.zip)」按钮开始导入。'},
-      {img: '/img/resources/02-picker-download.png', caption: 'Android 文件选择器停在「下载」文件夹，选中了 tou-jin-zi.zip——正是 PC Legends 上 偷金子（Lode Runner）页面所链接的那个游戏包。', portrait: true},
-      {img: '/img/resources/03-bundle-installed.png', caption: '安装完成：它的入口文件 LR.COM、大小，以及 Play / States / Launch… / Remove 几个按钮。'},
-      {img: '/img/resources/04-notification-permission.png', caption: 'Android 只会问一次要不要允许通知——前台服务需要它，除此之外再没有别的询问。'},
-      {img: '/img/resources/05-game-running.png', caption: '偷金子（Lode Runner）在 WhereQ-DOSBox 中运行，四周是屏幕键盘。'},
-      {img: '/img/resources/06-files-panel-resume.png', caption: '文件面板叠在运行中的游戏上，列表上方有一条绿色的 Resume tou-jin-zi。'},
-      {img: '/img/resources/07-dos-prompt.png', caption: 'DOSBox 的欢迎横幅与 C:\> 提示符，下方是屏幕键盘。'},
-      {img: '/img/resources/08-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏上是带着字母 H 的金色档案按钮、不离开手柄就能把游戏存下来的绿色存档键（软盘图标），以及 ESC 键。'},
-      {img: '/img/resources/09-game-mode-profile-picker.png', caption: '长按那个金色档案按钮就打开选择器：H 是 Hybrid，A 是 Action，P 是 Point & click，还有 Remap buttons…'},
-      {img: '/img/resources/10-game-mode-action.png', caption: 'Action 档案：左边是八向方向键，右边是 Y、X、STR、ENT、USE、JUMP、金色的 FIRE 按钮、Fn 和数字 1 到 9。档案按钮现在显示字母 A。'},
-      {img: '/img/resources/11-game-mode-point.png', caption: 'Point & click 档案：没有方向键，换成大号的 LEFT 和 RIGHT 鼠标键，加上轨迹球。档案按钮现在显示字母 P。'},
-      {img: '/img/resources/12-game-mode-remap.png', caption: '映射模式：可以改的按键镀着金色描边，顶部横幅写着 Tap a button to remap。'},
-      {img: '/img/resources/13-game-mode-save-sheet.png', caption: '在手柄上按住绿色存档键打开的存档面板，浮在正在运行的游戏上面：五个档位，手柄还在它后面。'},
-      {img: '/img/resources/14-game-mode-off.png', caption: '敲完退出的那段 Konami 暗号，回到普通键盘方向键——游戏依旧在下面运行。'},
-      {img: '/img/resources/15-states-empty.png', caption: '存档面板：五个空档位。在游戏旁边按 States 就能打开。'},
-      {img: '/img/resources/16-saves-offer.png', caption: '第一次保存之后，应用会问你要不要把存档再存一份到你自己选的文件夹里。'},
-      {img: '/img/resources/17-folder-permission.png', caption: 'Android 不会把整个「下载」文件夹交给一个应用，所以应用自己去建了一个，再向你要访问权。', portrait: true},
-      {img: '/img/resources/18-files-panel-resume-slot.png', caption: '文件面板上多了一条 Resume：tou-jin-zi · slot 1 · just now。'},
-      {img: '/img/resources/19-states-slot.png', caption: '档位 1「2 分钟前」，另外两个昨天做的存档写着「Yesterday 10:00」和「Yesterday 20:00」——新旧一眼就分得出来。Load 会把整台机器放回它离开时的样子。'},
-      {img: '/img/resources/20-settings.png', caption: '设置对话框，以及指向你所选文件夹的那一行 Saves folder。'},
-      {img: '/img/resources/21-saves-folder.png', caption: '选定了文件夹之后，每个存档都会被压缩一份进去，就放在游戏旁边。'},
-      {img: '/img/resources/22-saves-folder-unset.png', caption: '没有选文件夹时，存档只留在应用自己的存储里——卸载应用，它们就一起没了。'},
-      {img: '/img/resources/23-durable-folder-contents.png', caption: '应用被卸载之后，手机上那个文件夹里的东西还在。游戏还在，因为它从来就不在应用里面。', portrait: true},
-      {img: '/img/resources/24-restore-games-offer.png', caption: '应用翻过那个文件夹，把没装上的东西问你要不要装回来。'},
-      {img: '/img/resources/25-games-restored.png', caption: 'Restored 1 game(s). Your saves are ready.'},
-      {img: '/img/resources/26-states-restored-slot.png', caption: '装回来的档位仍然写着「4 分钟前」「Yesterday 10:00」和「Yesterday 20:00」。卸载之前做的存档，依然记得自己是什么时候做的。'},
-      {img: '/img/resources/27-keyboard-symbols.png', caption: '屏幕键盘的符号层，#+= 键亮着。'},
-      {img: '/img/resources/28-keyboard-functions.png', caption: '功能键层，Fn 键亮着——F1 到 F12。'},
-      {img: '/img/resources/29-launcher-home.png', caption: '桌面上的 WhereQ-DOSBox 图标：装好之后，你就是这样找到它的。', portrait: true},
-      {img: '/img/resources/30-app-info.png', caption: 'WhereQ-DOSBox 的 Android 应用信息页。', portrait: true},
-      {img: '/img/resources/31-running-in-background.png', caption: '「Playing tou-jin-zi — tap to return」通知：让机器在你切到别的应用时仍驻留的那个服务。', portrait: true},
-      {img: '/img/resources/32-tap-to-return.png', caption: '点通知回到游戏。模拟器一直没有停。'},
-      {img: '/img/resources/33-narrow-18x9.png', caption: '在 18:9 的屏幕上，字母键会变窄；方向键和动作键还是原来的大小。'},
+      {img: '/img/playground/01-files-panel-empty.png', caption: '全新安装：文件面板是空的，金色的「Install a bundle (.zip)」按钮开始导入。'},
+      {img: '/img/playground/02-picker-download.png', caption: 'Android 文件选择器停在「下载」文件夹，选中了 tou-jin-zi.zip——正是 PC Legends 上 偷金子（Lode Runner）页面所链接的那个游戏包。', portrait: true},
+      {img: '/img/playground/03-bundle-installed.png', caption: '安装完成：它的入口文件 LR.COM、大小，以及 Play / States / Launch… / Remove 几个按钮。'},
+      {img: '/img/playground/04-notification-permission.png', caption: 'Android 只会问一次要不要允许通知——前台服务需要它，除此之外再没有别的询问。'},
+      {img: '/img/playground/05-game-running.png', caption: '偷金子（Lode Runner）在 WhereQ-DOSBox 中运行，四周是屏幕键盘。'},
+      {img: '/img/playground/06-files-panel-resume.png', caption: '文件面板叠在运行中的游戏上，列表上方有一条绿色的 Resume tou-jin-zi。'},
+      {img: '/img/playground/07-dos-prompt.png', caption: 'DOSBox 的欢迎横幅与 C:\> 提示符，下方是屏幕键盘。'},
+      {img: '/img/playground/08-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏上是带着字母 H 的金色档案按钮、不离开手柄就能把游戏存下来的绿色存档键（软盘图标），以及 ESC 键。'},
+      {img: '/img/playground/09-game-mode-profile-picker.png', caption: '长按那个金色档案按钮就打开选择器：H 是 Hybrid，A 是 Action，P 是 Point & click，还有 Remap buttons…'},
+      {img: '/img/playground/10-game-mode-action.png', caption: 'Action 档案：左边是八向方向键，右边是 Y、X、STR、ENT、USE、JUMP、金色的 FIRE 按钮、Fn 和数字 1 到 9。档案按钮现在显示字母 A。'},
+      {img: '/img/playground/11-game-mode-point.png', caption: 'Point & click 档案：没有方向键，换成大号的 LEFT 和 RIGHT 鼠标键，加上轨迹球。档案按钮现在显示字母 P。'},
+      {img: '/img/playground/12-game-mode-remap.png', caption: '映射模式：可以改的按键镀着金色描边，顶部横幅写着 Tap a button to remap。'},
+      {img: '/img/playground/13-game-mode-save-sheet.png', caption: '在手柄上按住绿色存档键打开的存档面板，浮在正在运行的游戏上面：五个档位，手柄还在它后面。'},
+      {img: '/img/playground/14-game-mode-off.png', caption: '敲完退出的那段 Konami 暗号，回到普通键盘方向键——游戏依旧在下面运行。'},
+      {img: '/img/playground/15-states-empty.png', caption: '存档面板：五个空档位。在游戏旁边按 States 就能打开。'},
+      {img: '/img/playground/16-saves-offer.png', caption: '第一次保存之后，应用会问你要不要把存档再存一份到你自己选的文件夹里。'},
+      {img: '/img/playground/17-folder-permission.png', caption: 'Android 不会把整个「下载」文件夹交给一个应用，所以应用自己去建了一个，再向你要访问权。', portrait: true},
+      {img: '/img/playground/18-files-panel-resume-slot.png', caption: '文件面板上多了一条 Resume：tou-jin-zi · slot 1 · just now。'},
+      {img: '/img/playground/19-states-slot.png', caption: '档位 1「2 分钟前」，另外两个昨天做的存档写着「Yesterday 10:00」和「Yesterday 20:00」——新旧一眼就分得出来。Load 会把整台机器放回它离开时的样子。'},
+      {img: '/img/playground/20-settings.png', caption: '设置对话框，以及指向你所选文件夹的那一行 Saves folder。'},
+      {img: '/img/playground/21-saves-folder.png', caption: '选定了文件夹之后，每个存档都会被压缩一份进去，就放在游戏旁边。'},
+      {img: '/img/playground/22-saves-folder-unset.png', caption: '没有选文件夹时，存档只留在应用自己的存储里——卸载应用，它们就一起没了。'},
+      {img: '/img/playground/23-durable-folder-contents.png', caption: '应用被卸载之后，手机上那个文件夹里的东西还在。游戏还在，因为它从来就不在应用里面。', portrait: true},
+      {img: '/img/playground/24-restore-games-offer.png', caption: '应用翻过那个文件夹，把没装上的东西问你要不要装回来。'},
+      {img: '/img/playground/25-games-restored.png', caption: 'Restored 1 game(s). Your saves are ready.'},
+      {img: '/img/playground/26-states-restored-slot.png', caption: '装回来的档位仍然写着「4 分钟前」「Yesterday 10:00」和「Yesterday 20:00」。卸载之前做的存档，依然记得自己是什么时候做的。'},
+      {img: '/img/playground/27-keyboard-symbols.png', caption: '屏幕键盘的符号层，#+= 键亮着。'},
+      {img: '/img/playground/28-keyboard-functions.png', caption: '功能键层，Fn 键亮着——F1 到 F12。'},
+      {img: '/img/playground/29-launcher-home.png', caption: '桌面上的 WhereQ-DOSBox 图标：装好之后，你就是这样找到它的。', portrait: true},
+      {img: '/img/playground/30-app-info.png', caption: 'WhereQ-DOSBox 的 Android 应用信息页。', portrait: true},
+      {img: '/img/playground/31-running-in-background.png', caption: '「Playing tou-jin-zi — tap to return」通知：让机器在你切到别的应用时仍驻留的那个服务。', portrait: true},
+      {img: '/img/playground/32-tap-to-return.png', caption: '点通知回到游戏。模拟器一直没有停。'},
+      {img: '/img/playground/33-narrow-18x9.png', caption: '在 18:9 的屏幕上，字母键会变窄；方向键和动作键还是原来的大小。'},
     ],
-    linksTitle: '世界各处，更多的 DOS',
-    linksIntro:
-      'PC Legends 只是众多书架中的一架。下面这些，是 DOS 社区多年来建起的合集、商店与模拟器——想找一款这里没有的游戏、买一个打磨过的复刻版，或者只是在浏览器里玩一玩，都是好去处。',
-    links: [
+    sourcesTitle: '游戏包从哪里来',
+    sourcesIntro: (games) =>
+      `这里展示的 ${games} 个游戏包，每一个都收集自下面这些中文 DOS 合集——它们把原版光盘镜像下来，保留文件清单，也公布这里所引用的那些校验值。如果你想一次拿到整套，或者想看看这些游戏本来的样子，这些就是该去的地方。`,
+    sources: [
       {
-        name: 'GOG.com',
-        href: 'https://www.gog.com/',
-        note: '无 DRM 的经典游戏——其中许多 DOS 时代的游戏经过修补，可在现代机器上顺畅运行，并在此出售。',
+        name: 'rwv/chinese-dos-games',
+        href: 'https://github.com/rwv/chinese-dos-games',
+        note: '本站所依据的那个合集：中文 DOS 游戏，从原版光盘镜像而来，文件清单完好。下载脚本与 IPFS 镜像都在这个仓库里。',
       },
       {
-        name: 'Internet Archive —— MS-DOS Games',
-        href: 'https://archive.org/details/softwarelibrary_msdos_games',
-        note: '成千上万款 MS-DOS 游戏，经过保存，可直接在浏览器里游玩。',
+        name: 'dos.lol',
+        href: 'https://dos.lol/',
+        note: '同一个合集，可以直接在浏览器里玩——在线 DOS 游戏。每款游戏都由 DOSBox 运行，无需安装；完整清单在 /games/。',
       },
       {
-        name: 'DOSGames.com',
-        href: 'https://dosgames.com/',
-        note: '免费与共享版 DOS 游戏，按类型分好，仍可下载。',
+        name: 'dos-bin.zczc.cz',
+        href: 'https://dos-bin.zczc.cz/',
+        note: '本站每个下载按钮所指向的那个文件主机。根路径不返回任何东西；每个游戏包就是一个 .zip，以它自己的名字寻址。',
       },
       {
-        name: 'Classic DOS Games',
-        href: 'https://www.classicdosgames.com/all.html',
-        note: '一份经营多年的经典 DOS 游戏索引。',
+        name: 'CN DOS Games Wiki',
+        href: 'https://cn-dos-games.fandom.com/',
+        note: '一个关于中文 DOS 目录的维基，在旁边记着每款游戏最初的英文名、年份与出版商。',
       },
       {
-        name: 'ClassicReload',
-        href: 'https://classicreload.com/',
-        note: 'DOS 及其他复古游戏在浏览器中模拟运行——无需安装。',
-      },
-      {
-        name: 'DOSBox',
-        href: 'https://www.dosbox.com/',
-        note: 'WhereQ 的播放器所基于的那个最初的桌面 DOS 模拟器。',
-      },
-      {
-        name: 'MobyGames',
-        href: 'https://www.mobygames.com/',
-        note: '一个关于游戏元数据、封面与制作人员的深厚目录，便于核对一款游戏。',
+        name: '青衫之友交流網',
+        href: 'https://chiuinan.github.io/game/game/list-1.htm',
+        note: '一份经营多年的中文 DOS 游戏目录——遊戲總表——上面有每个名字的英文名、出版商，以及走过一遍的玩家们留下的笔记。',
       },
     ],
+  },
+  moved: {
+    title: '已改名',
+    eyebrow: '已改名',
+    heading: '这个页面现在是游乐场',
+    body: '资源页面改了名。它原本装着的东西——两个播放器、WhereQ-DOSBox 的走查，以及收集游戏包的那几个中文合集——现在都在游乐场上了。',
+    cta: '进入游乐场',
   },
   notFound: {
     eyebrow: '找不到页面',

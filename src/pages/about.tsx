@@ -8,7 +8,7 @@ import styles from './about.module.css';
 /**
  * What this site is, where the games come from, and how a page is built. The
  * two players that run the games — A-DOS and WhereQ-DOSBox — are compared on
- * the /resources page, which the "Running the games" section links to. The
+ * the /playground page, which the "Running the games" section links to. The
  * words live in `src/data/site-copy.ts`, both languages.
  */
 export default function About(): React.JSX.Element {
@@ -42,6 +42,24 @@ export default function About(): React.JSX.Element {
                 <RichText text={paragraph} />
               </p>
             ))}
+            {/* The Resources section carries a list of outbound links. */}
+            {section.links && (
+              <ul className={styles.resLinks}>
+                {section.links.map((link) => (
+                  <li className={styles.resLink} key={link.href}>
+                    <a
+                      className={styles.resLinkMain}
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer">
+                      <span className={styles.resLinkName}>{link.name} ↗</span>
+                      <span className={styles.resLinkHref}>{hostOf(link.href)}</span>
+                    </a>
+                    <p className={styles.resLinkNote}>{link.note}</p>
+                  </li>
+                ))}
+              </ul>
+            )}
           </section>
         ))}
 
@@ -55,4 +73,13 @@ export default function About(): React.JSX.Element {
       </main>
     </Layout>
   );
+}
+
+/** The bare host of a URL, for the mono sub-label under a link. */
+function hostOf(url: string): string {
+  try {
+    return new URL(url).host;
+  } catch {
+    return url;
+  }
 }

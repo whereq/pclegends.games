@@ -15,9 +15,9 @@
     "message": "已通关",
     "description": "Navbar item with label Played through"
   },
-  "item.label.Resources": {
-    "message": "资源",
-    "description": "Navbar item with label Resources"
+  "item.label.Playground": {
+    "message": "游乐场",
+    "description": "Navbar item with label Playground"
   },
   "item.label.Guide": {
     "message": "指南",

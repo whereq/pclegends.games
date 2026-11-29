@@ -265,7 +265,7 @@
   color: var(--pcl-body);
 }
 
-/* ── External resource links (/resources) ─────────────────── */
+/* ── Outbound links (About's Resources, the playground's sources) ── */
 .resLinks {
   list-style: none;
   margin: 24px 0 0;
@@ -315,7 +315,7 @@
   color: var(--pcl-body);
 }
 
-/* ── WhereQ-DOSBox walkthrough (/resources) ───────────────── */
+/* ── WhereQ-DOSBox walkthrough (/playground) ─────────────────── */
 .walk {
   list-style: none;
   margin: 24px 0 0;

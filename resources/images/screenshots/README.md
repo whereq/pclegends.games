@@ -143,5 +143,5 @@ dither at that size, at 1.33, 1.39, 1.47 and 1.63 — and the two that carry a
 photograph: the launcher wallpaper and the blurred wallpaper behind the
 notification shade, at 1.92 and 2.16.
 
-The other copy of each frame lives in `static/img/resources/`, so the site
+The other copy of each frame lives in `static/img/playground/`, so the site
 can serve them from its own domain. The two copies are byte-identical.
