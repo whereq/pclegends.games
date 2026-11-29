@@ -2,7 +2,7 @@
   {
     "phase": "launcher",
     "file": "01-files-panel-empty.png",
-    "caption": "the Files panel on a fresh install of WhereQ-DOSBox 1.0.0.21 - no games yet, and the gold \"Install a bundle (.zip)\" button that starts the import",
+    "caption": "the Files panel on a fresh install of WhereQ-DOSBox 1.0.0.22 - no games yet, and the gold \"Install a bundle (.zip)\" button that starts the import",
     "url": "app://files",
     "orientation": "landscape"
   },
@@ -30,7 +30,7 @@
   {
     "phase": "games",
     "file": "05-game-running.png",
-    "caption": "偷金子 (Lode Runner) running inside WhereQ-DOSBox 1.0.0.21, framed by the two-pad on-screen keyboard",
+    "caption": "偷金子 (Lode Runner) running inside WhereQ-DOSBox 1.0.0.22, framed by the two-pad on-screen keyboard",
     "url": "app://emulator?game=tou-jin-zi",
     "orientation": "landscape"
   },
@@ -51,28 +51,28 @@
   {
     "phase": "game-mode",
     "file": "08-game-mode-hybrid.png",
-    "caption": "Game Mode, Hybrid profile - the 8-way d-pad, L-CLICK and R-CLICK on the left, and in the top bar the gold profile chip and the green save chip - a floppy-disk icon - that saves the game from the gamepad",
+    "caption": "Game Mode, Hybrid profile - the 8-way d-pad, L-CLICK and R-CLICK on the left, and in the top bar the gold profile button with its letter H, the green save chip - a floppy-disk icon - that saves the game from the gamepad, and the ESC chip that sends the Escape key to the game",
     "url": "app://emulator?mode=game",
     "orientation": "landscape"
   },
   {
     "phase": "game-mode",
     "file": "09-game-mode-profile-picker.png",
-    "caption": "the Game profile picker, opened by a long press on the gold profile button - Hybrid, Action, Point & click and Remap",
+    "caption": "the Game profile picker, opened by a long press on the gold profile button - H for Hybrid, A for Action, P for Point & click, and Remap",
     "url": "app://emulator?mode=game",
     "orientation": "landscape"
   },
   {
     "phase": "game-mode",
     "file": "10-game-mode-action.png",
-    "caption": "the Action profile - the 8-way d-pad on the left, and the face buttons on the right",
+    "caption": "the Action profile - the 8-way d-pad on the left, and the face buttons on the right, with the gold profile button showing the letter A",
     "url": "app://emulator?mode=game",
     "orientation": "landscape"
   },
   {
     "phase": "game-mode",
     "file": "11-game-mode-point.png",
-    "caption": "the Point & click profile - no d-pad, but big LEFT and RIGHT mouse buttons",
+    "caption": "the Point & click profile - no d-pad, but big LEFT and RIGHT mouse buttons, with the gold profile button showing the letter P",
     "url": "app://emulator?mode=game",
     "orientation": "landscape"
   },

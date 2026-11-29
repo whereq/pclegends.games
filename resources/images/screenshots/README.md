@@ -1,7 +1,7 @@
 # WhereQ-DOSBox — the complete user-guide screenshots
 
 Thirty-three frames for the user guide, taken on **2026-11-28** from the
-**release-signed WhereQ-DOSBox 1.0.0.21 APK** — the artifact people download
+**release-signed WhereQ-DOSBox 1.0.0.22 APK** — the artifact people download
 from the GitHub Release, not a local build.
 
 This set replaces the thirty-three before it. It is the whole app: the import,
@@ -10,7 +10,12 @@ back into them**, the durable saves, the settings, the keyboard layers, the
 launcher, the app info page, the background notification and the narrow
 screen.
 
-What 1.0.0.21 added is in here too: the gamepad's **top bar has room** now —
+What 1.0.0.22 added is in here too: the gamepad's **profile button is one
+letter** now — **H** for Hybrid, **A** for Action, **P** for Point & click
+(frames 08, 10 and 11) — because the name it used to spell did not fit a
+narrow pad, and the **ESC** button's job is written down for the first time:
+it sends the Escape key to the game, and it was never an app menu. What
+1.0.0.21 added is still here too: the gamepad's **top bar has room** now —
 the save button is a **floppy-disk icon** instead of the word *SAVE* (frame
 13), every chip in the bar keeps its label whole, and a label that still does
 not fit shrinks instead of being cut off. What 1.0.0.20 added is still here
@@ -25,8 +30,8 @@ url, orientation) in the house shape.
 
 | | |
 |---|---|
-| **App** | WhereQ-DOSBox **1.0.0.21** (versionCode 1000021, minSdk 23 / Android 6.0) |
-| **APK** | `whereq-dosbox-1.0.0.21.apk`, sha256 `7892d5ca16eac5b57019a10f2a3f90552a587b33279bffa3394e1dd87f1f3314` |
+| **App** | WhereQ-DOSBox **1.0.0.22** (versionCode 1000022, minSdk 23 / Android 6.0) |
+| **APK** | `whereq-dosbox-1.0.0.22.apk`, sha256 `af7ebb67d9b4fcb95e4b84611e62d1e13c48b26145649c532dd820d20a1952ca` |
 | **Device** | Android emulator, API 37, x86_64, 2400×1080 landscape, density 420 |
 | **Game** | **偷金子** (`tou-jin-zi`) — Lode Runner. The bundle is `tou-jin-zi.zip`, 49 883 bytes, 2 files: `LR.COM` (entry point) and `LODERUN.DAT` |
 | **Where the bundle comes from** | `https://dos-bin.zczc.cz/%E5%81%B7%E9%87%91%E5%AD%90.zip` — the same download the [PC Legends page for 偷金子](https://pclegends.games/dos-games/tou-jin-zi/) offers |
@@ -48,11 +53,13 @@ saw on the site.
 4. **08 → 14 — Game Mode, and back out.** Type the Konami code on the
    **on-screen keyboard**: ↑ ↑ ↓ ↓ ← → ← →, then **B** and **A** (they have
    to be capital, so Caps Lock goes on first with a double-tap on Shift).
-   Long-press the gold profile button to switch between the Hybrid, Action
-   and Point & click layouts, and to remap the buttons. The green **save**
-   chip in the top bar — the floppy-disk icon — saves the running game
-   without leaving the gamepad; a long press opens the Save states sheet
-   over it. Leave with the
+   Long-press the gold profile button — it carries the profile's letter, **H**,
+   **A** or **P** — to switch between the Hybrid, Action and Point & click
+   layouts, and to remap the buttons. The green **save** chip in the top bar —
+   the floppy-disk icon — saves the running game without leaving the gamepad;
+   a long press opens the Save states sheet over it. The **ESC** chip beside it
+   sends the Escape key to the game: the game's own menu or cancel key, not an
+   app menu. Leave with the
    **reverse** Konami code on the Game Mode pad: ↑ ↑ ↓ ↓ ← → ← →, then **X**
    and **Y**. There is deliberately no KBD button.
 5. **15 → 19 — save a state and load it back.** The **States** button opens
@@ -99,10 +106,10 @@ saw on the site.
 | `05-game-running.png` | 偷金子 running, framed by the on-screen keyboard | 2400×1080 |
 | `06-files-panel-resume.png` | the Files panel over the running game, with **Resume tou-jin-zi** | 2400×1080 |
 | `07-dos-prompt.png` | the DOSBox welcome banner and the `C:\>` prompt | 2400×1080 |
-| `08-game-mode-hybrid.png` | Game Mode (HYBRID), with the green **save** chip (the floppy-disk icon) in the top bar | 2400×1080 |
-| `09-game-mode-profile-picker.png` | the Game profile picker | 2400×1080 |
-| `10-game-mode-action.png` | Game Mode (ACTION) — d-pad and face buttons | 2400×1080 |
-| `11-game-mode-point.png` | Game Mode (POINT & CLICK) — mouse buttons, no d-pad | 2400×1080 |
+| `08-game-mode-hybrid.png` | Game Mode (HYBRID, the profile button showing **H**), with the green **save** chip (the floppy-disk icon) and the ESC chip in the top bar | 2400×1080 |
+| `09-game-mode-profile-picker.png` | the Game profile picker — H for Hybrid, A for Action, P for Point & click | 2400×1080 |
+| `10-game-mode-action.png` | Game Mode (ACTION, the profile button showing **A**) — d-pad and face buttons | 2400×1080 |
+| `11-game-mode-point.png` | Game Mode (POINT & CLICK, the profile button showing **P**) — mouse buttons, no d-pad | 2400×1080 |
 | `12-game-mode-remap.png` | remap mode — the changeable buttons outlined in gold | 2400×1080 |
 | `13-game-mode-save-sheet.png` | the Save states sheet opened from the gamepad, over the running game | 2400×1080 |
 | `14-game-mode-off.png` | back to the plain keyboard pads | 2400×1080 |
@@ -132,9 +139,9 @@ The PNGs are palette-quantised to 256 colours, which is lossless to the eye
 here and takes the set from 6.5 MB to 2.1 MB. Twenty-seven of the thirty-three
 frames land at RMS ≤ 1.3 of 255. The six over the bar are the four Game Mode
 frames — the game runs behind the gamepad now, and its cyan and magenta
-dither at that size — and the two that carry a photograph: the launcher
-wallpaper and the blurred wallpaper behind the notification shade, at 1.92 and
-2.16.
+dither at that size, at 1.33, 1.39, 1.47 and 1.63 — and the two that carry a
+photograph: the launcher wallpaper and the blurred wallpaper behind the
+notification shade, at 1.92 and 2.16.
 
 The other copy of each frame lives in `static/img/resources/`, so the site
 can serve them from its own domain. The two copies are byte-identical.

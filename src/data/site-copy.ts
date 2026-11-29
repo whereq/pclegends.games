@@ -399,12 +399,17 @@ const en: SiteCopy = {
     runTitle: 'Two ways to run these games',
     walkTitle: 'A run through WhereQ-DOSBox',
     walkIntro:
-      'The whole route in, on WhereQ-DOSBox 1.0.0.21, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled.',
+      'The whole route in, on WhereQ-DOSBox 1.0.0.22, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a one-letter profile button and a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled.',
     walkNotes: [
       {
         title: 'Game Mode is entered with a code, and left with another',
         body:
           'The pads come out when you type ↑ ↑ ↓ ↓ ← → ← → and then B and A on the on-screen keyboard — with Caps Lock on first, which is a double-tap on Shift: the code watches the case you actually type, so a lowercase "ba" just types "ba" into the DOS prompt. The reverse code — the same arrows, then X and Y — puts them away again, and it has to be typed on the gamepad’s D-pad, which only the Hybrid and Action profiles have. Point & click has no D-pad, so switch back to Hybrid before you leave — or press the phone’s Back button, which returns you to the keyboard from Game Mode.',
+      },
+      {
+        title: 'The profile button is one letter, and ESC talks to the game',
+        body:
+          'The gold button at the top left used to spell HYBRID with "game mode" underneath — longer than the button itself, so on a narrow phone it broke into HYB over "game". Since 1.0.0.22 it carries one capital letter instead: H for Hybrid, A for Action, P for Point & click. Tap it and the profile cycles; hold it and the picker opens with the full names spelled out beside the letters. The ESC chip at the other end of the bar sends the Escape key into the emulated machine — the Escape a game uses for its own menu, or to cancel what it is doing. It was never an app menu, and nothing opens in the app when you press it; in Game Mode it is the only Escape key on screen.',
       },
       {
         title: 'The save button saves the game without leaving it',
@@ -425,10 +430,10 @@ const en: SiteCopy = {
       {img: '/img/resources/05-game-running.png', caption: '偷金子 (Lode Runner) running inside WhereQ-DOSBox, framed by the on-screen keyboard.'},
       {img: '/img/resources/06-files-panel-resume.png', caption: 'The Files panel over the running game, with a green Resume tou-jin-zi line above the list.'},
       {img: '/img/resources/07-dos-prompt.png', caption: 'The DOSBox banner and the C:\> prompt, with the on-screen keyboard below.'},
-      {img: '/img/resources/08-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar a green save chip, the floppy-disk icon, which saves the game without leaving the gamepad.'},
-      {img: '/img/resources/09-game-mode-profile-picker.png', caption: 'A long press on the gold profile button opens the picker: Hybrid, Action, Point & click, and Remap buttons…'},
-      {img: '/img/resources/10-game-mode-action.png', caption: 'The Action profile: the 8-way d-pad on the left, and on the right Y, X, STR, ENT, USE, JUMP, the gold FIRE button, Fn and the digits 1 to 9.'},
-      {img: '/img/resources/11-game-mode-point.png', caption: 'The Point & click profile: big LEFT and RIGHT mouse buttons instead of a d-pad, and the trackball.'},
+      {img: '/img/resources/08-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar the gold profile button carrying its letter H, a green save chip (the floppy-disk icon) that saves the game without leaving the gamepad, and the ESC chip.'},
+      {img: '/img/resources/09-game-mode-profile-picker.png', caption: 'A long press on the gold profile button opens the picker: H for Hybrid, A for Action, P for Point & click, and Remap buttons…'},
+      {img: '/img/resources/10-game-mode-action.png', caption: 'The Action profile: the 8-way d-pad on the left, and on the right Y, X, STR, ENT, USE, JUMP, the gold FIRE button, Fn and the digits 1 to 9. The profile button now shows its letter A.'},
+      {img: '/img/resources/11-game-mode-point.png', caption: 'The Point & click profile: big LEFT and RIGHT mouse buttons instead of a d-pad, and the trackball. The profile button now shows its letter P.'},
       {img: '/img/resources/12-game-mode-remap.png', caption: 'Remap mode: the buttons you can change are outlined in gold, under a banner that says Tap a button to remap.'},
       {img: '/img/resources/13-game-mode-save-sheet.png', caption: 'The Save states sheet, opened from the gamepad’s green save chip and floating over the running game: five slots, and the gamepad still behind it.'},
       {img: '/img/resources/14-game-mode-off.png', caption: 'Back to the plain keyboard pads after the reverse Konami code — the game keeps running underneath.'},
@@ -745,12 +750,17 @@ const zhCN: SiteCopy = {
     runTitle: '跑这些游戏的两种方式',
     walkTitle: '走一遍 WhereQ-DOSBox',
     walkIntro:
-      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.21，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里还有一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。',
+      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.22，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里是一个只写字母的档案按钮和一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。',
     walkNotes: [
       {
         title: '游戏模式要用暗号进去，也要用暗号出来',
         body:
           '在屏幕键盘上敲 ↑ ↑ ↓ ↓ ← → ← →，再敲 B 和 A，手柄就出来了——敲字母前先把 Caps Lock 打开，也就是双击 Shift：暗号看的是你实际敲出的大小写，小写的「ba」只会打进 DOS 提示符里。反过来是同一串方向键、再敲 X 和 Y，手柄就收回去——但退出暗号必须打在手柄的方向键上，而只有 Hybrid 和 Action 档案有方向键。Point & click 没有方向键，所以要先切回 Hybrid 再退出；当然，直接按手机的返回键，也能从游戏模式回到键盘。',
+      },
+      {
+        title: '档案按钮只有一个字母，ESC 则是说给游戏的',
+        body:
+          '左上角那个金色按钮原来写的是 HYBRID，下面还缀着「game mode」——比按钮本身还长，窄屏手机上就被截成 HYB 配「game」。从 1.0.0.22 起，它只写一个大写字母：Hybrid 是 H，Action 是 A，Point & click 是 P。点一下轮换档案，长按打开选择器，那里会把完整的名字和字母并排列出来。顶栏另一头的 ESC 键，是把 Escape 键送进模拟出来的那台机器——就是游戏用来开自己菜单、或者取消当前操作的那个 Escape。它从来不是应用菜单，按下去应用里什么也不会弹出来；而在游戏模式里，它是屏幕上唯一的 Escape 键。',
       },
       {
         title: '存档键让你不离开游戏就能存档',
@@ -771,10 +781,10 @@ const zhCN: SiteCopy = {
       {img: '/img/resources/05-game-running.png', caption: '偷金子（Lode Runner）在 WhereQ-DOSBox 中运行，四周是屏幕键盘。'},
       {img: '/img/resources/06-files-panel-resume.png', caption: '文件面板叠在运行中的游戏上，列表上方有一条绿色的 Resume tou-jin-zi。'},
       {img: '/img/resources/07-dos-prompt.png', caption: 'DOSBox 的欢迎横幅与 C:\> 提示符，下方是屏幕键盘。'},
-      {img: '/img/resources/08-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏里还有一个绿色的存档键（软盘图标），不离开手柄就能把游戏存下来。'},
-      {img: '/img/resources/09-game-mode-profile-picker.png', caption: '长按那个金色档案按钮就打开选择器：Hybrid、Action、Point & click，还有 Remap buttons…'},
-      {img: '/img/resources/10-game-mode-action.png', caption: 'Action 档案：左边是八向方向键，右边是 Y、X、STR、ENT、USE、JUMP、金色的 FIRE 按钮、Fn 和数字 1 到 9。'},
-      {img: '/img/resources/11-game-mode-point.png', caption: 'Point & click 档案：没有方向键，换成大号的 LEFT 和 RIGHT 鼠标键，加上轨迹球。'},
+      {img: '/img/resources/08-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏上是带着字母 H 的金色档案按钮、不离开手柄就能把游戏存下来的绿色存档键（软盘图标），以及 ESC 键。'},
+      {img: '/img/resources/09-game-mode-profile-picker.png', caption: '长按那个金色档案按钮就打开选择器：H 是 Hybrid，A 是 Action，P 是 Point & click，还有 Remap buttons…'},
+      {img: '/img/resources/10-game-mode-action.png', caption: 'Action 档案：左边是八向方向键，右边是 Y、X、STR、ENT、USE、JUMP、金色的 FIRE 按钮、Fn 和数字 1 到 9。档案按钮现在显示字母 A。'},
+      {img: '/img/resources/11-game-mode-point.png', caption: 'Point & click 档案：没有方向键，换成大号的 LEFT 和 RIGHT 鼠标键，加上轨迹球。档案按钮现在显示字母 P。'},
       {img: '/img/resources/12-game-mode-remap.png', caption: '映射模式：可以改的按键镀着金色描边，顶部横幅写着 Tap a button to remap。'},
       {img: '/img/resources/13-game-mode-save-sheet.png', caption: '在手柄上按住绿色存档键打开的存档面板，浮在正在运行的游戏上面：五个档位，手柄还在它后面。'},
       {img: '/img/resources/14-game-mode-off.png', caption: '敲完退出的那段 Konami 暗号，回到普通键盘方向键——游戏依旧在下面运行。'},
