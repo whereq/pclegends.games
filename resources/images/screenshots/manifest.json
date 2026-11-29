@@ -2,7 +2,7 @@
   {
     "phase": "launcher",
     "file": "01-files-panel-empty.png",
-    "caption": "the Files panel on a fresh install of WhereQ-DOSBox 1.0.0.20 - no games yet, and the gold \"Install a bundle (.zip)\" button that starts the import",
+    "caption": "the Files panel on a fresh install of WhereQ-DOSBox 1.0.0.21 - no games yet, and the gold \"Install a bundle (.zip)\" button that starts the import",
     "url": "app://files",
     "orientation": "landscape"
   },
@@ -30,7 +30,7 @@
   {
     "phase": "games",
     "file": "05-game-running.png",
-    "caption": "偷金子 (Lode Runner) running inside WhereQ-DOSBox 1.0.0.20, framed by the two-pad on-screen keyboard",
+    "caption": "偷金子 (Lode Runner) running inside WhereQ-DOSBox 1.0.0.21, framed by the two-pad on-screen keyboard",
     "url": "app://emulator?game=tou-jin-zi",
     "orientation": "landscape"
   },
@@ -51,7 +51,7 @@
   {
     "phase": "game-mode",
     "file": "08-game-mode-hybrid.png",
-    "caption": "Game Mode, Hybrid profile - the 8-way d-pad, L-CLICK and R-CLICK on the left, and in the top bar the gold profile chip and the green SAVE button that saves the game from the gamepad",
+    "caption": "Game Mode, Hybrid profile - the 8-way d-pad, L-CLICK and R-CLICK on the left, and in the top bar the gold profile chip and the green save chip - a floppy-disk icon - that saves the game from the gamepad",
     "url": "app://emulator?mode=game",
     "orientation": "landscape"
   },
@@ -86,7 +86,7 @@
   {
     "phase": "game-mode",
     "file": "13-game-mode-save-sheet.png",
-    "caption": "the Save states sheet opened from the gamepad's green SAVE button, over the running game - five slots, and the gamepad still behind it",
+    "caption": "the Save states sheet opened from the gamepad's green save chip - the floppy-disk icon - over the running game - five slots, and the gamepad still behind it",
     "url": "app://states?game=tou-jin-zi",
     "orientation": "landscape"
   },

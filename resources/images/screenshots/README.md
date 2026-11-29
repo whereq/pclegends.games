@@ -1,19 +1,22 @@
 # WhereQ-DOSBox — the complete user-guide screenshots
 
-Thirty-three frames for the user guide, taken on **2026-11-27** from the
-**release-signed WhereQ-DOSBox 1.0.0.20 APK** — the artifact people download
+Thirty-three frames for the user guide, taken on **2026-11-28** from the
+**release-signed WhereQ-DOSBox 1.0.0.21 APK** — the artifact people download
 from the GitHub Release, not a local build.
 
-This set replaces the thirty-two before it. It is the whole app: the import,
+This set replaces the thirty-three before it. It is the whole app: the import,
 the launch, Game Mode and the way out of it, **the save states and the way
 back into them**, the durable saves, the settings, the keyboard layers, the
 launcher, the app info page, the background notification and the narrow
 screen.
 
-What 1.0.0.20 added is in here too: the **green SAVE button** on the gamepad
-(frame 13), **five** save slots instead of three, and the **exact clock time**
-a slot carries once it is a day old (frames 19 and 26). The game runs behind
-the gamepad now, which is what the SAVE button saves.
+What 1.0.0.21 added is in here too: the gamepad's **top bar has room** now —
+the save button is a **floppy-disk icon** instead of the word *SAVE* (frame
+13), every chip in the bar keeps its label whole, and a label that still does
+not fit shrinks instead of being cut off. What 1.0.0.20 added is still here
+too: the **green save chip** on the gamepad, **five** save slots instead of
+three, and the **exact clock time** a slot carries once it is a day old
+(frames 19 and 26).
 
 `manifest.json` beside this file describes every frame (phase, file, caption,
 url, orientation) in the house shape.
@@ -22,8 +25,8 @@ url, orientation) in the house shape.
 
 | | |
 |---|---|
-| **App** | WhereQ-DOSBox **1.0.0.20** (versionCode 1000020, minSdk 23 / Android 6.0) |
-| **APK** | `whereq-dosbox-1.0.0.20.apk`, sha256 `63b9da1bdf3687e47c9e889851c1d0bf15f26958b365f3cd726838235b0181c9` |
+| **App** | WhereQ-DOSBox **1.0.0.21** (versionCode 1000021, minSdk 23 / Android 6.0) |
+| **APK** | `whereq-dosbox-1.0.0.21.apk`, sha256 `7892d5ca16eac5b57019a10f2a3f90552a587b33279bffa3394e1dd87f1f3314` |
 | **Device** | Android emulator, API 37, x86_64, 2400×1080 landscape, density 420 |
 | **Game** | **偷金子** (`tou-jin-zi`) — Lode Runner. The bundle is `tou-jin-zi.zip`, 49 883 bytes, 2 files: `LR.COM` (entry point) and `LODERUN.DAT` |
 | **Where the bundle comes from** | `https://dos-bin.zczc.cz/%E5%81%B7%E9%87%91%E5%AD%90.zip` — the same download the [PC Legends page for 偷金子](https://pclegends.games/dos-games/tou-jin-zi/) offers |
@@ -46,9 +49,10 @@ saw on the site.
    **on-screen keyboard**: ↑ ↑ ↓ ↓ ← → ← →, then **B** and **A** (they have
    to be capital, so Caps Lock goes on first with a double-tap on Shift).
    Long-press the gold profile button to switch between the Hybrid, Action
-   and Point & click layouts, and to remap the buttons. The green **SAVE**
-   button in the top bar saves the running game without leaving the gamepad;
-   a long press opens the Save states sheet over it. Leave with the
+   and Point & click layouts, and to remap the buttons. The green **save**
+   chip in the top bar — the floppy-disk icon — saves the running game
+   without leaving the gamepad; a long press opens the Save states sheet
+   over it. Leave with the
    **reverse** Konami code on the Game Mode pad: ↑ ↑ ↓ ↓ ← → ← →, then **X**
    and **Y**. There is deliberately no KBD button.
 5. **15 → 19 — save a state and load it back.** The **States** button opens
@@ -95,7 +99,7 @@ saw on the site.
 | `05-game-running.png` | 偷金子 running, framed by the on-screen keyboard | 2400×1080 |
 | `06-files-panel-resume.png` | the Files panel over the running game, with **Resume tou-jin-zi** | 2400×1080 |
 | `07-dos-prompt.png` | the DOSBox welcome banner and the `C:\>` prompt | 2400×1080 |
-| `08-game-mode-hybrid.png` | Game Mode (HYBRID), with the green **SAVE** button in the top bar | 2400×1080 |
+| `08-game-mode-hybrid.png` | Game Mode (HYBRID), with the green **save** chip (the floppy-disk icon) in the top bar | 2400×1080 |
 | `09-game-mode-profile-picker.png` | the Game profile picker | 2400×1080 |
 | `10-game-mode-action.png` | Game Mode (ACTION) — d-pad and face buttons | 2400×1080 |
 | `11-game-mode-point.png` | Game Mode (POINT & CLICK) — mouse buttons, no d-pad | 2400×1080 |
@@ -129,8 +133,8 @@ here and takes the set from 6.5 MB to 2.1 MB. Twenty-seven of the thirty-three
 frames land at RMS ≤ 1.3 of 255. The six over the bar are the four Game Mode
 frames — the game runs behind the gamepad now, and its cyan and magenta
 dither at that size — and the two that carry a photograph: the launcher
-wallpaper and the blurred wallpaper behind the notification shade, at 1.86 and
-2.13.
+wallpaper and the blurred wallpaper behind the notification shade, at 1.92 and
+2.16.
 
 The other copy of each frame lives in `static/img/resources/`, so the site
 can serve them from its own domain. The two copies are byte-identical.

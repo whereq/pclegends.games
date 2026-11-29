@@ -340,7 +340,7 @@ const en: SiteCopy = {
           'You install the signed APK from the repository: turn on installs from outside the store, and fetch each new build yourself.',
           'It keeps a service running in the background the way a development build does, so it stays a little busy even after you set it down.',
           'Press Play and it runs — close to the metal, and happiest in the hands of someone who likes to look under the hood.',
-          'Game Mode lays a d-pad and mouse over the screen, and the green SAVE button in its top bar freezes the game into one of five save slots — each one stamped with the time it was made.',
+          'Game Mode lays a d-pad and mouse over the screen, and the green save chip in its top bar — a floppy-disk icon — freezes the game into one of five save slots, each one stamped with the time it was made.',
           'Android 6.0 or newer. The checksum sits beside the file on GitHub Releases.',
         ],
         apk: 'Download the APK',
@@ -399,7 +399,7 @@ const en: SiteCopy = {
     runTitle: 'Two ways to run these games',
     walkTitle: 'A run through WhereQ-DOSBox',
     walkIntro:
-      'The whole route in, on WhereQ-DOSBox 1.0.0.20, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a green SAVE button in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled.',
+      'The whole route in, on WhereQ-DOSBox 1.0.0.21, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled.',
     walkNotes: [
       {
         title: 'Game Mode is entered with a code, and left with another',
@@ -407,9 +407,9 @@ const en: SiteCopy = {
           'The pads come out when you type ↑ ↑ ↓ ↓ ← → ← → and then B and A on the on-screen keyboard — with Caps Lock on first, which is a double-tap on Shift: the code watches the case you actually type, so a lowercase "ba" just types "ba" into the DOS prompt. The reverse code — the same arrows, then X and Y — puts them away again, and it has to be typed on the gamepad’s D-pad, which only the Hybrid and Action profiles have. Point & click has no D-pad, so switch back to Hybrid before you leave — or press the phone’s Back button, which returns you to the keyboard from Game Mode.',
       },
       {
-        title: 'The SAVE button saves the game without leaving it',
+        title: 'The save button saves the game without leaving it',
         body:
-          'The green SAVE chip in the top bar is new in 1.0.0.20. Tap it and the running machine is frozen straight into the first free slot — or into the oldest one when all five are full, so the four newest saves are the ones that survive. Hold it and the Save states sheet opens over the gamepad, with the game still running behind it, and a toast names the slot that took the save.',
+          'The green save chip in the top bar is new in 1.0.0.20; in 1.0.0.21 it carries the floppy-disk mark instead of the word, and the bar has the room to breathe. Tap it and the running machine is frozen straight into the first free slot — or into the oldest one when all five are full, so the four newest saves are the ones that survive. Hold it and the Save states sheet opens over the gamepad, with the game still running behind it, and a toast names the slot that took the save.',
       },
       {
         title: 'Five slots, and the time on each of them',
@@ -425,12 +425,12 @@ const en: SiteCopy = {
       {img: '/img/resources/05-game-running.png', caption: '偷金子 (Lode Runner) running inside WhereQ-DOSBox, framed by the on-screen keyboard.'},
       {img: '/img/resources/06-files-panel-resume.png', caption: 'The Files panel over the running game, with a green Resume tou-jin-zi line above the list.'},
       {img: '/img/resources/07-dos-prompt.png', caption: 'The DOSBox banner and the C:\> prompt, with the on-screen keyboard below.'},
-      {img: '/img/resources/08-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar a green SAVE button, which saves the game without leaving the gamepad.'},
+      {img: '/img/resources/08-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar a green save chip, the floppy-disk icon, which saves the game without leaving the gamepad.'},
       {img: '/img/resources/09-game-mode-profile-picker.png', caption: 'A long press on the gold profile button opens the picker: Hybrid, Action, Point & click, and Remap buttons…'},
       {img: '/img/resources/10-game-mode-action.png', caption: 'The Action profile: the 8-way d-pad on the left, and on the right Y, X, STR, ENT, USE, JUMP, the gold FIRE button, Fn and the digits 1 to 9.'},
       {img: '/img/resources/11-game-mode-point.png', caption: 'The Point & click profile: big LEFT and RIGHT mouse buttons instead of a d-pad, and the trackball.'},
       {img: '/img/resources/12-game-mode-remap.png', caption: 'Remap mode: the buttons you can change are outlined in gold, under a banner that says Tap a button to remap.'},
-      {img: '/img/resources/13-game-mode-save-sheet.png', caption: 'The Save states sheet, opened from the gamepad’s green SAVE button and floating over the running game: five slots, and the gamepad still behind it.'},
+      {img: '/img/resources/13-game-mode-save-sheet.png', caption: 'The Save states sheet, opened from the gamepad’s green save chip and floating over the running game: five slots, and the gamepad still behind it.'},
       {img: '/img/resources/14-game-mode-off.png', caption: 'Back to the plain keyboard pads after the reverse Konami code — the game keeps running underneath.'},
       {img: '/img/resources/15-states-empty.png', caption: 'The Save states sheet: five empty slots. Open it with States, next to the game.'},
       {img: '/img/resources/16-saves-offer.png', caption: 'After the first save, the app asks whether to keep a second copy of your saves in a folder of your own.'},
@@ -686,7 +686,7 @@ const zhCN: SiteCopy = {
           '以签名版 APK 的形式从仓库安装：需要允许来自商店之外的安装，每个新版本也要自己去取。',
           '它会像开发版那样在后台保持一个服务常驻，所以即便你放下它，它仍在悄悄忙活。',
           '按下开始就能跑——贴近底层，最适合喜欢掀开盖子看个究竟的人。',
-          '「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里那个绿色的 SAVE 键能把游戏冻进五个存档档位之一——每个档位都标着保存时的时间。',
+          '「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里那个绿色的存档键（软盘图标）能把游戏冻进五个存档档位之一——每个档位都标着保存时的时间。',
           '需要 Android 6.0 或更新版本。校验值就在 GitHub Releases 的文件旁边。',
         ],
         apk: '下载 APK',
@@ -745,7 +745,7 @@ const zhCN: SiteCopy = {
     runTitle: '跑这些游戏的两种方式',
     walkTitle: '走一遍 WhereQ-DOSBox',
     walkIntro:
-      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.20，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里还有一个绿色的 SAVE 按钮，而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。',
+      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.21，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里还有一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。',
     walkNotes: [
       {
         title: '游戏模式要用暗号进去，也要用暗号出来',
@@ -753,9 +753,9 @@ const zhCN: SiteCopy = {
           '在屏幕键盘上敲 ↑ ↑ ↓ ↓ ← → ← →，再敲 B 和 A，手柄就出来了——敲字母前先把 Caps Lock 打开，也就是双击 Shift：暗号看的是你实际敲出的大小写，小写的「ba」只会打进 DOS 提示符里。反过来是同一串方向键、再敲 X 和 Y，手柄就收回去——但退出暗号必须打在手柄的方向键上，而只有 Hybrid 和 Action 档案有方向键。Point & click 没有方向键，所以要先切回 Hybrid 再退出；当然，直接按手机的返回键，也能从游戏模式回到键盘。',
       },
       {
-        title: 'SAVE 键让你不离开游戏就能存档',
+        title: '存档键让你不离开游戏就能存档',
         body:
-          '顶栏上那个绿色的 SAVE 键是 1.0.0.20 才有的。点一下，正在跑的机器立刻冻进第一个空档位；五个档位都满了，就进最旧的那个——活下来的自然是最近的四个。长按它，Save states 面板会浮在手柄上面，游戏还在后面跑着，同时会有一个 toast 告诉你存档进了哪个档位。',
+          '顶栏上那个绿色的存档键是 1.0.0.20 才有的；1.0.0.21 把它换成了软盘图标，顶栏也终于宽松了。点一下，正在跑的机器立刻冻进第一个空档位；五个档位都满了，就进最旧的那个——活下来的自然是最近的四个。长按它，Save states 面板会浮在手柄上面，游戏还在后面跑着，同时会有一个 toast 告诉你存档进了哪个档位。',
       },
       {
         title: '五个档位，每个都带着它自己的时间',
@@ -771,12 +771,12 @@ const zhCN: SiteCopy = {
       {img: '/img/resources/05-game-running.png', caption: '偷金子（Lode Runner）在 WhereQ-DOSBox 中运行，四周是屏幕键盘。'},
       {img: '/img/resources/06-files-panel-resume.png', caption: '文件面板叠在运行中的游戏上，列表上方有一条绿色的 Resume tou-jin-zi。'},
       {img: '/img/resources/07-dos-prompt.png', caption: 'DOSBox 的欢迎横幅与 C:\> 提示符，下方是屏幕键盘。'},
-      {img: '/img/resources/08-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏里还有一个绿色的 SAVE 按钮，不离开手柄就能把游戏存下来。'},
+      {img: '/img/resources/08-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏里还有一个绿色的存档键（软盘图标），不离开手柄就能把游戏存下来。'},
       {img: '/img/resources/09-game-mode-profile-picker.png', caption: '长按那个金色档案按钮就打开选择器：Hybrid、Action、Point & click，还有 Remap buttons…'},
       {img: '/img/resources/10-game-mode-action.png', caption: 'Action 档案：左边是八向方向键，右边是 Y、X、STR、ENT、USE、JUMP、金色的 FIRE 按钮、Fn 和数字 1 到 9。'},
       {img: '/img/resources/11-game-mode-point.png', caption: 'Point & click 档案：没有方向键，换成大号的 LEFT 和 RIGHT 鼠标键，加上轨迹球。'},
       {img: '/img/resources/12-game-mode-remap.png', caption: '映射模式：可以改的按键镀着金色描边，顶部横幅写着 Tap a button to remap。'},
-      {img: '/img/resources/13-game-mode-save-sheet.png', caption: '在手柄上按绿色 SAVE 按钮打开的存档面板，浮在正在运行的游戏上面：五个档位，手柄还在它后面。'},
+      {img: '/img/resources/13-game-mode-save-sheet.png', caption: '在手柄上按住绿色存档键打开的存档面板，浮在正在运行的游戏上面：五个档位，手柄还在它后面。'},
       {img: '/img/resources/14-game-mode-off.png', caption: '敲完退出的那段 Konami 暗号，回到普通键盘方向键——游戏依旧在下面运行。'},
       {img: '/img/resources/15-states-empty.png', caption: '存档面板：五个空档位。在游戏旁边按 States 就能打开。'},
       {img: '/img/resources/16-saves-offer.png', caption: '第一次保存之后，应用会问你要不要把存档再存一份到你自己选的文件夹里。'},
