@@ -1,8 +1,11 @@
 import { themes as prismThemes } from 'prism-react-renderer';
-import type { Config } from '@docusaurus/types';
+import type {Config, DocusaurusConfig, RouteConfig} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import {flattenRoutes} from '@docusaurus/utils';
+import type {SitemapItem} from '@docusaurus/plugin-sitemap/lib/types';
 import {ADSENSE_ENABLED, ADSENSE_HEAD_TAG, ADSENSE_META_TAG} from './src/data/adsense';
 import {ALGOLIA, ALGOLIA_ENABLED} from './src/data/algolia';
+import {DOS_GAME_UPDATED} from './src/data/dos-games-updated';
 
 /**
  * PC Legends — the DOS games archive, on its own domain.
@@ -11,11 +14,9 @@ import {ALGOLIA, ALGOLIA_ENABLED} from './src/data/algolia';
  * whereq.github.io; the 1 898 game pages live here, with the comment
  * threads and the advertising.
  *
- * The domain is served by GitHub Pages. The `static/CNAME` file in this
- * repo carries the custom domain into the build, so a release never
- * depends on a setting in the Pages UI — a UI-only CNAME is destroyed by
- * the next deploy, which is exactly what the docs hub's release script
- * does to the Pages repo.
+ * The domain is served by Cloudflare Workers Static Assets. The Worker
+ * (project `pclegends-games`) is connected to this repository: every push to
+ * `main` builds the site and deploys it, so a release is the whole thing.
  */
 async function createConfig(): Promise<Config> {
   return {
@@ -127,6 +128,47 @@ async function createConfig(): Promise<Config> {
           },
           blog: false,
           pages: {},
+          // ── the sitemap ─────────────────────────────────────────
+          //
+          // `lastmod` says when a page's content last changed, so a crawler
+          // can tell a page that never moves from one that does. Google only
+          // trusts the value if it is accurate, and it decides how often the
+          // page is crawled, so it has to mean something.
+          //
+          // The 1 898 game pages carry the day their own module last
+          // changed, read out of `src/data/dos-games-updated.ts` — the
+          // generator keeps that table, and it is honest by construction: a
+          // module that comes out byte for byte the same keeps the date it
+          // had. The static pages ask the version control for the day their
+          // source last changed.
+          sitemap: {
+            // Google ignores both of these — the plugin's own notes say so —
+            // so they are left out rather than written as noise.
+            changefreq: null,
+            priority: null,
+            createSitemapItems: async (params) => {
+              const {routes, siteConfig, defaultCreateSitemapItems} = params;
+              const items: SitemapItem[] = await defaultCreateSitemapItems({
+                routes,
+                siteConfig,
+              });
+              return Promise.all(
+                items.map(async (item) => {
+                  const slug = gameSlugFrom(item.url, siteConfig);
+                  if (slug) {
+                    const updated = DOS_GAME_UPDATED[slug];
+                    return updated ? {...item, lastmod: updated} : item;
+                  }
+                  const lastmod = await lastmodOfRoute(
+                    item.url,
+                    routes,
+                    siteConfig,
+                  );
+                  return lastmod ? {...item, lastmod} : item;
+                }),
+              );
+            },
+          },
           theme: {
             customCss: './src/css/custom.css',
           },
@@ -230,6 +272,60 @@ async function createConfig(): Promise<Config> {
       },
     } satisfies Preset.ThemeConfig,
   };
+}
+
+/**
+ * The slug of the game a URL is about, when it is a game page.
+ *
+ * The Chinese tree is served under `/zh-CN/`, so the locale prefix in front
+ * of `dos-games` is optional here.
+ */
+function gameSlugFrom(
+  url: string,
+  siteConfig: DocusaurusConfig,
+): string | undefined {
+  const path = url.slice(siteConfig.url.length);
+  const match = /^\/(?:[^/]+\/)?dos-games\/([^/]+)\/?$/.exec(path);
+  return match?.[1];
+}
+
+/**
+ * The day a page's own source last changed, for the pages the game table
+ * does not cover.
+ *
+ * The version control has the answer, but a build does not always carry the
+ * history with it — a shallow checkout, or a build from an archive with no
+ * repository at all. So a failure here is not an error: the page goes into
+ * the sitemap without a date, which is what the sitemap did before this.
+ */
+async function lastmodOfRoute(
+  url: string,
+  routes: RouteConfig[],
+  siteConfig: DocusaurusConfig,
+): Promise<string | undefined> {
+  // The route paths carry a trailing slash when the site is built with one
+  // (`trailingSlash: true`), and the URL in the sitemap carries it either
+  // way, so both sides are compared without it.
+  const path = url.slice(siteConfig.url.length).replace(/\/$/, '');
+  // The guide's pages are nested under their section, so the list has to be
+  // flattened before a path can be found in it — the same thing the sitemap
+  // plugin does with the routes it is given.
+  const route = flattenRoutes(routes).find(
+    (candidate) => candidate.path.replace(/\/$/, '') === path,
+  );
+  const source = route?.metadata?.sourceFilePath;
+  if (!source) {
+    return undefined;
+  }
+  try {
+    const info =
+      await siteConfig.future.experimental_vcs.getFileLastUpdateInfo(source);
+    return info?.timestamp
+      ? new Date(info.timestamp).toISOString().slice(0, 10)
+      : undefined;
+  } catch {
+    return undefined;
+  }
 }
 
 export default createConfig();

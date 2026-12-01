@@ -19,6 +19,7 @@ Writes:
     src/data/dos-games/<slug>.ts       the full page, one module per game
     src/data/dos-games-index.ts        the compact index the catalogue reads
     src/data/dos-games-stats.ts        the numbers the front page shows
+    src/data/dos-games-updated.ts      when each page last changed
     src/pages/dos-games/<slug>.tsx     one thin route per game
     static/img/dos-games/<slug>.svg    the mark on the card
 
@@ -30,6 +31,9 @@ browser fetches one game's page at a time.
 
 import argparse
 import csv
+import datetime
+import hashlib
+import io
 import json
 import os
 import re
@@ -631,6 +635,45 @@ const entry: AtlasEntry = {
     handle.write('export default entry;\n')
 
 
+def read_updated_file(path):
+    """The dates the last run recorded, and the hash of the played pages.
+
+    The file is generated, so its shape is known: one quoted slug and one
+    quoted date per line. Reading it back is what lets a page that has not
+    changed keep the date it had — without it, every run would stamp every
+    page with today and the sitemap would say the whole archive changed
+    whenever the site was rebuilt.
+    """
+    updated = {}
+    source_hash = ''
+    if not os.path.exists(path):
+        return updated, source_hash
+    with open(path, encoding='utf-8') as handle:
+        text = handle.read()
+    for match in re.finditer(r"^  '([^']+)': '(\d{4}-\d{2}-\d{2})',$", text, re.M):
+        updated[match.group(1)] = match.group(2)
+    found = re.search(r"DOS_PLAYED_SOURCE_HASH = '([^']*)'", text)
+    if found:
+        source_hash = found.group(1)
+    return updated, source_hash
+
+
+def played_source_hash():
+    """A hash of the two hand-written played pages.
+
+    The generator does not write those pages — a human does — so it cannot
+    compare them the way it compares the modules it owns. The hash tells it
+    whether they moved: the same hash, the same date.
+    """
+    digest = hashlib.sha256()
+    for name in ('games-played.ts', 'games-played-zh.ts'):
+        path = os.path.join(ROOT, 'src', 'data', name)
+        if os.path.exists(path):
+            with open(path, 'rb') as handle:
+                digest.update(handle.read())
+    return 'sha256:' + digest.hexdigest()
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--games', default='/home/whereq/git/dos/games')
@@ -645,7 +688,23 @@ def main():
     parser.add_argument('--images', default=os.path.join(ROOT, 'static/img/dos-games'))
     parser.add_argument('--out', default=os.path.join(ROOT, 'src/data/dos-games-index.ts'))
     parser.add_argument('--stats', default=os.path.join(ROOT, 'src/data/dos-games-stats.ts'))
+    parser.add_argument('--updated', default=os.path.join(ROOT, 'src/data/dos-games-updated.ts'))
     args = parser.parse_args()
+
+    # ── when each page last changed ────────────────────────────
+    #
+    # The sitemap's `lastmod` says when a page's content last changed, so a
+    # crawler can tell a page that never moves from one that does. The date
+    # is read out of the file itself: a regenerated module that is byte for
+    # byte the one on disk means the page has not changed and keeps the date
+    # it had; a module that differs means the page changed today.
+    #
+    # That is what keeps the date honest. Stamping every page with the day of
+    # the build would tell the crawler that 1 900 pages all changed whenever
+    # the site was rebuilt, which is the one thing `lastmod` must not do.
+    today = datetime.date.today().isoformat()
+    previous_updated, previous_hash = read_updated_file(args.updated)
+    updated = {}
 
     metadata = {}
     if os.path.exists(args.metadata):
@@ -805,8 +864,23 @@ def main():
         written.add(slug)
 
         page = os.path.join(args.pages, f'{slug}.ts')
-        with open(page, 'w', encoding='utf-8') as handle:
-            write_full_entry(handle, entry)
+        # The module is rendered into memory first, so it can be compared with
+        # the one on disk before anything is written. Same bytes → the page
+        # has not changed, and it keeps its date. Different bytes → it changed
+        # today, and the file is rewritten.
+        module = io.StringIO()
+        write_full_entry(module, entry)
+        content = module.getvalue()
+        existing = ''
+        if os.path.exists(page):
+            with open(page, encoding='utf-8') as handle:
+                existing = handle.read()
+        if content != existing:
+            with open(page, 'w', encoding='utf-8') as handle:
+                handle.write(content)
+            updated[slug] = today
+        else:
+            updated[slug] = previous_updated.get(slug, today)
 
         # The card plate is no longer written to a file. It is drawn in the
         # browser by `src/components/DosGames/GameMark.tsx` from the accent and
@@ -904,6 +978,19 @@ def main():
                 '}\n'
             )
         written.add(slug)
+
+    # ── the hand-written pages ──────────────────────────────────
+    #
+    # Five games have hand-written pages: `src/data/games-played.ts` and its
+    # Chinese twin. The generator does not write them — a human does — so it
+    # cannot compare them the way it compares the modules it owns. The hash
+    # tells it whether they moved: the same hash, the same date.
+    source_hash = played_source_hash()
+    for slug in MANUAL_SLUGS.values():
+        if source_hash != previous_hash:
+            updated[slug] = today
+        else:
+            updated[slug] = previous_updated.get(slug, today)
 
     # ── the index ───────────────────────────────────────────────
     #
@@ -1023,6 +1110,45 @@ export const DOS_GAMES_BY_CATEGORY: Record<string, number> = {
         handle.write(f'export const DOS_GAMES_BYTES = {total_bytes};\n\n')
         handle.write('/** How many games the archive holds. */\n')
         handle.write(f'export const DOS_GAMES_COUNT = {len(index_rows)};\n')
+
+    # ── when each page last changed ────────────────────────────
+    #
+    # The sitemap reads this: a game's URL carries the day its content last
+    # changed, so a crawler knows which of the 1 900 pages are worth
+    # revisiting. It is a build-time table — the sitemap plugin runs after the
+    # build, and nothing here ships to the browser.
+    with open(args.updated, 'w', encoding='utf-8') as handle:
+        handle.write('''/**
+ * When each game page last changed — generated rather than written.
+ *
+ * A sitemap's `lastmod` says when a page's content last changed, so a
+ * crawler can tell a page that never moves from one that does. The date
+ * here is the day the game's own module last changed on disk: the same
+ * bytes mean the page has not moved and it keeps the date it had, and a
+ * different file means it changed today.
+ *
+ * The sitemap plugin reads this when it writes `sitemap.xml`. Nothing else
+ * does, and none of it ships to the browser.
+ *
+ * Regenerate with `python3 scripts/generate-dos-games.py`. Do not edit it
+ * by hand — the generator overwrites it.
+ */
+
+/** The slug of a game, and the day its page last changed. */
+export const DOS_GAME_UPDATED: Record<string, string> = {
+''')
+        for slug in sorted(updated):
+            handle.write(f"  '{slug}': '{updated[slug]}',\n")
+        handle.write('};\n\n')
+        handle.write('''/**
+ * A hash of the two hand-written played pages.
+ *
+ * The generator does not write those pages, so it cannot compare them the
+ * way it compares the modules it owns. The hash tells it whether they moved:
+ * the same hash, the same date.
+ */
+export const DOS_PLAYED_SOURCE_HASH = ''')
+        handle.write(f"'{source_hash}';\n")
 
     with open(args.manifest, 'w', encoding='utf-8') as handle:
         json.dump(manifest, handle, ensure_ascii=False, indent=1)

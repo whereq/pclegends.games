@@ -71,10 +71,15 @@ The pages are generated from the archive in `~/git/dos/games`:
 ~/git/whereq-dosbox-claude/.venv/bin/python scripts/generate-dos-games.py
 ```
 
-It writes the index, the stats, the per-game modules, the routes and the
-card marks, and it overwrites everything it owns — do not hand-edit the
-index, the stats or a generated module. The plain `python3` lacks
-`pypinyin` and writes the wrong slugs, which is why the venv is used.
+It writes the index, the stats, the per-game modules, the routes, the card
+marks and `src/data/dos-games-updated.ts` — the day each page last changed,
+which is what the sitemap's `lastmod` carries — and it overwrites everything
+it owns: do not hand-edit the index, the stats, a generated module or the
+updated table. The plain `python3` lacks `pypinyin` and writes the wrong
+slugs, which is why the venv is used.
+
+A page's date moves only when its content does: a module that regenerates
+byte for byte identical keeps the date it had.
 
 The categories come from the manifest of the project the bundles were
 mirrored from — see `scripts/dos_game_categories.py` in the docs hub.

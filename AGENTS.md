@@ -16,9 +16,9 @@ rather than *being* the site lives in that folder.
 Two things that will bite otherwise:
 
 - **The generator overwrites what it owns.** `src/data/dos-games/`,
-  `src/data/dos-games-index.ts`, `src/data/dos-games-stats.ts` and
-  `src/pages/dos-games/<slug>.tsx` are written by
-  `scripts/generate-dos-games.py`. Do not hand-edit them.
+  `src/data/dos-games-index.ts`, `src/data/dos-games-stats.ts`,
+  `src/data/dos-games-updated.ts` and `src/pages/dos-games/<slug>.tsx` are
+  written by `scripts/generate-dos-games.py`. Do not hand-edit them.
 - **A release is a deploy.** `bin/release.sh` squashes the branch onto
   `main`, tags it and pushes; the push is what Cloudflare builds. There is no
   separate deploy step.
