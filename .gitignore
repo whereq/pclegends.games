@@ -8,9 +8,6 @@
 .docusaurus
 .cache-loader
 
-# Claude memory (local only)
-.claude
-
 # Misc
 .DS_Store
 .env.local

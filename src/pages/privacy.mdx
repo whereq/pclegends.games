@@ -6,7 +6,7 @@ slug: /privacy
 
 # Privacy Policy — PC Legends
 
-**Effective date:** 25 November 2026
+**Effective date:** 1 December 2026
 **Applies to:** the PC Legends site — `pclegends.games` — and every page on it.
 **Contact:** WhereQ — [whereq@gmail.com](mailto:whereq@gmail.com)
 
@@ -19,7 +19,7 @@ This site is a set of static pages. It has no accounts, no login and no
 database of users, and **we run no analytics of our own** — we do not know who
 is reading.
 
-Two things can set a cookie or otherwise recognise your browser:
+Three things can set a cookie or otherwise recognise your browser:
 
 - **Google ads.** This site is served by Google AdSense. If you are in the
   EEA, the UK or Switzerland, Google shows you its own consent message before
@@ -28,9 +28,11 @@ Two things can set a cookie or otherwise recognise your browser:
 - **Comments.** On a game's page you can leave a comment. The comment widget
   comes from [Giscus](https://giscus.app), which stores the page you commented
   on in a public GitHub Discussion.
+- **Search.** The search box is [Algolia DocSearch](https://docsearch.algolia.com/).
+  Your query is sent to Algolia's servers, which match it against an index of
+  this site's pages and send the results back.
 
-The search box is built for offline use: your query never leaves your
-browser.
+We do not see your search queries: the search box talks to Algolia, not to us.
 
 ## What the site is
 
@@ -112,18 +114,27 @@ a public document.
 
 ## Search
 
-The search box is [docusaurus-search-local](https://github.com/easyops-cn/docusaurus-search-local),
-which builds an index of this site's own pages into a static file that ships
-with the site. **Your query is matched in your browser.** It is not sent to
-us, to GitHub, to Google or to anyone else.
+The search box is **Algolia DocSearch**. Your query is sent to Algolia, which
+matches it against an index of this site's own pages and sends the results
+back. The index is built by crawling the public site, so it holds page
+content, not visitors.
+
+Algolia is a Google company, and its
+[privacy policy](https://www.algolia.com/policies/privacy/) covers what it
+does with the query and the data around it. Nothing about the query reaches
+us — the search box talks to Algolia, not to this site.
 
 ## Hosting and server logs
 
-The site is published through **GitHub Pages**. Like any web host, GitHub
-processes the request in order to serve it, and its
-[GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
-covers the log data that results — an IP address, a user agent and a
-timestamp, kept for a limited period.
+The site is published through **Cloudflare Workers Static Assets**. Cloudflare
+serves the files from a worldwide network of data centres and, like any web
+host, processes each request in order to serve it and writes a line in its
+access log — an IP address, a user agent and a timestamp, kept for a limited
+period. Its [privacy statement](https://www.cloudflare.com/privacypolicy/)
+covers the data that results.
+
+The site's files are static: there is no server-side code, and nothing about
+a request reaches the site's own infrastructure.
 
 ## Other third parties
 
@@ -133,7 +144,9 @@ timestamp, kept for a limited period.
 |---|---|---|
 | [Google AdSense](https://www.google.com/adsense/) | Advertising and ad cookies | On every page |
 | [Giscus](https://giscus.app) | The comment widget | On pages that have a comment box |
-| [GitHub](https://github.com/) | Hosting, and the Discussions behind the comments | On every page |
+| [Cloudflare](https://www.cloudflare.com/) | Hosting, and the server logs | On every page |
+| [GitHub](https://github.com/) | The Discussions behind the comments | When you use the comment box |
+| [Algolia](https://www.algolia.com/) | The search box — your query | When you search |
 | `dos-bin.zczc.cz` | The game archives the download buttons point at | When you download a bundle |
 
 </div>
@@ -166,7 +179,9 @@ anything that concerns this site itself.
 
 ## International transfers
 
-This site is hosted in the United States. Where you are shown ads, Google may
+The site is served by Cloudflare, a United States company, from a worldwide
+network of data centres, so the log data described above may be processed in
+the United States or in another country. Where you are shown ads, Google may
 process your data in whichever country it operates from — Google's
 [privacy policy](https://policies.google.com/privacy) explains the
 safeguards it relies on, including Standard Contractual Clauses and adequacy

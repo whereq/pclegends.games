@@ -124,17 +124,24 @@ which is in the venv and not in the system python.
 
 ## Advertising
 
-`src/data/adsense.ts` holds the publisher ID. It is empty until the
-account is approved, and while it is empty `ADSENSE_ENABLED` is false and
-Google's script is never injected. Paste the `ca-pub-…` ID there and
-nothing else has to change.
+`src/data/adsense.ts` holds the publisher ID. It is in place —
+`ca-pub-8075492281741045` — and `ADSENSE_ENABLED` is derived from it, so
+clearing the id is what turns the ads off; nothing else has to change. The
+loader and the account meta tag are both rendered into the served HTML.
 
-Ads are gated on consent: `src/components/AdsenseConsent` asks first, and
-the script is only injected after the visitor accepts. Declining means no
-ad script, no ad cookie and no request to Google at all.
+**Consent is Google's, not ours.** The European-regulations message configured
+in the AdSense console is the CMP: in the EEA, the UK and Switzerland Google
+asks first and serves ads only to the visitors who agree. The site keeps no
+copy of the choice — there is no banner component, no localStorage key and no
+`src/theme/Root.tsx`.
 
 AdSense approves a **root domain**. `pclegends.games` is one, which is why
 the games live here rather than behind `whereq.github.io`.
+
+As of 1 December 2026 the console shows the site as **"Getting ready"** — the
+first review has not finished, so every ad unit comes back empty.
+`bin/check-ads.sh` says so in one command: it scrolls each unit into view in
+a real browser and reads back Google's answer.
 
 ## Comments
 
@@ -154,7 +161,12 @@ query {
 
 ## House rules
 
-- MetroUI, and **radius xs = 2px**. A pill-shaped button is a second
-  button; do not use `border-radius: 999px`.
-- Colours come from `--ifm-*` tokens only, so light and dark both work.
-- The site is dark-first.
+They live outside the repository, in
+`../pclegends.games-claude/08-house-rules.md`, and `AGENTS.md` in the repo root
+points at them. Read them before you touch anything: the architecture, the
+two-language convention, the terminal design system, the AdSense setup and
+the deployment model are all in there.
+
+The short version — the design system is a **DOS terminal**: colours come
+from the `--pcl-*` tokens in `src/css/custom.css`, the radius is always 2px,
+and dark is the default.
