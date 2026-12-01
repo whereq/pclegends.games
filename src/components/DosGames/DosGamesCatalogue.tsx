@@ -177,6 +177,17 @@ export default function DosGamesCatalogue(): React.JSX.Element {
           </div>
         </section>
 
+        {/*
+          The ad unit sits above the listing, not below it.
+
+          Google only asks for an ad once a unit is near the viewport, and
+          the listing below runs to 136 000px — a unit at the end of it
+          would never be requested, and would never earn an impression.
+          Here it is a screen's worth of scrolling away, so a reader who
+          goes looking for a game goes past it.
+        */}
+        <AdSlot name="catalogue" />
+
         {/* ── LIST ─────────────────────────────────────────── */}
         <section className={styles.listing}>
           {groups.length === 0 && <p className={styles.empty}>{copy.catalogue.empty}</p>}
@@ -216,8 +227,6 @@ export default function DosGamesCatalogue(): React.JSX.Element {
             </section>
           ))}
         </section>
-
-        <AdSlot name="catalogue" />
 
         <section className={styles.commentsWrap}>
           <aside className={styles.notice}>

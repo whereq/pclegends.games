@@ -228,10 +228,17 @@ themselves live in `/tmp/name-results/` — `result-*.json` for the mapping,
 - **A game page has no sidebar.** A tree of 1 898 games on every page would
   make every page eight times heavier than it needs to be; the catalogue at
   `/dos-games/` is where the list lives.
-- **The catalogue is a panel, not a table.** The listing sits in a scroll
-  container of its own — `@whereq/react`'s `Scrollbar` — and the search box
-  and the category chips are **sticky at the top of that panel**, so a reader
-  always knows which filters are applied to what is on screen.
+- **The catalogue is a long grouped page, not a panel.** The games sit under
+  one section per category, in the order the categories file gives them, and
+  the list runs to 136 000px — there is no scroll container of its own. The
+  search box and the category chips are **sticky to the top of the viewport**
+  (`position: sticky`, 58px down, under the navbar), so a reader always knows
+  which filters are applied to what is on screen.
+- **`dos-games.module.css` is orphaned.** It still holds the old capped-panel
+  styles (`.listing { height: clamp(420px, 68vh, 900px) }`) and the card
+  styles the catalogue no longer uses. Nothing imports it; the catalogue
+  styles are `catalogue.module.css`. Leave it alone or delete it, but do not
+  change the catalogue's look by editing it.
 - **The docs plugin is on, and it has to be.** The search bar reaches for the
   docs plugin's context on every page; without it the whole site fails to
   render. It holds the site's guide — two pages, under `/guide`.
@@ -264,6 +271,16 @@ themselves live in `/tmp/name-results/` — `result-*.json` for the mapping,
   code snippet.** Google's crawler does not click "Accept", so a
   consent-gated script is invisible to it. Both alternatives are
   server-rendered and load no Google code before consent.
+- **A unit is only requested when it is near the viewport.** Google defers
+  the ad request until the unit is close to what the reader can see, so a
+  unit at the end of a long page is never requested and never earns an
+  impression. The catalogue's unit sits **above** the listing for that
+  reason — the listing below runs to 136 000px.
+- **`bin/check-ads.sh` says whether the units are filling.** It loads each
+  page in a real browser, scrolls the unit into view the way a reader
+  would, and reads back Google's answer: exit 0 when every unit is filled,
+  1 when one is missing, unanswered or unfilled, 2 when the check could not
+  run. The publisher id and the slot ids come from `src/data/adsense.ts`.
 
 ## Comments
 
