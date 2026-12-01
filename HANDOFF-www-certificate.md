@@ -1,5 +1,30 @@
 # Handoff — `pclegends.games`: the `www` subdomain and Enforce HTTPS
 
+> **SUPERSEDED — 30 November 2026.**
+>
+> The problem this note describes **no longer exists**. The site moved off
+> GitHub Pages onto **Cloudflare Workers Static Assets** on 28 November
+> (commit `3904b60`), and Cloudflare owns the DNS and the certificates now.
+> Both goals below are met:
+>
+> | Goal | State |
+> |---|---|
+> | `www.pclegends.games` serves the site over HTTPS with a valid certificate | **Done.** The certificate is a Google Trust Services one covering `pclegends.games`, `www.pclegends.games` and `*.www.pclegends.games`, valid to 26 Feb 2027 |
+> | `http://pclegends.games/` redirects to `https://` | **Done.** Cloudflare's *Always Use HTTPS* returns `301 → https://pclegends.games/` |
+>
+> `www.pclegends.games` now returns `301 → https://pclegends.games/` (a
+> redirect to the apex, which is the intended shape). The DNS zone moved from
+> NameSilo to Cloudflare's nameservers, so **no DNS record has to be added by
+> hand**, and no GitHub Pages certificate ever has to be issued.
+>
+> The rest of this note is kept because it records the diagnosis, the wrong
+> turns, and the traps — all of which a reader might otherwise repeat — but
+> **§6 (Routes A and B) and §7's watcher are obsolete**. Do not add the
+> `www` CNAME, and do not re-create the Pages site.
+>
+> The one thing worth carrying forward is §8's human-side list: the AdSense
+> European regulations message and the giscus App install.
+
 **Written:** 26 November 2026, 09:30 EST
 **By:** the session that shipped AdSense, the privacy-policy work and the identity gate
 **For:** whoever picks this up next (Claude or human)
@@ -13,11 +38,14 @@
 2. **"Enforce HTTPS" on the games Pages site**, so `http://pclegends.games/` redirects to `https://`.
 3. **The games site must stay reachable throughout.** It is a live, indexed site that now carries AdSense. A self-inflicted outage is a worse outcome than a missing redirect flag.
 
-Non-goals: nothing else in the WhereQ Universe is affected by this. The other open items (AdSense's European regulations message, the giscus App install) are listed in §7 and are console clicks, not engineering.
+Non-goals: nothing else in the WhereQ Universe is affected by this. The other open items (AdSense's European regulations message, the giscus App install) are listed in §8 and are console clicks, not engineering.
 
 ---
 
 ## 2. Current state, verified
+
+> The table below is the state as it stood on **26 November**, before the
+> Cloudflare move. The superseded banner at the top has the state now.
 
 | Check | Result |
 |---|---|
@@ -29,7 +57,7 @@ Non-goals: nothing else in the WhereQ Universe is affected by this. The other op
 | `www.pclegends.games` | **does not resolve** — the DNS record was deleted, so the host gives a DNS failure, not a redirect |
 | `_github-pages-challenge-whereq.pclegends.games` | **absent** — the domain-verification TXT has not been added yet. Optional: takeover protection only, not part of the certificate flow (§6) |
 | `http://pclegends.games/` | **200, not a 301** — Enforce HTTPS is off (see §3) |
-| `pclegends.games` repo | `f3f5f50`, clean, matches `origin/main` |
+| `pclegends.games` repo | `1786c18`, clean, matches `origin/main` |
 | `whereq.github.io-docusaurus` repo | `e01a4c1`, clean, matches `origin/main` |
 
 Everything else in this session's scope is **done**: AdSense live, the privacy policies corrected on both sites, the Chinese privacy page fixed and serving, the DOS-games catalogue moved off the hub with all 1 905 URLs redirecting to `pclegends.games`, the A-DOS route corrected in `CLAUDE.md`, and the commit-identity rule enforced with **0 git-identity findings** on both repos.
@@ -95,7 +123,7 @@ This matters because it changes the fix: **one DNS record is enough** (§6), and
 
 ### 3.3 The domain set cannot be edited by API
 
-This is no longer a blocker (§3.2 — the `www` entry is GitHub's own doing), but it is worth recording because it is the reason there is no shortcut around DNS. Every endpoint that could manage Pages domains returns 404 for this account (GitHub Free, and these are newer paid-plan APIs):
+This is no longer a blocker (§3.2 — the `www` entry is GitHub's own doing), but it is worth recording because it is the reason there was no shortcut around DNS. Every endpoint that could manage Pages domains returns 404 for this account (GitHub Free, and these are newer paid-plan APIs):
 
 ```
 GET|POST /repos/whereq/pclegends.games/pages/custom_domains   → 404
@@ -128,6 +156,7 @@ Read this before repeating anything. Several of these make the situation worse.
 | `static/_headers` with `Strict-Transport-Security` | The file was **published as a plain download** and no header was ever sent | **GitHub Pages reads no custom HTTP headers** — no `_headers`, no `_redirects`, no `.htaccess`. HSTS in a `<meta>` tag is ignored by browsers. Reverted in commit `1786c18`; do not retry |
 | Repeated `PUT cname=…` while waiting for the certificate | Each one **restarts** the certificate request | **Do not touch the Pages config while a certificate is pending.** Use a read-only watcher |
 | Waiting on the NameSilo zone | The three authoritative servers disagreed about `www` **on the same serial** (`1795653710`, then `1795664031`) — NameSilo serving stale cached zone versions | This looked like the user's DNS being wrong; it was not. The zone is now consistent and `www` is gone from all of them |
+| **Moving the site to Cloudflare Workers (28 Nov)** | The whole problem evaporated: Cloudflare owns the DNS and issues the certs, apex and `www` alike | The right answer to a wedged Pages certificate pipeline is to move hosts. The site's own `CLAUDE.md` now documents the deployment model |
 
 ---
 
@@ -139,26 +168,29 @@ Every remaining item belongs to the games site:
 
 | Item | Lives in |
 |---|---|
-| The Pages custom domain, the certificate, Enforce HTTPS | `whereq/pclegends.games` → Settings → Pages, and the repo's own Pages record |
-| The `www` CNAME (required) and the TXT record (optional) | NameSilo, for `pclegends.games` |
 | The giscus App installation | `whereq/pclegends.games` |
 | The AdSense consent message | The AdSense console, for `pclegends.games` |
 | Any code change | `src/data/adsense.ts`, `docusaurus.config.ts`, `static/` in the games repo |
+| A release | `bin/release.sh` — Cloudflare builds from a push to `main` |
 
 The docs hub has **no open work**: its privacy page is rewritten and deployed, the DOS-games catalogue is gone with 1 905 redirects pointing at `pclegends.games`, and the A-DOS route is corrected. The games repo also carries its own `CLAUDE.md` with the house rules, so the next session is not blind.
 
 Two couplings to know about:
 
 - **The two repos are joined by one script.** `whereq.github.io-docusaurus/scripts/generate-game-redirects.py` reads the games repo's own route directory (`~/git/pclegends.games/src/pages/dos-games`) and rewrites `src/data/game-redirects.ts` — 1 906 entries today. **If games are added to or removed from `pclegends.games`, the hub's table must be regenerated and the hub redeployed**, or the old URLs stop redirecting.
-- **The family repo** (`whereq/whereq-family`, private) holds the cross-repo identity gate — `registry/oss-policy.json` and `bin/audit-oss-readiness.sh` — and this handoff note. Nothing about the `www` work touches it.
+- **The family repo** (`whereq/whereq-family`, private) holds the cross-repo identity gate — `registry/oss-policy.json` and `bin/audit-oss-readiness.sh` — and a pointer to this note. Nothing about the `www` work touches it.
 
 ---
 
-## 6. Two ways forward
+## 6. Two ways forward — **OBSOLETE, do not act on this**
 
-### Route A — the `www` CNAME (recommended; needs a human)
+> Both routes are dead. The site is on Cloudflare; there is no Pages certificate
+> to obtain and no DNS record to add. This section is kept only so that a
+> reader who finds the older diagnosis knows it was overtaken by events.
 
-**One DNS record is all it takes.** GitHub's documented record table for an apex domain plus its `www` variant:
+### Route A — the `www` CNAME (was recommended)
+
+**One DNS record is all it took.** GitHub's documented record table for an apex domain plus its `www` variant:
 
 | Scenario | Type | Name | Value |
 |---|---|---|---|
@@ -166,31 +198,11 @@ Two couplings to know about:
 | Apex `pclegends.games` | `AAAA` | `@` | `2606:50c0:8000::153` `2606:50c0:8001::153` `2606:50c0:8002::153` `2606:50c0:8003::153` |
 | `www.pclegends.games` | `CNAME` | `www.pclegends.games.` | `whereq.github.io` |
 
-The apex records are already in place and correct. **Only the CNAME is missing.**
+The apex records were already in place and correct; only the CNAME was missing. The domain-verification TXT was a separate, optional thing — takeover protection from the *Verify a custom domain* page, not part of the certificate flow.
 
-1. In NameSilo, add a DNS record for `pclegends.games`:
-   - type: `CNAME`
-   - host/name: `www`
-   - value: `whereq.github.io.` — **not** the apex. GitHub's docs are explicit that *"if you point your custom subdomain to your apex domain, you will encounter issues with enforcing HTTPS"*, and that the CNAME must point at the Pages default domain.
-2. Wait for it to resolve:
-   ```sh
-   for ns in ns1.dnsowl.com ns2.dnsowl.com ns3.dnsowl.com; do
-     dig +short "@$ns" www.pclegends.games CNAME
-   done
-   ```
-3. Nothing else. The watcher (§7) notices the CNAME, kicks GitHub's DNS check once, waits for the certificate to be approved, arms Enforce HTTPS and verifies the site.
+**None of this is needed now.** Cloudflare's Worker serves the apex and `www` as custom domains of one project, and its certificate covers both.
 
-**The domain-verification TXT is a separate, optional thing.** `_github-pages-challenge-whereq.pclegends.games` is what GitHub's *Verify a custom domain* page asks for, and it buys **takeover protection** — it stops other GitHub users from claiming the domain if this site is ever deleted or downgraded. It is **not** part of the certificate flow and **not** needed for `www` to be certified. Adding it is still worth doing, but it no longer gates anything:
-
-- name: `_github-pages-challenge-whereq.pclegends.games`
-- type: `TXT`
-- value: exactly the string GitHub shows at **Profile settings → Pages → Add a domain → `pclegends.games`**
-
-That value is generated by GitHub and shown only in the UI, which is why it cannot be scripted from here. It can be added later, independently.
-
-### Route B — delete and recreate the Pages site (not needed; do not do this)
-
-This was the plan while the `www` entry was believed to be a stale claim. It is now unnecessary: `www` is GitHub's own apex-variant provisioning (§3.2), and Route A fixes the actual cause. Kept here only because it was tried and its cost is worth recording.
+### Route B — delete and recreate the Pages site (never needed)
 
 ```sh
 REPO=whereq/pclegends.games
@@ -201,13 +213,14 @@ gh api -X PUT "repos/$REPO/pages" -f cname='pclegends.games'
 gh workflow run deploy.yml --repo "$REPO"      # republish the artifact
 ```
 
-- **Cost:** the site is unreachable for roughly **5–10 minutes** while the 1 898 game pages rebuild (the build took 4 min 41 s last time). Nothing in the repository changes — source, commits, `static/CNAME` and the workflow are untouched; only the Pages site's own record is replaced.
-- **Why it was tried:** it was believed to clear the `www` claim. It does not — `www` comes straight back, because GitHub provisions it for every apex domain.
-- **Recommendation: leave the site up.** The CNAME is one record and takes a minute; an outage is not worth it.
+This was the plan while the `www` entry was believed to be a stale claim. It is unnecessary — `www` is GitHub's own apex-variant provisioning (§3.2). It would also have cost a 5–10 minute outage. **Do not run it.**
 
 ---
 
-## 7. Exact commands for the diagnosis
+## 7. Exact commands for the diagnosis — **OBSOLETE**
+
+> Kept as a record of how the state was checked. The Pages record no longer
+> describes anything: the site is not on GitHub Pages.
 
 ```sh
 # The Pages record
@@ -221,11 +234,6 @@ for ns in ns1.dnsowl.com ns2.dnsowl.com ns3.dnsowl.com; do
     "$(dig +short @$ns pclegends.games SOA | awk '{print $3}')" \
     "$(dig +short @$ns www.pclegends.games CNAME | tr '\n' ' ')"
 done
-dig +short @8.8.8.8 www.pclegends.games CNAME
-
-# The apex A records must be exactly these four
-dig +short pclegends.games A
-# 185.199.108.153 185.199.109.153 185.199.110.153 185.199.111.153
 
 # What the edge is actually serving
 echo | openssl s_client -connect pclegends.games:443 -servername pclegends.games 2>/dev/null \
@@ -233,83 +241,41 @@ echo | openssl s_client -connect pclegends.games:443 -servername pclegends.games
 curl -sSI http://pclegends.games/ | grep -iE '^(HTTP|location)'   # 301 only once Enforce HTTPS is on
 ```
 
-### The watcher to leave running
-
-**`/home/whereq/git/.scratch/finish-www-certification.sh`** — the one to use. It watches all three NameSilo servers for the **`www` CNAME** (and only that — the TXT is optional, so waiting for it would stall the job forever), and when the CNAME appears it:
-
-1. kicks GitHub's DNS check — **once** (a repeated `PUT` restarts the certificate request, which is what kept this job stuck for nine hours),
-2. polls read-only until the certificate reads `approved`,
-3. sets Enforce HTTPS,
-4. verifies the apex, `www`, a game page, `ads.txt` and the ad script, and prints the `www` certificate's SANs.
-
-Background tasks in this runtime are capped at **1 hour**, so it has to be re-launched when it ends:
+### The state now
 
 ```sh
-/home/whereq/git/.scratch/finish-www-certification.sh
+# The nameservers, the certificate, and the redirect
+dig +short pclegends.games NS
+# carl.ns.cloudflare.com.
+# cass.ns.cloudflare.com.
+
+echo | openssl s_client -connect pclegends.games:443 -servername pclegends.games 2>/dev/null \
+  | openssl x509 -noout -subject -issuer -ext subjectAltName
+# subject=CN = pclegends.games
+# issuer=C = US, O = Google Trust Services, CN = WE1
+# DNS:pclegends.games, DNS:www.pclegends.games, DNS:*.www.pclegends.games
+
+curl -sSI http://pclegends.games/ | grep -iE '^(HTTP|location)'
+# HTTP/1.1 301 Moved Permanently
+# Location: https://pclegends.games/
+
+curl -sSI https://www.pclegends.games/ | grep -iE '^(HTTP|location)'
+# HTTP/2 301
+# location: https://pclegends.games/
 ```
 
-Its output goes to `/home/whereq/git/.scratch/finish-www-certification.log`.
+### The watcher — **do not run it**
 
-`/home/whereq/git/.scratch/arm-https-when-approved.sh` is the simpler variant: it only watches the certificate and arms Enforce HTTPS, without waiting for DNS. Use it if the DNS is already in place.
-
-Other scripts from the session, all in `/home/whereq/git/.scratch/`, are kept for reference: `restore-games-pages.sh`, `restore-apex.sh`, `reset-domain-set.sh`, `kick-apex-cert.sh`, `finish-www-cert.sh`, `finish-www-cert-long.sh`, `rearm-https.sh`, `wait-for-www-removal.sh`, `watch-cert-readonly.sh`, `watch-cert.sh`, `watch-www.sh`. **Read before running any of them** — several were written against assumptions that turned out to be wrong, and `reset-domain-set.sh` has an unbound-variable bug under `set -u` (it reads `$last` before assigning it). `finish-www-certification.sh` had the same bug and it is fixed; the lesson generalises: under `set -u`, initialise every loop-carried variable.
-
-### Why the DNS records could not be added from this session
-
-Two blockers, each verified rather than assumed. Both are about *access*, not about *what to add* — the record and its value are now known exactly (§6).
-
-1. **No NameSilo credentials on this machine, or on PROD.** `/home/whereq` was searched for `namesilo`, `dnsowl`, `namesilo.com/api` and API-key patterns — including `~/.whereq-credentials.env`, `~/.hermes/.env`, every repo's `.env`, `~/.git-credentials`, `~/.netrc` and the shell history. The only hits were a DNS-provider dataset inside a Python package and unrelated pnpm store files. The PROD host (`whereq@whereq`) was searched too: no registrar credentials, no `~/.cloudflared`, no DNS env vars. NameSilo's API needs a key from the account's profile page.
-2. **No browser binding.** The `browser-use:control-in-app-browser` skill is installed, but `mcp_browser` is not exposed: `tool_search` with the exact name, with a regex, and for `run_code` / computer-use all return zero hits. The NameSilo web UI cannot be driven from here.
-
-A Playwright/Chromium build exists under `/home/whereq/git/.scratch/node_modules`, but it is a bare browser with no stored NameSilo session, so it cannot sign in.
-
-### The DNS state as handed over
-
-Checked at 10:20 on 26 November, on all three nameservers and on `8.8.8.8` / `1.1.1.1` / `9.9.9.9`:
-
-```
-_github-pages-challenge-whereq.pclegends.games  TXT   → nothing, anywhere
-www.pclegends.games                              CNAME → nothing, anywhere
-```
-
-The apex is complete and correct:
-
-```
-pclegends.games  A     185.199.108.153 185.199.109.153 185.199.110.153 185.199.111.153
-pclegends.games  AAAA  2606:50c0:8000::153 2606:50c0:8001::153 2606:50c0:8002::153 2606:50c0:8003::153
-```
-
-The `www` CNAME was **deleted** during this session — it had to go, because while it pointed at `whereq.github.io` and GitHub held a certificate request for it, the edge redirected the apex to `www` and `www` had no certificate, so browsers could not reach the site at all. Re-adding it is part of Route A and is **not optional**: without it `www` cannot be certified.
-
-### A session log, for the record
-
-| Time (EST) | Event |
-|---|---|
-| 25 Nov, ~19:00 | AdSense account created; the consent model changed to Google's European regulations message |
-| 25 Nov, 21:33 | A certificate for `pclegends.games` alone was issued — this is the one still being served |
-| 25 Nov, 21:56 | `www` set as the custom domain to force a two-name certificate; the edge began 301-ing the apex to `www`, and `www` had no certificate — **the site went dark for browsers** |
-| 25 Nov, 22:28 | Pages site deleted and recreated; the request still covered `www` because the CNAME was in DNS |
-| 25 Nov, 22:45 | The AdSense deploy went green: publisher ID, meta tag, loader and `ads.txt` all live |
-| 25 Nov, ~22:47 | The `www` CNAME was deleted from NameSilo; the zone stopped flapping and settled at serial `1795664031` |
-| 25 Nov, 22:50 | The apex came back: 200 over HTTPS, valid certificate, ad code served |
-| 26 Nov, 03:07 | `PUT cname=''` then `PUT cname=pclegends.games` — at the time this was read as proof that the `www` claim is stored server-side. GitHub's docs later showed it is simply the apex variant being provisioned automatically (§3.2) |
-| 26 Nov, 03:14 | A `_headers` file with HSTS was deployed and proved useless — GitHub Pages reads no custom HTTP headers. Reverted in `1786c18` |
-| 26 Nov, 09:30 | This handoff note written and pushed |
-| 26 Nov, 09:44 | Neither DNS record present; the watcher in `finish-www-certification.sh` armed and waiting |
-| 26 Nov, 10:05 | The handoff note moved into this repository as `HANDOFF-www-certificate.md`; the family repo keeps only a pointer |
-| 26 Nov, 10:20 | GitHub's Pages documentation re-read. **The diagnosis was wrong in one important respect**: `www` is GitHub's automatic apex-variant provisioning, not a stale claim, and the domain-verification TXT is takeover protection that is **not** part of the certificate flow. The human step shrinks from two records to **one CNAME**, and Route B is no longer needed |
-| 26 Nov, 10:25 | The watcher rewritten to key on the `www` CNAME alone, and re-armed |
-
+`/home/whereq/git/.scratch/finish-www-certification.sh` waits for a NameSilo `www` CNAME and then drives GitHub's Pages API. Both halves are obsolete: the DNS is Cloudflare's now, and the Pages site is retired. It was left running during the session in which this note was written; it should be killed.
 
 ---
 
 ## 8. Still on the human side
 
-1. **AdSense → Privacy & messaging → European regulations message.** Without it there is no consent prompt and no ads for visitors in the EEA, the UK and Switzerland. This is the last piece of the AdSense setup and it is a console toggle.
+1. **AdSense → Privacy & messaging → European regulations message.** Without it there is no consent prompt and no ads for visitors in the EEA, the UK and Switzerland. This is the last piece of the AdSense setup and it is a console toggle. The loader and the `ads.txt` are live on both the apex and `www`.
 2. **Install the giscus App** for `whereq/pclegends.games`: <https://github.com/apps/giscus/installations/new>. Until then the Comments box on every game page shows giscus's *"giscus is not installed on this repository"* error. The component's configuration is already correct and verified — `repo="whereq/pclegends.games"`, `repoId="R_kgDOV6mb3g"`, `category="General"`, `categoryId="DIC_kwDOV6mb3s4DL5Ik"`, `mapping="pathname"` — and Discussions are enabled on the repo.
-3. **Route A's `www` CNAME** — the one record that is actually required (§6). The domain-verification TXT is optional and can be added at any time.
 
-Once the `www` CNAME is in place, nothing else is needed from a human: the watcher does the rest.
+Nothing else needs a human.
 
 ---
 
@@ -319,15 +285,15 @@ Once the `www` CNAME is in place, nothing else is needed from a human: the watch
 - **`PUT` resets unspecified fields.** `gh api -X PUT …/pages -f cname=…` silently sets `https_enforced` back to `false`. Always send both fields, or neither.
 - **`PUT cname=''` is how you clear the whole domain set** — and the only way to make GitHub forget a domain it has claimed. Note that putting the apex back re-creates the `www` variant anyway (§3.2), so this does not "remove `www`".
 - **An apex custom domain makes GitHub provision the `www` variant automatically.** It appears in `https_certificate.domains` and in the redirect set whether or not DNS has a `www` record. Read GitHub's own docs before concluding that a domain set is stale.
-- **For a workflow-published site the `CNAME` file in the artifact is ignored**; GitHub takes the domain from the Pages record. `static/CNAME` in the repo only matters if the site is ever published from a branch.
+- **For a workflow-published site the `CNAME` file in the artifact is ignored**; GitHub takes the domain from the Pages record. `static/CNAME` in the repo only matters if the site is ever published from a branch. (Both are gone now that the site is on Cloudflare.)
 - **GitHub Pages serves no custom HTTP headers.** No `_headers`, no `_redirects`, no `.htaccess`, and no HSTS via `<meta>`.
 - **Docusaurus `headTags` attributes must be strings.** `async: true` fails validation with *"headTags[0].attributes.async must be a string"* — it wants `async: 'async'`.
 - **In `.mdx`, `<https://example.com>` is parsed as JSX, not an autolink.** It fails the build with *"Unexpected character `/` before local name"*. Use a plain Markdown link. (`.md` files are fine — they are CommonMark, not MDX.)
 - **All generator scripts in the WhereQ repos run under `~/git/whereq-dosbox-claude/.venv/bin/python`**; plain `python3` lacks `pypinyin`.
-- **The games repo must stay public** for GitHub Pages on this plan — flipping it private deleted the Pages site outright.
 - **AdSense approves a root domain only.** `whereq.github.io` is a subdomain of `github.io` and can never be monetised, which is why the advertising lives on `pclegends.games` and the docs hub's policy says it carries none.
 - **AdSense's reviewer reads the served HTML**, so the loader must be server-rendered (a `headTags` entry, not a client-side injection) — a banner that hides the script until a click leaves the page with no ad code and the review fails.
 - **Scratch and throwaway scripts belong in `/home/whereq/git/.scratch`, never inside an app repo.**
+- **The games site's build has two hard Cloudflare limits**: ≤ 20 000 files and ≤ 25 MB per file. The build is ~8 900 files, 2.4 MB max. Card marks are drawn in the browser rather than shipped as ~3 800 SVG files, and search is Algolia DocSearch rather than a ~30 MB offline index. Removing either breaks the deploy.
 
 ---
 
@@ -338,10 +304,9 @@ Once the `www` CNAME is in place, nothing else is needed from a human: the watch
 - `src/data/adsense.ts` — `ADSENSE_CLIENT = 'ca-pub-8075492281741045'`, `ADSENSE_ENABLED`, `ADSENSE_SCRIPT_SRC`, `ADSENSE_HEAD_TAG`, `ADSENSE_META_TAG`
 - `docusaurus.config.ts` — `headTags: ADSENSE_ENABLED ? [ADSENSE_META_TAG, ADSENSE_HEAD_TAG] : []`; `url: 'https://pclegends.games'`, `baseUrl: '/'`
 - `static/ads.txt` — the console's line, published at `/ads.txt`
-- `static/CNAME` — `pclegends.games`
 - `src/pages/privacy.mdx` and `i18n/zh-CN/docusaurus-plugin-content-pages/privacy.mdx` — rewritten for the CMP model (consent is Google's)
-- `.github/workflows/deploy.yml` — `configure-pages` → `upload-pages-artifact` → `deploy-pages`
-- No `static/_headers` (removed — it did nothing)
+- No `static/_headers` (removed — it did nothing); no `static/CNAME` and no `.github/workflows/` (both removed when the site moved to Cloudflare)
+- `wrangler.jsonc` — the Workers static-assets config (`pclegends-games`, assets from `./build`)
 
 **`whereq/whereq.github.io-docusaurus`** @ `e01a4c1` (public, `main`):
 
