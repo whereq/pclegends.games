@@ -68,6 +68,17 @@ async function createConfig(): Promise<Config> {
           href: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=VT323&display=swap',
         },
       },
+      // Google's European regulations message is only eligible to show on the
+      // web if the page shares the Referrer header on cross-origin requests.
+      // The browser default already is strict-origin-when-cross-origin, but
+      // the message needs it stated rather than assumed, so it is stated.
+      {
+        tagName: 'meta',
+        attributes: {
+          name: 'referrer-policy',
+          content: 'strict-origin-when-cross-origin',
+        },
+      },
       ...(ADSENSE_ENABLED ? [ADSENSE_META_TAG, ADSENSE_HEAD_TAG] : []),
     ],
 
