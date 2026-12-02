@@ -140,13 +140,22 @@ asks first and serves ads only to the visitors who agree. The site keeps no
 copy of the choice — there is no banner component, no localStorage key and no
 `src/theme/Root.tsx`.
 
+The message is offered in **English and Chinese (Simplified)**, and Google
+serves it in the language set on the **visitor's device**, not in the language
+of the page being read. Its text and its language list live in the console
+(Privacy & messaging → European regulations → Manage → Edit), not in this
+repository; the two privacy policies are what the site says about it.
+
 AdSense approves a **root domain**. `pclegends.games` is one, which is why
 the games live here rather than behind `whereq.github.io`.
 
 As of 1 December 2026 the console shows the site as **"Getting ready"** — the
 first review has not finished, so every ad unit comes back empty.
 `bin/check-ads.sh` says so in one command: it scrolls each unit into view in
-a real browser and reads back Google's answer.
+a real browser and reads back Google's answer. The consent message does not
+appear on the site either, and for the same reason: Google starts the
+consent client from inside its own ad response, and that response is empty
+while the site is unapproved.
 
 ## Comments
 
