@@ -5,7 +5,6 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {AtlasEntry} from '../../data/atlas-types';
 import AtlasBlocks from '../Atlas/AtlasBlocks';
-import GiscusComments from '../GiscusComments';
 import AdSlot from '../AdSlot';
 import {useCopy, useIsChinese, useLocale} from '../../hooks/useCopy';
 import {gameNames} from './game-names';
@@ -33,7 +32,7 @@ function entryPoint(facts: {label: string; value: string}[]): string | null {
  *
  * A breadcrumb, a header with the role and category as machine badges, a CRT
  * figure that spells out the route in, a spec sheet read from the bundle, the
- * numbered sections, and the comment thread. The same shape whether the page
+ * numbered sections, and a way to write in. The same shape whether the page
  * was generated or written by hand, and in either language.
  */
 export default function DosGamePage({
@@ -268,11 +267,13 @@ export default function DosGamePage({
 
           <section className={styles.section}>
             <h2 className={styles.sectionTitle}>
-              <span className={styles.sectionNum}>★</span>
-              {copy.common.comments}
+              <span className={styles.sectionNum}>@</span>
+              {copy.common.contactTitle}
             </h2>
-            <p className={styles.commentsText}>{copy.game.commentsPrompt}</p>
-            <GiscusComments />
+            <p className={styles.contactText}>{copy.common.contactText}</p>
+            <a className={styles.contactLink} href={`mailto:${copy.common.contactEmail}`}>
+              {copy.common.contactEmail}
+            </a>
           </section>
         </div>
       </main>

@@ -86,9 +86,9 @@ export const ADSENSE_META_TAG = {
  * ships inert and lights up one spot at a time.
  */
 export const ADSENSE_SLOTS = {
-  /** In-article, above the comment thread on a game page. (in-article-ad-01) */
+  /** In-article, at the foot of a game page's body. (in-article-ad-01) */
   gameInArticle: '2295721659',
-  /** Below the catalogue listing, above its comment thread. (display-responsive-01) */
+  /** Below the catalogue listing. (display-responsive-01) */
   catalogue: '4730313303',
   /** Between the sections of the front page. (display-responsive-02) */
   home: '3209027273',

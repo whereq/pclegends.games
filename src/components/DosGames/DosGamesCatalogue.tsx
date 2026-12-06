@@ -6,7 +6,6 @@ import {
   DOS_GAME_CATEGORIES,
   DOS_GAME_CATEGORY_BY_ID,
 } from '../../data/dos-games-categories';
-import GiscusComments from '../GiscusComments';
 import AdSlot from '../AdSlot';
 import GameMark from './GameMark';
 import {useCopy, useIsChinese} from '../../hooks/useCopy';
@@ -228,7 +227,7 @@ export default function DosGamesCatalogue(): React.JSX.Element {
           ))}
         </section>
 
-        <section className={styles.commentsWrap}>
+        <section className={styles.footWrap}>
           <aside className={styles.notice}>
             <div className={styles.noticeTab}>
               <span className={styles.noticeKicker}>NOTICE</span>
@@ -237,9 +236,11 @@ export default function DosGamesCatalogue(): React.JSX.Element {
             <p className={styles.noticeText}>{copy.common.noticeText}</p>
           </aside>
 
-          <h2 className={styles.commentsTitle}>{copy.common.comments}</h2>
-          <p className={styles.commentsText}>{copy.common.commentsText}</p>
-          <GiscusComments />
+          <h2 className={styles.contactTitle}>{copy.common.contactTitle}</h2>
+          <p className={styles.contactText}>{copy.common.contactText}</p>
+          <a className={styles.contactLink} href={`mailto:${copy.common.contactEmail}`}>
+            {copy.common.contactEmail}
+          </a>
         </section>
       </main>
     </Layout>

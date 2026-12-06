@@ -173,9 +173,17 @@
 }
 .cardDownload:hover { color: var(--pcl-amber-hover); }
 
-.comments {
+.contact {
   margin-top: 48px;
 }
+.contactLink {
+  font-family: var(--pcl-font-mono);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--pcl-cyan);
+  text-decoration: none;
+}
+.contactLink:hover { color: var(--pcl-amber); }
 
 @media (max-width: 768px) {
   .page { padding: 20px 20px 64px; }

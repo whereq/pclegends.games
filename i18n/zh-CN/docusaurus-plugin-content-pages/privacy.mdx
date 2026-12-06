@@ -6,7 +6,7 @@ slug: /privacy
 
 # 隐私政策 —— PC Legends
 
-**生效日期：** 2026 年 12 月 2 日
+**生效日期：** 2026 年 12 月 5 日
 **适用范围：** PC Legends 站点 —— `pclegends.games` —— 以及其上的每一个页面。
 **联系方式：** WhereQ —— [whereq@gmail.com](mailto:whereq@gmail.com)
 
@@ -18,10 +18,9 @@ slug: /privacy
 
 本站是一组静态页面。没有账号、没有登录、没有用户数据库，而且**我们不运行任何自己的分析工具**——我们不知道是谁在阅读。
 
-三件事可能设置 cookie 或以其他方式识别你的浏览器：
+两件事可能设置 cookie 或以其他方式识别你的浏览器：
 
 - **Google 广告。** 本站由 Google AdSense 投放广告。如果你身处欧洲经济区、英国或瑞士，Google 会在投放任何东西之前先向你显示它自己的同意信息，只有你同意才会向你展示广告。在其他地区，你可能会在没有询问的情况下看到广告。
-- **评论。** 在游戏页面上你可以留言。评论组件来自 [Giscus](https://giscus.app)，它会把你在评论的那一页存成一条公开的 GitHub Discussion。
 - **搜索。** 搜索框是 [Algolia DocSearch](https://docsearch.algolia.com/)。你的查询会发送到 Algolia 的服务器，由它在本站页面的索引中匹配并把结果送回。
 
 我们看不到你的搜索查询：搜索框与 Algolia 通信，而不是与我们通信。
@@ -30,7 +29,9 @@ slug: /privacy
 
 每一个页面都是静态文件。没有登录、没有账号、没有个人资料，也没有什么需要删除的东西。如果你读了一个页面，提供页面的服务器可能会在访问日志里写下一行——那是托管服务商的做法，不是我们的，详见下文 *托管与服务器日志*。
 
-下载本身不由本站提供。游戏页面上的 *下载* 按钮直接指向生成该页的那个归档，位于 `dos-bin.zczc.cz`。那个主机看到你的请求的方式，和任何网络主机一样；文件原样提供，请求中不会附带任何关于你的信息。
+**本站不托管任何自己的下载文件。** 游戏页面上的 *下载* 按钮直接指向生成该页的那个外部归档，因此游戏包是从那个归档直接传到你这里，从不经过本站。那个主机看到你的请求的方式，和任何网络主机一样；文件原样提供，请求中不会附带任何关于你的信息。
+
+如果你想告诉我们一些事情——某个下载 404、某个名称有误、某个游戏启动不了、或者一条下架请求——请写信至 [whereq@gmail.com](mailto:whereq@gmail.com)。那个信箱里有人读。
 
 ## 广告 —— Google AdSense
 
@@ -56,17 +57,6 @@ Google 的广告脚本在每一个页面上，因此 Google 能看到你的 IP �
 - 要更改它，请使用 Google 在其同意信息旁显示的隐私控件，或 [Google 广告设置](https://adssettings.google.com)。
 - 要查看它给你展示过什么，[我的广告中心](https://myadcenter.google.com/)。
 
-## 评论
-
-在游戏页面上，评论框是 [Giscus](https://giscus.app)，它是 [GitHub Discussions](https://github.com/whereq/pclegends.games/discussions)的一个轻量客户端。
-
-- 只有当页面上存在评论框时，Giscus 才会被加载。
-- 你所在页面的地址会发送给 Giscus，并存为一条 GitHub Discussion 的标题——那是 `whereq/pclegends.games` 仓库里的一场公开对话。
-- 如果你在登录 GitHub 的状态下留言，评论旁边会显示你的 GitHub 账号名和头像。
-- Giscus 会设置一个 cookie 以维持你的会话。它不设置广告 cookie，也不属于 AdSense。
-
-请不要在评论里填写个人信息。公开的 Discussion 就是一份公开的文件。
-
 ## 搜索
 
 搜索框是 **Algolia DocSearch**。你的查询会发送到 Algolia，由它在本站页面的索引中匹配并把结果送回。该索引由抓取公开站点建立，因此里面是页面内容，而不是访客。
@@ -86,11 +76,9 @@ Algolia 是一家 Google 公司；它的[隐私政策](https://www.algolia.com/p
 | 谁 | 是什么 | 何时发生 |
 |---|---|---|
 | [Google AdSense](https://www.google.com/adsense/) | 广告与广告 cookie | 在每一个页面上 |
-| [Giscus](https://giscus.app) | 评论组件 | 在带有评论框的页面上 |
 | [Cloudflare](https://www.cloudflare.com/) | 托管，以及服务器日志 | 在每一个页面上 |
-| [GitHub](https://github.com/) | 评论背后的 Discussions | 当你使用评论框时 |
 | [Algolia](https://www.algolia.com/) | 搜索框——你的查询 | 当你搜索时 |
-| `dos-bin.zczc.cz` | 下载按钮所指向的游戏归档 | 当你下载游戏包时 |
+| 归档主机 | 下载按钮所指向的那个外部归档——本站不托管任何文件 | 当你下载游戏包时 |
 
 </div>
 
@@ -114,7 +102,7 @@ Algolia 是一家 Google 公司；它的[隐私政策](https://www.algolia.com/p
 
 ## 安全
 
-没有账号可被窃取，也没有数据库可被攻破：站点就是静态文件。可能暴露的东西仅限于 Google 掌握的广告数据，以及你在公开评论里写下的话——所以请把评论当作公开内容来对待。
+没有账号可被窃取，也没有数据库可被攻破：站点就是静态文件。可能暴露的东西仅限于 Google 掌握的广告数据。
 
 ## 本政策的变更
 
@@ -122,7 +110,7 @@ Algolia 是一家 Google 公司；它的[隐私政策](https://www.algolia.com/p
 
 ## 联系方式
 
-关于本政策的问题：
+关于本政策的问题——或者关于这个归档的任何别的问题：
 
 - **电子邮件：** [whereq@gmail.com](mailto:whereq@gmail.com)
 - **仓库：** [github.com/whereq/pclegends.games](https://github.com/whereq/pclegends.games)

@@ -4,7 +4,7 @@ The DOS games archive, on its own domain — <https://pclegends.games>.
 
 1,898 DOS games, one page each: the facts read out of the bundle itself,
 the download, and the setup the bundle's own shape implies. Every page
-carries a comment thread, and the site carries Google AdSense.
+carries a way to write in, and the site carries Google AdSense.
 
 This repository is the site. The blog and the WhereQ Atlas live in
 [`whereq/whereq.github.io-docusaurus`](https://github.com/whereq/whereq.github.io-docusaurus)
@@ -16,7 +16,7 @@ and are served from <https://whereq.github.io>.
 |---|---|---|
 | The front page | `src/pages/index.tsx` | What the archive is, the numbers, the ten categories. |
 | The catalogue | `src/components/DosGames/DosGamesCatalogue.tsx` | Every game — search, category filters, card grid in a scroll panel. |
-| A game | `src/components/DosGames/DosGamePage.tsx` | One game: the facts, the download, the setup, the thread. |
+| A game | `src/components/DosGames/DosGamePage.tsx` | One game: the facts, the download, the setup, and a way to write in. |
 | The played-through shelf | `src/components/DosGames/PlayedGames.tsx` | The five games that have been run on an emulator. |
 | The index | `src/data/dos-games-index.ts` | One line per game — what the catalogue lists and searches. Generated. |
 | A game | `src/data/dos-games/<slug>.ts` | The whole page for one game. Generated, one module per game. |
@@ -157,21 +157,12 @@ appear on the site either, and for the same reason: Google starts the
 consent client from inside its own ad response, and that response is empty
 while the site is unapproved.
 
-## Comments
+## Contact
 
-`src/components/GiscusComments` is the site-wide thread. It points at this
-repository's own Discussions, under **General**. The ids are GitHub's own
-and they have to agree with each other — read them again with:
-
-```sh
-gh api graphql -f query='
-query {
-  repository(owner: "whereq", name: "pclegends.games") {
-    id
-    discussionCategories(first: 25) { nodes { id name } }
-  }
-}'
-```
+There is no comment widget. The site is static, and a reader who wants to
+say something — a download that 404s, a name that is off, a setup that
+finally worked — writes to **whereq@gmail.com**. Every game page, the
+catalogue and the played-through shelf carry that address.
 
 ## House rules
 

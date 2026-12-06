@@ -186,12 +186,6 @@ export type AtlasCollection = {
   /** Highlighted blocks shown between the introduction and the directory. */
   highlights?: AtlasHighlight[];
   /**
-   * Whether the pages in this collection carry a comment thread. Off by
-   * default — a wiki opens its pages for discussion where it is wanted,
-   * not everywhere.
-   */
-  comments?: boolean;
-  /**
    * A notice every page in the collection carries, unless the page has
    * one of its own. The DOS games carry the licence notice here rather
    * than on each page: it says the same thing on all of them.

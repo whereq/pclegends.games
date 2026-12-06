@@ -13,8 +13,8 @@ import styles from './styles.module.css';
  * One deliberate ad unit, in a spot the site has chosen.
  *
  * This is the manual half of the hybrid: Google's auto ads place themselves,
- * and these units sit where the site decides — above the comments on a game
- * page, under the catalogue listing, between the front page's sections.
+ * and these units sit where the site decides — at the foot of a game page,
+ * under the catalogue listing, between the front page's sections.
  *
  * The unit is inert until its spot carries a real slot id: with no id
  * `hasAdSlot` is false and the component renders nothing, so the whole feature

@@ -324,15 +324,15 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
         if zh:
             setup.append({
                 'kind': 'paragraph',
-                'text': ('这套运行方式还没有在模拟器上试过。如果在你那里不管用，本页底部的评论区就是'
-                         '说出来的地方——而什么有效，值得写下来。'),
+                'text': ('这套运行方式还没有在模拟器上试过。如果在你那里不管用，写信到 '
+                         'whereq@gmail.com 说一声——而什么有效，值得写下来。'),
             })
         else:
             setup.append({
                 'kind': 'paragraph',
                 'text': ('This setup has not been played through on the emulator yet. If it does not work '
-                         'for you, the comment thread at the bottom of this page is where to say so — and '
-                         'what worked is worth writing down.'),
+                         'for you, write to whereq@gmail.com and say so — and what worked is worth '
+                         'writing down.'),
             })
 
         # ── What is in the bundle ───────────────────────────────

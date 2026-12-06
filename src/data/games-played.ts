@@ -38,7 +38,7 @@ export const PLAYED_INTRO: AtlasSection[] = [
       },
       {
         kind: 'paragraph',
-        text: 'The pages on this shelf are the ones where the whole route in is written out — the file to start, the key that opens the menu, the screen behind it. You rarely need that much; but when a game will not start, its page and its comment thread are where to ask, and WhereQ Universe is always here to help.',
+        text: 'The pages on this shelf are the ones where the whole route in is written out — the file to start, the key that opens the menu, the screen behind it. You rarely need that much; but when a game will not start, its page is where to ask — write to whereq@gmail.com — and WhereQ Universe is always here to help.',
       },
     ],
   },
@@ -51,7 +51,7 @@ export const PLAYED_INTRO: AtlasSection[] = [
       },
       {
         kind: 'paragraph',
-        text: 'Every page also carries a notice about the download, and every page carries a comment thread. If a step does not work on your device, or you know a shorter way in, say so in the comments — that is what the thread is for.',
+        text: 'Every page also carries a notice about the download. If a step does not work on your device, or you know a shorter way in, say so — write to whereq@gmail.com.',
       },
     ],
   },
@@ -60,7 +60,7 @@ export const PLAYED_INTRO: AtlasSection[] = [
     blocks: [
       {
         kind: 'paragraph',
-        text: 'The shelf above is where the way in is written out in full. The catalogue behind it holds every game in the archive — one page each, with the facts read out of the bundle itself, the download, and the setup the bundle\'s own shape implies. Press Play on any of them; every page carries a comment thread, so if anything needs saying about a game, that is where to say it.',
+        text: 'The shelf above is where the way in is written out in full. The catalogue behind it holds every game in the archive — one page each, with the facts read out of the bundle itself, the download, and the setup the bundle\'s own shape implies. Press Play on any of them; if anything needs saying about a game, write to whereq@gmail.com and say it.',
       },
       {
         kind: 'paragraph',
@@ -87,7 +87,7 @@ export const PLAYED_INTRO: AtlasSection[] = [
       },
       {
         kind: 'paragraph',
-        text: 'If you believe a download here breaks a licence, a copyright or any other right, tell us and we will take it down. The same goes for a bundle that is missing something — say so in the comments and it will be replaced.',
+        text: 'If you believe a download here breaks a licence, a copyright or any other right, tell us and we will take it down. The same goes for a bundle that is missing something — write to us and it will be replaced.',
       },
     ],
   },
@@ -614,7 +614,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: 'Verified on the emulator: the intro plays, the house is taken, and the world map opens with the base on it and the map panel showing the troop count. The build phase was not played through — that is the next thing to work out, and the comments on this page are where it should go.',
+            text: 'Verified on the emulator: the intro plays, the house is taken, and the world map opens with the base on it and the map panel showing the troop count. The build phase was not played through — that is the next thing to work out, and whereq@gmail.com is where that should go.',
           },
         ],
       },
@@ -818,7 +818,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: 'What is still open: the enemy turn. The 結束本回合 entry of the field menu is reachable — Ins on it pops 要結束本回合的行動嗎？ with YES and NO and 悠妮\'s portrait — but the answer could not be given from the app, so the enemies have not been seen to move or to strike back. The ring also only ever confirms its red entry: the direction keys moved the map cursor but never changed which icon the ring had picked, and neither did long key holds, Android key events, the numeric keypad scancodes, or taps and drags on the icons themselves. That is what the comments on this page are for.',
+            text: 'What is still open: the enemy turn. The 結束本回合 entry of the field menu is reachable — Ins on it pops 要結束本回合的行動嗎？ with YES and NO and 悠妮\'s portrait — but the answer could not be given from the app, so the enemies have not been seen to move or to strike back. The ring also only ever confirms its red entry: the direction keys moved the map cursor but never changed which icon the ring had picked, and neither did long key holds, Android key events, the numeric keypad scancodes, or taps and drags on the icons themselves. That is what whereq@gmail.com is for.',
           },
           {
             kind: 'paragraph',

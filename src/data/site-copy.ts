@@ -33,8 +33,9 @@ export type SiteCopy = {
     download: string;
     noticeTitle: string;
     noticeText: string;
-    comments: string;
-    commentsText: string;
+    contactTitle: string;
+    contactText: string;
+    contactEmail: string;
     englishTitle: string;
     englishTitleKnown: string;
     englishTitleBundle: string;
@@ -87,7 +88,6 @@ export type SiteCopy = {
     entryPoint: string;
     bundle: string;
     crtCaption: string;
-    commentsPrompt: string;
   };
   played: {
     title: string;
@@ -97,7 +97,6 @@ export type SiteCopy = {
     lead: string;
     intro: (count: number) => string;
     group: string;
-    commentsText: string;
   };
   about: {
     title: string;
@@ -196,9 +195,10 @@ const en: SiteCopy = {
     noticeTitle: 'About these downloads',
     noticeText:
       'The archives linked from this site are published for study, communication and preservation only. They are the work of their authors and publishers, who hold the rights in them; publishing one here claims none of those rights and waives none of them. If you believe a download here breaks a licence, a copyright or any other right, tell us and we will take it down.',
-    comments: 'Comments',
-    commentsText:
-      'A download that 404s, a name that is wrong, a game that starts and then falls over — say so here. The comments on a game’s own page are where the route in belongs.',
+    contactTitle: 'Found a problem?',
+    contactText:
+      'A download that 404s, a name that is wrong, a game that starts and then falls over — say so, and it will be looked at.',
+    contactEmail: 'whereq@gmail.com',
     englishTitle: 'Original title',
     englishTitleKnown:
       'The original title of this game. The bundle itself carries only the Chinese name.',
@@ -238,7 +238,7 @@ const en: SiteCopy = {
       {
         mark: '03',
         title: 'Set it up in WhereQ-DOSBox',
-        body: 'The entry point is named, and what to press is written down. A setup that has not been played through says so plainly — and the comment thread is where to say what worked.',
+        body: 'The entry point is named, and what to press is written down. A setup that has not been played through says so plainly — and if you get it running where the page could not, write to whereq@gmail.com and say so.',
       },
     ],
     universeBefore: 'PC Legends is part of the WhereQ Universe. The blog, the WhereQ Atlas and the rest of the documentation live at',
@@ -277,8 +277,6 @@ const en: SiteCopy = {
     entryPoint: 'Entry point',
     bundle: 'Bundle',
     crtCaption: 'FIG. 1 — The route in, as the bundle’s shape implies it.',
-    commentsPrompt:
-      'Got this one running where the page could not? Say what you did in the comments — the next reader will thank you.',
   },
   played: {
     title: 'Played through',
@@ -291,8 +289,6 @@ const en: SiteCopy = {
     intro: () =>
       'The pages on this shelf write the way in out in full, for the games worth a longer look. You rarely need that much — but if a game will not start, raise it on its page and WhereQ Universe will always be here to help.',
     group: 'Played through',
-    commentsText:
-      'Found a cleaner way into one of these, or got a stubborn one running? Say what you did — the next reader will thank you.',
   },
   about: {
     title: 'About',
@@ -307,7 +303,7 @@ const en: SiteCopy = {
         title: 'What this site is',
         paragraphs: [
           'A catalogue of old PC games with the documentation that goes with them. There is a game on every page, a link to the bundle, the name of the file the bundle wants to be started from, and — where anybody has actually done it — the setup and the controls.',
-          'The site is a set of static pages. There is no account, no login and no database. Every game page carries a comment thread, so a reader who gets further than the page says can say how.',
+          'The site is a set of static pages. There is no account, no login and no database. A reader who gets further than the page says can write to [whereq@gmail.com](mailto:whereq@gmail.com) and say how.',
         ],
       },
       {
@@ -328,7 +324,7 @@ const en: SiteCopy = {
         title: 'The downloads, and who owns them',
         paragraphs: [
           'The archives are published for study, communication and preservation only. They are the work of their authors and publishers, who hold the rights in them. Publishing a link here claims none of those rights and waives none of them.',
-          'If you believe a download here breaks a licence, a copyright or any other right, write to [whereq@gmail.com](mailto:whereq@gmail.com) and it will be taken down. The same goes for a bundle that is missing something — say so in the comments and it will be replaced.',
+          'If you believe a download here breaks a licence, a copyright or any other right, write to [whereq@gmail.com](mailto:whereq@gmail.com) and it will be taken down. The same goes for a bundle that is missing something — write to us and it will be replaced.',
         ],
       },
       {
@@ -447,7 +443,7 @@ const en: SiteCopy = {
   contact: {
     title: 'Contact',
     description:
-      'How to reach a person about PC Legends — email, the site’s repository, the comment thread on every game page, and where to send a takedown.',
+      'How to reach a person about PC Legends — email, the site’s repository, and where to send a takedown.',
     eyebrow: 'Contact',
     heading: 'Reach a person about the archive',
     lead: 'PC Legends is a small project with a real person behind it. A broken download, a wrong name, a game that will not start, a takedown — here is how to say so, fastest first.',
@@ -456,19 +452,13 @@ const en: SiteCopy = {
         label: 'Email',
         value: 'whereq@gmail.com',
         href: 'mailto:whereq@gmail.com',
-        note: 'The direct line. Good for anything that does not belong in public — a takedown, a licence question, or a note meant for the maintainer rather than the thread.',
+        note: 'The direct line. Good for anything that does not belong in public — a takedown, a licence question, or a note meant for the maintainer rather than a public issue.',
       },
       {
         label: 'The repository',
         value: 'github.com/whereq/pclegends.games',
         href: 'https://github.com/whereq/pclegends.games',
         note: 'The site is open source. Open an issue for a bug or a wrong fact, or a discussion for anything larger; the pages are generated, so a fix to the generator fixes every page at once.',
-      },
-      {
-        label: 'The comment thread',
-        value: 'On every game page',
-        href: '/dos-games/',
-        note: 'Each game carries its own thread. A download that 404s, a name that is off, the setup that finally worked — it belongs on that game’s page, where the next reader will find it.',
       },
     ],
   },
@@ -587,9 +577,10 @@ const zhCN: SiteCopy = {
     noticeTitle: '关于这些下载',
     noticeText:
       '本站链接的归档文件仅供学习、交流与保存之用。它们是原作者与出版方的作品，相关权利归其所有；在此发布链接既不主张这些权利，也不放弃这些权利。如果你认为某个下载侵犯了许可、著作权或其他权利，请与我们联系，我们会将其下架。',
-    comments: '评论',
-    commentsText:
-      '下载链接失效、名称有误、游戏启动后崩溃——都可以在这里说。每个游戏页面下的评论区，才是记录「怎么玩进去」的地方。',
+    contactTitle: '发现问题了？',
+    contactText:
+      '下载链接失效、名称有误、游戏启动后崩溃——写下来，我们就会去看。',
+    contactEmail: 'whereq@gmail.com',
     englishTitle: '原名',
     englishTitleKnown: '这款游戏的原名。游戏包本身只带有中文名称。',
     englishTitleBundle: '这款游戏的原名，读自游戏包自身的字符串。',
@@ -625,7 +616,7 @@ const zhCN: SiteCopy = {
       {
         mark: '03',
         title: '在 WhereQ-DOSBox 里跑起来',
-        body: '启动文件写在页面上，该按哪个键也写下来了。还没有人实测过的运行方式会直说——评论区就是记录「什么有效」的地方。',
+        body: '启动文件写在页面上，该按哪个键也写下来了。还没有人实测过的运行方式会直说——如果你跑通了而页面没有，写信到 whereq@gmail.com 说一声。',
       },
     ],
     universeBefore: 'PC Legends 是 WhereQ 家族的一员。博客、WhereQ 图鉴以及其余文档都在',
@@ -664,8 +655,6 @@ const zhCN: SiteCopy = {
     entryPoint: '启动文件',
     bundle: '游戏包',
     crtCaption: '图 1 —— 进入游戏的路径，由游戏包自身的结构推断而来。',
-    commentsPrompt:
-      '在这个页面没能跑通的地方，你把它跑起来了？在评论里说说你是怎么做的——下一位读者会感谢你。',
   },
   played: {
     title: '已通关',
@@ -678,8 +667,6 @@ const zhCN: SiteCopy = {
     intro: () =>
       '这一架上的页面，把进入游戏的路线写得最详尽，留给值得细看的那些游戏。大多数时候你并不需要这么多——但如果哪个游戏启动不了，就在它的页面上提出来，WhereQ Universe 会一直在这里帮你。',
     group: '已通关',
-    commentsText:
-      '找到了进入其中某一款更顺的方法，或者把某个难搞的跑起来了？把你做了什么写下来——下一位读者会感谢你。',
   },
   about: {
     title: '关于',
@@ -694,7 +681,7 @@ const zhCN: SiteCopy = {
         title: '这个站点是什么',
         paragraphs: [
           '一个老 PC 游戏目录，连同与之配套的说明。每个页面上都有一款游戏、一个指向游戏包的链接、游戏包希望被启动的文件名，以及——在真有人跑通过的地方——运行方法与操作键位。',
-          '本站是一组静态页面。没有账号、没有登录、没有数据库。每个游戏页面都带有评论区，所以读得比页面更远的读者可以把自己走通的路写下来。',
+          '本站是一组静态页面。没有账号、没有登录、没有数据库。读得比页面更远的读者，可以写信到 [whereq@gmail.com](mailto:whereq@gmail.com)，把自己走通的路写下来。',
         ],
       },
       {
@@ -715,7 +702,7 @@ const zhCN: SiteCopy = {
         title: '这些下载，以及它们归谁',
         paragraphs: [
           '这些归档文件仅供学习、交流与保存之用。它们是原作者与出版方的作品，相关权利归其所有。在此发布链接既不主张这些权利，也不放弃这些权利。',
-          '如果你认为某个下载侵犯了许可、著作权或其他权利，请写信至 [whereq@gmail.com](mailto:whereq@gmail.com)，我们会将其下架。游戏包缺了什么东西也是一样——在评论里说一声，我们会补上。',
+          '如果你认为某个下载侵犯了许可、著作权或其他权利，请写信至 [whereq@gmail.com](mailto:whereq@gmail.com)，我们会将其下架。游戏包缺了什么东西也是一样——写信告诉我们，我们会补上。',
         ],
       },
       {
@@ -834,7 +821,7 @@ const zhCN: SiteCopy = {
   contact: {
     title: '联系',
     description:
-      '如何就 PC Legends 联系到人——电子邮件、站点仓库、每个游戏页面上的评论区，以及把下架请求发往何处。',
+      '如何就 PC Legends 联系到人——电子邮件、站点仓库，以及把下架请求发往何处。',
     eyebrow: '联系',
     heading: '就这个归档联系到人',
     lead: 'PC Legends 是一个小项目，背后有一个真实的人。下载失效、名称有误、游戏打不开、需要下架——以下是反馈的途径，最快的排在前面。',
@@ -843,19 +830,13 @@ const zhCN: SiteCopy = {
         label: '电子邮件',
         value: 'whereq@gmail.com',
         href: 'mailto:whereq@gmail.com',
-        note: '直达的联系方式。凡是不适合公开的事项都走这里——下架请求、授权问题，或是想发给维护者本人、而非评论区的留言。',
+        note: '直达的联系方式。凡是不适合公开的事项都走这里——下架请求、授权问题，或是想发给维护者本人、而非公开 issue 的留言。',
       },
       {
         label: '代码仓库',
         value: 'github.com/whereq/pclegends.games',
         href: 'https://github.com/whereq/pclegends.games',
         note: '本站是开源的。发现缺陷或事实有误，开一个 issue；更大的事情，开一个 discussion。页面是生成的，改一处生成器就修好了所有页面。',
-      },
-      {
-        label: '评论区',
-        value: '在每个游戏页面',
-        href: '/dos-games/',
-        note: '每款游戏都有自己的评论区。下载 404、名称不对、终于跑通的设置办法——都应留在那款游戏的页面上，下一位读者会在那里看到。',
       },
     ],
   },

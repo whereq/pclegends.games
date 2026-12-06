@@ -65,7 +65,7 @@ const entry: AtlasEntry = {
       title: "Set it up in WhereQ-DOSBox",
       blocks: [
         {kind: "paragraph", text: "The bundle starts with a batch file, play.bat. WhereQ-DOSBox runs the batch file when you press Play, and a batch file of this kind normally sets the paths up and then starts the game — which is why this one needs no launcher of its own."},
-        {kind: "paragraph", text: "This setup has not been played through on the emulator yet. If it does not work for you, the comment thread at the bottom of this page is where to say so — and what worked is worth writing down."},
+        {kind: "paragraph", text: "This setup has not been played through on the emulator yet. If it does not work for you, write to whereq@gmail.com and say so — and what worked is worth writing down."},
       ]},
     {
       title: "How to play",
@@ -120,7 +120,7 @@ const entry: AtlasEntry = {
       title: "在 WhereQ-DOSBox 里运行",
       blocks: [
         {kind: "paragraph", text: "游戏包以批处理文件 play.bat 开始。在 WhereQ-DOSBox 中按下播放时，运行的就是这个批处理文件；而这种批处理文件通常会先把路径设好，再启动游戏——所以这一款不需要单独的启动器。"},
-        {kind: "paragraph", text: "这套运行方式还没有在模拟器上试过。如果在你那里不管用，本页底部的评论区就是说出来的地方——而什么有效，值得写下来。"},
+        {kind: "paragraph", text: "这套运行方式还没有在模拟器上试过。如果在你那里不管用，写信到 whereq@gmail.com 说一声——而什么有效，值得写下来。"},
       ]},
     {
       title: "怎么玩",

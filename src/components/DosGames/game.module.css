@@ -330,10 +330,18 @@
 }
 .linkList a:hover { color: var(--pcl-amber-hover); }
 
-.commentsText {
+.contactText {
   margin: 0 0 16px;
   color: var(--pcl-body);
 }
+.contactLink {
+  font-family: var(--pcl-font-mono);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--pcl-cyan);
+  text-decoration: none;
+}
+.contactLink:hover { color: var(--pcl-amber); }
 
 /* ── Responsive ───────────────────────────────────────────── */
 @media (max-width: 768px) {

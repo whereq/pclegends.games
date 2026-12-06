@@ -689,12 +689,6 @@
   margin: 0;
 }
 
-/* ── The comment thread ─────────────────────────────────────── */
-.comments {
-  margin-top: 3rem;
-  scroll-margin-top: 76px;
-}
-
 /* ── Infobox ───────────────────────────────────────────────── */
 .infobox {
   border: 1px solid var(--ifm-hr-border-color);

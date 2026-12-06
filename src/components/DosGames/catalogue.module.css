@@ -480,8 +480,8 @@
   padding: 1px 6px;
 }
 
-/* ── Notice + comments ────────────────────────────────────── */
-.commentsWrap {
+/* ── Notice + contact ──────────────────────────────────────── */
+.footWrap {
   max-width: 1360px;
   margin: 0 auto;
   padding: 20px 32px 80px;
@@ -524,17 +524,25 @@
   line-height: 1.6;
   color: var(--pcl-body);
 }
-.commentsTitle {
+.contactTitle {
   font-family: var(--pcl-font-cond);
   font-weight: 700;
   font-size: 28px;
   color: var(--pcl-ink);
   margin: 0 0 8px;
 }
-.commentsText {
+.contactText {
   margin: 0 0 16px;
   color: var(--pcl-body);
 }
+.contactLink {
+  font-family: var(--pcl-font-mono);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--pcl-cyan);
+  text-decoration: none;
+}
+.contactLink:hover { color: var(--pcl-amber); }
 
 /* ── Responsive ───────────────────────────────────────────── */
 @media (max-width: 768px) {
@@ -542,7 +550,7 @@
   .toolbarInner { padding: 14px 20px; }
   .toolbar { top: 58px; }
   .listing { padding: 32px 20px 48px; }
-  .commentsWrap { padding: 16px 20px 64px; }
+  .footWrap { padding: 16px 20px 64px; }
   .viewToggle { margin-left: 0; }
   .tally { order: 3; }
 
