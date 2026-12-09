@@ -117,7 +117,7 @@ export type SiteCopy = {
       title: string;
       intro: string;
       dosbox: {kind: string; points: string[]; apk: string; atlas: string};
-      ados: {kind: string; points: string[]; badge: string; note: string};
+      ados: {kind: string; points: string[]; href: string; cta: string; note: string};
     };
   };
   /**
@@ -412,7 +412,7 @@ const en: SiteCopy = {
     compare: {
       title: 'Two ways to run these games',
       intro:
-        'The bundles here are DOS programs; something has to run them. There are two players for that, and they are built for two kinds of person — WhereQ-DOSBox is the open-source emulator you can pull apart, and A-DOS is the finished app coming to Google Play.',
+        'The bundles here are DOS programs; something has to run them. There are two players for that, and they are built for two kinds of person — WhereQ-DOSBox is the open-source emulator you can pull apart, and A-DOS is the finished app, now on Google Play.',
       dosbox: {
         kind: 'OPEN SOURCE · ANDROID',
         points: [
@@ -435,8 +435,9 @@ const en: SiteCopy = {
           'The one most people will simply want: open it, pick a game, play.',
           'Android 5.0 or newer.',
         ],
-        badge: 'Coming soon to Google Play',
-        note: 'Not published yet — the listing goes live when the app is approved.',
+        href: 'https://play.google.com/store/apps/details?id=com.whereq.ados',
+        cta: 'Get it on Google Play — $6.99',
+        note: 'Live on Google Play: one purchase, every future update included. The licence travels with the app and the full source is published.',
       },
     },
   },
@@ -790,7 +791,7 @@ const zhCN: SiteCopy = {
     compare: {
       title: '跑这些游戏的两种方式',
       intro:
-        '这里的游戏包都是 DOS 程序，总得有东西来运行它们。有两个播放器可供选择，面向的是两类人——WhereQ-DOSBox 是你可以拆开研究的开源模拟器，而 A-DOS 则是即将上架 Google Play 的成品应用。',
+        '这里的游戏包都是 DOS 程序，总得有东西来运行它们。有两个播放器可供选择，面向的是两类人——WhereQ-DOSBox 是你可以拆开研究的开源模拟器，而 A-DOS 则是已经上架 Google Play 的成品应用。',
       dosbox: {
         kind: '开源 · ANDROID',
         points: [
@@ -813,8 +814,9 @@ const zhCN: SiteCopy = {
           '大多数人想要的，正是它：打开、选一款、开玩。',
           '需要 Android 5.0 或更新版本。',
         ],
-        badge: '即将登陆 Google Play',
-        note: '尚未发布——应用通过审核后，商店页面即会上线。',
+        href: 'https://play.google.com/store/apps/details?id=com.whereq.ados',
+        cta: '上 Google Play 获取 — $6.99',
+        note: '已在 Google Play 上线：一次购买，之后的更新全部包含在内。许可证随应用一同附带，完整源代码也已公开。',
       },
     },
   },

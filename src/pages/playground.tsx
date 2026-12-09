@@ -100,9 +100,13 @@ export default function Playground(): React.JSX.Element {
                 ))}
               </ul>
               <div className={styles.toolActions}>
-                <span className={styles.badgeSoon} aria-disabled="true">
-                  ▶ {compare.ados.badge}
-                </span>
+                <a
+                  className={`${styles.btn} ${styles.btnPrimary}`}
+                  href={compare.ados.href}
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  ▶ {compare.ados.cta}
+                </a>
                 <p className={styles.toolNote}>{compare.ados.note}</p>
               </div>
             </article>
