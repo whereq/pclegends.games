@@ -58,14 +58,7 @@ export default function Playground(): React.JSX.Element {
                   <li key={point.slice(0, 24)}>{point}</li>
                 ))}
               </ul>
-              <div className={styles.toolActions}>
-                <a
-                  className={`${styles.btn} ${styles.btnPrimary}`}
-                  href={DOSBOX_APK}
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  ↓ {compare.dosbox.apk}
-                </a>
+              <div className={styles.toolExtras}>
                 <a
                   className={`${styles.btn} ${styles.btnGhost}`}
                   href={DOSBOX_ATLAS}
@@ -81,6 +74,13 @@ export default function Playground(): React.JSX.Element {
                   github.com/whereq/whereq-dosbox ↗
                 </a>
               </div>
+              <a
+                className={`${styles.btn} ${styles.btnPrimary} ${styles.toolCta}`}
+                href={DOSBOX_APK}
+                target="_blank"
+                rel="noopener noreferrer">
+                ↓ {compare.dosbox.apk}
+              </a>
             </article>
 
             {/* A-DOS */}
@@ -99,16 +99,14 @@ export default function Playground(): React.JSX.Element {
                   <li key={point.slice(0, 24)}>{point}</li>
                 ))}
               </ul>
-              <div className={styles.toolActions}>
-                <a
-                  className={`${styles.btn} ${styles.btnPrimary}`}
-                  href={compare.ados.href}
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  ▶ {compare.ados.cta}
-                </a>
-                <p className={styles.toolNote}>{compare.ados.note}</p>
-              </div>
+              <p className={styles.toolNote}>{compare.ados.note}</p>
+              <a
+                className={`${styles.btn} ${styles.btnPrimary} ${styles.toolCta}`}
+                href={compare.ados.href}
+                target="_blank"
+                rel="noopener noreferrer">
+                ▶ {compare.ados.cta}
+              </a>
             </article>
           </div>
         </section>

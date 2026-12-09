@@ -140,6 +140,8 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
+  /* The list takes up the slack, so the two cards' call to actions land on the
+     same line and the note stays with the button. */
   flex: 1;
 }
 .toolPoints li {
@@ -157,10 +159,16 @@
   font-family: var(--pcl-font-mono);
   color: var(--pcl-amber);
 }
-.toolActions {
+/* The secondary links and the store note sit under the list. */
+.toolExtras {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+/* The primary call to action is pinned to the bottom of the card, so the two
+   cards' buttons always land on the same line — however many points each
+   list holds. */
+.toolCta {
   margin-top: auto;
 }
 .btn {
