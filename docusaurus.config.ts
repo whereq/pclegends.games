@@ -255,7 +255,7 @@ async function createConfig(): Promise<Config> {
         // footer is a single line, and this one is the same.
         links: [],
         copyright:
-          'Copyright © 2026 WhereQ Inc. · <a href="/privacy/">Privacy Policy</a>',
+          'Copyright © 2026 WhereQ Inc. · <a href="/whats-new/">What’s New</a> · <a href="/privacy/">Privacy Policy</a>',
       },
       prism: {
         theme: prismThemes.vsDark,

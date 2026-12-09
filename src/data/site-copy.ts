@@ -152,6 +152,32 @@ export type SiteCopy = {
     walk: {img: string; caption: string; portrait?: boolean}[];
   };
   /**
+   * The /whats-new page: the site's own history, newest first.
+   *
+   * Every entry is a change a reader can see, with the day it landed. The
+   * dates are written out rather than generated, because the version control
+   * is not always there when the site is built — a shallow checkout, or a
+   * build from an archive with no repository at all.
+   */
+  whatsNew: {
+    title: string;
+    description: string;
+    eyebrow: string;
+    heading: string;
+    lead: string;
+    entries: {
+      /** The day, as the machine writes it: 2026-12-09. */
+      date: string;
+      /** The same day, as a reader reads it. */
+      dateLabel: string;
+      title: string;
+      body: string;
+      link?: {label: string; href: string};
+    }[];
+    footerTitle: string;
+    footerText: string;
+  };
+  /**
    * The /resources/ stub. That page became the playground, so this route
    * only sends anyone still holding the old address to the new one.
    */
@@ -534,6 +560,95 @@ const en: SiteCopy = {
       {img: '/img/playground/33-narrow-18x9.png', caption: 'On an 18:9 screen the letter keys get tighter; the d-pad and the action keys keep their size.'},
     ],
   },
+  whatsNew: {
+    title: 'What’s New',
+    description:
+      'Every change to PC Legends, newest first — the players, the pages, the policy and the plumbing, since the archive opened on 24 November 2026.',
+    eyebrow: 'Changelog',
+    heading: 'What’s new on this site',
+    lead:
+      'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
+    entries: [
+      {
+        date: '2026-12-09',
+        dateLabel: '9 Dec 2026',
+        title: 'A-DOS is on Google Play',
+        body:
+          'The finished player is on the store now: one tap installs it, $6.99 buys it once and every later update comes with it, the licence travels with the app, and the full source is published beside it. The Playground grew a button that takes you there — and its two call-to-action buttons now sit on one line.',
+        link: {label: 'Open the playground', href: '/playground/'},
+      },
+      {
+        date: '2026-12-05',
+        dateLabel: '5 Dec 2026',
+        title: 'A privacy policy in plain words',
+        body:
+          'Rewritten to say what the site is and what it does not do: it hosts no files of its own, the archives it links to live elsewhere, and the only route to a person is an email address. The comment widget came out with it — the pages that carried it now carry the address instead.',
+        link: {label: 'Read the policy', href: '/privacy/'},
+      },
+      {
+        date: '2026-12-01',
+        dateLabel: '1 Dec 2026',
+        title: 'Dates that mean something',
+        body:
+          'The sitemap now carries the day each page last changed, so a crawler can tell a page that never moves from one that does. The privacy policy also says what the consent message actually does before it asks for anything, in both languages.',
+      },
+      {
+        date: '2026-12-01',
+        dateLabel: '1 Dec 2026',
+        title: 'The walkthrough follows the app',
+        body:
+          'The WhereQ-DOSBox guide is audited against release 1.0.0.23: the save button opens the states it claims to, and every frame is one the release actually shows.',
+      },
+      {
+        date: '2026-11-29',
+        dateLabel: '29 Nov 2026',
+        title: 'The playground',
+        body:
+          'The resources page became the Playground — the two players side by side, the whole WhereQ-DOSBox walkthrough, and the Chinese DOS collections the bundles are gathered from. The old address still answers, and points here.',
+        link: {label: 'Open the playground', href: '/playground/'},
+      },
+      {
+        date: '2026-11-28',
+        dateLabel: '28 Nov 2026',
+        title: 'Cloudflare, search, and a way to write',
+        body:
+          'GitHub Pages retired; the site moved to Cloudflare Workers, and the domain and its certificate moved with it. A search box arrived in the navbar, a Contact page joined the site, and the pages began publishing structured data for search engines.',
+      },
+      {
+        date: '2026-11-27',
+        dateLabel: '27 Nov 2026',
+        title: 'The WhereQ-DOSBox walkthrough',
+        body:
+          'Thirty-four frames taken from the release-signed APK — the file picker, the install, the permission, the game running, the save states — with the guide’s own notes on the save button, the five slots, and the clock each one carries.',
+        link: {label: 'See the walkthrough', href: '/playground/'},
+      },
+      {
+        date: '2026-11-26',
+        dateLabel: '26 Nov 2026',
+        title: 'The terminal redesign',
+        body:
+          'The whole site was redone as a DOS terminal: the catalogue, the game pages, the guide, the playground. Amber on black, a monospaced grid, and every page laid out to be read like a screen.',
+      },
+      {
+        date: '2026-11-25',
+        dateLabel: '25 Nov 2026',
+        title: 'The English title of every game',
+        body:
+          'Where a game was released under an English name, its page now carries that name — checked against the bundle rather than guessed, and left out where it cannot be confirmed. The Chinese page shows the original name beside the transliteration.',
+      },
+      {
+        date: '2026-11-24',
+        dateLabel: '24 Nov 2026',
+        title: 'The archive opens',
+        body:
+          'pclegends.games goes live with the DOS games archive: 1,898 bundles, each one read out of the zip itself — the title, the entry point, the files inside, the size and the checksum — with the download on the same page.',
+        link: {label: 'Open the catalogue', href: '/dos-games/'},
+      },
+    ],
+    footerTitle: 'Out of date?',
+    footerText:
+      'If something here says something that is no longer true, or a change is missing, say so and it will be corrected.',
+  },
   moved: {
     title: 'Moved',
     eyebrow: 'Moved',
@@ -912,6 +1027,95 @@ const zhCN: SiteCopy = {
       {img: '/img/playground/32-tap-to-return.png', caption: '点通知回到游戏。模拟器一直没有停。'},
       {img: '/img/playground/33-narrow-18x9.png', caption: '在 18:9 的屏幕上，字母键会变窄；方向键和动作键还是原来的大小。'},
     ],
+  },
+  whatsNew: {
+    title: '最新动态',
+    description:
+      'PC Legends 的每一次改动，最新的排在最前——播放器、页面、政策，还有底下的那些事——从档案馆在 2026 年 11 月 24 日开张那天算起。',
+    eyebrow: '变更记录',
+    heading: '本站的最新动态',
+    lead:
+      '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
+    entries: [
+      {
+        date: '2026-12-09',
+        dateLabel: '2026年12月9日',
+        title: 'A-DOS 已上架 Google Play',
+        body:
+          '成品播放器现在在商店上了：一键即可安装，6.99 美元一次买断，之后的更新全部包含在内，许可证随应用一同附带，完整源码也公布在旁。游乐场多了一个通往商店的按钮——两个播放器的按钮也终于排在同一条线上了。',
+        link: {label: '打开游乐场', href: '/playground/'},
+      },
+      {
+        date: '2026-12-05',
+        dateLabel: '2026年12月5日',
+        title: '一份说人话的隐私政策',
+        body:
+          '重写成说清楚这个站点是什么、又不做什么：它自己并不托管任何文件，所链接的存档都在别处，而联系人的唯一方式是一封邮件。评论组件也随之撤下——原本放着它的页面，现在放的是那个地址。',
+        link: {label: '阅读隐私政策', href: '/privacy/'},
+      },
+      {
+        date: '2026-12-01',
+        dateLabel: '2026年12月1日',
+        title: '有意义的日期',
+        body:
+          '站点地图现在会写上每个页面最后改动的那一天，爬虫因此能分清哪些页面从不动、哪些动过。隐私政策也补上了同意信息框到底会做什么——用两种语言写清楚，然后才去问。',
+      },
+      {
+        date: '2026-12-01',
+        dateLabel: '2026年12月1日',
+        title: '走查跟着应用走',
+        body:
+          'WhereQ-DOSBox 的指南已按 1.0.0.23 版逐条核对：存档按钮确实打开它所说的那几个存档，画面也都出自这一版。',
+      },
+      {
+        date: '2026-11-29',
+        dateLabel: '2026年11月29日',
+        title: '游乐场',
+        body:
+          '原本的资源页变成了游乐场——两个播放器并排、WhereQ-DOSBox 的完整走查，以及这些游戏包所来自的中文 DOS 合集。旧地址仍然会回应，并指向这里。',
+        link: {label: '打开游乐场', href: '/playground/'},
+      },
+      {
+        date: '2026-11-28',
+        dateLabel: '2026年11月28日',
+        title: 'Cloudflare、搜索，以及写信的入口',
+        body:
+          'GitHub Pages 退役，站点迁到 Cloudflare Workers，域名和证书一并跟着走。导航栏里多了一个搜索框，站点多了联系页，页面也开始向搜索引擎输出结构化数据。',
+      },
+      {
+        date: '2026-11-27',
+        dateLabel: '2026年11月27日',
+        title: 'WhereQ-DOSBox 的走查',
+        body:
+          '三十四张画面取自正式签名的 APK——文件选择器、安装、权限、游戏运行、存档面板——并附上指南自己的笔记：存档按钮、五个档位，以及每个档位上记着的时间。',
+        link: {label: '去看走查', href: '/playground/'},
+      },
+      {
+        date: '2026-11-26',
+        dateLabel: '2026年11月26日',
+        title: '终端式的改版',
+        body:
+          '整站重做成一台 DOS 终端：目录、游戏页、指南、游乐场。琥珀配黑，等宽网格，每一页都按屏幕的样子来排。',
+      },
+      {
+        date: '2026-11-25',
+        dateLabel: '2026年11月25日',
+        title: '每款游戏的英文原名',
+        body:
+          '一款游戏当初以英文名发行时，它的页面现在会写上那个名字——是照着游戏包核对出来的，不是猜的；核对不上的就不写。中文页面则在音译旁边保留原名。',
+      },
+      {
+        date: '2026-11-24',
+        dateLabel: '2026年11月24日',
+        title: '档案馆开张',
+        body:
+          'pclegends.games 带着 DOS 游戏档案馆上线：1,898 个游戏包，每一个都是从 zip 里读出来的——标题、入口、里面的文件、大小和校验值——下载就放在同一个页面上。',
+        link: {label: '打开游戏目录', href: '/dos-games/'},
+      },
+    ],
+    footerTitle: '过时了？',
+    footerText:
+      '如果这里有什么已经不再成立，或者哪一次改动没有被写下来，说一声，就会改。',
   },
   moved: {
     title: '已改名',

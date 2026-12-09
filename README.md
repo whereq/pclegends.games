@@ -24,6 +24,7 @@ and are served from <https://whereq.github.io>.
 | The categories | `src/data/dos-games-categories.ts` | The ten categories, read off the upstream manifest. Generated. |
 | The numbers | `src/data/dos-games-stats.ts` | The counts the front page shows. Generated. |
 | The guide | `docs/` | Two pages: how to read a game page, and where the games come from. |
+| What’s new | `src/pages/whats-new.tsx` | The site’s own history, newest first. Written by hand, both languages. |
 
 ## Commands
 

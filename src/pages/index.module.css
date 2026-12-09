@@ -115,6 +115,29 @@
   text-decoration: none;
 }
 
+/* The newest change on the site, under the numbers. */
+.latest {
+  margin: 0;
+  font-size: 14px;
+  color: var(--pcl-body);
+}
+.latestTag {
+  font-family: var(--pcl-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--pcl-cyan);
+  margin-right: 10px;
+}
+.latest a {
+  color: var(--pcl-amber);
+  text-decoration: none;
+}
+.latest a:hover {
+  color: var(--pcl-amber-hover);
+  text-decoration: none;
+}
+
 .stats {
   margin: 8px 0 0;
   display: grid;

@@ -1,0 +1,86 @@
+/* ============================================================
+   What's New — the site's own history, newest first.
+
+   The page chrome comes from about.module.css; this file holds
+   the timeline. All --pcl-* tokens.
+   ============================================================ */
+
+.entries {
+  margin: 40px 0 0;
+  display: flex;
+  flex-direction: column;
+}
+.entry {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  column-gap: 28px;
+  padding: 22px 0;
+  border-top: 1px solid var(--pcl-border-soft);
+}
+.entry:last-child {
+  border-bottom: 1px solid var(--pcl-border-soft);
+}
+.date {
+  margin: 0;
+  padding-top: 4px;
+  font-family: var(--pcl-font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pcl-cyan);
+}
+/* The Chinese dates are written in characters, not in letters — the
+   letterspacing that suits a Latin label only pulls them apart. */
+.date:lang(zh-CN) {
+  letter-spacing: 0.02em;
+}
+.entryMain {
+  border-left: 1px dashed var(--pcl-border);
+  padding-left: 28px;
+}
+.entryTitle {
+  margin: 0 0 8px;
+  font-family: var(--pcl-font-cond);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 1.25;
+  color: var(--pcl-ink);
+}
+.entryBody {
+  margin: 0;
+  max-width: 680px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--pcl-body);
+}
+.entryLink {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: var(--pcl-font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--pcl-amber);
+  text-decoration: none;
+}
+.entryLink:hover {
+  color: var(--pcl-amber-hover);
+  text-decoration: none;
+}
+.mail {
+  color: var(--pcl-amber);
+  text-decoration: none;
+}
+.mail:hover {
+  color: var(--pcl-amber-hover);
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 10px;
+  }
+  .entryMain {
+    padding-left: 16px;
+  }
+}

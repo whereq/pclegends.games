@@ -57,6 +57,9 @@ export default function Home(): React.JSX.Element {
     ...DOS_GAME_CATEGORIES.map((c) => DOS_GAMES_BY_CATEGORY[c.id] ?? 0),
   );
 
+  // The newest entry of the changelog — the front page says what changed.
+  const latest = copy.whatsNew.entries[0];
+
   return (
     <Layout title={copy.home.title} description={copy.home.description}>
       <Head>
@@ -98,6 +101,15 @@ export default function Home(): React.JSX.Element {
                   <dd>{DOS_GAME_CATEGORIES.length}</dd>
                 </div>
               </dl>
+              {latest ? (
+                <p className={styles.latest}>
+                  <span className={styles.latestTag}>{copy.whatsNew.eyebrow}</span>
+                  <Link to="/whats-new/">
+                    {latest.dateLabel} — {latest.title}
+                    <span aria-hidden="true"> →</span>
+                  </Link>
+                </p>
+              ) : null}
             </div>
 
             {/* CRT readout — a game page is read from its bundle, like this. */}
