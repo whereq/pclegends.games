@@ -146,6 +146,13 @@ async function createConfig(): Promise<Config> {
             // so they are left out rather than written as noise.
             changefreq: null,
             priority: null,
+            // The search page is the theme's fallback, and it carries a
+            // noindex: listing it asks Google for a page the site then
+            // tells it not to take. The plugin drops the site's own noindex
+            // routes — the /resources/ stub — because they carry the
+            // metadata, but the theme's search page does not, so it is
+            // named here. Both locales' routes are matched.
+            ignorePatterns: ['**/search/**'],
             createSitemapItems: async (params) => {
               const {routes, siteConfig, defaultCreateSitemapItems} = params;
               const items: SitemapItem[] = await defaultCreateSitemapItems({
