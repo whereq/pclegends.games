@@ -42,18 +42,27 @@ There is no test suite and no linter. `npm run typecheck` is the check.
 The site is served by **Cloudflare Workers Static Assets** (whereq Cloudflare
 account). The Worker is connected to this repo: every push to `main` runs
 `npm run build` then `npx wrangler deploy`, which uploads `build/` as static
-assets (`wrangler.jsonc` → `./build`). So a release **is** a deploy — cut one
-from the feature branch you want to ship:
+assets (`wrangler.jsonc` → `./build`). So a release **is** a deploy. Cut one
+from `main`, or from a feature branch:
 
 ```bash
-bin/release.sh -m "feat(...): what shipped"   # squash -> main, tag, push (Cloudflare builds)
+# From main — what is on main is what ships. Any work still in the working
+# tree is committed with the message you give, then tagged and pushed.
+bin/release.sh -m "feat(...): what shipped"
+
+# From a feature branch — the branch is squashed into one commit on main.
+bin/release.sh -m "feat(...): what shipped" -b feat/some-branch
+
 RELEASE_TAG=v1.1.0.0 bin/release.sh -m "..."  # pin the tag (default bumps the build)
+bin/release.sh -m "..." -y                    # skip the confirm prompt
 bin/deploy.sh                                 # manual build + wrangler deploy of current main
 ```
 
-`release.sh` squashes the branch into one commit on `main`, tags it
-`v{major}.{minor}.{patch}.{build}`, pushes both, and closes the branch's PR if
-one is open. The push to `main` triggers the Cloudflare build.
+`release.sh` tags `v{major}.{minor}.{patch}.{build}`, pushes `main` and the tag,
+and — from a feature branch — squashes the branch into one commit on `main` and
+closes the branch's PR if one is open. The push to `main` triggers the
+Cloudflare build; a release that carries no new commit does not, so use
+**Deployments → Retry** for a fresh build of what is already live.
 
 Moved off GitHub Pages: its cert pipeline wedged on the apex+`www` pair for
 days, and it has no escape from Cloudflare's limits anyway. Cloudflare issues
