@@ -500,7 +500,7 @@ const en: SiteCopy = {
     runTitle: 'Two ways to run these games',
     walkTitle: 'A run through WhereQ-DOSBox',
     walkIntro:
-      'The whole route in, on WhereQ-DOSBox 1.0.0.23, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a one-letter profile button and a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled.',
+      'The whole route in, on WhereQ-DOSBox 1.0.0.24, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a one-letter profile button and a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled. And the on-screen keyboard carries a ⇄ key that trades the arrow pad and the action keys between the two thumbs.',
     walkNotes: [
       {
         title: 'Game Mode is entered with a code, and left with another',
@@ -521,6 +521,11 @@ const en: SiteCopy = {
         title: 'Five slots, and the time on each of them',
         body:
           'There are five save slots now, not three. A save made today reads just now, 12 minutes ago or 3 hours ago; from yesterday on it carries the clock time as well — Yesterday 21:40, then Nov 25 09:12 — so two saves from the same day can be told apart by eye.',
+      },
+      {
+        title: 'The keyboard can swap its two thumb pads',
+        body:
+          'Karateka (決戦富士山) moves with the arrows and punches with a s d x, so one thumb was asked to steer and to fight at the same time. Since 1.0.0.24 the top row of the left pad carries a ⇄ key next to RMB: tap it and the arrow D-pad moves under the right thumb, while the action keys — Alt, Ctrl, Shift, Space, Enter — come to the left. The letters do not move: the left half of the alphabet stays on the left, which is the whole point of a split keyboard. The key lights up while the swap is on, and the choice is remembered per game, so one game stays swapped and the others stay as they are. It is a pads-layout feature — the columns layout carries no letters on either side, and the portrait bar layout has no left and right to swap — so the key shows itself only where there is something to swap.',
       },
     ],
     walk: [
@@ -553,6 +558,8 @@ const en: SiteCopy = {
       {img: '/img/playground/26-states-restored-slot.png', caption: 'The restored slots still say 4 minutes ago, Yesterday 10:00 and Yesterday 20:00. A save made before the reinstall still knows when it was made.'},
       {img: '/img/playground/27-keyboard-symbols.png', caption: 'The punctuation layer of the on-screen keyboard, with the #+= key lit.'},
       {img: '/img/playground/28-keyboard-functions.png', caption: 'The function layer, with the Fn key lit — F1 to F12.'},
+      {img: '/img/playground/42-keypad-swap-normal.png', caption: 'The on-screen keyboard in the pads layout, with the ⇄ key on the top row of the left pad next to RMB: the arrow pad under the left thumb, the action keys under the right.'},
+      {img: '/img/playground/43-keypad-swap-swapped.png', caption: 'One tap on ⇄ later: the arrow pad under the right thumb, the action keys under the left, the key lit — and the letters exactly where they were.'},
       {img: '/img/playground/29-launcher-home.png', caption: 'The WhereQ-DOSBox icon on the launcher, the way you find it after installing.', portrait: true},
       {img: '/img/playground/30-app-info.png', caption: 'The Android App info page for WhereQ-DOSBox.', portrait: true},
       {img: '/img/playground/31-running-in-background.png', caption: 'The “Playing tou-jin-zi — tap to return” notification: the service that keeps the machine resident while you are in another app.', portrait: true},
@@ -569,6 +576,13 @@ const en: SiteCopy = {
     lead:
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
+      {
+        date: '2026-12-10',
+        dateLabel: '10 Dec 2026',
+        title: 'The walkthrough follows the app again',
+        body:
+          'The WhereQ-DOSBox guide is audited against release 1.0.0.24: the keyboard carries the ⇄ key that trades the arrow pad and the action keys between the two thumbs, the Save states sheet scrolls so its last slot is reachable, and every frame is one the release actually shows.',
+      },
       {
         date: '2026-12-09',
         dateLabel: '9 Dec 2026',
@@ -968,7 +982,7 @@ const zhCN: SiteCopy = {
     runTitle: '跑这些游戏的两种方式',
     walkTitle: '走一遍 WhereQ-DOSBox',
     walkIntro:
-      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.23，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里是一个只写字母的档案按钮和一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。',
+      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.24，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里是一个只写字母的档案按钮和一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。屏幕键盘上还有一个 ⇄ 键，能把方向键和功能键在两只拇指之间对调。',
     walkNotes: [
       {
         title: '游戏模式要用暗号进去，也要用暗号出来',
@@ -989,6 +1003,11 @@ const zhCN: SiteCopy = {
         title: '五个档位，每个都带着它自己的时间',
         body:
           '现在存档档位有五个，不是三个。今天做的存档写着「刚刚」「12 分钟前」或者「3 小时前」；从昨天开始，它还会带上钟点——Yesterday 21:40，再往前是 Nov 25 09:12——于是同一天做的两个存档，一眼就能分出先后。',
+      },
+      {
+        title: '键盘能让两只拇指对调位置',
+        body:
+          '决战富士山用方向键移动、用 a s d x 出拳，于是同一根拇指得同时管走位和打架。从 1.0.0.24 起，左侧键盘顶栏多了一个 ⇄ 键，就在 RMB 旁边：点一下，方向键就挪到右手拇指下面，而 Alt、Ctrl、Shift、Space、Enter 这些功能键换到左边。字母是不动的——左半边的字母仍旧在左边，这正是分体键盘的意义所在。对调之后这个键会亮着，而这次选择是按游戏记住的：这个游戏保持对调，换一个游戏又照原样。它只是双键盘布局的功能——分栏布局两边都没有字母，竖屏的单条布局也没有左右可换——所以只有在真的有的可换的时候，它才出现。',
       },
     ],
     walk: [
@@ -1021,6 +1040,8 @@ const zhCN: SiteCopy = {
       {img: '/img/playground/26-states-restored-slot.png', caption: '装回来的档位仍然写着「4 分钟前」「Yesterday 10:00」和「Yesterday 20:00」。卸载之前做的存档，依然记得自己是什么时候做的。'},
       {img: '/img/playground/27-keyboard-symbols.png', caption: '屏幕键盘的符号层，#+= 键亮着。'},
       {img: '/img/playground/28-keyboard-functions.png', caption: '功能键层，Fn 键亮着——F1 到 F12。'},
+      {img: '/img/playground/42-keypad-swap-normal.png', caption: '双键盘布局下的屏幕键盘：左侧键盘顶栏、RMB 旁边就是 ⇄ 键——方向键在左手拇指下面，功能键在右手下面。'},
+      {img: '/img/playground/43-keypad-swap-swapped.png', caption: '点一下 ⇄ 之后：方向键挪到了右手拇指下面，功能键换到了左边，键亮着——字母还在原来的位置。'},
       {img: '/img/playground/29-launcher-home.png', caption: '桌面上的 WhereQ-DOSBox 图标：装好之后，你就是这样找到它的。', portrait: true},
       {img: '/img/playground/30-app-info.png', caption: 'WhereQ-DOSBox 的 Android 应用信息页。', portrait: true},
       {img: '/img/playground/31-running-in-background.png', caption: '「Playing tou-jin-zi — tap to return」通知：让机器在你切到别的应用时仍驻留的那个服务。', portrait: true},
@@ -1037,6 +1058,13 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-10',
+        dateLabel: '2026年12月10日',
+        title: '走查又一次跟上了应用',
+        body:
+          'WhereQ-DOSBox 的指南已按 1.0.0.24 版逐条核对：键盘上多了那个能在两只拇指之间对调方向键与功能键的 ⇄ 键，Save states 面板会滚动、最后一个档位够得着，画面也都出自这一版。',
+      },
       {
         date: '2026-12-09',
         dateLabel: '2026年12月9日',

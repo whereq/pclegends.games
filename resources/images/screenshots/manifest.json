@@ -229,5 +229,19 @@
     "caption": "the app on an 18:9 display - the same two pads, with the letter keys noticeably smaller",
     "url": "app://emulator",
     "orientation": "landscape"
+  },
+  {
+    "phase": "keyboard",
+    "file": "42-keypad-swap-normal.png",
+    "caption": "the on-screen keyboard in the pads layout, with the ⇄ key on the top row of the left pad next to RMB - the arrow pad under the left thumb, the action keys under the right",
+    "url": "app://emulator",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "keyboard",
+    "file": "43-keypad-swap-swapped.png",
+    "caption": "one tap on ⇄ later - the arrow pad under the right thumb, the action keys under the left, the key lit, and the letters exactly where they were",
+    "url": "app://emulator?swap=on",
+    "orientation": "landscape"
   }
 ]

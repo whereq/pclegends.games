@@ -145,3 +145,34 @@ notification shade, at 1.92 and 2.16.
 
 The other copy of each frame lives in `static/img/playground/`, so the site
 can serve them from its own domain. The two copies are byte-identical.
+
+## The third set — the keyboard at 1.0.0.24
+
+Four frames, taken on **2026-12-10** from the **release-signed WhereQ-DOSBox
+1.0.0.24 APK** — the artifact people download from the GitHub Release, not a
+local build. Two of them are new; two are re-shoots.
+
+What 1.0.0.24 changed is in them. The **⇄** key — the one that trades the
+arrow pad and the action keys between the two thumbs — is on the top row of
+the left pad next to **RMB**, so every frame of the keyboard now carries a key
+that did not exist in 1.0.0.22. That is why frames **27** and **28** were
+taken again: the punctuation layer and the function layer, with the new key in
+their top row.
+
+| | |
+|---|---|
+| **App** | WhereQ-DOSBox **1.0.0.24** (versionCode 1000024) |
+| **APK** | `whereq-dosbox-1.0.0.24.apk`, sha256 `014be32b8ed28cca5675cd17fbf115360a4243127016c09491a4f08769f4d9da` |
+| **Device** | Android emulator, API 37, x86_64, 2400×1080 landscape, density 420 |
+| **Where the frames are used** | the guide's walkthrough, beside the keyboard layers |
+
+| File | What it shows | Size |
+|---|---|---|
+| `42-keypad-swap-normal.png` | the on-screen keyboard in the pads layout, with the ⇄ key on the top row of the left pad next to RMB — the arrow pad under the left thumb, the action keys under the right | 2400×1080 |
+| `43-keypad-swap-swapped.png` | one tap on ⇄ later: the arrow pad under the right thumb, the action keys under the left, the key lit, and the letters exactly where they were | 2400×1080 |
+| `27-keyboard-symbols.png` | re-shot: the punctuation layer, with the #+= key lit and the ⇄ key now in the top row beside it | 2400×1080 |
+| `28-keyboard-functions.png` | re-shot: the function layer, with the Fn key lit and the ⇄ key in the top row beside it | 2400×1080 |
+
+These four are palette-quantised to 256 colours, like the rest of the set.
+The other copy of each frame lives in `static/img/playground/`, so the site can
+serve them from its own domain. The two copies are byte-identical.
