@@ -579,6 +579,13 @@ const en: SiteCopy = {
       {
         date: '2026-12-10',
         dateLabel: '10 Dec 2026',
+        title: 'Two more games, played through',
+        body:
+          '决战富士山 (Karateka) and 偷金子 (Lode Runner) have pages of their own now, written by hand and photographed on the emulator: the ⇄ key that trades the arrow pad and the action keys between the two thumbs, and the speed the game keeps for itself, which lives behind Esc and runs from 1 to 9. Both are on the played-through shelf.',
+      },
+      {
+        date: '2026-12-10',
+        dateLabel: '10 Dec 2026',
         title: 'The walkthrough follows the app again',
         body:
           'The WhereQ-DOSBox guide is audited against release 1.0.0.24: the keyboard carries the ⇄ key that trades the arrow pad and the action keys between the two thumbs, the Save states sheet scrolls so its last slot is reachable, and every frame is one the release actually shows.',
@@ -1058,6 +1065,13 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-10',
+        dateLabel: '2026年12月10日',
+        title: '又两款游戏通关了',
+        body:
+          '决战富士山（Karateka）和偷金子（Lode Runner）现在都有了自己的页面：手写的，照片也是模拟器上拍的——那个能在两只拇指之间对调方向键与功能键的 ⇄ 键，还有游戏自己留着的速度，它藏在 Esc 后面，从 1 到 9。两款都上了已通关的那一架。',
+      },
       {
         date: '2026-12-10',
         dateLabel: '2026年12月10日',

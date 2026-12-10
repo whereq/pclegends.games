@@ -15,8 +15,8 @@ function BlockLink({link}: {link: AtlasLink}) {
 }
 
 /**
- * Renders one block of Atlas content. The four kinds — paragraph, list,
- * table and links — are the whole vocabulary of an Atlas page.
+ * Renders one block of Atlas content. The five kinds — paragraph, list,
+ * table, image and links — are the whole vocabulary of an Atlas page.
  */
 export default function AtlasBlocks({blocks}: {blocks: AtlasBlock[]}) {
   return (
@@ -63,6 +63,22 @@ export default function AtlasBlocks({blocks}: {blocks: AtlasBlock[]}) {
                   </tbody>
                 </table>
               </div>
+            );
+
+          case 'image':
+            return (
+              <figure className={styles.figure} key={index}>
+                <img
+                  className={styles.figureImage}
+                  src={block.src}
+                  alt={block.alt}
+                  loading="lazy"
+                  decoding="async"
+                />
+                {block.caption && (
+                  <figcaption className={styles.figureCaption}>{block.caption}</figcaption>
+                )}
+              </figure>
             );
 
           case 'links':

@@ -231,6 +231,55 @@
     "orientation": "landscape"
   },
   {
+    "phase": "games",
+    "file": "35-swap-key-normal.png",
+    "caption": "决战富士山 running in WhereQ-DOSBox 1.0.0.24 - the keyboard in its normal state, with the ⇄ key on the top row of the left pad, next to RMB",
+    "url": "app://emulator?game=jue-zhan-fu-shi-shan",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "games",
+    "file": "36-swap-key-swapped.png",
+    "caption": "the same keyboard one tap on ⇄ later - the arrow pad under the right thumb, the action keys under the left, the key lit, and the letters where they were",
+    "url": "app://emulator?game=jue-zhan-fu-shi-shan&swapped",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "games",
+    "file": "37-karateka-game.png",
+    "caption": "决战富士山 itself - the duel on the terrace, with Mount Fuji behind it",
+    "url": "app://emulator?game=jue-zhan-fu-shi-shan",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "games",
+    "file": "38-lode-runner-game.png",
+    "caption": "偷金子 (Lode Runner) on level 2 in WhereQ-DOSBox 1.0.0.24 - the bricks, the ladders, the gold and the guards in pink",
+    "url": "app://emulator?game=tou-jin-zi",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "39-game-mode-arrows.png",
+    "caption": "Game Mode with 偷金子 behind the gamepad - the D-pad chip at the bottom left reads ARROWS, over the sub-label ⇄ d-pad",
+    "url": "app://emulator?mode=game&game=tou-jin-zi",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "40-game-mode-numpad.png",
+    "caption": "one tap on that chip and it reads NUMPAD - the same chip, the same game, the label changed",
+    "url": "app://emulator?mode=game&game=tou-jin-zi&dpad=numpad",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "games",
+    "file": "41-lode-runner-speed.png",
+    "caption": "the game's own menu, opened with Esc - the second line reads ←→(gamespeed=5",
+    "url": "app://emulator?game=tou-jin-zi&menu",
+    "orientation": "landscape"
+  },
+  {
     "phase": "keyboard",
     "file": "42-keypad-swap-normal.png",
     "caption": "the on-screen keyboard in the pads layout, with the ⇄ key on the top row of the left pad next to RMB - the arrow pad under the left thumb, the action keys under the right",

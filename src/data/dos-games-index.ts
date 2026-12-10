@@ -6,7 +6,7 @@
  * lives in `src/data/dos-games/<slug>.ts`, imported only by that game's
  * own route, so the browser fetches one game at a time.
  *
- * The five games that have been played through on an emulator keep their
+ * The seven games that have been played through on an emulator keep their
  * pages in `src/data/games-played.ts`; the generator writes their routes and
  * points their `page` at them like any other game.
  *
@@ -2771,19 +2771,6 @@ export const DOS_GAMES_INDEX: DosGameIndexEntry[] = [
     page: "/dos-games/yi-tian-tu-long-ji/",
   },
   {
-    id: "tou-jin-zi",
-    name: "偷金子",
-    nameEn: "Lode Runner",
-    year: "1998",
-    size: 49883,
-    files: 2,
-    entry: "LR.COM",
-    tag: "t",
-    types: ["action"],
-    url: "https://dos-bin.zczc.cz/%E5%81%B7%E9%87%91%E5%AD%90.zip",
-    page: "/dos-games/tou-jin-zi/",
-  },
-  {
     id: "yuan-su-qiu",
     name: "元素球",
     nameEn: "Elements",
@@ -3239,21 +3226,6 @@ export const DOS_GAMES_INDEX: DosGameIndexEntry[] = [
     types: ["puzzle"],
     url: "https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E4%BF%84%E7%BD%97%E6%96%AF.zip",
     page: "/dos-games/jue-zhan-e-luo-si/",
-  },
-  {
-    id: "jue-zhan-fu-shi-shan",
-    name: "决战富士山",
-    nameEn: "Karateka",
-    image: "/img/dos-games/jue-zhan-fu-shi-shan.jpg",
-    wiki: "https://zh.wikipedia.org/wiki/%E6%B1%BA%E6%88%B0%E5%AF%8C%E5%A3%AB%E5%B1%B1",
-    year: "1986",
-    size: 81432,
-    files: 92,
-    entry: "KARATEKA.EXE",
-    tag: "j",
-    types: ["action"],
-    url: "https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E5%AF%8C%E5%A3%AB%E5%B1%B1.zip",
-    page: "/dos-games/jue-zhan-fu-shi-shan/",
   },
   {
     id: "jue-zhan-huang-ling",
@@ -25545,6 +25517,34 @@ export const DOS_GAMES_INDEX: DosGameIndexEntry[] = [
     types: ["role-playing", "strategy"],
     url: "https://dos-bin.zczc.cz/%E4%B8%89%E5%9B%BD%E5%BF%97%E8%8B%B1%E6%9D%B0%E4%BC%A0.zip",
     page: "/dos-games/sanguo-yingjie-zhuan/",
+  },
+  {
+    id: "tou-jin-zi",
+    name: "偷金子",
+    nameEn: "Lode Runner",
+    year: "1998",
+    size: 49883,
+    files: 2,
+    entry: "LR.COM",
+    tag: "t",
+    types: ["action"],
+    url: "https://dos-bin.zczc.cz/%E5%81%B7%E9%87%91%E5%AD%90.zip",
+    page: "/dos-games/tou-jin-zi/",
+  },
+  {
+    id: "jue-zhan-fu-shi-shan",
+    name: "决战富士山",
+    nameEn: "Karateka",
+    image: "/img/dos-games/jue-zhan-fu-shi-shan.jpg",
+    wiki: "https://zh.wikipedia.org/wiki/%E6%B1%BA%E6%88%B0%E5%AF%8C%E5%A3%AB%E5%B1%B1",
+    year: "1986",
+    size: 81432,
+    files: 92,
+    entry: "KARATEKA.EXE",
+    tag: "j",
+    types: ["action"],
+    url: "https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E5%AF%8C%E5%A3%AB%E5%B1%B1.zip",
+    page: "/dos-games/jue-zhan-fu-shi-shan/",
   },
   {
     id: "sha-qiu-mo-bao",

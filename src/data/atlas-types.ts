@@ -10,11 +10,22 @@
  * added without touching the others.
  */
 
-/** A block of content inside a section. */
+/**
+ * A block of content inside a section.
+ *
+ * The five kinds — paragraph, list, table, image and links — are the whole
+ * vocabulary of an Atlas page.
+ *
+ * An `image` block carries a picture of the thing the page is about: the
+ * file sits at the site root under `/img/`, the way a logo does, and the
+ * caption belongs to the block, so the Chinese page carries a caption of
+ * its own and the two never drift apart.
+ */
 export type AtlasBlock =
   | { kind: 'paragraph'; text: string }
   | { kind: 'list'; items: string[] }
   | { kind: 'table'; head: string[]; rows: string[][] }
+  | { kind: 'image'; src: string; alt: string; caption?: string }
   | { kind: 'links'; items: AtlasLink[] };
 
 export type AtlasLink = {

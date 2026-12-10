@@ -57,6 +57,8 @@ MANUAL_SLUGS = {
     '沙丘魔堡': 'sha-qiu-mo-bao',
     '炎龙骑士团2黄金城之谜': 'yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi',
     '三国志3': 'san-guo-zhi-iii',
+    '决战富士山': 'jue-zhan-fu-shi-shan',
+    '偷金子': 'tou-jin-zi',
 }
 MANUAL = set(MANUAL_SLUGS)
 
@@ -67,6 +69,8 @@ MANUAL_YEARS = {
     'sha-qiu-mo-bao': '1992',
     'yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi': '1995',
     'san-guo-zhi-iii': '1993',
+    'jue-zhan-fu-shi-shan': '1986',
+    'tou-jin-zi': '1998',
 }
 
 # A card mark per initial, so the shelf is not a wall of one colour.
@@ -981,7 +985,7 @@ def main():
 
     # ── the hand-written pages ──────────────────────────────────
     #
-    # Five games have hand-written pages: `src/data/games-played.ts` and its
+    # Seven games have hand-written pages: `src/data/games-played.ts` and its
     # Chinese twin. The generator does not write them — a human does — so it
     # cannot compare them the way it compares the modules it owns. The hash
     # tells it whether they moved: the same hash, the same date.
@@ -1005,7 +1009,7 @@ def main():
  * lives in `src/data/dos-games/<slug>.ts`, imported only by that game's
  * own route, so the browser fetches one game at a time.
  *
- * The five games that have been played through on an emulator keep their
+ * The seven games that have been played through on an emulator keep their
  * pages in `src/data/games-played.ts`; the generator writes their routes and
  * points their `page` at them like any other game.
  *
@@ -1168,6 +1172,12 @@ export const DOS_PLAYED_SOURCE_HASH = ''')
             if ext != suffix or stem == 'index':
                 continue
             if stem not in written:
+                stale.append(os.path.join(directory, name))
+                continue
+            # A hand-written game keeps the route the generator writes for it,
+            # but its page lives in `games-played.ts` — so the generated
+            # module that used to hold it is stale and goes.
+            if suffix == '.ts' and stem in MANUAL_SLUGS.values():
                 stale.append(os.path.join(directory, name))
     for path in stale:
         os.remove(path)

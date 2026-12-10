@@ -146,6 +146,42 @@ notification shade, at 1.92 and 2.16.
 The other copy of each frame lives in `static/img/playground/`, so the site
 can serve them from its own domain. The two copies are byte-identical.
 
+## The second set — the two game pages
+
+Seven more frames, taken on **2026-12-10** from **WhereQ-DOSBox 1.0.0.24** —
+the release-signed APK from the GitHub Release, not a local build. They are
+the pictures on the two game pages that are written by hand: **决战富士山**
+(Karateka) and **偷金子** (Lode Runner).
+
+They are of 1.0.0.24 because of one key: the **⇄** key — the one that trades
+the arrow pad and the action keys between the two thumbs — arrived in that
+release, and it is the key the 决战富士山 page is about.
+
+| | |
+|---|---|
+| **App** | WhereQ-DOSBox **1.0.0.24** (the release-signed APK from the GitHub Release) |
+| **Device** | Android emulator, API 37, x86_64, 2400×1080 landscape, density 420 |
+| **Games** | 决战富士山 (`jue-zhan-fu-shi-shan`) and 偷金子 (`tou-jin-zi`) |
+| **Where the frames are used** | the two game pages, and nowhere else |
+
+| File | What it shows | Size |
+|---|---|---|
+| `35-swap-key-normal.png` | 决战富士山 running, the keyboard in its normal state, with the ⇄ key on the top row of the left pad, next to RMB | 2400×1080 |
+| `36-swap-key-swapped.png` | the same keyboard one tap on ⇄ later: the arrow pad under the right thumb, the action keys under the left, the key lit, the letters unmoved | 2400×1080 |
+| `37-karateka-game.png` | 决战富士山 itself — the duel on the terrace, with Mount Fuji behind it | 1400×740 |
+| `38-lode-runner-game.png` | 偷金子 on level 2 — the bricks, the ladders, the gold and the guards in pink | 2400×1080 |
+| `39-game-mode-arrows.png` | Game Mode, the D-pad chip at the bottom left reading ARROWS | 2400×1080 |
+| `40-game-mode-numpad.png` | the same chip, one tap later, reading NUMPAD | 2400×1080 |
+| `41-lode-runner-speed.png` | the game's own menu, opened with Esc — `←→(gamespeed=5` | 2400×1080 |
+
+These seven are palette-quantised to 256 colours, like the rest of the set. The
+loss is at RMS 1.07, 0.65, 1.75, 1.10, 1.15, 1.15 and 1.11 of 255 — inside the
+bar the guide set holds itself to, and the two Game Mode frames dither cleanly
+at that size.
+
+The other copy of each frame lives in `static/img/playground/`, so the site can
+serve them from its own domain. The two copies are byte-identical.
+
 ## The third set — the keyboard at 1.0.0.24
 
 Four frames, taken on **2026-12-10** from the **release-signed WhereQ-DOSBox

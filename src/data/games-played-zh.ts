@@ -1,14 +1,15 @@
 /**
  * The played-through games, in Chinese.
  *
- * The same five games as `src/data/games-played.ts`, written in the other
+ * The same seven games as `src/data/games-played.ts`, written in the other
  * language: the Chinese locale reads these, and the English locale reads
  * the ones next door.
  *
  * The ids are the same — they are the page ids, and they are what the
  * routes and the catalogue match on. Only the words differ.
  *
- * Generated from `src/data/games-played.ts` — do not edit by hand.
+ * Written by hand, like the English one. The generator hashes this file to
+ * date the pages, and never writes it.
  */
 
 import {AtlasEntry, AtlasGroup, AtlasSection} from './atlas-types';
@@ -86,6 +87,11 @@ export const PLAYED_INTRO_ZH: AtlasSection[] = [
 /** The groups the shelf is sorted into, in Chinese. */
 export const PLAYED_GROUPS_ZH: AtlasGroup[] = [
   {
+    id: 'j',
+    title: 'J —— 名称以“J”开头',
+    blurb: '这一架上名称以 J 开头的游戏。',
+  },
+  {
     id: 'm',
     title: 'M —— 名称以“M”开头',
     blurb: '这一架上名称以 M 开头的游戏。',
@@ -94,6 +100,11 @@ export const PLAYED_GROUPS_ZH: AtlasGroup[] = [
     id: 's',
     title: 'S —— 名称以“S”开头',
     blurb: '这一架上名称以 S 开头的游戏。',
+  },
+  {
+    id: 't',
+    title: 'T —— 名称以“T”开头',
+    blurb: '这一架上名称以 T 开头的游戏。',
   },
   {
     id: 'y',
@@ -1056,6 +1067,390 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
               'KOEI.COM 自带的字符串：它串联的四个程序，以及它的错误信息——「DISK ERROR  HIT ENTER to RETRY」、「Not enough memory.」、「$ : cannot execute.」、「$ : file access failure.」、「$ : password error occurred.」。',
               '从归档里读出的 SHELL.SYS：KOEI.COM。',
               '上游文件的归档列表与校验和。',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'jue-zhan-fu-shi-shan',
+    collection: 'dos-games',
+    name: '决战富士山',
+    nameEn: 'Karateka',
+    nameEnSource: 'bundle',
+    role: '剑斗游戏',
+    tagline:
+      'MS-DOS · 1986——方向键走路，a s d x 出拳，⇄ 键负责把两块拇指区对调。',
+    logo: '/img/dos-games/jue-zhan-fu-shi-shan.jpg',
+    wikiZh: {
+      title: '決戰富士山',
+      url: 'https://zh.wikipedia.org/wiki/%E6%B1%BA%E6%88%B0%E5%AF%8C%E5%A3%AB%E5%B1%B1',
+    },
+    accent: '#229954',
+    group: 'j',
+    related: ['whereq-dosbox'],
+    summary:
+      'Jordan Mechner 的 Karateka，归档里收的是 1986 年 Broderbund 的 MS-DOS 版。标题卡写明了作者，也什么都没问：没有口令、没有序列号、没有要回答的菜单，决斗在露台上自己就打了起来。这一页唯一要解释的是 ⇄ 键——方向键走路，a s d x 出拳，在手机上这是一只拇指两份活。',
+    status: '1986',
+    url: 'https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E5%AF%8C%E5%A3%AB%E5%B1%B1.zip',
+    facts: [
+      {label: '开发', value: 'Jordan Mechner——标题卡上写着 a GAME BY JORDAN MECHNER'},
+      {label: '发行', value: 'Broderbund Software——游戏包里带着 COPYRIGHT 1986 BRODERBUND SOFTWARE'},
+      {label: '发行年份', value: '1986'},
+      {label: '平台', value: 'MS-DOS'},
+      {label: '类型', value: '动作'},
+      {label: '语言', value: '英文'},
+      {label: '启动文件', value: 'KARATEKA.EXE——自动选中'},
+      {label: '游戏包', value: '92 个文件 · 81,432 字节'},
+    ],
+    capabilities: [
+      '一场发生在露台上的剑斗，背后就是富士山：粉色和白色两个武士相对而立。',
+      '方向键走路，四个字母键——a、s、d、x——挥刀，四个攻击方向各一个。',
+      '对决会自己打：标题卡一过，演示就开始，你碰不碰屏幕都一样。',
+      '有一个 ⇄ 键，把方向键和动作键在两只拇指之间对调——一只手走路，另一只手出拳。',
+    ],
+    notice: {
+      title: '关于这次下载',
+      text: '本页的归档文件仅供学习、交流与保存之用。决战富士山是 Jordan Mechner 与 Broderbund Software 的作品；在此发布既不主张他们的权利，也不放弃这些权利。如果你认为这个下载侵犯了许可、著作权或其他权利，请与我们联系，我们会将其下架。',
+    },
+    sections: [
+      {
+        title: '这是一款什么游戏',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '决战富士山就是 Karateka——Jordan Mechner 做的剑斗游戏，归档里收的是 1986 年 Broderbund 的 MS-DOS 版。可执行文件里带着一行 COPYRIGHT 1986 BRODERBUND SOFTWARE，游戏自己弹出的标题卡写的是 a GAME BY JORDAN MECHNER。',
+          },
+          {
+            kind: 'paragraph',
+            text: '开始画面什么都不问。没有口令，没有序列号，也没有菜单要回答：标题卡一过，游戏就开始。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/37-karateka-game.png',
+            alt: '露台上的 Karateka，背后是富士山：粉色和白色两个武士相对而立。',
+            caption: '露台上的那场决斗，背后是富士山——游戏在 app 里跑起来的样子。',
+          },
+        ],
+      },
+      {
+        title: '下载游戏包',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '归档文件就是上游那份，一字节不差。下面这个校验和就是你该拿到的。',
+          },
+          {
+            kind: 'table',
+            head: ['字段', '值'],
+            rows: [
+              ['文件', 'jue-zhan-fu-shi-shan.zip'],
+              ['大小', '81,432 字节（80 KB）'],
+              ['SHA-256', '920f8479f0ff6407a35980e029a4337ee51f2e6b03448287e1bc8bee52f0055a'],
+              ['内容', '92 个文件——游戏本身、关卡、美术和调色板'],
+              ['来源', 'dos-bin.zczc.cz——生成这一页所用的归档'],
+            ],
+          },
+          {
+            kind: 'links',
+            items: [
+              {
+                label: '下载 决战富士山（80 KB）',
+                href: 'https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E5%AF%8C%E5%A3%AB%E5%B1%B1.zip',
+                external: false,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        title: '在 WhereQ-DOSBox 里运行',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '启动文件是 KARATEKA.EXE，app 会自己认出来——导入 zip，按播放就行。',
+          },
+          {
+            kind: 'list',
+            items: [
+              '把 zip 导入 app：点金色的 File 键，再点 Install a bundle (.zip)，从下载目录里挑这个文件。',
+              '在游戏那一行点 Play。app 会启动 KARATEKA.EXE。',
+              '标题卡出来，决斗的演示开始。整个过程不需要你做任何事。',
+            ],
+          },
+          {
+            kind: 'paragraph',
+            text: 'app 会往它解包的目录里写一个自己的 RUN.BAT，跑的就是它。六行：把目录挂到 A: 和 B:，切到 C:，进到游戏自己的目录，再启动那个程序。',
+          },
+        ],
+      },
+      {
+        title: '怎么玩',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '手机上真正的麻烦是操作。方向键走路，四个字母键——a、s、d、x——挥刀，四个攻击方向各一个，于是左边拇指要同时干两件事。',
+          },
+          {
+            kind: 'paragraph',
+            text: '⇄ 键就是答案。它在左边一排的最上面，紧挨着 RMB，点一下，两块拇指区就对调：方向键挪到右边的板子上，Alt、Ctrl、Shift、Space、Enter 这些动作键回到左边。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/35-swap-key-normal.png',
+            alt: '正常状态下的屏幕键盘：左板底部是方向键，右板上是动作键，⇄ 键在左板最上面一排、紧挨 RMB 的位置。',
+            caption: '键盘刚出来时的样子：方向键在左拇指下，动作键在右拇指下，⇄ 键在左板最上面一排、紧挨着 RMB。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/36-swap-key-swapped.png',
+            alt: '点过 ⇄ 之后的同一个键盘：键亮着，方向键到了右板，动作键到了左板，字母一个也没动。',
+            caption: '点一下 ⇄，两块板子就换了位置：方向键到了右拇指下，动作键到了左边，键亮着——字母一个也没动。',
+          },
+          {
+            kind: 'paragraph',
+            text: '换的时候字母不动。字母表还是从中间分开：q w e r t、a s d f g、z x c v b 在左边，y u i o p、h j k l、n m 在右边。这正是这个手势的意义所在：左拇指正好落在 a s d x 上，右拇指走路。',
+          },
+          {
+            kind: 'paragraph',
+            text: 'app 按游戏记住这次交换，所以两只手玩的游戏一直是换过的，鼠标游戏一直是正常状态。这个键只在屏幕够宽、容得下两块板子的时候才出现。',
+          },
+          {
+            kind: 'paragraph',
+            text: '这一页上的图是在 WhereQ-DOSBox 1.0.0.24 里拍的——就是带着 ⇄ 键的那一版。Google Play 上的 A-DOS 1.0.1.1 里也有这个键。',
+          },
+          {
+            kind: 'paragraph',
+            text: '在模拟器上验证过：标题卡、演示对决、两块板的交换。真正的打斗没有通关——那是最值得接着往下做的事。',
+          },
+        ],
+      },
+      {
+        title: '游戏包里有什么',
+        blocks: [
+          {
+            kind: 'table',
+            head: ['文件', '是什么'],
+            rows: [
+              ['KARATEKA.EXE', '游戏本身，也是 app 启动的那个文件。'],
+              ['KM*.DAT', '28 个文件——各个关卡，以及每个关卡需要的数据。'],
+              ['KM*.IND', '29 个文件——跟每个关卡配套的索引。'],
+              ['CASTLE.BCG、FUJI.BCG、TITLE.BCG', '游戏背后的美术：城堡、富士山和标题卡。'],
+              ['ALLPAL、PRNGAL、ALLCAL、ALLBAL、ALLGAL、ALLVAL', '调色板、城堡表和平衡表，以及与它们配套的编号 BAL 和 CAL 文件。'],
+              ['ALLPAL.BAK', '调色板的另一份备份，以防第一份被改写。'],
+            ],
+          },
+        ],
+      },
+      {
+        title: '这些事实的来源',
+        blocks: [
+          {
+            kind: 'list',
+            items: [
+              '游戏本身——标题卡、演示对决、两块板的交换，都在模拟器上看过。',
+              'KARATEKA.EXE 自己的字符串：COPYRIGHT 1986 BRODERBUND SOFTWARE。',
+              '上游文件的归档列表与校验和。',
+              'app 自己的用户手册——⇄ 键做什么、它在哪里。',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'tou-jin-zi',
+    collection: 'dos-games',
+    name: '偷金子',
+    nameEn: 'Lode Runner',
+    nameEnSource: 'bundle',
+    role: '淘金游戏',
+    tagline:
+      'MS-DOS · 1998——你不动手，游戏自己就玩起来了；它自己的速度藏在 Esc 后面。',
+    logo: '/img/dos-games/tou-jin-zi.jpg',
+    accent: '#CD6155',
+    group: 't',
+    related: ['whereq-dosbox'],
+    summary:
+      'Lode Runner——Doug Smith 1983 年在 Broderbund 做的游戏，归档里收的是 Doug Greene 做的 DOS 版。标题卡把作者写得一清二楚，也什么都没问：随便按一个键就开始游戏，你要是什么都不按，它就自己玩给你看。速度是游戏自己的那份，而且不在新手想得到的地方——它在游戏内的菜单里，在 Esc 后面。',
+    status: '1998',
+    url: 'https://dos-bin.zczc.cz/%E5%81%B7%E9%87%91%E5%AD%90.zip',
+    facts: [
+      {label: '开发', value: 'Doug Smith——标题卡上写着 created by Doug Smith'},
+      {label: '发行', value: 'Broderbund Software——标题卡上写着 BRODERBUND SOFTWARE Presents'},
+      {label: 'DOS 版本', value: 'Doug Greene——标题卡上写着 Version for IBM by Doug Greene'},
+      {label: '发行年份', value: '1983——游戏自己的版权年份；这份拷贝构建于 1998 年'},
+      {label: '平台', value: 'MS-DOS'},
+      {label: '类型', value: '动作'},
+      {label: '语言', value: '英文'},
+      {label: '启动文件', value: 'LR.COM——自动选中'},
+      {label: '游戏包', value: '2 个文件 · 49,883 字节'},
+    ],
+    capabilities: [
+      '爬塔、搬金、把守卫甩在身后——梯子、砖墙和金子都在同一屏上。',
+      '方向键走路，而且游戏有自己的速度：一个 1 到 9 的数字，用左右方向键改。',
+      '和自己较劲：什么都不按，游戏就放一段演示，分数一边涨一边换关。',
+      'app 里还有一块手柄，方向盘可以发方向键，也可以发小键盘或者 WASD。',
+    ],
+    notice: {
+      title: '关于这次下载',
+      text: '本页的归档文件仅供学习、交流与保存之用。偷金子是 Doug Smith、Doug Greene 与 Broderbund Software 的作品；在此发布既不主张他们的权利，也不放弃这些权利。如果你认为这个下载侵犯了许可、著作权或其他权利，请与我们联系，我们会将其下架。',
+    },
+    sections: [
+      {
+        title: '这是一款什么游戏',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '偷金子就是 Lode Runner——Doug Smith 1983 年在 Broderbund 做的游戏，归档里收的是 Doug Greene 做的 DOS 版。标题卡把这些都写了：一行一行是 BRODERBUND SOFTWARE、Presents、Lode Runner、created by Doug Smith、Version for IBM by Doug Greene、© 1983 Doug Smith。',
+          },
+          {
+            kind: 'paragraph',
+            text: '归档里这份拷贝的文件日期是 1998 年，程序里还带着 ORIGIN 这个名字——这份拷贝是给它做的。目录页曾经把 1983 那行版权判给了它链接的运行库，标题卡说明那是游戏自己的。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/38-lode-runner-game.png',
+            alt: '第二关的 Lode Runner：青色的砖墙、梯子、金子，还有粉色的守卫，屏幕底部是分数、剩下的命和关数。',
+            caption: '第二关的 Lode Runner——砖墙、梯子、金子，还有粉色的守卫。',
+          },
+        ],
+      },
+      {
+        title: '下载游戏包',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '归档文件就是上游那份，一字节不差。下面这个校验和就是你该拿到的。',
+          },
+          {
+            kind: 'table',
+            head: ['字段', '值'],
+            rows: [
+              ['文件', 'tou-jin-zi.zip'],
+              ['大小', '49,883 字节（49 KB）'],
+              ['SHA-256', '15d9001b3c0dc95102d594bd4ce8ed4b08494626dd081b53e8b4c390525848aa'],
+              ['内容', '2 个文件——程序和它的关卡'],
+              ['来源', 'dos-bin.zczc.cz——生成这一页所用的归档'],
+            ],
+          },
+          {
+            kind: 'links',
+            items: [
+              {
+                label: '下载 偷金子（49 KB）',
+                href: 'https://dos-bin.zczc.cz/%E5%81%B7%E9%87%91%E5%AD%90.zip',
+                external: false,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        title: '在 WhereQ-DOSBox 里运行',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '启动文件是 LR.COM，app 会自己认出来——导入 zip，按播放就行。',
+          },
+          {
+            kind: 'list',
+            items: [
+              '把 zip 导入 app：点金色的 File 键，再点 Install a bundle (.zip)，从下载目录里挑这个文件。',
+              '在游戏那一行点 Play。app 会启动 LR.COM。',
+              '标题卡出来，上面写着：Press <keys> or buttons to play game, or <Esc> to other options。',
+            ],
+          },
+          {
+            kind: 'paragraph',
+            text: 'app 会往它解包的目录里写一个自己的 RUN.BAT，跑的就是它。六行，全文是：@ECHO OFF，MOUNT A GAMES/G2 >NUL，MOUNT B GAMES/G2 >NUL，C:，CD \\GAMES\\G2，LR.COM。那两行 MOUNT 把游戏同时挂到 A: 和 B: 上，程序无论去哪个盘找自己都找得到。',
+          },
+        ],
+      },
+      {
+        title: '怎么玩',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '随便按一个键，游戏从第一关开始。你要是什么都不按，它照样开始——它放的是一段自己玩的演示：分数从 250 涨到 9 025，关数也跟着往上走。',
+          },
+          {
+            kind: 'paragraph',
+            text: '答案的另一半在菜单里。按 Esc，屏幕底部那行状态就换成两行快捷键：第一行是 K(eyboard  S(ound  M(en=006  L(evel=002，第二行是 ←→(gamespeed=5  X,Y(flip  A(bort  Q(uit。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/41-lode-runner-speed.png',
+            alt: '打开游戏内菜单的 Lode Runner：第一行写着 K(eyboard S(ound M(en=006 L(evel=002，第二行写着 ←→(gamespeed=5 X,Y(flip A(bort Q(uit。',
+            caption: '按 Esc 打开的游戏自己的菜单——速度就在第二行：←→(gamespeed=5。',
+          },
+          {
+            kind: 'paragraph',
+            text: '这就是游戏说的那个速度：它自己的那份。← 和 → 方向键调高调低 gamespeed= 后面的数字，从 1 到 9，出厂是 5。',
+          },
+          {
+            kind: 'list',
+            items: [
+              '按 Esc 打开菜单，速度在第二行。',
+              '点 ← 让游戏变慢，点 → 让它变快，数字会跟着变。',
+              '再按一次 Esc 关掉菜单，继续玩。',
+            ],
+          },
+          {
+            kind: 'paragraph',
+            text: '在模拟器上验证过：← 把数字从 5 降到 4，一路能降到 1、也能升到 9。速度 9 的时候，盯着的每一帧游戏都在动；速度 1 的时候，隔两帧有时它压根不动——9 是快的那一端。',
+          },
+          {
+            kind: 'paragraph',
+            text: 'app 还有一块手柄。在屏幕键盘上敲科乐米密码——↑ ↑ ↓ ↓ ← → ← →，然后 B 和 A（先开 Caps Lock）——两块板子会翻成手柄，那上面的方向盘可以发方向键、小键盘或者 WASD。左下角那块芯片上写着当前模式的名字，所以点一下名字就变了。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/39-game-mode-arrows.png',
+            alt: '手柄模式下的 app，背后跑着 Lode Runner：左边是八向方向盘，左下角一块芯片写着 ARROWS，下面的小字是 ⇄ d-pad。',
+            caption: '手柄模式：左下角的方向盘芯片写着 ARROWS，下面的小字是 ⇄ d-pad。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/40-game-mode-numpad.png',
+            alt: '点过那块芯片之后的手柄：芯片上写着 NUMPAD，下面的小字还是 ⇄ d-pad。',
+            caption: '点一下那块芯片，它就写着 NUMPAD。这时方向盘发的是 8、2、4、6，斜方向发的是一个键，不是两个。',
+          },
+          {
+            kind: 'paragraph',
+            text: 'Lode Runner 要的是方向键，所以留在 ARROWS：NUMPAD 是给那些围绕小键盘做的游戏用的，再点一下就是 WASD。app 按游戏记住这个选择。芯片下面那个 ⇄ 和键盘上的 ⇄ 键是两回事——这个管的是方向盘发什么键。',
+          },
+          {
+            kind: 'paragraph',
+            text: '这一页上的图是在 WhereQ-DOSBox 1.0.0.24 里拍的。',
+          },
+        ],
+      },
+      {
+        title: '游戏包里有什么',
+        blocks: [
+          {
+            kind: 'table',
+            head: ['文件', '是什么'],
+            rows: [
+              ['LR.COM', '游戏本身，也是 app 启动的那个文件——43,068 字节。'],
+              ['LODERUN.DAT', '各个关卡——81,920 字节。'],
+              ['RUN.BAT', 'app 自己写的，发行包里并没有：它挂载目录，然后启动 LR.COM。'],
+            ],
+          },
+        ],
+      },
+      {
+        title: '这些事实的来源',
+        blocks: [
+          {
+            kind: 'list',
+            items: [
+              '游戏本身——标题卡、演示、菜单和速度，都在模拟器上看过。',
+              'app 写下的那个 RUN.BAT，从它解包出来的目录里读出来的。',
+              '上游文件的归档列表与校验和。',
+              'app 自己的用户手册——手柄模式的密码和方向盘芯片。',
             ],
           },
         ],

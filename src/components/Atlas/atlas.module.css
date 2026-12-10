@@ -448,6 +448,30 @@
 }
 
 /* ── Table ─────────────────────────────────────────────────── */
+/* ── Figure ───────────────────────────────────────────────── */
+.figure {
+  margin: 0 0 1.1rem;
+  border: 1px solid var(--pcl-border);
+  background: var(--pcl-bg-1);
+  padding: 12px;
+}
+
+.figureImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--pcl-border-soft);
+  background: var(--pcl-screen);
+}
+
+.figureCaption {
+  margin: 12px 4px 2px;
+  font-family: var(--pcl-font-mono);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--pcl-muted);
+}
+
 .tableWrap {
   overflow-x: auto;
   border: 1px solid var(--ifm-table-border-color);

@@ -13,8 +13,8 @@
  * WhereQ-DOSBox, not written from memory. Where a step is a guess, it is not
  * on the page; where a step was tested, it is.
  *
- * The other 1 893 games in the archive are generated from their bundles
- * instead — see `scripts/generate-dos-games.py`. This file holds the five
+ * The other 1 891 games in the archive are generated from their bundles
+ * instead — see `scripts/generate-dos-games.py`. This file holds the seven
  * that were written by hand.
  *
  * This file holds content, not layout. The layout lives in
@@ -97,11 +97,16 @@ export const PLAYED_INTRO: AtlasSection[] = [
  * The groups of the shelf — the first letter of each game's name.
  *
  * The shelf holds the games that have been played through on an emulator.
- * The other 1 896 games in the archive have their own pages in the catalogue
+ * The other 1 891 games in the archive have their own pages in the catalogue
  * at /dos-games/, which sits outside the Atlas so that its rail does not
  * carry a thousand entries on every page of the site.
  */
 export const PLAYED_GROUPS: AtlasGroup[] = [
+  {
+    id: 'j',
+    title: 'J — names that start with “J”',
+    blurb: 'The games on this shelf whose name begins with J.',
+  },
   {
     id: 'm',
     title: 'M — names that start with “M”',
@@ -111,6 +116,11 @@ export const PLAYED_GROUPS: AtlasGroup[] = [
     id: 's',
     title: 'S — names that start with “S”',
     blurb: 'The games on this shelf whose name begins with S.',
+  },
+  {
+    id: 't',
+    title: 'T — names that start with “T”',
+    blurb: 'The games on this shelf whose name begins with T.',
   },
   {
     id: 'y',
@@ -1081,13 +1091,397 @@ export const PLAYED_GAMES: AtlasEntry[] = [
       },
     ],
   },
+  {
+    id: 'jue-zhan-fu-shi-shan',
+    collection: 'dos-games',
+    name: '决战富士山',
+    nameEn: 'Karateka',
+    nameEnSource: 'bundle',
+    role: 'The Sword Fighter',
+    tagline:
+      'MS-DOS · 1986 — the arrows walk and a s d x punches, so the ⇄ key trades the two thumb pads.',
+    logo: '/img/dos-games/jue-zhan-fu-shi-shan.jpg',
+    wikiZh: {
+      title: '決戰富士山',
+      url: 'https://zh.wikipedia.org/wiki/%E6%B1%BA%E6%88%B0%E5%AF%8C%E5%A3%AB%E5%B1%B1',
+    },
+    accent: '#229954',
+    group: 'j',
+    related: ['whereq-dosbox'],
+    summary:
+      "Jordan Mechner's Karateka, in the 1986 Broderbund release for MS-DOS that the archive carries. The title card names the author and asks for nothing — no password, no serial number, no menu to answer — and the duel on the terrace plays itself. The one thing this page has to explain is the ⇄ key: the game walks with the arrows and swings the sword with a s d x, which on a phone is two jobs for one thumb.",
+    status: '1986',
+    url: 'https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E5%AF%8C%E5%A3%AB%E5%B1%B1.zip',
+    facts: [
+      {label: 'Developer', value: 'Jordan Mechner — the title card says a GAME BY JORDAN MECHNER'},
+      {label: 'Publisher', value: 'Broderbund Software — the bundle carries COPYRIGHT 1986 BRODERBUND SOFTWARE'},
+      {label: 'Published', value: '1986'},
+      {label: 'Platform', value: 'MS-DOS'},
+      {label: 'Type', value: 'Action'},
+      {label: 'Language', value: 'English'},
+      {label: 'Entry point', value: 'KARATEKA.EXE — picked automatically'},
+      {label: 'Bundle', value: '92 files · 81,432 bytes'},
+    ],
+    capabilities: [
+      'A sword-fight on a terrace with Mount Fuji behind it: the fighter in pink and the fighter in white, facing each other.',
+      'The arrows walk, and four letter keys — a, s, d and x — swing the sword, one for each direction of attack.',
+      'The duel plays itself: the title card comes up and the demo starts whether you touch the screen or not.',
+      'A ⇄ key that trades the arrow pad and the action keys between the two thumbs, so one hand walks and the other punches.',
+    ],
+    notice: {
+      title: 'About this download',
+      text: 'The archive on this page is published for study, communication and preservation only. 决战富士山 is the work of Jordan Mechner and of Broderbund Software; publishing it here claims none of their rights and waives none of them. If you believe this download breaks a licence, a copyright or any other right, tell us and we will take it down.',
+    },
+    sections: [
+      {
+        title: 'What it is',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '决战富士山 is Karateka — the sword-fight Jordan Mechner made, in the 1986 Broderbund release for MS-DOS that the archive carries. The executable holds the line COPYRIGHT 1986 BRODERBUND SOFTWARE, and the title card the game puts up reads a GAME BY JORDAN MECHNER.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The start screen asks for nothing. There is no password, no serial number and no menu to answer: the title card comes up, and the game starts.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/37-karateka-game.png',
+            alt: 'Karateka on a stone terrace with Mount Fuji behind it: the fighter in pink and the fighter in white, facing each other.',
+            caption: 'The duel on the terrace, with Mount Fuji behind it — Karateka as it runs inside the app.',
+          },
+        ],
+      },
+      {
+        title: 'Download the bundle',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: 'The archive is the upstream file, byte for byte. The checksum below is what you should get.',
+          },
+          {
+            kind: 'table',
+            head: ['Field', 'Value'],
+            rows: [
+              ['File', 'jue-zhan-fu-shi-shan.zip'],
+              ['Size', '81,432 bytes (80 KB)'],
+              ['SHA-256', '920f8479f0ff6407a35980e029a4337ee51f2e6b03448287e1bc8bee52f0055a'],
+              ['Contents', '92 files — the game, its levels, its artwork and its palettes'],
+              ['Source', 'dos-bin.zczc.cz — the archive this page was generated from'],
+            ],
+          },
+          {
+            kind: 'links',
+            items: [
+              {
+                label: 'Download 决战富士山 (80 KB)',
+                href: 'https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E5%AF%8C%E5%A3%AB%E5%B1%B1.zip',
+                external: false,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        title: 'Set it up in WhereQ-DOSBox',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: 'The entry point is KARATEKA.EXE, and the app picks it on its own — so import the zip and press Play.',
+          },
+          {
+            kind: 'list',
+            items: [
+              'Import the zip into the app — the gold File key, then Install a bundle (.zip), and pick the file from your Downloads.',
+              "Open the game's row and tap Play. The app starts KARATEKA.EXE.",
+              'The title card comes up and the demo fight starts. Nothing is asked of you.',
+            ],
+          },
+          {
+            kind: 'paragraph',
+            text: "The app writes a RUN.BAT of its own into the folder it unpacks, and that is what it runs. Six lines: it mounts the folder on A: and B:, switches to C:, changes into the game's own directory and starts the entry point.",
+          },
+        ],
+      },
+      {
+        title: 'How to play',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: 'The controls are the trouble on a phone. The game walks with the arrow keys and swings the sword with four letters — a, s, d and x, one for each direction of attack — so the left thumb is asked to do both at once.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The ⇄ key is the answer. It sits on the top row of the left pad, next to RMB, and one tap trades the two thumb pads: the arrow D-pad moves to the right pad, and the action keys — Alt, Ctrl, Shift, Space and Enter — come over to the left.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/35-swap-key-normal.png',
+            alt: 'The on-screen keyboard in its normal state: the arrow pad at the bottom of the left pad, the action keys on the right pad, and the ⇄ key on the top row of the left pad, next to RMB.',
+            caption: 'The keyboard as it comes up: the arrow pad under the left thumb, the action keys under the right, and the ⇄ key on the top row of the left pad, next to RMB.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/36-swap-key-swapped.png',
+            alt: 'The same keyboard after one tap on ⇄: the key is lit, the arrow pad is now on the right pad and the action keys are on the left, while the letters stay where they were.',
+            caption: 'One tap on ⇄ and the pads trade: the arrow pad is under the right thumb now, the action keys are under the left, the key is lit — and the letters have not moved.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The letters do not move when you swap. The alphabet stays split down the middle — q w e r t, a s d f g and z x c v b on the left, y u i o p, h j k l and n m on the right — which is the whole point of the gesture: your left thumb lands on a s d x, and your right thumb walks.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The app remembers the swap per game, so a two-handed game stays swapped and a mouse game stays normal. The key only shows on a screen wide enough for the two pads.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The pictures on this page were taken in WhereQ-DOSBox 1.0.0.24 — the release that carries the ⇄ key. A-DOS 1.0.1.1, the app on Google Play, carries it too.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'Verified on the emulator: the title card, the demo fight, and the swap of the two pads. The fight itself was not played through — that is the next thing to work out.',
+          },
+        ],
+      },
+      {
+        title: 'What is in the bundle',
+        blocks: [
+          {
+            kind: 'table',
+            head: ['File', 'What it is'],
+            rows: [
+              ['KARATEKA.EXE', 'The game itself, and the entry point the app starts.'],
+              ['KM*.DAT', '28 files — the levels, and the data each one needs.'],
+              ['KM*.IND', '29 files — the index that goes with each level.'],
+              ['CASTLE.BCG, FUJI.BCG, TITLE.BCG', 'The artwork behind the game: the castle, Mount Fuji and the title card.'],
+              ['ALLPAL, PRNGAL, ALLCAL, ALLBAL, ALLGAL, ALLVAL', 'The palettes and the castle and balance tables, with the numbered BAL and CAL files that go with them.'],
+              ['ALLPAL.BAK', 'The palette, kept a second time in case the first is written over.'],
+            ],
+          },
+        ],
+      },
+      {
+        title: 'Where the facts come from',
+        blocks: [
+          {
+            kind: 'list',
+            items: [
+              'The game itself — the title card, the demo fight and the swap of the two pads, all read on the emulator.',
+              "KARATEKA.EXE's own strings: COPYRIGHT 1986 BRODERBUND SOFTWARE.",
+              'The archive listing and checksum of the upstream file.',
+              "The app's own user guide, for what the ⇄ key does and where it sits.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'tou-jin-zi',
+    collection: 'dos-games',
+    name: '偷金子',
+    nameEn: 'Lode Runner',
+    nameEnSource: 'bundle',
+    role: 'The Gold Collector',
+    tagline:
+      'MS-DOS · 1998 — the game plays itself if you wait, and its own speed lives behind Esc.',
+    logo: '/img/dos-games/tou-jin-zi.jpg',
+    accent: '#CD6155',
+    group: 't',
+    related: ['whereq-dosbox'],
+    summary:
+      "Lode Runner — the 1983 game Doug Smith made at Broderbund, in the DOS build by Doug Greene that the archive carries. The title card says who made it and asks for nothing: any key starts the game, and if you press nothing at all the game plays itself. The speed is the game's own, and it is not where a newcomer expects it — it sits in the in-game menu, behind Esc.",
+    status: '1998',
+    url: 'https://dos-bin.zczc.cz/%E5%81%B7%E9%87%91%E5%AD%90.zip',
+    facts: [
+      {label: 'Developer', value: 'Doug Smith — the title card says created by Doug Smith'},
+      {label: 'Publisher', value: 'Broderbund Software — the title card says BRODERBUND SOFTWARE Presents'},
+      {label: 'DOS build', value: 'Doug Greene — the title card says Version for IBM by Doug Greene'},
+      {label: 'Published', value: '1983 — the game\'s own copyright; this copy was built in 1998'},
+      {label: 'Platform', value: 'MS-DOS'},
+      {label: 'Type', value: 'Action'},
+      {label: 'Language', value: 'English'},
+      {label: 'Entry point', value: 'LR.COM — picked automatically'},
+      {label: 'Bundle', value: '2 files · 49,883 bytes'},
+    ],
+    capabilities: [
+      'Climb the level, take the gold and leave the guards behind — the ladders, the bricks and the gold are all on the screen at once.',
+      'The arrows walk, and the game has a speed of its own: a number from 1 to 9, changed with the left and right arrow keys.',
+      'The duel with yourself: press nothing and the game plays a demo, and the score climbs while you watch.',
+      'A gamepad in the app, with a D-pad that can send the arrows, the numpad or WASD.',
+    ],
+    notice: {
+      title: 'About this download',
+      text: 'The archive on this page is published for study, communication and preservation only. 偷金子 is the work of Doug Smith, of Doug Greene and of Broderbund Software; publishing it here claims none of their rights and waives none of them. If you believe this download breaks a licence, a copyright or any other right, tell us and we will take it down.',
+    },
+    sections: [
+      {
+        title: 'What it is',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: '偷金子 is Lode Runner — the 1983 game Doug Smith made at Broderbund, in the DOS build by Doug Greene that the archive carries. The title card says all of it, line by line: BRODERBUND SOFTWARE, Presents, Lode Runner, created by Doug Smith, Version for IBM by Doug Greene, © 1983 Doug Smith.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The archive\'s own copy is dated 1998, and the program carries the name ORIGIN inside it — the publisher this copy was made for. The catalogue page for this bundle read the 1983 copyright line as belonging to the runtime library the program links; the title card shows it is the game\'s own.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/38-lode-runner-game.png',
+            alt: 'Lode Runner on level 2: the cyan bricks, the ladders, the gold and the guards in pink, with the score, the men left and the level along the bottom.',
+            caption: 'Lode Runner on level 2 — the bricks, the ladders, the gold, and the guards in pink.',
+          },
+        ],
+      },
+      {
+        title: 'Download the bundle',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: 'The archive is the upstream file, byte for byte. The checksum below is what you should get.',
+          },
+          {
+            kind: 'table',
+            head: ['Field', 'Value'],
+            rows: [
+              ['File', 'tou-jin-zi.zip'],
+              ['Size', '49,883 bytes (49 KB)'],
+              ['SHA-256', '15d9001b3c0dc95102d594bd4ce8ed4b08494626dd081b53e8b4c390525848aa'],
+              ['Contents', '2 files — the program and its levels'],
+              ['Source', 'dos-bin.zczc.cz — the archive this page was generated from'],
+            ],
+          },
+          {
+            kind: 'links',
+            items: [
+              {
+                label: 'Download 偷金子 (49 KB)',
+                href: 'https://dos-bin.zczc.cz/%E5%81%B7%E9%87%91%E5%AD%90.zip',
+                external: false,
+              },
+            ],
+          },
+        ],
+      },
+      {
+        title: 'Set it up in WhereQ-DOSBox',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: 'The entry point is LR.COM, and the app picks it on its own — so import the zip and press Play.',
+          },
+          {
+            kind: 'list',
+            items: [
+              'Import the zip into the app — the gold File key, then Install a bundle (.zip), and pick the file from your Downloads.',
+              "Open the game's row and tap Play. The app starts LR.COM.",
+              'The title card comes up: Press <keys> or buttons to play game, or <Esc> to other options.',
+            ],
+          },
+          {
+            kind: 'paragraph',
+            text: 'The app writes a RUN.BAT of its own into the folder it unpacks, and that is what it runs. Six lines, in full: @ECHO OFF, MOUNT A GAMES/G2 >NUL, MOUNT B GAMES/G2 >NUL, C:, CD \\GAMES\\G2, LR.COM. The two MOUNT lines put the game on A: and B: as well, so the program finds itself whichever drive it looks in.',
+          },
+        ],
+      },
+      {
+        title: 'How to play',
+        blocks: [
+          {
+            kind: 'paragraph',
+            text: 'Press any key and the game starts at level 1. Press nothing at all and it starts anyway — the game plays a demo of itself: the score climbs from 250 through 9 025 and the level number goes up while you watch.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The menu is the other half of the answer. Press Esc and the status line is replaced by two lines of shortcuts: K(eyboard  S(ound  M(en=006  L(evel=002 on the first, and ←→(gamespeed=5  X,Y(flip  A(bort  Q(uit on the second.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/41-lode-runner-speed.png',
+            alt: 'Lode Runner with its in-game menu open: the top line reads K(eyboard S(ound M(en=006 L(evel=002, and the line below reads ←→(gamespeed=5 X,Y(flip A(bort Q(uit.',
+            caption: "The game's own menu, opened with Esc — and the speed on the second line: ←→(gamespeed=5.",
+          },
+          {
+            kind: 'paragraph',
+            text: 'That is the speed the game means: its own. The ← and → arrow keys lower and raise the number after gamespeed=, and it runs from 1 to 9. It starts at 5.',
+          },
+          {
+            kind: 'list',
+            items: [
+              'Press Esc to open the menu. The speed is on the second line.',
+              'Tap ← to slow the game down and → to speed it up. The number changes as you press.',
+              'Press Esc again to close the menu and carry on playing.',
+            ],
+          },
+          {
+            kind: 'paragraph',
+            text: 'Verified on the emulator: ← took the number from 5 down to 4, and the arrow ran on down to 1 and up to 9. At 9 the game moved on every frame it was watched over; at 1 it sometimes did not move at all between two frames — 9 is the fast end.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The app has a gamepad too. The Konami code on the on-screen keyboard — ↑ ↑ ↓ ↓ ← → ← →, then B and A, with Caps Lock on first — flips the pads into Game Mode, and the D-pad there can send the arrows, the numpad or WASD. The chip at the bottom left carries the name of the mode it is in, so one tap changes it.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/39-game-mode-arrows.png',
+            alt: 'The app in Game Mode with Lode Runner running behind the gamepad: an eight-way D-pad on the left, and at the bottom left a chip reading ARROWS over the sub-label ⇄ d-pad.',
+            caption: 'Game Mode: the D-pad chip at the bottom left reads ARROWS, and the sub-label under it says ⇄ d-pad.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/40-game-mode-numpad.png',
+            alt: 'The same gamepad after one tap on the D-pad chip: the chip now reads NUMPAD over the sub-label ⇄ d-pad.',
+            caption: 'One tap on that chip and it reads NUMPAD. The D-pad then sends 8, 2, 4 and 6, and a diagonal sends a single key instead of two.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'Lode Runner wants the arrows, so leave it on ARROWS: the numpad is for the games built around it, and a third tap gives WASD. The app remembers the choice per game. The ⇄ in the sub-label under the chip is a different control from the ⇄ key on the keyboard — this one cycles what the D-pad sends.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The pictures on this page were taken in WhereQ-DOSBox 1.0.0.24.',
+          },
+        ],
+      },
+      {
+        title: 'What is in the bundle',
+        blocks: [
+          {
+            kind: 'table',
+            head: ['File', 'What it is'],
+            rows: [
+              ['LR.COM', 'The game itself, and the entry point the app starts — 43,068 bytes.'],
+              ['LODERUN.DAT', 'The levels — 81,920 bytes.'],
+              ['RUN.BAT', 'Written by the app, not by the release: it mounts the folder and starts LR.COM.'],
+            ],
+          },
+        ],
+      },
+      {
+        title: 'Where the facts come from',
+        blocks: [
+          {
+            kind: 'list',
+            items: [
+              'The game itself — the title card, the demo, the menu and the speed, all read on the emulator.',
+              'The RUN.BAT the app wrote, read out of the folder it unpacked the bundle into.',
+              'The archive listing and checksum of the upstream file.',
+              "The app's own user guide, for the Game Mode code and the D-pad chip.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 /**
  * The played games by id.
  *
  * A route needs one game, and this is how it asks for it — the whole
- * module is small, and five pages share it.
+ * module is small, and seven pages share it.
  */
 export const PLAYED_BY_ID: Record<string, AtlasEntry> = Object.fromEntries(
   PLAYED_GAMES.map((game) => [game.id, game]),
