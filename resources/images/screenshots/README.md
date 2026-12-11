@@ -212,3 +212,50 @@ their top row.
 These four are palette-quantised to 256 colours, like the rest of the set.
 The other copy of each frame lives in `static/img/playground/`, so the site can
 serve them from its own domain. The two copies are byte-identical.
+
+## The fourth set — the keys at 1.0.0.25
+
+Nine frames, taken on **2026-12-10** from a build of the current working tree
+of `whereq/whereq-dosbox` — the source that becomes **1.0.0.25**. Two of them
+are re-shoots; seven are new.
+
+**The release is not cut yet.** `VERSION` still reads 1.0.0.24, and the GitHub
+Release page still serves 1.0.0.24, which does **not** carry this work. So
+these frames are from the build that carries it, and they are what 1.0.0.25
+will show — but a reader who installs 1.0.0.24 today will not find them. The
+house rule says a frame comes from the artifact people download; that becomes
+true the moment 1.0.0.25 is cut, and it is taken from these same sources, so
+the frames will match.
+
+What the work adds is that a gamepad can be taught the keys a game actually
+reads. That is four things in one: a **CUSTOM** D-pad, whose four directions
+can each be given a key; a **press-a-key** capture for the keys the curated
+list does not show; a **remap mode** for the on-screen keyboard itself; and the
+**discoverability** to find any of it — the menu entry now reads *Remap buttons
+& D-pad…*, the banner reads *Tap a button or the D-pad to remap*, the D-pad
+wears a gold ring with **TAP MAP** in the middle, and the first time Game Mode
+opens it says where the mapping lives.
+
+| | |
+|---|---|
+| **App** | WhereQ-DOSBox, the working tree that becomes 1.0.0.25 (versionName still 1.0.0.24) |
+| **Build** | debug APK, `app-debug.apk`, x86_64 native library rebuilt for the new JNI symbol |
+| **Device** | Android emulator, API 37, x86_64, 2400×1080 landscape, density 420 |
+| **Game** | 偷金子 (Lode Runner), running behind the gamepad, so the frames match the rest of the set |
+| **Where the frames are used** | the guide's walkthrough, beside the Game Mode and keyboard sections |
+
+| File | What it shows | Size |
+|---|---|---|
+| `09-game-mode-profile-picker.png` | re-shot: the Game profile picker — the entry now reads *Remap buttons & D-pad…* | 2400×1080 |
+| `12-game-mode-remap.png` | re-shot: remap mode — the banner now reads *Tap a button or the D-pad to remap*, and the D-pad wears a gold ring with **TAP MAP** | 2400×1080 |
+| `44-game-mode-remap-hint.png` | the first-run hint: every button, and the D-pad, can be mapped to the keys this game reads | 2400×1080 |
+| `45-dpad-map-direction.png` | the *Map D-pad direction* sheet — the four directions, one after another | 2400×1080 |
+| `46-dpad-press-a-key.png` | a direction's own key list, with **⌨ Press a key…** for the keys it does not show | 2400×1080 |
+| `47-key-capture.png` | the keyboard in capture mode: *Press a key to map it*, with **Cancel** | 2400×1080 |
+| `48-dpad-custom.png` | the D-pad set to **CUSTOM** — the chip says CUSTOM and each arm shows the key it sends (up is **I**) | 2400×1080 |
+| `49-keyboard-remap-mode.png` | the keyboard in remap mode: *Remap: tap a key, then pick what it sends* | 2400×1080 |
+| `50-keyboard-remap-mapped.png` | the **j** key mapped to a space — and it says so, right on the key | 2400×1080 |
+
+These nine are palette-quantised to 256 colours, like the rest of the set. The
+other copy of each frame lives in `static/img/playground/`, so the site can
+serve them from its own domain. The two copies are byte-identical.

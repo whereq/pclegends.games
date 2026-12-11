@@ -58,7 +58,7 @@
   {
     "phase": "game-mode",
     "file": "09-game-mode-profile-picker.png",
-    "caption": "the Game profile picker, opened by a long press on the gold profile button - H for Hybrid, A for Action, P for Point & click, and Remap",
+    "caption": "the Game profile picker, opened by a long press on the gold profile button - H for Hybrid, A for Action, P for Point & click, and Remap buttons & D-pad",
     "url": "app://emulator?mode=game",
     "orientation": "landscape"
   },
@@ -79,7 +79,7 @@
   {
     "phase": "game-mode",
     "file": "12-game-mode-remap.png",
-    "caption": "remap mode - the buttons that can be changed are outlined in gold",
+    "caption": "remap mode - the banner says Tap a button or the D-pad to remap, the buttons that can be changed are outlined in gold, and the D-pad wears a gold ring with TAP MAP",
     "url": "app://emulator?mode=remap",
     "orientation": "landscape"
   },
@@ -291,6 +291,55 @@
     "file": "43-keypad-swap-swapped.png",
     "caption": "one tap on ⇄ later - the arrow pad under the right thumb, the action keys under the left, the key lit, and the letters exactly where they were",
     "url": "app://emulator?swap=on",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "44-game-mode-remap-hint.png",
+    "caption": "the first-run hint - every button, and the D-pad, can be mapped to the keys this game reads",
+    "url": "app://emulator?mode=game",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "45-dpad-map-direction.png",
+    "caption": "the Map D-pad direction sheet - the four directions, one after another",
+    "url": "app://emulator?mode=remap",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "46-dpad-press-a-key.png",
+    "caption": "a direction's own key list, with Press a key for the keys the list does not show",
+    "url": "app://emulator?mode=remap",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "keyboard",
+    "file": "47-key-capture.png",
+    "caption": "the keyboard in capture mode - press a key to map it, with Cancel",
+    "url": "app://emulator?capture=1",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "48-dpad-custom.png",
+    "caption": "the D-pad set to CUSTOM - the chip says CUSTOM and each arm shows the key it sends",
+    "url": "app://emulator?mode=game&dpad=custom",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "keyboard",
+    "file": "49-keyboard-remap-mode.png",
+    "caption": "the keyboard in remap mode - tap a key, then pick what it sends",
+    "url": "app://emulator?kbdremap=1",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "keyboard",
+    "file": "50-keyboard-remap-mapped.png",
+    "caption": "the j key mapped to a space - and it says so, right on the key",
+    "url": "app://emulator?kbdremap=1",
     "orientation": "landscape"
   }
 ]
