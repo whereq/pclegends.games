@@ -598,7 +598,7 @@ const en: SiteCopy = {
         dateLabel: '10 Dec 2026',
         title: 'The gamepad can be taught the keys a game reads',
         body:
-          'The WhereQ-DOSBox guide is audited against release 1.0.0.25: every button — and the D-pad — can be remapped to the keys a game actually reads, with a CUSTOM D-pad for the games that steer on other keys, a press-a-key capture for the keys the list does not show, and the on-screen keyboard itself remappable from File → Config. The frames are new, and two that had grown stale were taken again.',
+          'The WhereQ-DOSBox guide is audited against release 1.0.0.25: every button — and the D-pad — can be remapped to the keys a game actually reads, with a CUSTOM D-pad for the games that steer on other keys, a press-a-key capture for the keys the list does not show, and the on-screen keyboard itself remappable from File → Config. The frames are new, two that had grown stale were taken again, and all nine now come from the release-signed 1.0.0.25 APK — the one people download.',
       },
       {
         date: '2026-12-10',
@@ -1111,7 +1111,7 @@ const zhCN: SiteCopy = {
         dateLabel: '2026年12月10日',
         title: '手柄可以学会这个游戏在读的键',
         body:
-          'WhereQ-DOSBox 的指南已按 1.0.0.25 版逐条核对：每个按键——以及方向键——都能改成游戏真正在读的键，给那些用别的键走路的游戏准备了 CUSTOM 方向键，给列表里没有的键准备了「按一个键」的捕获，屏幕键盘本身也能从 File → Config 改键。画面是新的，其中两张已经过时的也重拍了。',
+          'WhereQ-DOSBox 的指南已按 1.0.0.25 版逐条核对：每个按键——以及方向键——都能改成游戏真正在读的键，给那些用别的键走路的游戏准备了 CUSTOM 方向键，给列表里没有的键准备了「按一个键」的捕获，屏幕键盘本身也能从 File → Config 改键。画面是新的，其中两张已经过时的也重拍了，而且九张全部出自 1.0.0.25 的正式签名版 APK——就是大家下载的那一个。',
       },
       {
         date: '2026-12-10',

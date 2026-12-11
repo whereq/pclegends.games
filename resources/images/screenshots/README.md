@@ -215,17 +215,16 @@ serve them from its own domain. The two copies are byte-identical.
 
 ## The fourth set — the keys at 1.0.0.25
 
-Nine frames, taken on **2026-12-10** from a build of the current working tree
-of `whereq/whereq-dosbox` — the source that becomes **1.0.0.25**. Two of them
-are re-shoots; seven are new.
+Nine frames, taken on **2026-12-11** from the **release-signed WhereQ-DOSBox
+1.0.0.25 APK** — the artifact people download from the GitHub Release, not a
+local build. Two of them are re-shoots; seven are new.
 
-**The release is not cut yet.** `VERSION` still reads 1.0.0.24, and the GitHub
-Release page still serves 1.0.0.24, which does **not** carry this work. So
-these frames are from the build that carries it, and they are what 1.0.0.25
-will show — but a reader who installs 1.0.0.24 today will not find them. The
-house rule says a frame comes from the artifact people download; that becomes
-true the moment 1.0.0.25 is cut, and it is taken from these same sources, so
-the frames will match.
+**The release is cut.** `v1.0.0.25` is on GitHub, and the APK that carries this
+work is the one people download, so the house rule — a frame comes from the
+artifact people download — holds from the first day. Five of the nine are
+byte-identical to the frames taken from the build before the release: the app
+draws the same pixels either way. The other four differ only in the game
+animating behind the UI.
 
 What the work adds is that a gamepad can be taught the keys a game actually
 reads. That is four things in one: a **CUSTOM** D-pad, whose four directions
@@ -238,8 +237,8 @@ opens it says where the mapping lives.
 
 | | |
 |---|---|
-| **App** | WhereQ-DOSBox, the working tree that becomes 1.0.0.25 (versionName still 1.0.0.24) |
-| **Build** | debug APK, `app-debug.apk`, x86_64 native library rebuilt for the new JNI symbol |
+| **App** | WhereQ-DOSBox **1.0.0.25** (versionCode 1000025) |
+| **APK** | `whereq-dosbox-1.0.0.25.apk`, sha256 `b2eee7a94f076d5438e10434bc307fff7fadaba3763458191b21db45ec37923e` |
 | **Device** | Android emulator, API 37, x86_64, 2400×1080 landscape, density 420 |
 | **Game** | 偷金子 (Lode Runner), running behind the gamepad, so the frames match the rest of the set |
 | **Where the frames are used** | the guide's walkthrough, beside the Game Mode and keyboard sections |
