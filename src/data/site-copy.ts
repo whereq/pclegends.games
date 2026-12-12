@@ -603,6 +603,14 @@ const en: SiteCopy = {
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
       {
+        date: '2026-12-12',
+        dateLabel: '12 Dec 2026',
+        title: 'The site counts its readers',
+        body:
+          'PC Legends now runs Google Analytics, so it knows how many people read which pages and from which countries — not who they are. In the EEA, the UK and Switzerland nothing is stored until you agree in Google’s consent message, the same one that covers the ads. The privacy policy says what is recorded, how long it is kept, and how to opt out.',
+        link: {label: 'Read the privacy policy', href: '/privacy/'},
+      },
+      {
         date: '2026-12-11',
         dateLabel: '11 Dec 2026',
         title: 'The Action profile grows six buttons, and a button can send Ctrl+1',
@@ -1131,6 +1139,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-12',
+        dateLabel: '2026年12月12日',
+        title: '本站开始统计读者',
+        body:
+          'PC Legends 现在运行 Google Analytics，因此知道有多少人读了哪些页面、来自哪些国家——而不是他们是谁。在欧洲经济区、英国和瑞士，在你于 Google 的同意信息中同意之前不会存储任何东西，那和广告用的是同一条信息。隐私政策写明了记录什么、保留多久，以及如何退出。',
+        link: {label: '阅读隐私政策', href: '/privacy/'},
+      },
       {
         date: '2026-12-11',
         dateLabel: '2026年12月11日',

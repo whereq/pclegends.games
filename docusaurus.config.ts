@@ -1,10 +1,12 @@
 import { themes as prismThemes } from 'prism-react-renderer';
 import type {Config, DocusaurusConfig, RouteConfig} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import {readFileSync} from 'node:fs';
 import {flattenRoutes} from '@docusaurus/utils';
 import type {SitemapItem} from '@docusaurus/plugin-sitemap/lib/types';
 import {ADSENSE_ENABLED, ADSENSE_HEAD_TAG, ADSENSE_META_TAG} from './src/data/adsense';
 import {ALGOLIA, ALGOLIA_ENABLED} from './src/data/algolia';
+import {GA_ENABLED, GA_HEAD_TAGS} from './src/data/analytics';
 import {DOS_GAME_UPDATED} from './src/data/dos-games-updated';
 
 /**
@@ -18,7 +20,37 @@ import {DOS_GAME_UPDATED} from './src/data/dos-games-updated';
  * (project `pclegends-games`) is connected to this repository: every push to
  * `main` builds the site and deploys it, so a release is the whole thing.
  */
+/**
+ * Google Analytics and the privacy policy move together.
+ *
+ * Both policies name Google Analytics while the measurement ID is set, and
+ * neither may name it while it is not. Anything else stops the build, so the
+ * site can never collect what its policy does not admit to — or claim a
+ * collection it no longer makes. See src/data/analytics.ts.
+ */
+function checkAnalyticsInStep(): void {
+  const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
+  const policies = [
+    'src/pages/privacy.mdx',
+    'i18n/zh-CN/docusaurus-plugin-content-pages/privacy.mdx',
+  ];
+  const problems: string[] = [];
+  for (const path of policies) {
+    const names = /Google Analytics/.test(read(path));
+    if (GA_ENABLED && !names) {
+      problems.push(`${path} does not name Google Analytics, but analytics is on`);
+    }
+    if (!GA_ENABLED && names) {
+      problems.push(`${path} names Google Analytics, but analytics is off`);
+    }
+  }
+  if (problems.length > 0) {
+    throw new Error(`Google Analytics is out of step:\n  - ${problems.join('\n  - ')}`);
+  }
+}
+
 async function createConfig(): Promise<Config> {
+  checkAnalyticsInStep();
   return {
     title: 'PC Legends',
     tagline: 'The DOS games archive — every game, with the facts read out of the bundle',
@@ -80,6 +112,11 @@ async function createConfig(): Promise<Config> {
           content: 'strict-origin-when-cross-origin',
         },
       },
+      // Google Analytics: the consent defaults and the config, then the
+      // loader — ahead of the ad code, so the consent state is set before any
+      // Google tag reads it. Nothing at all while the ID is empty; see
+      // src/data/analytics.ts.
+      ...(GA_ENABLED ? GA_HEAD_TAGS : []),
       ...(ADSENSE_ENABLED ? [ADSENSE_META_TAG, ADSENSE_HEAD_TAG] : []),
     ],
 
