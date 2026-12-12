@@ -258,3 +258,44 @@ opens it says where the mapping lives.
 These nine are palette-quantised to 256 colours, like the rest of the set. The
 other copy of each frame lives in `static/img/playground/`, so the site can
 serve them from its own domain. The two copies are byte-identical.
+
+## The fifth set — the gamepad grows, at 1.0.0.26
+
+Seven frames, taken on **2026-12-11** from the **release-signed WhereQ-DOSBox
+1.0.0.26 APK** — the artifact people download from the GitHub Release, not a
+local build. Three of them are re-shoots; four are new.
+
+**The release is cut.** `v1.0.0.26` is on GitHub, and the APK that carries
+this work is the one people download, so the house rule — a frame comes from
+the artifact people download — holds again.
+
+What the work adds is that the gamepad can do more than one thing at a time.
+The **Action profile** carries **six buttons** instead of four; a button can be
+taught a **combo** of a modifier and a key — Ctrl+1, the way Red Alert assigns
+a unit group — and it sends the whole thing; the **Y** and **X** buttons can be
+taught any key like every other one, while the reverse Konami code still takes
+the gamepad away, because it reads the two face buttons themselves; the
+**profile and remap dialogs** are wide enough now to keep every name on one
+line; and two controls that share a key no longer drop it early.
+
+| | |
+|---|---|
+| **App** | WhereQ-DOSBox **1.0.0.26** (versionCode 1000026) |
+| **APK** | `whereq-dosbox-1.0.0.26.apk`, sha256 `4c5e262d09be2d9fe44785634417585d555c924b1ef41c1575ecc61686986234` |
+| **Device** | Android emulator, API 37, x86_64, 2400×1080 landscape, density 420 |
+| **Game** | 偷金子 (Lode Runner), running behind the gamepad, so the frames match the rest of the set |
+| **Where the frames are used** | the guide's walkthrough, in the Game Mode section |
+
+| File | What it shows | Size |
+|---|---|---|
+| `09-game-mode-profile-picker.png` | re-shot: the Game profile picker, now wide enough that every name stays on one line | 2400×1080 |
+| `10-game-mode-action.png` | re-shot: the Action profile, with its 2×3 grid of six buttons — USE and ENT, JUMP and E, the gold FIRE and R | 2400×1080 |
+| `44-game-mode-remap-hint.png` | re-shot: the first-run hint, over the running game | 2400×1080 |
+| `51-remap-combo-entry.png` | a button's own remap list, with the third entry: **Ctrl / Alt / Shift + key… (combo)** | 2400×1080 |
+| `52-combo-builder.png` | the combo builder — the modifiers to hold with the key, and the base key to pick | 2400×1080 |
+| `53-combo-applied.png` | the R button sending Ctrl+1 — and saying so in short: **C-1** | 2400×1080 |
+| `54-y-remap.png` | the Y button taught another key: it reads **Z** now | 2400×1080 |
+
+These seven are palette-quantised to 256 colours, like the rest of the set. The
+other copy of each frame lives in `static/img/playground/`, so the site can
+serve them from its own domain. The two copies are byte-identical.

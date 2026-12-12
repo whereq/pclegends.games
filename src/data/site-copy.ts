@@ -500,7 +500,7 @@ const en: SiteCopy = {
     runTitle: 'Two ways to run these games',
     walkTitle: 'A run through WhereQ-DOSBox',
     walkIntro:
-      'The whole route in, on WhereQ-DOSBox 1.0.0.25, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a one-letter profile button and a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled. The on-screen keyboard carries a ⇄ key that trades the arrow pad and the action keys between the two thumbs, and every button — and the D-pad — can be taught the keys this game reads.',
+      'The whole route in, on WhereQ-DOSBox 1.0.0.26, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a one-letter profile button and a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled. The on-screen keyboard carries a ⇄ key that trades the arrow pad and the action keys between the two thumbs, and every button — and the D-pad — can be taught the keys this game reads: the Action profile carries six buttons instead of four, a button can be taught a combo like Ctrl+1, and even Y and X can be given another key.',
     walkNotes: [
       {
         title: 'Game Mode is entered with a code, and left with another',
@@ -533,6 +533,11 @@ const en: SiteCopy = {
           '偷金子 (Lode Runner) moves on I J K L, and the gamepad had no way to say so. Now every button — and the D-pad — can be taught the keys a game actually reads, and the choice is remembered per game. Long-press the gold profile button and choose "Remap buttons & D-pad…"; the screen enters remap mode with a banner that says *Tap a button or the D-pad to remap*, and the things you can change are outlined in gold. Tap the D-pad and its four directions come up one at a time — set one to **I** and the pad switches to **CUSTOM**, each arm showing the key it sends, with a diagonal firing the two neighbours. A button’s own list carries one more entry, **⌨ Press a key…**: the keyboard comes up, you tap the key you want, and it is bound, while **Cancel** leaves the old mapping exactly as it was. The D-pad’s output button — **ARROWS**, **NUMPAD**, **WASD** — now has a fourth setting, **CUSTOM**, for the games that steer on other keys.',
       },
       {
+        title: 'The Action profile has six buttons, and a button can hold two keys at once',
+        body:
+          'The right-hand side of the Action profile was a four-button diamond — FIRE, JUMP, USE and ENT — and a game that wanted more keys had nowhere to put them. It is now a 2×3 grid of six: USE and ENT on the top row, JUMP and E in the middle, FIRE (still gold, still autofiring) and R on the bottom. And some games need a *held* modifier with another key: Red Alert assigns a unit group with **Ctrl+1** and queues a move with **Shift+click**, and one key cannot say that. The remap list carries a third entry now, **Ctrl / Alt / Shift + key… (combo)**: tick the modifiers to hold, pick the base key, and the button sends the whole thing — the modifiers, then the key, letting go in reverse. A combo button reads short, like **C-1** or **S-↵**. The **Y** and **X** buttons can be taught any key now, like every other one; the way back to the keyboard still works, because the reverse Konami code reads the two face buttons themselves, not the keys they send.',
+      },
+      {
         title: 'The keyboard itself can be remapped',
         body:
           'The on-screen keyboard can be taught too: **File → Config → Remap keyboard keys** puts it in remap mode, a banner says *Remap: tap a key, then pick what it sends*, and the ordinary keys light up while the modifiers go dim. Tap the key you want to change, pick what it should send, and the key shows the new one — **Reset to default** puts it back. **Done** (or Back) leaves remap mode and the keys type again. The mapping is remembered per game, like the rest of them.',
@@ -548,15 +553,19 @@ const en: SiteCopy = {
       {img: '/img/playground/07-dos-prompt.png', caption: 'The DOSBox banner and the C:\> prompt, with the on-screen keyboard below.'},
       {img: '/img/playground/08-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar the gold profile button carrying its letter H, a green save chip (the floppy-disk icon) that opens the save states over the gamepad, and the ESC chip.'},
       {img: '/img/playground/34-game-mode-no-game.png', caption: 'The same gamepad at a plain DOS prompt: with no game running there is nothing to freeze, so the save chip is dimmed and does not answer.'},
-      {img: '/img/playground/09-game-mode-profile-picker.png', caption: 'A long press on the gold profile button opens the picker: H for Hybrid, A for Action, P for Point & click, and Remap buttons & D-pad…'},
+      {img: '/img/playground/09-game-mode-profile-picker.png', caption: 'A long press on the gold profile button opens the picker — now wide enough that every name stays on one line: H for Hybrid, A for Action, P for Point & click, and Remap buttons & D-pad…'},
       {img: '/img/playground/44-game-mode-remap-hint.png', caption: 'The first time Game Mode opens, it says where the mapping lives: every button — and the D-pad — can be mapped to the keys this game reads.'},
-      {img: '/img/playground/10-game-mode-action.png', caption: 'The Action profile: the 8-way d-pad on the left, and on the right Y, X, STR, ENT, USE, JUMP, the gold FIRE button, Fn and the digits 1 to 9. The profile button now shows its letter A.'},
+      {img: '/img/playground/10-game-mode-action.png', caption: 'The Action profile: the 8-way d-pad on the left, and on the right Y, X, STR, a 2×3 grid of six buttons — USE and ENT, JUMP and E, the gold FIRE and R — then Fn and the digits 1 to 9. The profile button now shows its letter A.'},
       {img: '/img/playground/11-game-mode-point.png', caption: 'The Point & click profile: big LEFT and RIGHT mouse buttons instead of a d-pad, and the trackball. The profile button now shows its letter P.'},
       {img: '/img/playground/12-game-mode-remap.png', caption: 'Remap mode: the banner says Tap a button or the D-pad to remap, the buttons you can change are outlined in gold, and the D-pad wears a gold ring with TAP MAP in the middle.'},
       {img: '/img/playground/45-dpad-map-direction.png', caption: 'Tapping the D-pad opens its four directions, one after another — each with the key it sends now.'},
       {img: '/img/playground/46-dpad-press-a-key.png', caption: 'A direction’s own list: the keys the app knows, plus ⌨ Press a key… for the ones it does not.'},
       {img: '/img/playground/47-key-capture.png', caption: 'Press a key… brings up the keyboard in capture mode: a banner asks you to press a key, and Cancel leaves the old mapping alone.'},
       {img: '/img/playground/48-dpad-custom.png', caption: 'The D-pad set to CUSTOM: the chip says CUSTOM, and each arm shows the key it sends — up is I now.'},
+      {img: '/img/playground/51-remap-combo-entry.png', caption: 'A button\'s own list now carries a third entry: Reset to default, ⌨ Press a key…, and Ctrl / Alt / Shift + key… (combo).'},
+      {img: '/img/playground/52-combo-builder.png', caption: 'The combo builder: tick the modifiers to hold with the key — Ctrl, Alt or Shift — and then pick the base key.'},
+      {img: '/img/playground/53-combo-applied.png', caption: 'The R button now sends Ctrl+1 — and says so in short: C-1.'},
+      {img: '/img/playground/54-y-remap.png', caption: 'The Y button taught another key: it reads Z now, and the way back to the keyboard still works.'},
       {img: '/img/playground/13-game-mode-save-sheet.png', caption: 'A tap on the gamepad’s green save chip opens the Save states sheet, floating over the running game: five slots, each with its own Save and Load, and the gamepad still behind it.'},
       {img: '/img/playground/14-game-mode-off.png', caption: 'Back to the plain keyboard pads after the reverse Konami code — the game keeps running underneath.'},
       {img: '/img/playground/15-states-empty.png', caption: 'The Save states sheet: five empty slots. Open it with States, next to the game.'},
@@ -593,6 +602,13 @@ const en: SiteCopy = {
     lead:
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
+      {
+        date: '2026-12-11',
+        dateLabel: '11 Dec 2026',
+        title: 'The Action profile grows six buttons, and a button can send Ctrl+1',
+        body:
+          'WhereQ-DOSBox 1.0.0.26 is out. The gamepad’s Action profile carries six buttons instead of four — USE and ENT, JUMP and E, the gold FIRE and R — a button can be taught a combo of a modifier and a key (Ctrl+1, the way Red Alert assigns a unit group), the Y and X buttons can be taught any key like the rest, and the profile and remap dialogs are wide enough now to keep every name on one line. The guide follows: four new frames of the combo builder and the remapped buttons, and the two whose screen changed re-shot from the release-signed 1.0.0.26 APK — the file people download.',
+      },
       {
         date: '2026-12-10',
         dateLabel: '10 Dec 2026',
@@ -1013,7 +1029,7 @@ const zhCN: SiteCopy = {
     runTitle: '跑这些游戏的两种方式',
     walkTitle: '走一遍 WhereQ-DOSBox',
     walkIntro:
-      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.25，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里是一个只写字母的档案按钮和一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。屏幕键盘上有一个 ⇄ 键，能把方向键和功能键在两只拇指之间对调；而手柄上的每一个按键——以及方向键本身——都能改成这个游戏真正在读的键。',
+      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.26，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里是一个只写字母的档案按钮和一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。屏幕键盘上有一个 ⇄ 键，能把方向键和功能键在两只拇指之间对调；而手柄上的每一个按键——以及方向键本身——都能改成这个游戏真正在读的键：Action 档案的按键从四个变成六个，一个按键还能绑成 Ctrl+1 这样的组合，连 Y 与 X 也能改成别的键。',
     walkNotes: [
       {
         title: '游戏模式要用暗号进去，也要用暗号出来',
@@ -1046,6 +1062,11 @@ const zhCN: SiteCopy = {
           '偷金子（Lode Runner）用 I J K L 移动，而手柄以前没法说出这件事。现在每个按键——以及方向键——都能改成游戏真正在读的键，而且按游戏记住。长按那个金色档案按钮，选择 **Remap buttons & D-pad…**，屏幕就进入改键模式：顶上写着 *Tap a button or the D-pad to remap*，能改的东西都镀着金边。点方向键，它的四个方向会一个一个列出来——把其中一个设成 **I**，方向键就切到 **CUSTOM**，每条臂都写着自己要送的键，而斜方向会同时送出相邻两个键。某个按键自己的列表里还多了一项 **⌨ Press a key…**：键盘会弹出来，你点哪个键，它就绑上哪个键；**Cancel** 会让原来的映射原封不动。方向键那个输出按钮——**ARROWS**、**NUMPAD**、**WASD**——现在多了第四种设置 **CUSTOM**，给那些用别的键走路的游戏。',
       },
       {
+        title: 'Action 档案有六个按键，一个按键还能同时送出两个键',
+        body:
+          'Action 档案的右边原来是一个四键的菱形——FIRE、JUMP、USE、ENT——而想要更多键的游戏没有地方放。现在它是一列两行三排的六个按键：上面是 USE 与 ENT，中间是 JUMP 与 E，下面是 FIRE（还是金色，还是自动连发）与 R。有些游戏还需要按住修饰键再按另一个键：红色警戒用 Ctrl+1 编队，用 Shift+点击 排队移动，而一个键说不出这件事。改键列表里现在多了第三项 **Ctrl / Alt / Shift + key… (combo)**：勾上要一起按住的修饰键，再选基础键，这个按键就会把整套一起送出去——先按修饰键，再按那个键，然后反着松开。组合键的名字很短，比如 **C-1** 或者 **S-↵**。**Y** 与 **X** 现在也能像别的按键一样改键；回到键盘的路仍然通，因为退出的那段 Konami 暗号读的是按键本身，不是它们送出的键。',
+      },
+      {
         title: '键盘本身也可以改',
         body:
           '屏幕键盘同样能被改键：**File → Config → Remap keyboard keys** 会让它进入改键模式，横幅写着 *Remap: tap a key, then pick what it sends*，普通按键被点亮，而修饰键暗下去。点你想改的那个键，选它该送出什么，那个键就改写成新的样子——**Reset to default** 能把它还原。**Done**（或者返回键）退出改键模式，按键重新开始打字。这些映射和别的设置一样，按游戏记住。',
@@ -1061,15 +1082,19 @@ const zhCN: SiteCopy = {
       {img: '/img/playground/07-dos-prompt.png', caption: 'DOSBox 的欢迎横幅与 C:\> 提示符，下方是屏幕键盘。'},
       {img: '/img/playground/08-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏上是带着字母 H 的金色档案按钮、在手柄上打开存档面板的绿色存档键（软盘图标），以及 ESC 键。'},
       {img: '/img/playground/34-game-mode-no-game.png', caption: '同一个手柄，在一个普通的 DOS 提示符下：游戏还没开跑，没有什么可以存档，所以存档键是暗的，按下去也没有反应。'},
-      {img: '/img/playground/09-game-mode-profile-picker.png', caption: '长按那个金色档案按钮就打开选择器：H 是 Hybrid，A 是 Action，P 是 Point & click，还有 Remap buttons & D-pad…'},
+      {img: '/img/playground/09-game-mode-profile-picker.png', caption: '长按那个金色档案按钮就打开选择器——现在宽到每个名字都只占一行：H 是 Hybrid，A 是 Action，P 是 Point & click，还有 Remap buttons & D-pad…'},
       {img: '/img/playground/44-game-mode-remap-hint.png', caption: '游戏模式第一次打开时会告诉你改键在哪里：每个按键——以及方向键——都能改成这个游戏在读的键。'},
-      {img: '/img/playground/10-game-mode-action.png', caption: 'Action 档案：左边是八向方向键，右边是 Y、X、STR、ENT、USE、JUMP、金色的 FIRE 按钮、Fn 和数字 1 到 9。档案按钮现在显示字母 A。'},
+      {img: '/img/playground/10-game-mode-action.png', caption: 'Action 档案：左边是八向方向键，右边是 Y、X、STR，一列两行三排的六个按键——USE 与 ENT、JUMP 与 E、金色的 FIRE 与 R——然后是 Fn 和数字 1 到 9。档案按钮现在显示字母 A。'},
       {img: '/img/playground/11-game-mode-point.png', caption: 'Point & click 档案：没有方向键，换成大号的 LEFT 和 RIGHT 鼠标键，加上轨迹球。档案按钮现在显示字母 P。'},
       {img: '/img/playground/12-game-mode-remap.png', caption: '改键模式：横幅写着 Tap a button or the D-pad to remap，能改的按键镀着金边，方向键则戴上一圈金环，中间写着 TAP MAP。'},
       {img: '/img/playground/45-dpad-map-direction.png', caption: '点方向键，它的四个方向一个一个列出来——每一个都写着现在要送的键。'},
       {img: '/img/playground/46-dpad-press-a-key.png', caption: '某个方向自己的列表：应用认识的那些键，外加 ⌨ Press a key…，专门给列表里没有的键。'},
       {img: '/img/playground/47-key-capture.png', caption: '「Press a key…」会把键盘调成捕获模式：横幅请你按一个键，而 Cancel 让原来的映射原封不动。'},
       {img: '/img/playground/48-dpad-custom.png', caption: '方向键设成 CUSTOM：按钮上写着 CUSTOM，每条臂都写着自己要送的键——向上现在是 I。'},
+      {img: '/img/playground/51-remap-combo-entry.png', caption: '某个按键自己的列表现在多了第三项：Reset to default、⌨ Press a key…，还有 Ctrl / Alt / Shift + key… (combo)。'},
+      {img: '/img/playground/52-combo-builder.png', caption: '组合键的构造器：勾上要一起按住的修饰键——Ctrl、Alt 或 Shift——再选基础键。'},
+      {img: '/img/playground/53-combo-applied.png', caption: 'R 键现在送出 Ctrl+1——而且它自己就写着短名字：C-1。'},
+      {img: '/img/playground/54-y-remap.png', caption: 'Y 键被教了另一个键：它现在写着 Z，而回到键盘的路仍然通。'},
       {img: '/img/playground/13-game-mode-save-sheet.png', caption: '点一下手柄上那个绿色存档键，存档面板就浮在正在运行的游戏上面：五个档位，每一行都有自己的存档和读取，手柄还在它后面。'},
       {img: '/img/playground/14-game-mode-off.png', caption: '敲完退出的那段 Konami 暗号，回到普通键盘方向键——游戏依旧在下面运行。'},
       {img: '/img/playground/15-states-empty.png', caption: '存档面板：五个空档位。在游戏旁边按 States 就能打开。'},
@@ -1106,6 +1131,13 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-11',
+        dateLabel: '2026年12月11日',
+        title: 'Action 档案多出两个按键，一个按键还能送出 Ctrl+1',
+        body:
+          'WhereQ-DOSBox 1.0.0.26 发布了。手柄的 Action 档案从四个按键变成六个——USE 与 ENT、JUMP 与 E、金色的 FIRE 与 R——一个按键可以绑成「修饰键 + 键」的组合（红色警戒用 Ctrl+1 编队那样的组合），Y 与 X 也能像别的按键一样改键，档案与改键对话框也宽到每个名字都只占一行。指南同步跟上：新增四张组合键构造器与改键后的画面，另外两张界面变了的重拍自 1.0.0.26 的正式签名版 APK——就是大家下载的那一个。',
+      },
       {
         date: '2026-12-10',
         dateLabel: '2026年12月10日',

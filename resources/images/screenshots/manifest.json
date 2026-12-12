@@ -58,14 +58,14 @@
   {
     "phase": "game-mode",
     "file": "09-game-mode-profile-picker.png",
-    "caption": "the Game profile picker, opened by a long press on the gold profile button - H for Hybrid, A for Action, P for Point & click, and Remap buttons & D-pad",
+    "caption": "the Game profile picker - now wide enough that every name stays on one line: H for Hybrid, A for Action, P for Point & click",
     "url": "app://emulator?mode=game",
     "orientation": "landscape"
   },
   {
     "phase": "game-mode",
     "file": "10-game-mode-action.png",
-    "caption": "the Action profile - the 8-way d-pad on the left, and the face buttons on the right, with the gold profile button showing the letter A",
+    "caption": "the Action profile - a 2x3 grid of six buttons on the right: USE and ENT, JUMP and E, the gold FIRE and R",
     "url": "app://emulator?mode=game",
     "orientation": "landscape"
   },
@@ -340,6 +340,34 @@
     "file": "50-keyboard-remap-mapped.png",
     "caption": "the j key mapped to a space - and it says so, right on the key",
     "url": "app://emulator?kbdremap=1",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "51-remap-combo-entry.png",
+    "caption": "a button's own remap list - Reset to default, Press a key, and the new Ctrl / Alt / Shift + key (combo)",
+    "url": "app://emulator?mode=remap",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "52-combo-builder.png",
+    "caption": "the combo builder - the modifiers to hold with the key, Ctrl, Alt and Shift, and then the base key to pick",
+    "url": "app://emulator?mode=remap",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "53-combo-applied.png",
+    "caption": "the R button sending Ctrl+1 - and saying so in short: C-1",
+    "url": "app://emulator?mode=remap",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "54-y-remap.png",
+    "caption": "the Y button taught another key - it reads Z now",
+    "url": "app://emulator?mode=remap",
     "orientation": "landscape"
   }
 ]
