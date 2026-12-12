@@ -1081,7 +1081,7 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
     nameEnSource: 'bundle',
     role: '剑斗游戏',
     tagline:
-      'MS-DOS · 1986——方向键走路，a s d x 出拳，⇄ 键负责把两块拇指区对调。',
+      'MS-DOS · 1986——方向键走路，六个字母键打斗，所以要把 q a z w s x 教给 Action 档案。',
     logo: '/img/dos-games/jue-zhan-fu-shi-shan.jpg',
     wikiZh: {
       title: '決戰富士山',
@@ -1091,7 +1091,7 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
     group: 'j',
     related: ['whereq-dosbox'],
     summary:
-      'Jordan Mechner 的 Karateka，归档里收的是 1986 年 Broderbund 的 MS-DOS 版。标题卡写明了作者，也什么都没问：没有口令、没有序列号、没有要回答的菜单，决斗在露台上自己就打了起来。这一页唯一要解释的是 ⇄ 键——方向键走路，a s d x 出拳，在手机上这是一只拇指两份活。',
+      'Jordan Mechner 的 Karateka，归档里收的是 1986 年 Broderbund 的 MS-DOS 版。标题卡写明了作者，也什么都没问：没有口令、没有序列号、没有要回答的菜单，决斗在露台上自己就打了起来。这一页唯一要解释的是操作——方向键走路，六个字母键打斗：q、a、z 和 w、s、x，而手柄上一个都没有，得你自己教给它。',
     status: '1986',
     url: 'https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E5%AF%8C%E5%A3%AB%E5%B1%B1.zip',
     facts: [
@@ -1106,9 +1106,10 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
     ],
     capabilities: [
       '一场发生在露台上的剑斗，背后就是富士山：粉色和白色两个武士相对而立。',
-      '方向键走路，四个字母键——a、s、d、x——挥刀，四个攻击方向各一个。',
+      '方向键走路，六个字母键打斗——q、a、z 和 w、s、x，两列，每列三个。',
       '对决会自己打：标题卡一过，演示就开始，你碰不碰屏幕都一样。',
-      '有一个 ⇄ 键，把方向键和动作键在两只拇指之间对调——一只手走路，另一只手出拳。',
+      '把六个键教给 Action 档案：左拇指下的方向键走路，右拇指下的六个按键打斗。',
+      '屏幕键盘上有一个 ⇄ 键，把方向键和动作键在两只拇指之间对调——给喜欢用键盘玩的人。',
     ],
     notice: {
       title: '关于这次下载',
@@ -1190,11 +1191,46 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
         blocks: [
           {
             kind: 'paragraph',
-            text: '手机上真正的麻烦是操作。方向键走路，四个字母键——a、s、d、x——挥刀，四个攻击方向各一个，于是左边拇指要同时干两件事。',
+            text: '手机上真正的麻烦是操作。方向键走路，六个字母键打斗——Q、A、Z 一列，W、S、X 一列——而手柄刚出来时，这六个键一个都没有。',
           },
           {
             kind: 'paragraph',
-            text: '⇄ 键就是答案。它在左边一排的最上面，紧挨着 RMB，点一下，两块拇指区就对调：方向键挪到右边的板子上，Alt、Ctrl、Shift、Space、Enter 这些动作键回到左边。',
+            text: '办法是把这六个键教给手柄。Action 档案右边有六个打斗用得上的按键——最上面的 Y 和 X，下面的 STR ◂ 和 STR ▸，再下面的 USE 和 ENT——每一个都能改成这个游戏读的键。教好之后，它们排成和键盘上一样的两列、每列三个；方向键仍然送方向键，于是左拇指走路，右拇指打斗。',
+          },
+          {
+            kind: 'list',
+            items: [
+              '在游戏模式里，点那个金色档案按钮，直到它写着 A，也就是 Action。',
+              '长按同一个按钮，选择 Remap buttons & D-pad…——能改的按键都镀着金边。',
+              '依次点这六个按键，给每个选好它的键。列表里没有那个字母的话，选 ⌨ Press a key…，再在键盘上点它。',
+              '方向键保持 ARROWS——这个游戏用方向键走路。',
+            ],
+          },
+          {
+            kind: 'list',
+            items: [
+              '按键 → 教它送出',
+              'Y → Q',
+              'X → W',
+              'STR ◂ → A',
+              'STR ▸ → S',
+              'USE → Z',
+              'ENT → X',
+            ],
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/55-karateka-action-remap.jpg',
+            alt: '游戏模式下 Action 档案里的 Karateka：左边是 8 向方向键，右边六个按键已经教成了游戏的键——最上面 Q 和 W，下面 A 和 S，再下面 Z 和 X——底下还有 JUMP、FIRE、E 和 R。',
+            caption: '教好六个打斗键的 Action 档案：Q W、A S、Z X。教过的按键用大字写着新键，原来送出的键留在下面的小字里——A 下面是「, key」，S 下面是「. key」，Z 下面是 Space。',
+          },
+          {
+            kind: 'paragraph',
+            text: '这套映射按游戏记住：下次按 Play 时它还在，而别的游戏各有各的映射。',
+          },
+          {
+            kind: 'paragraph',
+            text: '如果你更想用键盘玩，就用 ⇄ 键。它在左边一排的最上面，紧挨着 RMB，点一下，两块拇指区就对调：方向键挪到右边的板子上，Alt、Ctrl、Shift、Space、Enter 这些动作键回到左边。',
           },
           {
             kind: 'image',
@@ -1210,7 +1246,7 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: '换的时候字母不动。字母表还是从中间分开：q w e r t、a s d f g、z x c v b 在左边，y u i o p、h j k l、n m 在右边。这正是这个手势的意义所在：左拇指正好落在 a s d x 上，右拇指走路。',
+            text: '换的时候字母不动。字母表还是从中间分开：q w e r t、a s d f g、z x c v b 在左边，y u i o p、h j k l、n m 在右边。这正是这个手势的意义所在：六个打斗键——q w、a s、z x——全在左半边，所以左拇指打斗，右拇指走路。',
           },
           {
             kind: 'paragraph',
@@ -1218,11 +1254,11 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: '这一页上的图是在 WhereQ-DOSBox 1.0.0.24 里拍的——就是带着 ⇄ 键的那一版。Google Play 上的 A-DOS 1.0.1.1 里也有这个键。',
+            text: '这一页上键盘的图是在 WhereQ-DOSBox 1.0.0.24 里拍的——就是带着 ⇄ 键的那一版；Google Play 上的 A-DOS 1.0.1.1 里也有这个键。教好按键的 Action 档案是在 WhereQ-DOSBox 1.0.0.26 里拍的——这一版的 Action 档案有六个按键，Y 和 X 也能教成别的键。',
           },
           {
             kind: 'paragraph',
-            text: '在模拟器上验证过：标题卡、演示对决、两块板的交换。真正的打斗没有通关——那是最值得接着往下做的事。',
+            text: '在设备上验证过：标题卡、演示对决、两块板的交换，以及教给 Action 档案的六个打斗键，并且用它们打过。',
           },
         ],
       },
@@ -1252,7 +1288,8 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
               '游戏本身——标题卡、演示对决、两块板的交换，都在模拟器上看过。',
               'KARATEKA.EXE 自己的字符串：COPYRIGHT 1986 BRODERBUND SOFTWARE。',
               '上游文件的归档列表与校验和。',
-              'app 自己的用户手册——⇄ 键做什么、它在哪里。',
+              'app 自己的用户手册——⇄ 键做什么、它在哪里，以及怎样把一个键教给按键。',
+              '六个打斗键——Q、A、Z、W、S、X——是玩游戏时找出来的，Action 档案是在手机上教好的。',
             ],
           },
         ],

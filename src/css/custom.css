@@ -751,6 +751,41 @@ code {
   justify-content: center;
 }
 
+/*
+ * Between the phone layout (≤ 996px) and a full desktop (1280px) the bar
+ * carries every item but has no room to spare: the wordmark was clipped to
+ * "PC LE…" and "Played through" broke onto two lines. Here the links keep to
+ * one line with tighter padding, and the search box becomes the same square
+ * icon button the phone layout uses — the shortcut badge is the first thing
+ * to go.
+ */
+@media (min-width: 997px) and (max-width: 1279px) {
+  .navbar {
+    padding: 0 1rem;
+  }
+
+  .navbar__link {
+    padding: 0 8px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .navbar .DocSearch-Button {
+    width: 34px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .navbar .DocSearch-Button .DocSearch-Button-Placeholder,
+  .navbar .DocSearch-Button .DocSearch-Button-Keys {
+    display: none;
+  }
+
+  .navbar .DocSearch-Button .DocSearch-Button-Container {
+    justify-content: center;
+  }
+}
+
 @media (max-width: 996px) {
   .navbar {
     padding: 0 1rem;

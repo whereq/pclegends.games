@@ -1099,7 +1099,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
     nameEnSource: 'bundle',
     role: 'The Sword Fighter',
     tagline:
-      'MS-DOS · 1986 — the arrows walk and a s d x punches, so the ⇄ key trades the two thumb pads.',
+      'MS-DOS · 1986 — the arrows walk and six letters fight, so the Action profile is taught q a z w s x.',
     logo: '/img/dos-games/jue-zhan-fu-shi-shan.jpg',
     wikiZh: {
       title: '決戰富士山',
@@ -1109,7 +1109,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
     group: 'j',
     related: ['whereq-dosbox'],
     summary:
-      "Jordan Mechner's Karateka, in the 1986 Broderbund release for MS-DOS that the archive carries. The title card names the author and asks for nothing — no password, no serial number, no menu to answer — and the duel on the terrace plays itself. The one thing this page has to explain is the ⇄ key: the game walks with the arrows and swings the sword with a s d x, which on a phone is two jobs for one thumb.",
+      "Jordan Mechner's Karateka, in the 1986 Broderbund release for MS-DOS that the archive carries. The title card names the author and asks for nothing — no password, no serial number, no menu to answer — and the duel on the terrace plays itself. The one thing this page has to explain is the controls: the game walks with the arrows and fights with six letters — q, a, z and w, s, x — and none of them is on the gamepad until you teach it.",
     status: '1986',
     url: 'https://dos-bin.zczc.cz/%E5%86%B3%E6%88%98%E5%AF%8C%E5%A3%AB%E5%B1%B1.zip',
     facts: [
@@ -1124,9 +1124,10 @@ export const PLAYED_GAMES: AtlasEntry[] = [
     ],
     capabilities: [
       'A sword-fight on a terrace with Mount Fuji behind it: the fighter in pink and the fighter in white, facing each other.',
-      'The arrows walk, and four letter keys — a, s, d and x — swing the sword, one for each direction of attack.',
+      'The arrows walk, and six letter keys fight — q, a, z and w, s, x, two columns of three.',
       'The duel plays itself: the title card comes up and the demo starts whether you touch the screen or not.',
-      'A ⇄ key that trades the arrow pad and the action keys between the two thumbs, so one hand walks and the other punches.',
+      'The Action profile taught the six keys: the D-pad walks under the left thumb, and the six fighting keys sit under the right.',
+      'A ⇄ key on the keyboard that trades the arrow pad and the action keys between the two thumbs, for those who play on the keyboard instead.',
     ],
     notice: {
       title: 'About this download',
@@ -1208,11 +1209,46 @@ export const PLAYED_GAMES: AtlasEntry[] = [
         blocks: [
           {
             kind: 'paragraph',
-            text: 'The controls are the trouble on a phone. The game walks with the arrow keys and swings the sword with four letters — a, s, d and x, one for each direction of attack — so the left thumb is asked to do both at once.',
+            text: 'The controls are the trouble on a phone. The game walks with the arrow keys and fights with six letters — Q, A and Z in one column, W, S and X in the next — and none of the six is on the gamepad as it comes.',
           },
           {
             kind: 'paragraph',
-            text: 'The ⇄ key is the answer. It sits on the top row of the left pad, next to RMB, and one tap trades the two thumb pads: the arrow D-pad moves to the right pad, and the action keys — Alt, Ctrl, Shift, Space and Enter — come over to the left.',
+            text: 'The answer is to teach the gamepad the six keys. The Action profile has six buttons on the right that a fight can use — Y and X on top, STR ◂ and STR ▸ under them, then USE and ENT — and each one can be given the key this game reads. Taught, they sit in the same two columns of three as the keys on a keyboard, and the D-pad stays on the arrows, so the left thumb walks and the right thumb fights.',
+          },
+          {
+            kind: 'list',
+            items: [
+              'In Game Mode, tap the gold profile button until it reads A, for Action.',
+              'Long-press the same button and choose Remap buttons & D-pad… — the buttons you can change are outlined in gold.',
+              'Tap each of the six buttons and pick its key. If the list does not show the letter, choose ⌨ Press a key… and tap it on the keyboard.',
+              'Leave the D-pad on ARROWS — the game walks on the arrow keys.',
+            ],
+          },
+          {
+            kind: 'list',
+            items: [
+              'Button → Teach it',
+              'Y → Q',
+              'X → W',
+              'STR ◂ → A',
+              'STR ▸ → S',
+              'USE → Z',
+              'ENT → X',
+            ],
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/55-karateka-action-remap.jpg',
+            alt: 'Karateka in Game Mode with the Action profile: the 8-way D-pad on the left, and on the right six buttons taught the game\'s keys — Q and W on top, A and S under them, Z and X under those — with JUMP, FIRE, E and R below.',
+            caption: 'The Action profile taught the six fighting keys: Q W, A S, Z X. A taught button wears its new key large and keeps the key it used to send underneath — A over “, key”, S over “. key”, Z over Space.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The mapping is remembered for this game, so it is there the next time you press Play, and every other game keeps its own.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'If you would rather play on the keyboard, the ⇄ key is the way. It sits on the top row of the left pad, next to RMB, and one tap trades the two thumb pads: the arrow D-pad moves to the right pad, and the action keys — Alt, Ctrl, Shift, Space and Enter — come over to the left.',
           },
           {
             kind: 'image',
@@ -1228,7 +1264,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: 'The letters do not move when you swap. The alphabet stays split down the middle — q w e r t, a s d f g and z x c v b on the left, y u i o p, h j k l and n m on the right — which is the whole point of the gesture: your left thumb lands on a s d x, and your right thumb walks.',
+            text: 'The letters do not move when you swap. The alphabet stays split down the middle — q w e r t, a s d f g and z x c v b on the left, y u i o p, h j k l and n m on the right — which is the whole point of the gesture: all six fighting keys — q w, a s, z x — are on the left half, so your left thumb fights and your right thumb walks.',
           },
           {
             kind: 'paragraph',
@@ -1236,11 +1272,11 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: 'The pictures on this page were taken in WhereQ-DOSBox 1.0.0.24 — the release that carries the ⇄ key. A-DOS 1.0.1.1, the app on Google Play, carries it too.',
+            text: 'The keyboard pictures on this page were taken in WhereQ-DOSBox 1.0.0.24 — the release that carries the ⇄ key; A-DOS 1.0.1.1, the app on Google Play, carries it too. The taught Action profile was photographed in WhereQ-DOSBox 1.0.0.26, the release whose Action profile has six buttons and lets Y and X be taught a key.',
           },
           {
             kind: 'paragraph',
-            text: 'Verified on the emulator: the title card, the demo fight, and the swap of the two pads. The fight itself was not played through — that is the next thing to work out.',
+            text: 'Verified on the device: the title card, the demo fight, the swap of the two pads, and the six fighting keys taught to the Action profile and played with.',
           },
         ],
       },
@@ -1270,7 +1306,8 @@ export const PLAYED_GAMES: AtlasEntry[] = [
               'The game itself — the title card, the demo fight and the swap of the two pads, all read on the emulator.',
               "KARATEKA.EXE's own strings: COPYRIGHT 1986 BRODERBUND SOFTWARE.",
               'The archive listing and checksum of the upstream file.',
-              "The app's own user guide, for what the ⇄ key does and where it sits.",
+              "The app's own user guide, for what the ⇄ key does and where it sits, and for how a button is taught a key.",
+              'The six fighting keys — Q, A, Z, W, S and X — found by playing the game, and the Action profile taught them on a phone.',
             ],
           },
         ],

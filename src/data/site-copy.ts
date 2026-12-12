@@ -605,6 +605,14 @@ const en: SiteCopy = {
       {
         date: '2026-12-12',
         dateLabel: '12 Dec 2026',
+        title: 'Karateka gets its six fighting keys',
+        body:
+          'The 决战富士山 (Karateka) page had the controls wrong: the game fights with six letters — Q, A, Z and W, S, X — not four. It now shows how to teach all six to the gamepad’s Action profile, button by button, with a picture of the profile taught, so the left thumb walks and the right thumb fights. And 偷金子 (Lode Runner) has its cover on the played-through shelf, where the card had been showing a broken picture.',
+        link: {label: 'Read the Karateka page', href: '/dos-games/jue-zhan-fu-shi-shan/'},
+      },
+      {
+        date: '2026-12-12',
+        dateLabel: '12 Dec 2026',
         title: 'The site fits a phone',
         body:
           'On a phone the search button sat on top of the 中 button, so the Chinese site could only be reached through the menu; now EN, 中 and search sit side by side at every width. Every game page was wider than a phone screen — one long line on the DOS screen pushed it out — and scrolled sideways; the line wraps now. And the footer no longer stays pinned over the bottom of a phone screen: it sits at the end of the page.',
@@ -1146,6 +1154,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-12',
+        dateLabel: '2026年12月12日',
+        title: '决战富士山有了六个打斗键',
+        body:
+          '决战富士山（Karateka）这一页把操作写错了：这个游戏用六个字母键打斗——Q、A、Z 和 W、S、X——不是四个。现在页面一个按键一个按键地讲清楚怎样把这六个键教给手柄的 Action 档案，并配上一张教好之后的截图，于是左拇指走路，右拇指打斗。偷金子（Lode Runner）在已通关的书架上也有了封面，那张卡片原来显示的是一张坏掉的图。',
+        link: {label: '阅读决战富士山这一页', href: '/dos-games/jue-zhan-fu-shi-shan/'},
+      },
       {
         date: '2026-12-12',
         dateLabel: '2026年12月12日',
