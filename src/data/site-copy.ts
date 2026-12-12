@@ -605,6 +605,13 @@ const en: SiteCopy = {
       {
         date: '2026-12-12',
         dateLabel: '12 Dec 2026',
+        title: 'The site fits a phone',
+        body:
+          'On a phone the search button sat on top of the 中 button, so the Chinese site could only be reached through the menu; now EN, 中 and search sit side by side at every width. Every game page was wider than a phone screen — one long line on the DOS screen pushed it out — and scrolled sideways; the line wraps now. And the footer no longer stays pinned over the bottom of a phone screen: it sits at the end of the page.',
+      },
+      {
+        date: '2026-12-12',
+        dateLabel: '12 Dec 2026',
         title: 'The site counts its readers',
         body:
           'PC Legends now runs Google Analytics, so it knows how many people read which pages and from which countries — not who they are. In the EEA, the UK and Switzerland nothing is stored until you agree in Google’s consent message, the same one that covers the ads. The privacy policy says what is recorded, how long it is kept, and how to opt out.',
@@ -1139,6 +1146,13 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-12',
+        dateLabel: '2026年12月12日',
+        title: '本站适配了手机屏幕',
+        body:
+          '在手机上，搜索按钮压在「中」按钮上面，中文站只能从菜单里进去；现在 EN、中和搜索在任何宽度下都并排显示。每一个游戏页面都比手机屏幕宽——DOS 屏幕上的一行长字把它撑了出去——于是整页可以左右滑动；现在那一行会折行。页脚也不再钉在手机屏幕底部挡住内容，而是放在页面的末尾。',
+      },
       {
         date: '2026-12-12',
         dateLabel: '2026年12月12日',

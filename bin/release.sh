@@ -19,8 +19,12 @@
 #
 # Two ways to release, and both end in the same place:
 #
-#   From a feature branch — the branch is squashed into a single commit on
-#   `main`, tagged and pushed. The working tree must be clean.
+#   From a feature branch — any work still in the working tree is committed
+#   on the branch with the message given here, then the branch is squash-
+#   merged into a single commit on `main`, tagged and pushed. The branch does
+#   not have to be rebased: if `main` has moved on since it was cut, the
+#   squash merges the two, and only a real conflict stops the release (main
+#   is put back as it was, and the branch keeps its commit).
 #
 #   From `main` — what is on `main` is what ships. Any work still sitting in
 #   the working tree is committed with the message given here, `main` is
@@ -74,13 +78,17 @@ if [[ "$FROM_MAIN" -eq 1 ]]; then
     fi
   fi
 else
-  if [[ -n "$(git status --porcelain)" ]]; then
-    echo "release: working tree is not clean — commit or stash first" >&2
-    git status --short >&2
-    exit 1
-  fi
   if ! git show-ref --verify --quiet "refs/heads/$SRC"; then
     echo "release: no such branch: $SRC" >&2
+    exit 1
+  fi
+  # Work in progress is committed on the branch it was made on. If -b names
+  # another branch, the pending work is not that branch's, and it is not
+  # guessed at.
+  if [[ -n "$(git status --porcelain)" && "$(git rev-parse --abbrev-ref HEAD)" != "$SRC" ]]; then
+    echo "release: the working tree has changes on $(git rev-parse --abbrev-ref HEAD), not on $SRC —" >&2
+    echo "         run this from $SRC, or commit or stash them first" >&2
+    git status --short >&2
     exit 1
   fi
 fi
@@ -88,56 +96,49 @@ fi
 echo "release: fetching origin…"
 git fetch --quiet --prune origin
 
-# ── main has to be a fast-forward of origin/main ──────────────────────────
-# Behind is fine — it is fast-forwarded. Ahead is fine in main mode: those
-# commits are what the release pushes. Diverged is not: the two histories have
-# to be reconciled by a human first.
-if [[ "$FROM_MAIN" -eq 0 ]]; then
-  # The squash is applied to main, so that is where the checkout belongs.
-  git checkout --quiet "$MAIN"
-fi
-
+# ── main against origin/main ──────────────────────────────────────────────
+# Behind is fine — it is fast-forwarded. Ahead is fine: those commits are
+# pushed with the release (in branch mode the confirm lists them, since they
+# land beside the squash rather than in it). Diverged is not: the two
+# histories have to be reconciled by a human first.
+#
+# Nothing is checked out yet: in branch mode the pending work is still in the
+# working tree, and it is committed only once the release is confirmed.
+MAIN_AHEAD=0
 if git merge-base --is-ancestor "$MAIN" "origin/$MAIN"; then
-  # Local main is behind origin/main (or equal) — fast-forward it.
-  git merge --ff-only --quiet "origin/$MAIN" || true
+  MAIN_BASE="origin/$MAIN"          # behind or equal: main becomes origin/main
 elif git merge-base --is-ancestor "origin/$MAIN" "$MAIN"; then
-  # Local main is ahead of origin/main. In main mode those commits are what
-  # this release pushes; in branch mode they would land outside the squash.
-  if [[ "$FROM_MAIN" -eq 0 ]]; then
-    echo "release: local $MAIN has commits origin/$MAIN does not — reconcile before releasing" >&2
-    git checkout --quiet "$SRC"
-    exit 1
-  fi
+  MAIN_BASE="$MAIN"                 # ahead: those commits ship too
+  MAIN_AHEAD="$(git rev-list --count "origin/$MAIN..$MAIN")"
 else
   echo "release: local $MAIN and origin/$MAIN have diverged — reconcile before releasing" >&2
-  if [[ "$FROM_MAIN" -eq 0 ]]; then
-    git checkout --quiet "$SRC"
-  fi
   exit 1
+fi
+
+# In main mode main is already checked out: bring it up to origin now. The
+# work in the working tree rides along, as it always has.
+if [[ "$FROM_MAIN" -eq 1 && "$MAIN_BASE" == "origin/$MAIN" ]]; then
+  git merge --ff-only --quiet "origin/$MAIN" || true
 fi
 
 # What origin has now, before this release adds anything to it. Compared at
 # the end to tell a release that carries a new commit from one that does not.
 ORIGIN_SHA="$(git rev-parse "origin/$MAIN")"
 
-if [[ "$FROM_MAIN" -eq 0 ]]; then
-  # The source branch must contain everything on main, so the squash applies cleanly.
-  if ! git merge-base --is-ancestor "$MAIN" "$SRC"; then
-    echo "release: $SRC is behind $MAIN — rebase it first:  git checkout $SRC && git rebase $MAIN" >&2
-    exit 1
-  fi
-
-  N_COMMITS="$(git rev-list --count "$MAIN..$SRC")"
-  if [[ "$N_COMMITS" -eq 0 ]]; then
-    echo "release: $SRC has no commits beyond $MAIN — nothing to release" >&2
-    exit 1
-  fi
-fi
-
 # ── what is about to be released ──────────────────────────────────────────
-PENDING=0
-if [[ "$FROM_MAIN" -eq 1 ]]; then
-  PENDING="$(git status --porcelain | wc -l | tr -d ' ')"
+PENDING="$(git status --porcelain | wc -l | tr -d ' ')"
+
+if [[ "$FROM_MAIN" -eq 0 ]]; then
+  N_COMMITS="$(git rev-list --count "$MAIN_BASE..$SRC")"
+  if [[ "$N_COMMITS" -eq 0 && "$PENDING" -eq 0 ]]; then
+    echo "release: $SRC has nothing beyond $MAIN — nothing to release" >&2
+    exit 1
+  fi
+  # A branch cut before main moved on is merged, not refused.
+  SRC_BEHIND=0
+  if ! git merge-base --is-ancestor "$MAIN_BASE" "$SRC"; then
+    SRC_BEHIND="$(git rev-list --count "$SRC..$MAIN_BASE")"
+  fi
 fi
 
 # ── tag ───────────────────────────────────────────────────────────────────
@@ -174,7 +175,21 @@ if [[ "$FROM_MAIN" -eq 1 ]]; then
   fi
 else
   echo "  release $SRC  ->  $MAIN"
-  echo "  squash  : $N_COMMITS commit(s) into one"
+  if [[ "$PENDING" -gt 0 ]]; then
+    echo "  commit  : $PENDING file(s) in the working tree, on $SRC first"
+    git status --short | head -20
+    if [[ "$PENDING" -gt 20 ]]; then
+      echo "  ... and $(($PENDING - 20)) more"
+    fi
+  fi
+  echo "  squash  : $N_COMMITS commit(s)$([[ "$PENDING" -gt 0 ]] && echo " + the one above") into one"
+  if [[ "$SRC_BEHIND" -gt 0 ]]; then
+    echo "  merge   : $SRC is $SRC_BEHIND commit(s) behind $MAIN — merged in the squash"
+  fi
+  if [[ "$MAIN_AHEAD" -gt 0 ]]; then
+    echo "  also    : $MAIN_AHEAD commit(s) on local $MAIN not yet on origin ship with it:"
+    git log --oneline "origin/$MAIN..$MAIN" | head -10 | sed 's/^/            /'
+  fi
   echo "  message : $MSG"
 fi
 echo "  tag     : $TAG"
@@ -198,8 +213,35 @@ if [[ "$FROM_MAIN" -eq 1 ]]; then
     echo "release: committed $PENDING file(s) on $MAIN — $(git rev-parse --short HEAD)"
   fi
 else
-  # Already on main. Squash the branch's tree in and commit it as one.
-  git merge --squash "$SRC"
+  # 1. The pending work becomes a commit on the branch it was made on.
+  if [[ "$PENDING" -gt 0 ]]; then
+    git add -A
+    git commit --quiet -m "$MSG"
+    echo "release: committed $PENDING file(s) on $SRC — $(git rev-parse --short HEAD)"
+  fi
+
+  # 2. main, brought up to origin/main where it was behind.
+  git checkout --quiet "$MAIN"
+  if [[ "$MAIN_BASE" == "origin/$MAIN" ]]; then
+    git merge --ff-only --quiet "origin/$MAIN"
+  fi
+  MAIN_BEFORE="$(git rev-parse HEAD)"
+
+  # 3. The branch squashed in as one commit. A branch behind main is merged
+  #    here; a real conflict puts main back as it was and stops.
+  if ! git merge --squash "$SRC" >/dev/null 2>&1; then
+    echo "release: $SRC does not merge cleanly into $MAIN — conflicts in:" >&2
+    git diff --name-only --diff-filter=U >&2 || true
+    git reset --quiet --hard "$MAIN_BEFORE"
+    git checkout --quiet "$SRC"
+    echo "release: $MAIN is untouched; resolve with  git merge $MAIN  on $SRC, then run this again" >&2
+    exit 1
+  fi
+  if git diff --cached --quiet; then
+    echo "release: $SRC changes nothing on $MAIN — nothing to release" >&2
+    git checkout --quiet "$SRC"
+    exit 1
+  fi
   git commit --quiet -m "$MSG"
 fi
 

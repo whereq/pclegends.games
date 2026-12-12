@@ -184,6 +184,18 @@ html, body {
   padding-bottom: var(--footer-height);
 }
 
+/*
+ * The page's <main> is a flex item of the layout row, and a flex item will
+ * not shrink below its content's widest unbreakable line unless it is told
+ * it may. Without this a single long line — a game's DOS screen, a slug —
+ * widened every game page to 666px on a 390px phone, and the whole page
+ * scrolled sideways.
+ */
+.main-wrapper > main {
+  min-width: 0;
+  max-width: 100%;
+}
+
 /* Footer is always visible at the bottom of the viewport. Its height is
    pinned to --footer-height, so anything stacked on top of it sits flush
    against it rather than over a gap. */
@@ -746,6 +758,94 @@ code {
 
   .navbar__title {
     font-size: 1rem;
+  }
+
+  /*
+   * The theme pins the search button to the right edge of a narrow navbar
+   * with `position: absolute`, which puts it on top of whatever else sits
+   * there — the language switch's 中 button, here. Put it back in the row,
+   * beside the switch, so both are visible and both can be tapped.
+   */
+  .navbar__items--right {
+    gap: 0.5rem;
+    flex-wrap: nowrap;
+  }
+
+  .navbar__items--right [class*='navbarSearchContainer'] {
+    position: static;
+    padding: 0;
+  }
+
+  /* The switch keeps no extra left margin of its own in the mobile row. */
+  .navbar__items--right > [role='group'] {
+    margin-left: 0;
+  }
+
+  /* Thumb-sized: the switch's two halves and the search button are 36px. */
+  .navbar__items--right > [role='group'] a {
+    min-width: 36px;
+    min-height: 36px;
+    justify-content: center;
+  }
+
+  .navbar .DocSearch-Button {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  /* Icon only in the narrow navbar: DocSearch hides the label and the
+     shortcut keys only below 768px, so between 768 and 996 they are hidden
+     here, or they spill out of the square button. */
+  .navbar .DocSearch-Button .DocSearch-Button-Placeholder,
+  .navbar .DocSearch-Button .DocSearch-Button-Keys {
+    display: none;
+  }
+
+  .navbar .DocSearch-Button .DocSearch-Button-Container {
+    justify-content: center;
+  }
+
+  /*
+   * The brand gives way before the controls do: on the narrowest phones the
+   * wordmark is clipped with an ellipsis rather than pushing the language
+   * switch off the edge.
+   */
+  .navbar__brand {
+    min-width: 0;
+    flex-shrink: 1;
+    margin-right: 0.5rem;
+  }
+
+  .navbar__title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /*
+   * The footer stops being pinned. On a desktop a 48px line at the foot of
+   * the window costs nothing; on a phone it wraps to two or three lines and
+   * keeps a sixth of the screen covered on every scroll. It sits at the end
+   * of the page instead.
+   */
+  footer.footer {
+    position: static;
+  }
+
+  .main-wrapper {
+    padding-bottom: 0;
+  }
+
+  .footer__copyright {
+    padding: 14px 16px !important;
+    line-height: 1.7;
+  }
+
+  /* A link in the footer line never breaks in the middle of its name. */
+  .footer__copyright a {
+    white-space: nowrap;
   }
 }
 
