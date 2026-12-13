@@ -1326,7 +1326,7 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
     ],
     capabilities: [
       '爬塔、搬金、把守卫甩在身后——梯子、砖墙和金子都在同一屏上。',
-      '方向键走路，而且游戏有自己的速度：一个 1 到 9 的数字，用左右方向键改。',
+      '这个游戏走的是小键盘，不是方向键：它自己的代码只认小键盘那一段扫描码，方向键是菜单的键——用它们调速度，一个 1 到 9 的数字。',
       '和自己较劲：什么都不按，游戏就放一段演示，分数一边涨一边换关。',
       'app 里还有一块手柄，方向盘可以发方向键，也可以发小键盘或者 WASD。',
     ],
@@ -1349,8 +1349,8 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
           {
             kind: 'image',
             src: '/img/playground/38-lode-runner-game.png',
-            alt: '第二关的 Lode Runner：青色的砖墙、梯子、金子，还有粉色的守卫，屏幕底部是分数、剩下的命和关数。',
-            caption: '第二关的 Lode Runner——砖墙、梯子、金子，还有粉色的守卫。',
+            alt: '在 WhereQ-DOSBox 手柄模式里跑着的 Lode Runner：左边是八向方向盘，下面那块芯片写着 NUMPAD，身后是这一关——青色的砖墙、梯子、金子，还有粉色的守卫，屏幕底部是分数、剩下的命和关数。',
+            caption: '手柄模式，方向盘芯片写着 NUMPAD，身后是这一关：砖墙、梯子、金子，还有粉色的守卫。',
           },
         ],
       },
@@ -1414,13 +1414,13 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: '答案的另一半在菜单里。按 Esc，屏幕底部那行状态就换成两行快捷键：第一行是 K(eyboard  S(ound  M(en=006  L(evel=002，第二行是 ←→(gamespeed=5  X,Y(flip  A(bort  Q(uit。',
+            text: '答案的另一半在菜单里。按 Esc，屏幕底部那行状态就换成两行快捷键：第一行是 K(eyboard  S(ound  M(en=004  L(evel=001，第二行是 ←→(gamespeed=5  X,Y(flip  A(bort  Q(uit。',
           },
           {
             kind: 'image',
             src: '/img/playground/41-lode-runner-speed.png',
-            alt: '打开游戏内菜单的 Lode Runner：第一行写着 K(eyboard S(ound M(en=006 L(evel=002，第二行写着 ←→(gamespeed=5 X,Y(flip A(bort Q(uit。',
-            caption: '按 Esc 打开的游戏自己的菜单——速度就在第二行：←→(gamespeed=5。',
+            alt: '打开游戏内菜单的 Lode Runner：第一行写着 K(eyboard S(ound M(en=004 L(evel=001，第二行写着 ←→(gamespeed=5 X,Y(flip A(bort Q(uit。',
+            caption: '按 Esc 打开的游戏自己的菜单——速度就在第二行：←→(gamespeed=5。那两个方向键只调这个数字，别的什么都不动。',
           },
           {
             kind: 'paragraph',
@@ -1440,27 +1440,35 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: 'app 还有一块手柄。在屏幕键盘上敲科乐米密码——↑ ↑ ↓ ↓ ← → ← →，然后 B 和 A（先开 Caps Lock）——两块板子会翻成手柄，那上面的方向盘可以发方向键、小键盘或者 WASD。左下角那块芯片上写着当前模式的名字，所以点一下名字就变了。',
+            text: 'app 还有一块手柄。在屏幕键盘上敲科乐米密码——↑ ↑ ↓ ↓ ← → ← →，然后 B 和 A（先开 Caps Lock）——两块板子会翻成手柄，那上面的方向盘可以发方向键、小键盘、WASD，或者你自己挑的键。左下角那块芯片上写着当前模式的名字，所以点一下名字就变了：ARROWS、NUMPAD、WASD、CUSTOM，然后转回开头。',
           },
           {
             kind: 'image',
             src: '/img/playground/39-game-mode-arrows.png',
             alt: '手柄模式下的 app，背后跑着 Lode Runner：左边是八向方向盘，左下角一块芯片写着 ARROWS，下面的小字是 ⇄ d-pad。',
-            caption: '手柄模式：左下角的方向盘芯片写着 ARROWS，下面的小字是 ⇄ d-pad。',
+            caption: '手柄模式：左下角的方向盘芯片写着 ARROWS。这几个键是这游戏自己的菜单认的——就是那一行 gamespeed——不是它的角色要走的方向。',
           },
           {
             kind: 'image',
             src: '/img/playground/40-game-mode-numpad.png',
             alt: '点过那块芯片之后的手柄：芯片上写着 NUMPAD，下面的小字还是 ⇄ d-pad。',
-            caption: '点一下那块芯片，它就写着 NUMPAD。这时方向盘发的是 8、2、4、6，斜方向发的是一个键，不是两个。',
+            caption: '点一下那块芯片，它就写着 NUMPAD。这时方向盘发的是小键盘——8、2、4、6，斜方向是单独的 7、9、1、3——而这正是这个游戏读的键盘。',
           },
           {
             kind: 'paragraph',
-            text: 'Lode Runner 要的是方向键，所以留在 ARROWS：NUMPAD 是给那些围绕小键盘做的游戏用的，再点一下就是 WASD。app 按游戏记住这个选择。芯片下面那个 ⇄ 和键盘上的 ⇄ 键是两回事——这个管的是方向盘发什么键。',
+            text: '这个游戏走的是小键盘，所以芯片要留在 NUMPAD，不是 ARROWS。读程序就知道：LR.COM 用 INT 16h 取键，只认扫描码 0x47–0x50，也就是小键盘那一段；不带 ASCII 的键——方向键就是不带——会先被换成游戏自己的菜单码，所以方向键只能在菜单里调 gamespeed 那一行，别的什么都不动。app 里只有方向盘的 NUMPAD 模式会发这些小键盘键：四个方向是 kp_8、kp_4、kp_6、kp_2，斜方向是 kp_7、kp_9、kp_1、kp_3。屏幕键盘发不出来：它发的是数字行和字母，这个游戏两样都不看。',
           },
           {
             kind: 'paragraph',
-            text: '这一页上的图是在 WhereQ-DOSBox 1.0.0.24 里拍的。',
+            text: '小键盘还有一件事要知道：键进来时是什么样，由 guest 的 BIOS 决定。NumLock 开着，BIOS 把数字连同那个小键盘扫描码一起交给游戏；关掉，交出去的就是方向键那种形式，这个游戏就不走了。在模拟器上验证过，NumLock 开着时小键盘键进来就是数字——敲进游戏自己的高分榜姓名栏，它打出了一个 4，连敲三个就是 444。',
+          },
+          {
+            kind: 'paragraph',
+            text: '角色有没有在动，不能靠屏幕看：关卡会跟着它滚动，而且你不碰游戏，它就自己放一段演示——分数往上涨、命数往下掉，角色自己走着。分数和命数才是诚实的证人。',
+          },
+          {
+            kind: 'paragraph',
+            text: '这一页上的图是在 WhereQ-DOSBox 1.0.0.26 里拍的。',
           },
         ],
       },
@@ -1485,6 +1493,7 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
             kind: 'list',
             items: [
               '游戏本身——标题卡、演示、菜单和速度，都在模拟器上看过。',
+              '程序 LR.COM 本身——读它那套取键代码，看它认哪些扫描码：小键盘那一段，以及把不带 ASCII 的键换成菜单码的那条分支。',
               'app 写下的那个 RUN.BAT，从它解包出来的目录里读出来的。',
               '上游文件的归档列表与校验和。',
               'app 自己的用户手册——手柄模式的密码和方向盘芯片。',

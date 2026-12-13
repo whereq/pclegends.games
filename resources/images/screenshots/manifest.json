@@ -252,30 +252,30 @@
     "orientation": "landscape"
   },
   {
-    "phase": "games",
+    "phase": "game-mode",
     "file": "38-lode-runner-game.png",
-    "caption": "偷金子 (Lode Runner) on level 2 in WhereQ-DOSBox 1.0.0.24 - the bricks, the ladders, the gold and the guards in pink",
+    "caption": "偷金子 (Lode Runner) in Game Mode in WhereQ-DOSBox 1.0.0.26 - the D-pad chip at the bottom left reading NUMPAD, and the level behind it: the bricks, the ladders, the gold and the guards in pink",
     "url": "app://emulator?game=tou-jin-zi",
     "orientation": "landscape"
   },
   {
     "phase": "game-mode",
     "file": "39-game-mode-arrows.png",
-    "caption": "Game Mode with 偷金子 behind the gamepad - the D-pad chip at the bottom left reads ARROWS, over the sub-label ⇄ d-pad",
+    "caption": "the same gamepad with 偷金子 behind it - the D-pad chip at the bottom left reads ARROWS, over the sub-label ⇄ d-pad: the keys this game's own menu listens to, the gamespeed line, and not the ones its runner walks on",
     "url": "app://emulator?mode=game&game=tou-jin-zi",
     "orientation": "landscape"
   },
   {
     "phase": "game-mode",
     "file": "40-game-mode-numpad.png",
-    "caption": "one tap on that chip and it reads NUMPAD - the same chip, the same game, the label changed",
+    "caption": "one tap on that chip and it reads NUMPAD - the same chip, the same game, the label changed; the D-pad now sends the numeric keypad this game reads",
     "url": "app://emulator?mode=game&game=tou-jin-zi&dpad=numpad",
     "orientation": "landscape"
   },
   {
     "phase": "games",
     "file": "41-lode-runner-speed.png",
-    "caption": "the game's own menu, opened with Esc - the second line reads ←→(gamespeed=5",
+    "caption": "the game's own menu, opened with Esc - the second line reads ←→(gamespeed=5, and those arrows move that number and nothing else",
     "url": "app://emulator?game=tou-jin-zi&menu",
     "orientation": "landscape"
   },

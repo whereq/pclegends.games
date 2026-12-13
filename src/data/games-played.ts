@@ -1344,7 +1344,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
     ],
     capabilities: [
       'Climb the level, take the gold and leave the guards behind — the ladders, the bricks and the gold are all on the screen at once.',
-      'The arrows walk, and the game has a speed of its own: a number from 1 to 9, changed with the left and right arrow keys.',
+      'The game walks on the numeric keypad, not on the arrows: its own key code reads only the keypad block, and the arrows are the menu keys — they set the speed, a number from 1 to 9.',
       'The duel with yourself: press nothing and the game plays a demo, and the score climbs while you watch.',
       'A gamepad in the app, with a D-pad that can send the arrows, the numpad or WASD.',
     ],
@@ -1367,8 +1367,8 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           {
             kind: 'image',
             src: '/img/playground/38-lode-runner-game.png',
-            alt: 'Lode Runner on level 2: the cyan bricks, the ladders, the gold and the guards in pink, with the score, the men left and the level along the bottom.',
-            caption: 'Lode Runner on level 2 — the bricks, the ladders, the gold, and the guards in pink.',
+            alt: 'Lode Runner running inside WhereQ-DOSBox in Game Mode: the eight-way D-pad on the left with the chip under it reading NUMPAD, and the level behind it — the cyan bricks, the ladders, the gold and the guards in pink — with the score, the men left and the level along the bottom.',
+            caption: 'Game Mode with the D-pad chip reading NUMPAD, and the game behind it: the bricks, the ladders, the gold, and the guards in pink.',
           },
         ],
       },
@@ -1432,13 +1432,13 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: 'The menu is the other half of the answer. Press Esc and the status line is replaced by two lines of shortcuts: K(eyboard  S(ound  M(en=006  L(evel=002 on the first, and ←→(gamespeed=5  X,Y(flip  A(bort  Q(uit on the second.',
+            text: 'The menu is the other half of the answer. Press Esc and the status line is replaced by two lines of shortcuts: K(eyboard  S(ound  M(en=004  L(evel=001 on the first, and ←→(gamespeed=5  X,Y(flip  A(bort  Q(uit on the second.',
           },
           {
             kind: 'image',
             src: '/img/playground/41-lode-runner-speed.png',
-            alt: 'Lode Runner with its in-game menu open: the top line reads K(eyboard S(ound M(en=006 L(evel=002, and the line below reads ←→(gamespeed=5 X,Y(flip A(bort Q(uit.',
-            caption: "The game's own menu, opened with Esc — and the speed on the second line: ←→(gamespeed=5.",
+            alt: 'Lode Runner with its in-game menu open: the top line reads K(eyboard S(ound M(en=004 L(evel=001, and the line below reads ←→(gamespeed=5 X,Y(flip A(bort Q(uit.',
+            caption: "The game's own menu, opened with Esc — and the speed on the second line: ←→(gamespeed=5. Those arrows move this number, and nothing else.",
           },
           {
             kind: 'paragraph',
@@ -1458,27 +1458,35 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: 'The app has a gamepad too. The Konami code on the on-screen keyboard — ↑ ↑ ↓ ↓ ← → ← →, then B and A, with Caps Lock on first — flips the pads into Game Mode, and the D-pad there can send the arrows, the numpad or WASD. The chip at the bottom left carries the name of the mode it is in, so one tap changes it.',
+            text: 'The app has a gamepad too. The Konami code on the on-screen keyboard — ↑ ↑ ↓ ↓ ← → ← →, then B and A, with Caps Lock on first — flips the pads into Game Mode, and the D-pad there can send the arrows, the numpad, WASD or keys of your own choosing. The chip at the bottom left carries the name of the mode it is in, so one tap changes it: ARROWS, NUMPAD, WASD, CUSTOM, and round again.',
           },
           {
             kind: 'image',
             src: '/img/playground/39-game-mode-arrows.png',
             alt: 'The app in Game Mode with Lode Runner running behind the gamepad: an eight-way D-pad on the left, and at the bottom left a chip reading ARROWS over the sub-label ⇄ d-pad.',
-            caption: 'Game Mode: the D-pad chip at the bottom left reads ARROWS, and the sub-label under it says ⇄ d-pad.',
+            caption: 'Game Mode: the D-pad chip at the bottom left reads ARROWS. Those are the keys the menu of this game listens to — the gamespeed line — and not the ones its runner walks on.',
           },
           {
             kind: 'image',
             src: '/img/playground/40-game-mode-numpad.png',
             alt: 'The same gamepad after one tap on the D-pad chip: the chip now reads NUMPAD over the sub-label ⇄ d-pad.',
-            caption: 'One tap on that chip and it reads NUMPAD. The D-pad then sends 8, 2, 4 and 6, and a diagonal sends a single key instead of two.',
+            caption: 'One tap on that chip and it reads NUMPAD. The D-pad then sends the numeric keypad — 8, 2, 4 and 6, and a diagonal a single 7, 9, 1 or 3 — and that is the keyboard this game reads.',
           },
           {
             kind: 'paragraph',
-            text: 'Lode Runner wants the arrows, so leave it on ARROWS: the numpad is for the games built around it, and a third tap gives WASD. The app remembers the choice per game. The ⇄ in the sub-label under the chip is a different control from the ⇄ key on the keyboard — this one cycles what the D-pad sends.',
+            text: 'This game walks on the numeric keypad, so the chip belongs on NUMPAD and not on ARROWS. Read the program and it says so: LR.COM takes its keys through INT 16h and recognises only the scan codes 0x47–0x50, the numeric keypad block; a key that arrives with no ASCII behind it — which is what an arrow key is — is turned into one of the menu codes of the game first, so the arrows can move the gamespeed line in the menu and nothing else. The D-pad of the app in NUMPAD mode is the only control here that emits those keypad keys: kp_8, kp_4, kp_6 and kp_2 for the four directions, and kp_7, kp_9, kp_1 and kp_3 for the diagonals. The on-screen keyboard cannot: it sends the number row and the letters, and this game reads neither.',
           },
           {
             kind: 'paragraph',
-            text: 'The pictures on this page were taken in WhereQ-DOSBox 1.0.0.24.',
+            text: 'One thing to know about the keypad: the BIOS of the guest decides what a keypad key looks like on the way in. With NumLock on, the BIOS hands the game the digit together with the keypad scan code; with NumLock off it hands over the arrow form instead, and this game stops walking. Verified on the emulator with NumLock on: a keypad key arrives as a digit — tapped into the initials field of the high-score table of the game it typed a 4, and three of them made the entry 444.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'Whether the runner moved is not something to read off the screen: the level scrolls to follow it, and a game left alone plays a demo of itself, so the score climbs and the men counter drops while the runner walks on its own. The score and the men counter are the honest witnesses.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'The pictures on this page were taken in WhereQ-DOSBox 1.0.0.26.',
           },
         ],
       },
@@ -1503,6 +1511,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
             kind: 'list',
             items: [
               'The game itself — the title card, the demo, the menu and the speed, all read on the emulator.',
+              'The program LR.COM itself, read for the scan codes its key handler accepts — the numeric keypad block, and the branch that turns a key with no ASCII into a menu code.',
               'The RUN.BAT the app wrote, read out of the folder it unpacked the bundle into.',
               'The archive listing and checksum of the upstream file.',
               "The app's own user guide, for the Game Mode code and the D-pad chip.",

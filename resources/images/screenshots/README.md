@@ -157,6 +157,13 @@ They are of 1.0.0.24 because of one key: the **⇄** key — the one that trades
 the arrow pad and the action keys between the two thumbs — arrived in that
 release, and it is the key the 决战富士山 page is about.
 
+The four **偷金子** frames were taken again on **2026-12-12**, from the
+release-signed **WhereQ-DOSBox 1.0.0.26** APK, and the three 决战富士山 ones
+stay as they are. The reason is the D-pad: Lode Runner takes its keys from the
+numeric keypad, so the frame that matters is the one where the chip under the
+D-pad reads **NUMPAD** — and the frame that used to stand there showed the
+on-screen keyboard instead, which cannot send a keypad key at all.
+
 | | |
 |---|---|
 | **App** | WhereQ-DOSBox **1.0.0.24** (the release-signed APK from the GitHub Release) |
@@ -169,15 +176,16 @@ release, and it is the key the 决战富士山 page is about.
 | `35-swap-key-normal.png` | 决战富士山 running, the keyboard in its normal state, with the ⇄ key on the top row of the left pad, next to RMB | 2400×1080 |
 | `36-swap-key-swapped.png` | the same keyboard one tap on ⇄ later: the arrow pad under the right thumb, the action keys under the left, the key lit, the letters unmoved | 2400×1080 |
 | `37-karateka-game.png` | 决战富士山 itself — the duel on the terrace, with Mount Fuji behind it | 1400×740 |
-| `38-lode-runner-game.png` | 偷金子 on level 2 — the bricks, the ladders, the gold and the guards in pink | 2400×1080 |
-| `39-game-mode-arrows.png` | Game Mode, the D-pad chip at the bottom left reading ARROWS | 2400×1080 |
-| `40-game-mode-numpad.png` | the same chip, one tap later, reading NUMPAD | 2400×1080 |
-| `41-lode-runner-speed.png` | the game's own menu, opened with Esc — `←→(gamespeed=5` | 2400×1080 |
+| `38-lode-runner-game.png` | 偷金子 in Game Mode, the D-pad chip at the bottom left reading NUMPAD, and the level behind it — the bricks, the ladders, the gold and the guards in pink | 2400×1080 |
+| `39-game-mode-arrows.png` | the same gamepad with the chip reading ARROWS — the keys this game's own menu listens to | 2400×1080 |
+| `40-game-mode-numpad.png` | the same chip, one tap later, reading NUMPAD — the numeric keypad this game reads | 2400×1080 |
+| `41-lode-runner-speed.png` | the game's own menu, opened with Esc — `←→(gamespeed=5`, the arrows moving that number and nothing else | 2400×1080 |
 
 These seven are palette-quantised to 256 colours, like the rest of the set. The
-loss is at RMS 1.07, 0.65, 1.75, 1.10, 1.15, 1.15 and 1.11 of 255 — inside the
-bar the guide set holds itself to, and the two Game Mode frames dither cleanly
-at that size.
+loss is at RMS 1.07, 0.65, 1.75, 1.43, 1.42, 1.42 and 1.34 of 255. The four
+re-shot 偷金子 frames sit a little over the 1.3 bar the first set holds itself
+to, like the Game Mode frames in it: the game runs behind the gamepad now, and
+its cyan and magenta dither at that size.
 
 The other copy of each frame lives in `static/img/playground/`, so the site can
 serve them from its own domain. The two copies are byte-identical.
