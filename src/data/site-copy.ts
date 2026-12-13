@@ -605,6 +605,14 @@ const en: SiteCopy = {
       {
         date: '2026-12-12',
         dateLabel: '12 Dec 2026',
+        title: 'Lode Runner wants the numpad, not the arrows',
+        body:
+          'The 偷金子 (Lode Runner) page told readers to leave the gamepad on ARROWS, and that is the wrong setting: this game takes its keys from the numeric keypad. Read the program and it is plain — LR.COM recognises only the scan codes 0x47–0x50, the keypad block, and turns a key that arrives with no ASCII behind it, which is what an arrow key is, into a menu code first. The page now says so, names the control that sends those keys — the D-pad in NUMPAD mode — and says what the arrows are for: they move the gamespeed line in the menu of the game and nothing else. The pictures were taken again in WhereQ-DOSBox 1.0.0.26, in Game Mode, with the chip under the D-pad reading NUMPAD; the frame that used to show the on-screen keyboard is gone, because that keyboard cannot send a keypad key at all.',
+        link: {label: 'Read the Lode Runner page', href: '/dos-games/tou-jin-zi/'},
+      },
+      {
+        date: '2026-12-12',
+        dateLabel: '12 Dec 2026',
         title: 'Karateka gets its six fighting keys',
         body:
           'The 决战富士山 (Karateka) page had the controls wrong: the game fights with six letters — Q, A, Z and W, S, X — not four. It now shows how to teach all six to the gamepad’s Action profile, button by button, with a picture of the profile taught, so the left thumb walks and the right thumb fights. And 偷金子 (Lode Runner) has its cover on the played-through shelf, where the card had been showing a broken picture.',
@@ -1154,6 +1162,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-12',
+        dateLabel: '2026年12月12日',
+        title: 'Lode Runner 走的是小键盘，不是方向键',
+        body:
+          '偷金子（Lode Runner）这一页原来让读者把手柄留在 ARROWS，这个设置是错的：这个游戏从小键盘取键。读程序就知道——LR.COM 只认扫描码 0x47–0x50，也就是小键盘那一段；不带 ASCII 的键——方向键就是不带——会先被换成菜单码。现在页面把这件事说清楚，也点出是哪个控件发这些键：方向盘的 NUMPAD 模式；还说明方向键是干什么的——它们只调游戏自己菜单里的 gamespeed 那一行，别的什么都不动。图也在 WhereQ-DOSBox 1.0.0.26 里重拍了一遍，手柄模式，方向盘下面那块芯片写着 NUMPAD；原来那张带屏幕键盘的图没有了，因为屏幕键盘根本发不出小键盘键。',
+        link: {label: '阅读 Lode Runner 这一页', href: '/dos-games/tou-jin-zi/'},
+      },
       {
         date: '2026-12-12',
         dateLabel: '2026年12月12日',
