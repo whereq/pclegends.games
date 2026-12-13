@@ -307,3 +307,45 @@ line; and two controls that share a key no longer drop it early.
 These seven are palette-quantised to 256 colours, like the rest of the set. The
 other copy of each frame lives in `static/img/playground/`, so the site can
 serve them from its own domain. The two copies are byte-identical.
+
+
+## The sixth set — the runner walks, at 1.0.0.26
+
+Four frames, taken on **2026-12-12** from the **release-signed WhereQ-DOSBox
+1.0.0.26 APK** — the same artifact the last set came from — on the same
+emulator, API 37, x86_64, 2400×1080 landscape, density 420. They are the
+evidence for the one thing the 偷金子 page claims and could not show
+before: that the numeric keypad moves the runner.
+
+The measurement, on level 1: the runner stood at the far left of the bottom row
+at x=514, the NUMPAD right of the D-pad was held for 1.8 seconds, and the runner
+stood at x=1207 — **693 pixels** further right, with the level itself in exactly
+the same place. The bricks, the ladders and the gold did not move, so the
+distance is the runner’s own and not the scroll that follows it. The same
+1.8-second hold with the chip on ARROWS, and then on WASD, moved the runner
+**0 pixels**.
+
+| File | What it shows | Size |
+|---|---|---|
+| `56-lode-runner-numpad-before.png` | the runner at the start of level 1, at the far left of the bottom row | 2400×1080 |
+| `57-lode-runner-numpad-after.png` | the same runner 693 pixels further right, the level unmoved behind it | 2400×1080 |
+| `58-lode-runner-numpad-press.png` | the right arm of the D-pad lit under the finger, the runner mid-stride behind the gamepad | 2400×1080 |
+| `59-lode-runner-key-bindings.png` | the game’s own key setup screen — `Key to MOVE RIGHT is <6 num>` | 2400×1080 |
+
+These four are palette-quantised to 256 colours, like the rest of the set. The
+loss is at RMS 1.41, 1.42, 1.34 and 1.32 of 255. The other copy of each frame
+lives in `static/img/playground/`, so the site can serve them from its own
+domain. The two copies are byte-identical.
+
+### The Num Lock trap these frames came out of
+
+The first six inputs of that session moved the runner **0 pixels** — the NUMPAD
+right of the D-pad among them — while the guards walked in towards it. The
+guest’s **Num Lock** was off: the BIOS of a booted DOS hands a keypad key over
+in its arrow form, with no ASCII behind it, and this game turns such a key into
+one of its menu codes before it looks at it. Sending the guest a single Num
+Lock key — the app’s own `numlock` — turned the keypad back into digits,
+and the very same hold that had done nothing walked the runner 666 pixels. A
+keypad key that does nothing is a Num Lock that is off, not a D-pad that is
+broken.
+

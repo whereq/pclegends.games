@@ -1460,11 +1460,47 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
+            text: '证据是在模拟器上量的，第一关：角色站在最底下一行的最左边，按住手柄方向盘的 NUMPAD 右不放，1.8 秒之后，角色往右站了 693 像素——而关卡本身一动没动，砖块、梯子、金子都在原处，所以这段距离是角色自己走出来的，不是关卡跟着滚动造成的。同样按住 1.8 秒，把芯片切到 ARROWS、再切到 WASD，角色移动 0 像素。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/56-lode-runner-numpad-before.png',
+            alt: '第一关上的 Lode Runner，测量开始的那一刻：角色是底下一行最左边的那个白色小人，手柄左下角的芯片写着 NUMPAD。',
+            caption: '之前：角色在第一关的开头，站在最底下一行的最左边。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/57-lode-runner-numpad-after.png',
+            alt: '同一个关卡，1.8 秒之后，按住 NUMPAD 右的结果：白色角色往右站了 693 像素，砖块、梯子和金子都在原来的位置。',
+            caption: '之后：同一个角色，往右 693 像素，身后的关卡一动没动。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/58-lode-runner-numpad-press.png',
+            alt: '手柄模式下，方向盘右臂被手指点亮成金色，后面 Lode Runner 的白色角色正走在路上。',
+            caption: '按下的那一下：方向盘右臂亮着，手柄后面的角色正走在路上。这个键发出去的是小键盘的 6。',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/59-lode-runner-key-bindings.png',
+            alt: 'Lode Runner 自己的按键设置页面，从它的 Esc 菜单进去的：那一行写着 Key to MOVE RIGHT is <6 num>: enter new key, <Enter> for next key, <Esc> exits。',
+            caption: '游戏自己的按键设置页面：Key to MOVE RIGHT is <6 num>。这就是 NUMPAD 方向盘要按中的那个绑定，用的是游戏自己的说法。',
+          },
+          {
+            kind: 'paragraph',
+            text: '同一个页面上，方向盘给不了这个游戏的那一个方向也写着：MOVE LEFT 是空格键，不是小键盘的 4。量过：NUMPAD 方向盘的小键盘 4 让角色移动 0 像素，而手柄上的空格键——USE 那个按钮——1.5 秒就把角色往左带走了 1 170 像素。角色往左走不动，那是绑定在说话，换空格键就行。',
+          },
+          {
+            kind: 'paragraph',
             text: '小键盘还有一件事要知道：键进来时是什么样，由 guest 的 BIOS 决定。NumLock 开着，BIOS 把数字连同那个小键盘扫描码一起交给游戏；关掉，交出去的就是方向键那种形式，这个游戏就不走了。在模拟器上验证过，NumLock 开着时小键盘键进来就是数字——敲进游戏自己的高分榜姓名栏，它打出了一个 4，连敲三个就是 444。',
           },
           {
             kind: 'paragraph',
-            text: '角色有没有在动，不能靠屏幕看：关卡会跟着它滚动，而且你不碰游戏，它就自己放一段演示——分数往上涨、命数往下掉，角色自己走着。分数和命数才是诚实的证人。',
+            text: '这个坑值得点名，因为在屏幕上它长得跟坏掉的方向盘一模一样。NumLock 关着的 guest 上，每一个方向键都是死的：在这样一个 guest 上量了六种输入，角色每一种都移动 0 像素，NUMPAD 右也在里面，而守卫正朝他走过来。往 guest 发一个 Num Lock 键——app 有一个，就叫 numlock——小键盘又变回数字，刚才按住不动的那一下就把角色带走了 666 像素。小键盘的键没反应，是 Num Lock 关着，不是方向盘坏了。',
+          },
+          {
+            kind: 'paragraph',
+            text: '角色有没有在动，不能只看屏幕。关卡会跟着它滚动，靠近边缘之后，它在屏幕上的位置可以一直不变，而它其实在走；你不碰游戏，它还会自己放一段演示：分数往上涨、命数往下掉，演示里的角色替你在打这一关。诚实的证人，是拿角色跟关卡本身对照：它走的时候，砖块、梯子和金子是不动的，而上面那 693 像素里，关卡一点也没有滚动。同一关卡上，按住一个这游戏不读的键——ARROWS 的右、WASD 的右、小键盘的 4——角色移动 0 像素。',
           },
           {
             kind: 'paragraph',

@@ -1478,11 +1478,47 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
+            text: 'And here is the proof, measured on the emulator on level 1: the runner stood at the far left of the bottom row, the NUMPAD right of the D-pad was held for 1.8 seconds, and the runner stood 693 pixels further right — with the level itself in exactly the same place, the bricks, the ladders and the gold, so the distance is the runner’s own and not the scroll that follows it. The same 1.8-second hold with the chip on ARROWS, and then on WASD, moved the runner 0 pixels.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/56-lode-runner-numpad-before.png',
+            alt: 'Lode Runner on level 1 at the start of the measurement: the runner is the white figure on the bottom row at the far left, and the D-pad chip at the bottom left of the gamepad reads NUMPAD.',
+            caption: 'Before: the runner at the start of level 1, at the far left of the bottom row.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/57-lode-runner-numpad-after.png',
+            alt: 'The same level 1.8 seconds later, after the NUMPAD right of the D-pad was held: the white runner stands 693 pixels further right, and the bricks, the ladders and the gold are in the same places.',
+            caption: 'After: the same runner, 693 pixels to the right, the level unmoved behind it.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/58-lode-runner-numpad-press.png',
+            alt: 'The gamepad with the right arm of the D-pad lit gold under a finger, and the white runner of Lode Runner mid-stride behind it.',
+            caption: 'The key being held: the right arm of the D-pad lit, the runner mid-stride behind the gamepad. What that key sends is the keypad 6.',
+          },
+          {
+            kind: 'image',
+            src: '/img/playground/59-lode-runner-key-bindings.png',
+            alt: 'The key setup screen of Lode Runner itself, reached from its Esc menu: the line reads Key to MOVE RIGHT is <6 num>: enter new key, <Enter> for next key, <Esc> exits.',
+            caption: "The game's own key setup screen: Key to MOVE RIGHT is <6 num>. That is the binding the NUMPAD D-pad has to hit, in the game's own words.",
+          },
+          {
+            kind: 'paragraph',
+            text: 'The same screen is where the one direction the D-pad cannot give this game shows up: MOVE LEFT is the space bar, not the keypad 4. Measured, the keypad 4 of the NUMPAD D-pad moved the runner 0 pixels, while the space bar of the gamepad — its USE button — walked it 1 170 pixels to the left in one and a half seconds. If the runner will not go left, that is the binding talking, and the fix is the space bar.',
+          },
+          {
+            kind: 'paragraph',
             text: 'One thing to know about the keypad: the BIOS of the guest decides what a keypad key looks like on the way in. With NumLock on, the BIOS hands the game the digit together with the keypad scan code; with NumLock off it hands over the arrow form instead, and this game stops walking. Verified on the emulator with NumLock on: a keypad key arrives as a digit — tapped into the initials field of the high-score table of the game it typed a 4, and three of them made the entry 444.',
           },
           {
             kind: 'paragraph',
-            text: 'Whether the runner moved is not something to read off the screen: the level scrolls to follow it, and a game left alone plays a demo of itself, so the score climbs and the men counter drops while the runner walks on its own. The score and the men counter are the honest witnesses.',
+            text: 'The trap is worth naming, because on the screen it looks exactly like a broken D-pad. On a guest booted with NumLock off, every movement key does nothing: six different inputs were measured on such a guest and the runner moved 0 pixels for every one of them, the NUMPAD right among them, while the guards walked in towards it. One Num Lock key to the guest — the app has one, numlock — turned the keypad back into digits, and the very same hold that had done nothing walked the runner 666 pixels. A keypad key that does nothing is a Num Lock that is off, not a D-pad that is broken.',
+          },
+          {
+            kind: 'paragraph',
+            text: 'Whether the runner moved is not something to read off the screen alone. The level scrolls to follow it once it gets near the edge, so its place on the screen can stay the same while it walks, and a game left alone plays a demo of itself: the score climbs, the men counter drops, and the demo’s runner plays the level instead of you. The honest witness is the runner measured against the level itself — the bricks, the ladders and the gold do not move while it does, and over the 693 pixels above the level did not scroll at all. A hold of a key this game does not read — the ARROWS right, the WASD right, the keypad 4 — moved it 0 pixels on the very same level.',
           },
           {
             kind: 'paragraph',

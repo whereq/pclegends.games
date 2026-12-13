@@ -369,5 +369,33 @@
     "caption": "the Y button taught another key - it reads Z now",
     "url": "app://emulator?mode=remap",
     "orientation": "landscape"
+  },
+  {
+    "phase": "games",
+    "file": "56-lode-runner-numpad-before.png",
+    "caption": "the runner of 偷金子 at the start of level 1 - the white figure on the bottom row at the far left, with the D-pad chip at the bottom left of the gamepad reading NUMPAD",
+    "url": "app://emulator?game=tou-jin-zi&dpad=numpad",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "games",
+    "file": "57-lode-runner-numpad-after.png",
+    "caption": "the same runner 693 pixels further right, after the NUMPAD right of the D-pad was held for 1.8 seconds - the level behind it is in the same place, so the distance is the runner's own and not the scroll",
+    "url": "app://emulator?game=tou-jin-zi&dpad=numpad",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "game-mode",
+    "file": "58-lode-runner-numpad-press.png",
+    "caption": "the right arm of the D-pad lit while the finger is down on it, and the runner of 偷金子 mid-stride behind the gamepad - the key the game is reading is the keypad 6",
+    "url": "app://emulator?mode=game&game=tou-jin-zi&dpad=numpad",
+    "orientation": "landscape"
+  },
+  {
+    "phase": "games",
+    "file": "59-lode-runner-key-bindings.png",
+    "caption": "the game's own key setup screen, reached from its Esc menu: Key to MOVE RIGHT is <6 num> - the binding the NUMPAD D-pad has to hit, and the one the arrows cannot",
+    "url": "app://emulator?game=tou-jin-zi&keys",
+    "orientation": "landscape"
   }
 ]
