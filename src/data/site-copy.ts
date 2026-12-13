@@ -607,7 +607,7 @@ const en: SiteCopy = {
         dateLabel: '12 Dec 2026',
         title: 'Lode Runner walks, and the page shows it walking',
         body:
-          'The 偷金子 (Lode Runner) page said the numeric keypad was the control but could not show it moving. It can now: four new pictures, taken in WhereQ-DOSBox 1.0.0.26 on the emulator, show the runner standing at the far left of level 1, the NUMPAD right of the D-pad held for 1.8 seconds, and the same runner 693 pixels further right with the level itself unmoved behind it — the bricks, the ladders and the gold do not move while he does. The same hold with the chip on ARROWS, and then on WASD, moved him 0 pixels. The page carries the game’s own key setup screen too, which says Key to MOVE RIGHT is <6 num>, and the one direction the D-pad cannot give this game: MOVE LEFT is the space bar, not the keypad 4. And it names the trap that makes a keypad look broken — on a guest booted with NumLock off every movement key does nothing, six inputs measured and 0 pixels each, until a single Num Lock key turns the keypad back into digits.',
+          'The 偷金子 (Lode Runner) page said the numeric keypad was the control but could not show it moving. It can now: four new pictures, taken in WhereQ-DOSBox 1.0.0.26 on the emulator, show the runner standing at the far left of level 1, the NUMPAD right of the D-pad held for 1.8 seconds, and the same runner 693 pixels further right with the level itself unmoved behind it — the bricks, the ladders and the gold do not move while he does. The same hold with the chip on ARROWS, and then on WASD, moved him 0 pixels. The page carries the game’s own key setup screen too, which says Key to MOVE RIGHT is <6 num>, and the one direction the D-pad cannot give this game: MOVE LEFT is the space bar, not the keypad 4. And it names the trap that makes a keypad look broken — when the game is not listening to the keyboard, nothing the app sends moves anything, six inputs measured and 0 pixels each, and the game’s own initials field will not take a letter at all, not even one injected as an Android key event, the very path a hardware keyboard takes.',
         link: {label: 'Read the Lode Runner page', href: '/dos-games/tou-jin-zi/'},
       },
       {
@@ -1175,7 +1175,7 @@ const zhCN: SiteCopy = {
         dateLabel: '2026年12月12日',
         title: 'Lode Runner 走起来了，页面上看得见',
         body:
-          '偷金子（Lode Runner）这一页说了小键盘才是控制方式，却拿不出它走动的画面。现在拿得出来了：四张新图，是在 WhereQ-DOSBox 1.0.0.26 的模拟器上拍的——第一关，角色站在最底下一行的最左边；按住手柄的 NUMPAD 右 1.8 秒；同一个角色往右 693 像素，身后的关卡一动没动，它走的时候砖块、梯子和金子都不动。同一时间按住、芯片切到 ARROWS、再切到 WASD，角色移动 0 像素。页面上还放了游戏自己的按键设置页面，那上面写着 Key to MOVE RIGHT is <6 num>；也说了方向盘给不了这个游戏的那一个方向：MOVE LEFT 是空格键，不是小键盘的 4。还点名了那个让小键盘看着像坏掉的坑：NumLock 关着的 guest 上，每一个方向键都是死的——量了六种输入，每一种都移动 0 像素——直到一个 Num Lock 键把小键盘变回数字。',
+          '偷金子（Lode Runner）这一页说了小键盘才是控制方式，却拿不出它走动的画面。现在拿得出来了：四张新图，是在 WhereQ-DOSBox 1.0.0.26 的模拟器上拍的——第一关，角色站在最底下一行的最左边；按住手柄的 NUMPAD 右 1.8 秒；同一个角色往右 693 像素，身后的关卡一动没动，它走的时候砖块、梯子和金子都不动。同一时间按住、芯片切到 ARROWS、再切到 WASD，角色移动 0 像素。页面上还放了游戏自己的按键设置页面，那上面写着 Key to MOVE RIGHT is <6 num>；也说了方向盘给不了这个游戏的那一个方向：MOVE LEFT 是空格键，不是小键盘的 4。还点名了那个让小键盘看着像坏掉的坑：游戏不听键盘的时候，app 发过去的键一个都不管用——量了六种输入，每一种都移动 0 像素——而游戏自己的姓名栏一个字母都不收，连用 Android key event 注入的字母也不收，那正是真实键盘走的同一条路。',
         link: {label: '阅读 Lode Runner 这一页', href: '/dos-games/tou-jin-zi/'},
       },
       {
