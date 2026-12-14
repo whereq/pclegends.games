@@ -603,6 +603,14 @@ const en: SiteCopy = {
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
       {
+        date: '2026-12-13',
+        dateLabel: '13 Dec 2026',
+        title: 'The app turns the guest’s Num Lock on by itself',
+        body:
+          'WhereQ-DOSBox 1.0.0.27 is out, and it closes the second switch on the 偷金子 (Lode Runner) page. A DOS machine booted by the app comes up with the BIOS Num Lock flag off, so the numeric keypad arrives in its cursor form — and this game rewrites that form into one of its menu codes before it compares anything, which is what made the D-pad look broken. Now, switching the D-pad’s chip to NUMPAD sends one Num Lock to the guest, so the keypad arrives in its digit form the moment the mode says so, and the game reads it. Measured on the published app: at the guest’s own command line a keypad key typed nothing before the switch and a digit after it, and a held NUMPAD right typed a stream of digits. The app sends it only when it believes the flag is off, so a keypad that already works is never switched off again. The page now says so — and what is left for the reader is the game’s own input switch, the K(eyboard / J(oystick slot in its Esc menu.',
+        link: {label: 'Read the Lode Runner page', href: '/dos-games/tou-jin-zi/'},
+      },
+      {
         date: '2026-12-12',
         dateLabel: '12 Dec 2026',
         title: 'Lode Runner walks, and the page shows it walking',
@@ -1170,6 +1178,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-13',
+        dateLabel: '2026年12月13日',
+        title: 'app 自己给 guest 打开 Num Lock',
+        body:
+          'WhereQ-DOSBox 1.0.0.27 发布了，偷金子（Lode Runner）那一页的第二个开关就此关上。由 app 启动的 DOS 机器，BIOS 的 Num Lock 标志是关的，所以小键盘进来是方向键那种形式——而这个游戏在比对绑定之前会把那种形式换成自己的菜单码，方向盘看上去就像坏了。现在，芯片切到 NUMPAD 的时候，app 会往 guest 里发一个 Num Lock，小键盘立刻就是数字的形式，游戏也就读到了。在正式发布的 app 上量过：guest 自己的命令行里，切换之前小键盘键什么也不打，切换之后打出的是数字，按住 NUMPAD 右则是一串数字。app 只在它认为标志是关的时候才发这个键，所以已经能用的键盘不会被再关掉一次。页面上现在写明了这件事——留给读者的只剩游戏自己那个输入开关，Esc 菜单里的 K(eyboard / J(oystick 槽。',
+        link: {label: '阅读 Lode Runner 这一页', href: '/dos-games/tou-jin-zi/'},
+      },
       {
         date: '2026-12-12',
         dateLabel: '2026年12月12日',
