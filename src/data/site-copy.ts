@@ -605,6 +605,13 @@ const en: SiteCopy = {
       {
         date: '2026-12-15',
         dateLabel: '15 Dec 2026',
+        title: 'The thump after a beep is gone',
+        body:
+          'WhereQ-DOSBox 1.0.0.28 is out, and it is all sound. Two fixes in the emulator core. The PC speaker now gates to silence instead of to a low DC step: turning the speaker off used to leave a -15% FS step behind every beep, and the walk that took it away took about 4.5 seconds, which is the thump that followed every sound effect. And a channel that runs at another rate is interpolated again — the OPL and the PC speaker run at 44100 Hz while the mixer runs at 48000 Hz, and the resampler was holding every third sample instead of interpolating, which threw the carrier’s images back into the audio band and roughened every sustained FM note. Nothing in the app changed and nothing has to be configured; the APK installs over 1.0.0.27 as it is.',
+      },
+      {
+        date: '2026-12-15',
+        dateLabel: '15 Dec 2026',
         title: 'The app on Google Play reads the hardware keyboard now',
         body:
           'A-DOS 1.0.1.5 is the build on Google Play that finally reads the keyboard you brought with it. Until now a Bluetooth or USB keyboard could be connected to A-DOS and lit up, but a key pressed on it never reached the emulator at all: SDL2\'s Android back end feeds the IME, and the native side never sees a hardware key event. From 1.0.1.5 the keys are forwarded into DOSBox - the Android key code becomes the name of a DOSBox key, the name becomes an SDL scancode through the same table the on-screen keyboard uses, and the scancode is pushed into the emulator\'s event queue. Shift, Ctrl and Alt travel with the key, a held key is not held twice, and the numeric keypad follows the guest\'s Num Lock exactly as the on-screen keypad does. Measured on the release-signed build: at the guest\'s own command line a hardware key changed nothing before the change and typed its character after it, the command line reading C:\\>a6. That is the Mortal Kombat story in one line - the title screen wants F1, and F1 is not on the on-screen keyboard\'s face. The Mortal Kombat page now says so in both languages: the hardware keyboard works in the app on the Play Store as well, from 1.0.1.5.',
@@ -1194,6 +1201,13 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-15',
+        dateLabel: '2026年12月15日',
+        title: '哔声后面那一声闷响没有了',
+        body:
+          'WhereQ-DOSBox 1.0.0.28 发布了，这一版全是声音。模拟器核心里两处修复。第一，PC 扬声器现在关掉时直接归零，而不是停在方波的低电平：关扬声器以前会留下一个 -15% FS 的直流台阶，而把它走完要大约 4.5 秒——那就是每个音效后面那一声闷响。第二，采样率与混音器不同的声道现在重新做插值了——OPL 和 PC 扬声器是 44100 Hz，混音器是 48000 Hz，而重采样以前是每三个采样点取一个，不是插值，于是载波的高次谐波又折回音频带里，每个持续的 FM 音都发毛。app 本身没有改，也不用配置什么；APK 直接盖在 1.0.0.27 上装就行。',
+      },
       {
         date: '2026-12-15',
         dateLabel: '2026年12月15日',
