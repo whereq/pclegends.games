@@ -719,7 +719,7 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
   'jue-shi-tu-wan-zheng-ban': '2026-12-05',
   'jue-yin-mo-qin': '2026-12-05',
   'jue-zhan-e-luo-si': '2026-12-05',
-  'jue-zhan-fu-shi-shan': '2026-12-13',
+  'jue-zhan-fu-shi-shan': '2026-12-15',
   'jue-zhan-huang-ling': '2026-12-05',
   'jun-bei-jing-sai': '2026-12-05',
   'ka-la-han-shi-kong-sha-long': '2026-12-05',
@@ -1003,7 +1003,7 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
   'mo-yu-mi-zong': '2026-12-05',
   'mo-yu-mi-zong-2': '2026-12-05',
   'mo-zhan': '2026-12-05',
-  'mortal-kombat': '2026-12-13',
+  'mortal-kombat': '2026-12-15',
   'mu-di-sang-shi': '2026-12-05',
   'mu-xue-zu-zhou': '2026-12-05',
   'na-cui-fei-xing-mi-shi-zi-liao-pian': '2026-12-05',
@@ -1137,7 +1137,7 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
   'san-guo-zhi-4-jia-qiang-ban': '2026-12-05',
   'san-guo-zhi-5-jia-qiang-ban': '2026-12-05',
   'san-guo-zhi-ii': '2026-12-05',
-  'san-guo-zhi-iii': '2026-12-13',
+  'san-guo-zhi-iii': '2026-12-15',
   'san-guo-zhi-iv': '2026-12-05',
   'san-guo-zhi-v': '2026-12-05',
   'san-guo-zhi-v-wei-li-jia-qiang-ban': '2026-12-05',
@@ -1145,7 +1145,7 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
   'san-jie-lun-bang-pei-zhi-mi': '2026-12-05',
   'san-jie-mei': '2026-12-05',
   'san-jie-yu-bang-pei-zhi-mi': '2026-12-05',
-  'sanguo-yingjie-zhuan': '2026-12-13',
+  'sanguo-yingjie-zhuan': '2026-12-15',
   'sao-lei': '2026-12-05',
   'sen-lin-jiu-huo-yuan': '2026-12-05',
   'sen-lin-xiao-jing-ling': '2026-12-05',
@@ -1156,7 +1156,7 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
   'sha-la-na-zhi-jian': '2026-12-05',
   'sha-lu-ji-qi': '2026-12-05',
   'sha-mo-yong-shi': '2026-12-05',
-  'sha-qiu-mo-bao': '2026-12-13',
+  'sha-qiu-mo-bao': '2026-12-15',
   'sha-qiu-mo-bao-2': '2026-12-05',
   'sha-qiu-mo-bao-2-guang-die-ban-1-07': '2026-12-05',
   'sha-qiu-mo-bao-2-jia-qiang-ban': '2026-12-05',
@@ -1388,7 +1388,7 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
   'tong-meng-shi-hun-ye-mi-er-cheng': '2026-12-05',
   'tou-gu-yu-ku-lou-shi-zi': '2026-12-05',
   'tou-hao-tong-ji-fan': '2026-12-05',
-  'tou-jin-zi': '2026-12-13',
+  'tou-jin-zi': '2026-12-15',
   'tu-ji': '2026-12-05',
   'tu-ji-mei-shao-nv': '2026-12-05',
   'tu-ji-shi-bing': '2026-12-05',
@@ -1620,7 +1620,7 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
   'yan-jing-she-ren-wu': '2026-12-05',
   'yan-long-qi-shi-tuan': '2026-12-05',
   'yan-long-qi-shi-tuan-2': '2026-12-05',
-  'yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi': '2026-12-13',
+  'yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi': '2026-12-15',
   'yan-long-qi-shi-tuan-wai-zhuan': '2026-12-05',
   'yao-gun-shao-lin-zhi-qi-xia-wu-yi': '2026-12-05',
   'yao-ji-dui': '2026-12-05',
@@ -1923,4 +1923,4 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
  * way it compares the modules it owns. The hash tells it whether they moved:
  * the same hash, the same date.
  */
-export const DOS_PLAYED_SOURCE_HASH = 'sha256:cee9e7d8e66167d8d9e1f534e7b48a8bda31dc6d604e3766460d84f24a5c09a2';
+export const DOS_PLAYED_SOURCE_HASH = 'sha256:df9215aced4b3b2cadae9d02d3dba64cff124fed56ceb418031a2dbac0f69cf2';

@@ -603,6 +603,14 @@ const en: SiteCopy = {
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
       {
+        date: '2026-12-15',
+        dateLabel: '15 Dec 2026',
+        title: 'The app on Google Play turns the guest’s Num Lock on too',
+        body:
+          'A-DOS 1.0.1.4 is on Google Play, and it carries the same fix that WhereQ-DOSBox 1.0.0.27 shipped: switching the D-pad’s chip to NUMPAD sends one Num Lock to the guest, so the numeric keypad arrives in its digit form without the reader touching anything — and the app sends it only when it believes the flag is off, so a keypad that already works is never switched off again. Measured on the release-signed build: at the guest’s own command line a keypad 6 typed nothing before the switch and a 6 after it, the command line reading C:\\>BAa6, and in 偷金子 (Lode Runner) a held NUMPAD right walked the runner over the gold, the score going from 00000000 to 00000250 with the level unmoved and the man counter still at 001. The Lode Runner page now says so in both languages: the app that turns the guest’s Num Lock on is not only the open-source one but the finished app on the Play Store as well, from 1.0.1.4.',
+        link: {label: 'Read the Lode Runner page', href: '/dos-games/tou-jin-zi/'},
+      },
+      {
         date: '2026-12-13',
         dateLabel: '13 Dec 2026',
         title: 'The app turns the guest’s Num Lock on by itself',
@@ -1178,6 +1186,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-15',
+        dateLabel: '2026年12月15日',
+        title: 'Play 商店上那个 app 也会自己给 guest 打开 Num Lock',
+        body:
+          'A-DOS 1.0.1.4 上架 Google Play 了，它带着 WhereQ-DOSBox 1.0.0.27 已经发出去的那个修复：芯片切到 NUMPAD 的时候，往 guest 里发一个 Num Lock，小键盘直接就是数字的形式，读者什么也不用按——而 app 只在它认为标志是关的时候才发这个键，所以已经能用的键盘不会被再关掉一次。在签名的构建上量过：guest 自己的命令行里，切换之前小键盘的 6 什么也不打，切换之后打出的是 6，命令行读作 C:\\>BAa6；而在偷金子（Lode Runner）里按住 NUMPAD 右，跑步的人踩着金子走了过去，得分从 00000000 变成 00000250，关卡一动没动，小人计数还是 001。偷金子那一页现在用两种语言都写明了这件事：会自己给 guest 打开 Num Lock 的，不只是那个开源的播放器，还有 Play 商店里的成品应用，从 1.0.1.4 起。',
+        link: {label: '读偷金子那一页', href: '/dos-games/tou-jin-zi/'},
+      },
       {
         date: '2026-12-13',
         dateLabel: '2026年12月13日',
