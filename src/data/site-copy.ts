@@ -605,6 +605,14 @@ const en: SiteCopy = {
       {
         date: '2026-12-15',
         dateLabel: '15 Dec 2026',
+        title: 'The app on Google Play reads the hardware keyboard now',
+        body:
+          'A-DOS 1.0.1.5 is the build on Google Play that finally reads the keyboard you brought with it. Until now a Bluetooth or USB keyboard could be connected to A-DOS and lit up, but a key pressed on it never reached the emulator at all: SDL2\'s Android back end feeds the IME, and the native side never sees a hardware key event. From 1.0.1.5 the keys are forwarded into DOSBox - the Android key code becomes the name of a DOSBox key, the name becomes an SDL scancode through the same table the on-screen keyboard uses, and the scancode is pushed into the emulator\'s event queue. Shift, Ctrl and Alt travel with the key, a held key is not held twice, and the numeric keypad follows the guest\'s Num Lock exactly as the on-screen keypad does. Measured on the release-signed build: at the guest\'s own command line a hardware key changed nothing before the change and typed its character after it, the command line reading C:\\>a6. That is the Mortal Kombat story in one line - the title screen wants F1, and F1 is not on the on-screen keyboard\'s face. The Mortal Kombat page now says so in both languages: the hardware keyboard works in the app on the Play Store as well, from 1.0.1.5.',
+        link: {label: 'Read the Mortal Kombat page', href: '/dos-games/mortal-kombat/'},
+      },
+      {
+        date: '2026-12-15',
+        dateLabel: '15 Dec 2026',
         title: 'The app on Google Play turns the guest’s Num Lock on too',
         body:
           'A-DOS 1.0.1.4 is on Google Play, and it carries the same fix that WhereQ-DOSBox 1.0.0.27 shipped: switching the D-pad’s chip to NUMPAD sends one Num Lock to the guest, so the numeric keypad arrives in its digit form without the reader touching anything — and the app sends it only when it believes the flag is off, so a keypad that already works is never switched off again. Measured on the release-signed build: at the guest’s own command line a keypad 6 typed nothing before the switch and a 6 after it, the command line reading C:\\>BAa6, and in 偷金子 (Lode Runner) a held NUMPAD right walked the runner over the gold, the score going from 00000000 to 00000250 with the level unmoved and the man counter still at 001. The Lode Runner page now says so in both languages: the app that turns the guest’s Num Lock on is not only the open-source one but the finished app on the Play Store as well, from 1.0.1.4.',
@@ -1186,6 +1194,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-15',
+        dateLabel: '2026年12月15日',
+        title: 'Play 商店上那个 app 现在读硬件键盘了',
+        body:
+          'A-DOS 1.0.1.5 是 Google Play 上那个终于读得懂你自带键盘的版本。在 1.0.1.5 之前，蓝牙或 USB 键盘可以接上 A-DOS，键盘会亮起来，但在它上面按下的键从来没有到达过模拟器：SDL2 的 Android 后端只喂 IME，原生那一侧从来收不到硬件按键事件。从 1.0.1.5 起，这些键被转发进了 DOSBox——Android 的键码变成 DOSBox 的键名，键名通过屏幕键盘本来就在用的那张表变成 SDL 扫描码，扫描码被推进模拟器的事件队列。Shift、Ctrl 和 Alt 跟着键一起走，按住的键不会被按两次，数字键盘则和屏幕键盘一样听 guest 的 Num Lock。在签名的构建上量过：guest 自己的命令行里，硬件键在改动之前什么也不打，改动之后打出了自己的字符，命令行读作 C:\\>a6。这就是真人快打的故事，一句话说完：标题画面要 F1，而 F1 不在屏幕键盘的键面上。真人快打那一页现在用两种语言都写明了这件事：硬件键盘在 Play 商店的成品应用里同样有效，从 1.0.1.5 起。',
+        link: {label: '读真人快打那一页', href: '/dos-games/mortal-kombat/'},
+      },
       {
         date: '2026-12-15',
         dateLabel: '2026年12月15日',

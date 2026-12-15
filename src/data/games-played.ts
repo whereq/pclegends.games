@@ -432,7 +432,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
               'First screen: a copy-protection prompt that asks for a word. Type any word and press Enter — it takes anything.',
               'Then the title screen and the attract cycle. Press F1 to start the game.',
               'F1 only works while the start screen is up. If a demonstration match is playing, keep pressing F1 — pressing it during a match starts story mode instead.',
-              'On the on-screen keyboard, F1 lives in the Fn layer. On a Bluetooth or USB keyboard, press F1 directly: WhereQ-DOSBox forwards hardware keys into DOSBox.',
+              'On the on-screen keyboard, F1 lives in the Fn layer. On a Bluetooth or USB keyboard, press F1 directly: WhereQ-DOSBox forwards hardware keys into DOSBox - and since A-DOS 1.0.1.5, the app on Google Play, does too.',
             ],
           },
           {
@@ -441,7 +441,7 @@ export const PLAYED_GAMES: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: 'That setup screen is worth knowing. CONTROL 1: KEYBOARD is where every action is bound: the game asks you to press the key for UP, for DOWN, for LEFT, for RIGHT, then HIGH PUNCH, LOW PUNCH, BLOCK, HIGH KICK and LOW KICK, and whatever you press is what it uses. Because WhereQ-DOSBox forwards a hardware keyboard into DOSBox, you can bind any key you like. The same screen sets the difficulty (VERY EASY to VERY HARD), the speed (LOW (386) or HIGH (486)), the sound card (NO SOUND, SPEAKER, ADLIB, ROLAND, SOUND BLASTER, or ROLAND & SBLASTER) and the control device.',
+            text: 'That setup screen is worth knowing. CONTROL 1: KEYBOARD is where every action is bound: the game asks you to press the key for UP, for DOWN, for LEFT, for RIGHT, then HIGH PUNCH, LOW PUNCH, BLOCK, HIGH KICK and LOW KICK, and whatever you press is what it uses. Because WhereQ-DOSBox forwards a hardware keyboard into DOSBox - and since A-DOS 1.0.1.5, the app on Google Play, does too - you can bind any key you like. The same screen sets the difficulty (VERY EASY to VERY HARD), the speed (LOW (386) or HIGH (486)), the sound card (NO SOUND, SPEAKER, ADLIB, ROLAND, SOUND BLASTER, or ROLAND & SBLASTER) and the control device.',
           },
           {
             kind: 'paragraph',

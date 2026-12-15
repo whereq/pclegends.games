@@ -1923,4 +1923,4 @@ export const DOS_GAME_UPDATED: Record<string, string> = {
  * way it compares the modules it owns. The hash tells it whether they moved:
  * the same hash, the same date.
  */
-export const DOS_PLAYED_SOURCE_HASH = 'sha256:df9215aced4b3b2cadae9d02d3dba64cff124fed56ceb418031a2dbac0f69cf2';
+export const DOS_PLAYED_SOURCE_HASH = 'sha256:0caa1d4dd1bf906e8beabca414899d80858a51a214060dd77287b268082cfa44';

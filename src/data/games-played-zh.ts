@@ -417,7 +417,7 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
               '第一个画面：一个防复制提示，要你输入一个词。随便输入什么再按回车——它什么都收。',
               '然后是标题画面和演示循环。按 F1 开始游戏。',
               'F1 只在开始画面上有效。如果正在播放演示比赛，就一直按 F1——在比赛进行中按 F1 会直接进入故事模式。',
-              '在屏幕键盘上，F1 在 Fn 层里。用蓝牙或 USB 键盘时直接按 F1：WhereQ-DOSBox 会把硬件按键转发进 DOSBox。',
+              '在屏幕键盘上，F1 在 Fn 层里。用蓝牙或 USB 键盘时直接按 F1：WhereQ-DOSBox 会把硬件按键转发进 DOSBox，Play 商店上那个 A-DOS 从 1.0.1.5 起也一样。',
             ],
           },
           {
@@ -426,7 +426,7 @@ export const PLAYED_GAMES_ZH: AtlasEntry[] = [
           },
           {
             kind: 'paragraph',
-            text: '那个设置画面值得记住。CONTROL 1: KEYBOARD 是所有操作绑定的位置：游戏会请你按上、下、左、右的键，然后依次是高拳、低拳、防御、高踢、低踢，你按什么它就用什么。因为 WhereQ-DOSBox 会把硬件键盘转发进 DOSBox，你可以绑定任何你想要的键。同一块屏幕上还能设置难度（VERY EASY 到 VERY HARD）、速度（LOW (386) 或 HIGH (486)）、声卡（NO SOUND、SPEAKER、ADLIB、ROLAND、SOUND BLASTER 或 ROLAND & SBLASTER）以及操作设备。',
+            text: '那个设置画面值得记住。CONTROL 1: KEYBOARD 是所有操作绑定的位置：游戏会请你按上、下、左、右的键，然后依次是高拳、低拳、防御、高踢、低踢，你按什么它就用什么。因为 WhereQ-DOSBox 会把硬件键盘转发进 DOSBox——Play 商店上那个 A-DOS 从 1.0.1.5 起也一样——你可以绑定任何你想要的键。同一块屏幕上还能设置难度（VERY EASY 到 VERY HARD）、速度（LOW (386) 或 HIGH (486)）、声卡（NO SOUND、SPEAKER、ADLIB、ROLAND、SOUND BLASTER 或 ROLAND & SBLASTER）以及操作设备。',
           },
           {
             kind: 'paragraph',
