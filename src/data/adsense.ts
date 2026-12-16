@@ -34,6 +34,19 @@ export const ADSENSE_CLIENT = 'ca-pub-8075492281741045';
 /** True once a real publisher ID is in place. */
 export const ADSENSE_ENABLED = /^ca-pub-\d+$/.test(ADSENSE_CLIENT);
 
+/**
+ * Whether the visible ad units are shown.
+ *
+ * The loader and the account meta tag below stay in the head either way:
+ * they are what the AdSense reviewer reads, and a site whose served pages
+ * carry no ad code is turned away on that technicality alone. The units
+ * themselves are a separate decision — they earn nothing while the site is
+ * not approved, because Google answers every request with nothing — so they
+ * are switched off until the review comes back. The slot ids are left as
+ * they are; flip this to `true` and the three spots light up again.
+ */
+export const ADSENSE_UNITS_ENABLED = false;
+
 /** Google's loader. The publisher ID rides along in the query string. */
 export const ADSENSE_SCRIPT_SRC =
   'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' +
@@ -99,9 +112,14 @@ export type AdSlotName = keyof typeof ADSENSE_SLOTS;
 /**
  * Whether a named spot has a real unit behind it.
  *
- * True only when ads are on at all (a publisher id is set) and the spot
- * carries a numeric slot id. `<AdSlot>` asks this before it renders anything.
+ * True only when ads are on at all (a publisher id is set), the units are
+ * switched on, and the spot carries a numeric slot id. `<AdSlot>` asks this
+ * before it renders anything.
  */
 export function hasAdSlot(name: AdSlotName): boolean {
-  return ADSENSE_ENABLED && /^\d+$/.test(ADSENSE_SLOTS[name]);
+  return (
+    ADSENSE_ENABLED &&
+    ADSENSE_UNITS_ENABLED &&
+    /^\d+$/.test(ADSENSE_SLOTS[name])
+  );
 }

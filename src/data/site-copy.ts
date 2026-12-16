@@ -605,6 +605,13 @@ const en: SiteCopy = {
       {
         date: '2026-12-15',
         dateLabel: '15 Dec 2026',
+        title: 'The ad placements are switched off',
+        body:
+          'The three ad placements — the front page, the catalogue and the foot of a game page — no longer render. Google has not approved the site for ad serving, so every one of them came back empty; the loader stays in the page, so a review can still read the ad code. They come back when the site is approved.',
+      },
+      {
+        date: '2026-12-15',
+        dateLabel: '15 Dec 2026',
         title: 'The thump after a beep is gone',
         body:
           'WhereQ-DOSBox 1.0.0.28 is out, and it is all sound. Two fixes in the emulator core. The PC speaker now gates to silence instead of to a low DC step: turning the speaker off used to leave a -15% FS step behind every beep, and the walk that took it away took about 4.5 seconds, which is the thump that followed every sound effect. And a channel that runs at another rate is interpolated again — the OPL and the PC speaker run at 44100 Hz while the mixer runs at 48000 Hz, and the resampler was holding every third sample instead of interpolating, which threw the carrier’s images back into the audio band and roughened every sustained FM note. Nothing in the app changed and nothing has to be configured; the APK installs over 1.0.0.27 as it is.',
@@ -1201,6 +1208,13 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-15',
+        dateLabel: '2026年12月15日',
+        title: '广告位关掉了',
+        body:
+          '三个广告位——首页、目录页和游戏页正文的末尾——不再渲染。Google 还没有批准本站投放广告，所以这三个位置本来也一直是空的；页面里的加载脚本仍然保留，审核仍然读得到广告代码。等站点通过审核，它们会再打开。',
+      },
       {
         date: '2026-12-15',
         dateLabel: '2026年12月15日',
