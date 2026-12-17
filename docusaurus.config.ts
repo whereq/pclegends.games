@@ -274,6 +274,14 @@ async function createConfig(): Promise<Config> {
           { to: '/contact', label: 'Contact', position: 'left' },
           { to: '/privacy', label: 'Privacy', position: 'left' },
           {
+            // The one call to action in the bar: the way to support the
+            // archive. Styled as an amber outline button (custom.css).
+            to: '/support',
+            label: '☕ Support',
+            position: 'right',
+            className: 'navbar-support',
+          },
+          {
             // The language switch: two buttons, EN and 中, with the one
             // being read lit. A dropdown with two entries in it costs a
             // click to say what a pair of buttons says at a glance.
@@ -299,7 +307,7 @@ async function createConfig(): Promise<Config> {
         // footer is a single line, and this one is the same.
         links: [],
         copyright:
-          'Copyright © 2026 WhereQ Inc. · <a href="/whats-new/">What’s New</a> · <a href="/privacy/">Privacy Policy</a> · <a href="https://buymeacoffee.com/whereq" target="_blank" rel="noopener noreferrer">☕ Support the archive</a>',
+          'Copyright © 2026 WhereQ Inc. · <a href="/whats-new/">What’s New</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/support/">☕ Support the archive</a>',
       },
       prism: {
         theme: prismThemes.vsDark,

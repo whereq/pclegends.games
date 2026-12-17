@@ -394,6 +394,25 @@
   color: var(--pcl-body);
 }
 
+/* ── Support the archive — a slim strip under the A-DOS panel ── */
+.support {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0 0 40px;
+  padding: 16px 24px;
+  border: 1px dashed var(--pcl-amber);
+  background: var(--pcl-bg-1);
+}
+.supportBody { flex: 1 1 auto; min-width: 0; }
+.supportText {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--pcl-body);
+}
+.support .btn { flex: 0 0 auto; }
+
 /* ── Responsive ───────────────────────────────────────────── */
 @media (max-width: 768px) {
   .page { padding: 20px 20px 64px; }
@@ -402,5 +421,6 @@
   .specRow { border-right: 0; }
   .btn { flex: 1 1 auto; justify-content: center; }
   .ados { flex-direction: column; gap: 12px; padding: 18px; }
+  .support { flex-direction: column; align-items: stretch; gap: 12px; padding: 16px 18px; }
   .adosMark { width: 44px; height: 44px; }
 }

@@ -1,0 +1,64 @@
+/* The /support page. Layout comes from about.module.css; this is the cards. */
+
+.platforms {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.platform {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 20px 22px;
+  background: var(--pcl-bg-2);
+  border: 1px solid var(--pcl-border);
+  border-left: 4px solid var(--pcl-amber);
+  border-radius: 2px;
+  color: var(--pcl-body);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.platform:hover {
+  border-color: var(--pcl-amber);
+  color: var(--pcl-body);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.platformName {
+  font-family: var(--pcl-font-cond);
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--pcl-ink);
+}
+
+.platformNote {
+  font-size: 15px;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.platformGo {
+  font-family: var(--pcl-font-mono);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--pcl-amber);
+}
+
+.list {
+  margin: 0;
+  padding-left: 1.2em;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.list li {
+  margin-bottom: 8px;
+}

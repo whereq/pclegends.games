@@ -34,5 +34,9 @@
   "item.label.Privacy": {
     "message": "隐私",
     "description": "Navbar item with label Privacy"
+  },
+  "item.label.☕ Support": {
+    "message": "☕ 支持",
+    "description": "Navbar item with label ☕ Support"
   }
 }

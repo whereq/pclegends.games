@@ -290,6 +290,17 @@ export default function DosGamePage({
             </div>
           </aside>
 
+          {/* ── Support the archive — leads to /support ── */}
+          <aside className={styles.support}>
+            <div className={styles.supportBody}>
+              <p className={styles.adosKicker}>{copy.game.support.kicker}</p>
+              <p className={styles.supportText}>{copy.game.support.text}</p>
+            </div>
+            <Link className={`${styles.btn} ${styles.btnAdos}`} to="/support/">
+              {copy.game.support.button}
+            </Link>
+          </aside>
+
           <AdSlot name="gameInArticle" format="in-article" />
 
           <section className={styles.section}>

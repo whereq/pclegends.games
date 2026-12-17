@@ -99,6 +99,12 @@ export type SiteCopy = {
       text: string;
       button: string;
     };
+    /** The "support the archive" card near the foot of every game page. */
+    support: {
+      kicker: string;
+      text: string;
+      button: string;
+    };
   };
   played: {
     title: string;
@@ -204,6 +210,21 @@ export type SiteCopy = {
     heading: string;
     body: string;
     cta: string;
+  };
+  /** The /support page. The platforms themselves are in `data/support.ts`. */
+  support: {
+    title: string;
+    description: string;
+    eyebrow: string;
+    heading: string;
+    lead: string;
+    waysTitle: string;
+    platformNotes: Record<'afdian' | 'buymeacoffee' | 'kofi' | 'github', string>;
+    open: string;
+    whyTitle: string;
+    why: string[];
+    otherTitle: string;
+    other: string[];
   };
   notFound: {
     eyebrow: string;
@@ -332,6 +353,11 @@ const en: SiteCopy = {
       text: 'A-DOS runs DOS bundles like this one on an Android phone or tablet: download the zip, import it, press Play. Game Mode lays a gamepad over the screen, every button can be taught the keys a game reads, and a save state freezes the whole machine. One purchase on Google Play, and every later update is included.',
       button: 'Get A-DOS on Google Play',
     },
+    support: {
+      kicker: 'Support the archive',
+      text: 'PC Legends is free, with no account and nothing held back. If this page saved you an evening of fiddling, a coffee keeps the next one coming.',
+      button: '☕ Support the archive',
+    },
   },
   played: {
     title: 'Played through',
@@ -394,7 +420,7 @@ const en: SiteCopy = {
       {
         title: 'Keeping it running',
         paragraphs: [
-          'PC Legends has no paywall, no account and, for now, no ads. The domain, the hosting and the hours that go into playing a game through and writing down what worked are paid for out of pocket. If the archive has been useful to you, you can [buy WhereQ a coffee](https://buymeacoffee.com/whereq) — it keeps the pages coming. The same link is in the footer of every page. Nothing on the site changes for anyone who does or does not.',
+          'PC Legends has no paywall, no account and, for now, no ads. The domain, the hosting and the hours that go into playing a game through and writing down what worked are paid for out of pocket. If the archive has been useful to you, you can [chip in on the support page](/support/) — it keeps the pages coming. A ☕ Support button sits in the header of every page. Nothing on the site changes for anyone who does or does not.',
         ],
       },
       {
@@ -679,8 +705,8 @@ const en: SiteCopy = {
         dateLabel: '17 Dec 2026',
         title: 'A way to support the archive',
         body:
-          'The footer of every page now carries a ☕ Support the archive link, to WhereQ’s page on Buy Me a Coffee, and the About page has a short section on what keeps the site running. The site stays free, with no account and nothing held back; the link is there for anyone who has found it useful and wants to say so. It opens Buy Me a Coffee in a new tab — nothing from that site loads on these pages.',
-        link: {label: 'Read the About page', href: '/about/'},
+          'There is now a page that says how to support PC Legends, and a ☕ Support button in the header of every page that opens it. Each game page carries a short card near its foot that points the same way, and so does the footer. The support page lists where to chip in — Buy Me a Coffee today, with more on the way — what the money goes to, and the ways to help that cost nothing. The site stays free, with no account and nothing held back; the platforms open in a new tab, and nothing from them loads on these pages.',
+        link: {label: 'Open the support page', href: '/support/'},
       },
       {
         date: '2026-12-17',
@@ -898,6 +924,34 @@ const en: SiteCopy = {
     body: 'The resources page was renamed. Everything it held — the two players, the WhereQ-DOSBox walkthrough, and the Chinese collections the bundles are gathered from — lives on the playground now.',
     cta: 'Open the playground',
   },
+  support: {
+    title: 'Support the archive',
+    description:
+      'PC Legends is free, with no account and no paywall. If it has been useful to you, here is how to chip in towards the domain, the hosting and the hours of playing games through.',
+    eyebrow: 'Support',
+    heading: 'Keep the archive running',
+    lead: 'Every page here is free to read and every download is free to fetch. There is no account, no paywall and, for now, no ads. If the archive has saved you some time — or brought back a game you had forgotten — this is how to say so.',
+    waysTitle: 'Ways to chip in',
+    platformNotes: {
+      buymeacoffee: 'A one-off coffee, or a monthly one. Card, Apple Pay or Google Pay; no account needed.',
+      kofi: 'A one-off tip with no fee taken from it. Card or PayPal.',
+      github: 'For readers who live on GitHub: a one-off or monthly sponsorship, billed with your GitHub account.',
+      afdian: 'For readers in China: WeChat Pay or Alipay, one-off or monthly.',
+    },
+    open: 'Open',
+    whyTitle: 'Where it goes',
+    why: [
+      'The domain and the hosting, so 1,898 pages and their downloads stay up.',
+      'The hours of playing a game through, finding the launcher and the key that works, and writing it down — the pages on the [played-through shelf](/played/) are the ones that cost the most.',
+      'The players: [WhereQ-DOSBox](/playground/) is open source and its builds are free.',
+    ],
+    otherTitle: 'Other ways that help as much',
+    other: [
+      'Got a game running that its page says nothing about? Leave a comment at the foot of the page — the next reader will find it.',
+      'Found a broken download or a wrong fact? Write to [whereq@gmail.com](mailto:whereq@gmail.com).',
+      'Tell somebody who still remembers these games.',
+    ],
+  },
   notFound: {
     eyebrow: 'Page not found',
     command: 'TYPE THIS-PAGE.HTM',
@@ -1025,6 +1079,11 @@ const zhCN: SiteCopy = {
       text: 'A-DOS 能在 Android 手机或平板上运行像这样的 DOS 游戏包：下载 zip，导入，按 Play。游戏模式会在屏幕上铺一个手柄，每个按键都能改成游戏真正读的键，存档状态能把整台机器冻结下来。在 Google Play 上一次购买，以后的每次更新都包含在内。',
       button: '在 Google Play 获取 A-DOS',
     },
+    support: {
+      kicker: '支持本站',
+      text: 'PC Legends 免费，不需要账号，也没有任何内容被扣着。如果这一页帮你省了一晚上的折腾，请杯咖啡，下一页就能接着写下去。',
+      button: '☕ 支持本站',
+    },
   },
   played: {
     title: '已通关',
@@ -1087,7 +1146,7 @@ const zhCN: SiteCopy = {
       {
         title: '让它继续运转',
         paragraphs: [
-          'PC Legends 不收费、不需要账号，目前也没有广告。域名、托管，以及把一款游戏玩通并把可行的办法写下来所花的时间，都是自掏腰包。如果这个归档对你有用，可以[请 WhereQ 喝杯咖啡](https://buymeacoffee.com/whereq)——它让新页面继续写下去。每个页面的页脚都有同一个链接。无论支持与否，网站对谁都一样。',
+          'PC Legends 不收费、不需要账号，目前也没有广告。域名、托管，以及把一款游戏玩通并把可行的办法写下来所花的时间，都是自掏腰包。如果这个归档对你有用，可以在[支持页面](/support/)出一份力——它让新页面继续写下去。每个页面的顶栏都有一个「☕ 支持」按钮。无论支持与否，网站对谁都一样。',
         ],
       },
       {
@@ -1372,8 +1431,8 @@ const zhCN: SiteCopy = {
         dateLabel: '2026年12月17日',
         title: '可以支持这个归档了',
         body:
-          '现在每个页面的页脚都有一个「☕ 支持本站」链接，指向 WhereQ 在 Buy Me a Coffee 上的页面；关于页也多了一小节，说明是什么在维持这个网站。网站照旧免费，不需要账号，也没有任何内容被扣着；这个链接只是留给觉得它有用、想表示一下的人。它会在新标签页打开 Buy Me a Coffee——这些页面本身不加载那个网站的任何东西。',
-        link: {label: '看关于页', href: '/about/'},
+          '现在有一个页面写明怎样支持 PC Legends，每个页面的顶栏都多了一个「☕ 支持」按钮通往那里。每个游戏页面靠近底部有一张小卡片指向同一个地方，页脚也是。支持页面列出了可以出力的地方——目前是 Buy Me a Coffee，爱发电等平台随后就到——钱用在哪里，以及不花钱也同样有帮助的方式。网站照旧免费，不需要账号，也没有任何内容被扣着；这些平台都在新标签页打开，这些页面本身不加载它们的任何东西。',
+        link: {label: '打开支持页面', href: '/support/'},
       },
       {
         date: '2026-12-17',
@@ -1590,6 +1649,34 @@ const zhCN: SiteCopy = {
     heading: '这个页面现在是游乐场',
     body: '资源页面改了名。它原本装着的东西——两个播放器、WhereQ-DOSBox 的走查，以及收集游戏包的那几个中文合集——现在都在游乐场上了。',
     cta: '进入游乐场',
+  },
+  support: {
+    title: '支持本站',
+    description:
+      'PC Legends 免费，不需要账号，没有付费墙。如果它对你有用，这里写着怎样为域名、托管和玩通游戏所花的时间出一份力。',
+    eyebrow: '支持',
+    heading: '让这个归档继续运转',
+    lead: '这里每一页都免费看，每一个下载都免费拿。不需要账号，没有付费墙，目前也没有广告。如果这个归档帮你省了时间——或者让你找回了一款早已忘记的游戏——可以在这里表示一下。',
+    waysTitle: '支持的方式',
+    platformNotes: {
+      buymeacoffee: '一次性或按月请一杯咖啡。银行卡、Apple Pay 或 Google Pay，不需要注册。',
+      kofi: '一次性打赏，平台不从中抽成。银行卡或 PayPal。',
+      github: '给常用 GitHub 的读者：一次性或按月赞助，用 GitHub 账号结算。',
+      afdian: '给国内读者：微信支付或支付宝，一次性或按月都可以。',
+    },
+    open: '前往',
+    whyTitle: '钱用在哪里',
+    why: [
+      '域名和托管，让 1,898 个页面和它们的下载一直在线。',
+      '把一款游戏玩通、找到能用的启动文件和按键、再把它写下来所花的时间——[已通关书架](/played/)上的页面最费工夫。',
+      '播放器：[WhereQ-DOSBox](/playground/) 是开源的，它的安装包免费。',
+    ],
+    otherTitle: '同样有帮助的其他方式',
+    other: [
+      '把一款游戏跑起来了，而它的页面没写？在页面底部留条评论——下一位读者会看到。',
+      '发现下载坏了或者信息写错了？写信到 [whereq@gmail.com](mailto:whereq@gmail.com)。',
+      '告诉一个还记得这些游戏的人。',
+    ],
   },
   notFound: {
     eyebrow: '找不到页面',
