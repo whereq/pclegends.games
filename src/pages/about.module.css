@@ -332,6 +332,22 @@
   flex-direction: column;
   gap: 28px;
 }
+/* The walkthrough runs in blocks: the route on the current build, then the
+   same route in the builds before it. */
+.walkGroup {
+  margin-top: 36px;
+}
+.walkGroupTitle {
+  margin: 0;
+  font-family: var(--pcl-font-mono);
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pcl-amber);
+}
+.walkFrame {
+  list-style: none;
+}
 /* The walkthrough's own notes — what the current release changed. */
 .walkNotes {
   margin: 24px 0 0;

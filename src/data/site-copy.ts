@@ -149,7 +149,12 @@ export type SiteCopy = {
     walkIntro: string;
     /** The walkthrough's own notes: what the current release changed. */
     walkNotes: {title: string; body: string}[];
-    walk: {img: string; caption: string; portrait?: boolean}[];
+    /**
+     * The walkthrough's frames. A frame may carry the heading of the block
+     * it opens: the route on the current build first, then the same route
+     * in the builds before it.
+     */
+    walk: {img: string; caption: string; portrait?: boolean; heading?: string}[];
   };
   /**
    * The /whats-new page: the site's own history, newest first.
@@ -500,7 +505,7 @@ const en: SiteCopy = {
     runTitle: 'Two ways to run these games',
     walkTitle: 'A run through WhereQ-DOSBox',
     walkIntro:
-      'The whole route in, on WhereQ-DOSBox 1.0.0.26, using 偷金子 (Lode Runner) — the game the front page shows. Import the bundle, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a one-letter profile button and a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled. The on-screen keyboard carries a ⇄ key that trades the arrow pad and the action keys between the two thumbs, and every button — and the D-pad — can be taught the keys this game reads: the Action profile carries six buttons instead of four, a button can be taught a combo like Ctrl+1, and even Y and X can be given another key.',
+      'The whole route in, on WhereQ-DOSBox 1.0.0.28 — the signed APK comes from the card at the top of this page, not from a store — using 偷金子 (Lode Runner), the game the front page shows, and 决战富士山 (Karateka). Take a bundle from the archive, install it, press Play, and you are in; Game Mode lays a d-pad and mouse over the screen, with a one-letter profile button and a green save chip — a floppy-disk icon — in the top bar, and the emulator keeps running when you switch away. Save states freeze the whole machine — five slots, each one stamped with the time it was made — and a folder of your own keeps them safe when the app is uninstalled. The on-screen keyboard carries a ⇄ key that trades the arrow pad and the action keys between the two thumbs, and every button — and the D-pad — can be taught the keys this game reads: the Action profile carries six buttons instead of four, a button can be taught a combo like Ctrl+1, and even Y and X can be given another key. The first pictures are the route as 1.0.0.28 walks it; the older ones after them are the same tour in the builds before it, where a few corners are still different.',
     walkNotes: [
       {
         title: 'Game Mode is entered with a code, and left with another',
@@ -530,7 +535,7 @@ const en: SiteCopy = {
       {
         title: 'The buttons can be taught the keys this game reads',
         body:
-          '偷金子 (Lode Runner) moves on I J K L, and the gamepad had no way to say so. Now every button — and the D-pad — can be taught the keys a game actually reads, and the choice is remembered per game. Long-press the gold profile button and choose "Remap buttons & D-pad…"; the screen enters remap mode with a banner that says *Tap a button or the D-pad to remap*, and the things you can change are outlined in gold. Tap the D-pad and its four directions come up one at a time — set one to **I** and the pad switches to **CUSTOM**, each arm showing the key it sends, with a diagonal firing the two neighbours. A button’s own list carries one more entry, **⌨ Press a key…**: the keyboard comes up, you tap the key you want, and it is bound, while **Cancel** leaves the old mapping exactly as it was. The D-pad’s output button — **ARROWS**, **NUMPAD**, **WASD** — now has a fourth setting, **CUSTOM**, for the games that steer on other keys.',
+          '偷金子 (Lode Runner) moves on I J K L, and the gamepad had no way to say so. Now every button — and the D-pad — can be taught the keys a game actually reads, and the choice is remembered per game. Long-press the gold profile button and choose "Remap buttons & D-pad…"; the screen enters remap mode with a banner that says *Tap a button or the D-pad to remap*, and the things you can change are outlined in gold — while that mode is on, the same row of the profile picker reads "Done remapping", so the mode always has a way out. Tap the D-pad and its four directions come up one at a time — set one to **I** and the pad switches to **CUSTOM**, each arm showing the key it sends, with a diagonal firing the two neighbours. A button’s own list carries one more entry, **⌨ Press a key…**: the keyboard comes up, you tap the key you want, and it is bound, while **Cancel** leaves the old mapping exactly as it was. The D-pad’s output button — **ARROWS**, **NUMPAD**, **WASD** — now has a fourth setting, **CUSTOM**, for the games that steer on other keys.',
       },
       {
         title: 'The Action profile has six buttons, and a button can hold two keys at once',
@@ -542,9 +547,38 @@ const en: SiteCopy = {
         body:
           'The on-screen keyboard can be taught too: **File → Config → Remap keyboard keys** puts it in remap mode, a banner says *Remap: tap a key, then pick what it sends*, and the ordinary keys light up while the modifiers go dim. Tap the key you want to change, pick what it should send, and the key shows the new one — **Reset to default** puts it back. **Done** (or Back) leaves remap mode and the keys type again. The mapping is remembered per game, like the rest of them.',
       },
+      {
+        title: 'The sound went quiet and clean in 1.0.0.28',
+        body:
+          'The current release changed no feature and two sounds. The PC speaker now gates to silence instead of to a low DC step: turning the speaker off used to leave a -15% FS step behind every beep, and the walk that took it away took about 4.5 seconds, which is the thump that followed every sound effect. And a channel that runs at another rate is interpolated again — the OPL and the PC speaker run at 44100 Hz while the mixer runs at 48000 Hz, and the resampler was holding every third sample instead of interpolating, which threw the carrier’s images back into the audio band and roughened every sustained FM note. Nothing in the app changed and nothing has to be configured. The save-state format did not change either, so every save written by the earlier releases still loads, and the APK is signed with the same key, so it installs over 1.0.0.27.',
+      },
     ],
     walk: [
-      {img: '/img/playground/01-files-panel-empty.png', caption: 'A fresh install: the Files panel is empty, and the gold “Install a bundle (.zip)” button starts the import.'},
+      {img: '/img/playground/v2/01-playground.png', caption: 'The WhereQ-DOSBox card at the top of this page: what the app is, the link to its source on GitHub, and the ↓ Download the APK button — the signed build, fetched from here rather than from a store.', portrait: true, heading: 'The route, on 1.0.0.28'},
+      {img: '/img/playground/v2/02-pclegends-home.png', caption: 'The archive behind it: 1,898 DOS bundles, each one with a page of its own — the file list, the dates, the entry point and the checksum, read out of the bundle itself.', portrait: true},
+      {img: '/img/playground/v2/03-pclegends-bundle.png', caption: 'The page of one game — 偷金子 (Lode Runner), the gold collector — with the download for its bundle on the same page, and the command that imports it.', portrait: true},
+      {img: '/img/playground/v2/04-launcher-icon.png', caption: 'The WhereQ-DOSBox icon on the home screen: the >_ mark, and the app it opens.', portrait: true},
+      {img: '/img/playground/v2/05-files-panel-empty.png', caption: 'The first run: the Files panel is empty, and the gold Install a bundle (.zip) button is the whole of the setup. The version is written at the bottom of the panel — WhereQ-DOSBox 1.0.0.28.'},
+      {img: '/img/playground/v2/06-picker-download.png', caption: 'Android\'s own file picker, on Downloads, with tou-jin-zi.zip selected — the bundle you just took from the game\'s page.', portrait: true},
+      {img: '/img/playground/v2/07-bundle-installed.png', caption: 'Installed: the entry point LR.COM, the size, and the Play / States / Launch… / Remove buttons. The app says it stays installed, and the version is printed at the bottom of the panel.'},
+      {img: '/img/playground/v2/08-dos-prompt.png', caption: 'The DOSBox banner and the C:\> prompt, with the on-screen keyboard beneath it.'},
+      {img: '/img/playground/v2/09-game-running.png', caption: '偷金子 (Lode Runner) running inside WhereQ-DOSBox, framed by the on-screen keyboard. Nothing comes over a network: the app asks for no internet permission at all.'},
+      {img: '/img/playground/v2/10-game-mode-hint.png', caption: 'The first time Game Mode opens, it says where the mapping lives: every button — and the D-pad — can be mapped to the keys this game reads. Behind the dialog the Hybrid profile is already up.'},
+      {img: '/img/playground/v2/11-game-mode-hybrid.png', caption: 'Game Mode, Hybrid profile: the 8-way d-pad, L/R-CLICK and the trackball — and in the top bar the gold profile button carrying its letter H, the green save chip (the floppy-disk icon), and the ESC chip.'},
+      {img: '/img/playground/v2/12-game-mode-action.png', caption: 'The Action profile: six buttons down the right — USE, ENT, JUMP, E, the gold FIRE and R — each one showing the key it sends. The profile button now shows its letter A.'},
+      {img: '/img/playground/v2/13-combo-builder.png', caption: 'The combo builder: tick the modifiers to hold — Ctrl, Alt or Shift — and then pick the base key.'},
+      {img: '/img/playground/v2/14-combo-applied.png', caption: 'The button now sends Ctrl+1, and says so in short: C-1.'},
+      {img: '/img/playground/v2/15-dpad-custom.png', caption: 'The D-pad set to CUSTOM: the chip says CUSTOM, and each arm shows the key it sends — up is I now.'},
+      {img: '/img/playground/v2/16-key-remap-modal.png', caption: 'The on-screen keyboard in remap mode: the banner says Remap: tap a key, then pick what it sends, the ordinary keys are lit and the modifiers are dim.'},
+      {img: '/img/playground/v2/17-key-remap-action.png', caption: 'In Action mode every button on the gamepad opens the same sheet: Reset to default, ⌨ Press a key…, Ctrl / Alt / Shift + key… (combo), and the curated keys it can send — SPACE and ENT here.'},
+      {img: '/img/playground/v2/18-key-capture.png', caption: 'Press a key… brings up the keyboard in capture mode: a banner asks you to press a key, and Cancel leaves the old mapping alone.'},
+      {img: '/img/playground/v2/19-key-remap-mapped.png', caption: 'Six buttons taught the letters 决战富士山 (Karateka) reads — Q, A and Z down the left, W, S and X down the right — with the game behind them.'},
+      {img: '/img/playground/v2/20-states-slot.png', caption: 'The Save states sheet over the running game: five slots, each with its own Save and Load, and each stamped with the time it was made — here Slot 1 · 1 minute ago, the rest empty.'},
+      {img: '/img/playground/v2/21-saves-offer.png', caption: 'After the first save, the app asks whether to keep a second copy of your saves in a folder of your own.'},
+      {img: '/img/playground/v2/22-folder-permission.png', caption: 'Android will not hand an app the whole Download folder, so the app asks for one of its own — and then for access to it.', portrait: true},
+      {img: '/img/playground/v2/23-config-dialog.png', caption: 'The Saves folder dialog in Config: a folder is set, every save-state is mirrored into it compressed, and Change folder is there to set another.'},
+      {img: '/img/playground/v2/24-files-panel-resume.png', caption: 'The Files panel carries a green Resume line — jue-zhan-fu-shi-shan · slot 1 · 2 minutes ago — so a save survives leaving the app, and it says how old it is.'},
+      {img: '/img/playground/01-files-panel-empty.png', caption: 'A fresh install: the Files panel is empty, and the gold “Install a bundle (.zip)” button starts the import.', heading: 'The same route, in the builds before it'},
       {img: '/img/playground/02-picker-download.png', caption: 'The Android file picker on Downloads, with tou-jin-zi.zip selected — the bundle the PC Legends page for 偷金子 (Lode Runner) links to.', portrait: true},
       {img: '/img/playground/03-bundle-installed.png', caption: 'Installed: its entry point LR.COM, its size, and the Play / States / Launch… / Remove buttons.'},
       {img: '/img/playground/04-notification-permission.png', caption: 'Android asks once whether the app may send notifications — the foreground service needs them, and nothing else is asked.'},
@@ -602,6 +636,14 @@ const en: SiteCopy = {
     lead:
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
+      {
+        date: '2026-12-16',
+        dateLabel: '16 Dec 2026',
+        title: 'The Playground walks the app the way 1.0.0.28 does it',
+        body:
+          'The Playground page still said its walkthrough was on WhereQ-DOSBox 1.0.0.26, and its pictures were the ones taken when that was the current build. The first twenty-four frames are now the route as 1.0.0.28 walks it: the signed APK fetched from the card at the top of the page, the bundle installed, the game running, the gamepad, the six buttons taught the letters 决战富士山 (Karateka) reads, the save states, the saves folder, and the Resume line that says how old a save is. The version is written where the app writes it — the Files panel says WhereQ-DOSBox 1.0.0.28 at the bottom. The forty-five older pictures stay below them, in the builds that came before, under a heading that says so. And a note about 1.0.0.28 itself joins the notes: the thump after every beep is gone, and the sustained FM notes no longer sound rough.',
+        link: {label: 'Read the Playground page', href: '/playground/'},
+      },
       {
         date: '2026-12-16',
         dateLabel: '16 Dec 2026',
@@ -1114,7 +1156,7 @@ const zhCN: SiteCopy = {
     runTitle: '跑这些游戏的两种方式',
     walkTitle: '走一遍 WhereQ-DOSBox',
     walkIntro:
-      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.26，用的是 偷金子（Lode Runner）——首页展示的那款游戏。导入游戏包、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里是一个只写字母的档案按钮和一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。屏幕键盘上有一个 ⇄ 键，能把方向键和功能键在两只拇指之间对调；而手柄上的每一个按键——以及方向键本身——都能改成这个游戏真正在读的键：Action 档案的按键从四个变成六个，一个按键还能绑成 Ctrl+1 这样的组合，连 Y 与 X 也能改成别的键。',
+      '完整的进入路线，基于 WhereQ-DOSBox 1.0.0.28——签名 APK 就来自这一页顶上的那张卡片，不是应用商店——用的是 偷金子（Lode Runner，也就是首页展示的那款）和 决战富士山（Karateka）。从档案馆取一个游戏包、装进应用、按下 Play，就进去了；「游戏模式」会在画面上叠一层方向键和鼠标，顶栏里是一个只写字母的档案按钮和一个绿色的存档键（软盘图标），而你切换到别的应用时，模拟器仍在后台继续运行。存档把整台机器冻住——五个档位，每个都标着保存时的时间——而你自己选的那个文件夹，会在应用被卸载之后把它们保住。屏幕键盘上有一个 ⇄ 键，能把方向键和功能键在两只拇指之间对调；而手柄上的每一个按键——以及方向键本身——都能改成这个游戏真正在读的键：Action 档案的按键从四个变成六个，一个按键还能绑成 Ctrl+1 这样的组合，连 Y 与 X 也能改成别的键。前面这些图是 1.0.0.28 一步步走出来的路线，后面那些是同一条路线在更早的版本里的样子，还有几处边角至今不同。',
     walkNotes: [
       {
         title: '游戏模式要用暗号进去，也要用暗号出来',
@@ -1144,7 +1186,7 @@ const zhCN: SiteCopy = {
       {
         title: '按键可以改成这个游戏在读的键',
         body:
-          '偷金子（Lode Runner）用 I J K L 移动，而手柄以前没法说出这件事。现在每个按键——以及方向键——都能改成游戏真正在读的键，而且按游戏记住。长按那个金色档案按钮，选择 **Remap buttons & D-pad…**，屏幕就进入改键模式：顶上写着 *Tap a button or the D-pad to remap*，能改的东西都镀着金边。点方向键，它的四个方向会一个一个列出来——把其中一个设成 **I**，方向键就切到 **CUSTOM**，每条臂都写着自己要送的键，而斜方向会同时送出相邻两个键。某个按键自己的列表里还多了一项 **⌨ Press a key…**：键盘会弹出来，你点哪个键，它就绑上哪个键；**Cancel** 会让原来的映射原封不动。方向键那个输出按钮——**ARROWS**、**NUMPAD**、**WASD**——现在多了第四种设置 **CUSTOM**，给那些用别的键走路的游戏。',
+          '偷金子（Lode Runner）用 I J K L 移动，而手柄以前没法说出这件事。现在每个按键——以及方向键——都能改成游戏真正在读的键，而且按游戏记住。长按那个金色档案按钮，选择 **Remap buttons & D-pad…**，屏幕就进入改键模式：顶上写着 *Tap a button or the D-pad to remap*，能改的东西都镀着金边——改键模式开着的时候，选择器里那一行就变成 **Done remapping**，所以这个模式总有一条出去的路。点方向键，它的四个方向会一个一个列出来——把其中一个设成 **I**，方向键就切到 **CUSTOM**，每条臂都写着自己要送的键，而斜方向会同时送出相邻两个键。某个按键自己的列表里还多了一项 **⌨ Press a key…**：键盘会弹出来，你点哪个键，它就绑上哪个键；**Cancel** 会让原来的映射原封不动。方向键那个输出按钮——**ARROWS**、**NUMPAD**、**WASD**——现在多了第四种设置 **CUSTOM**，给那些用别的键走路的游戏。',
       },
       {
         title: 'Action 档案有六个按键，一个按键还能同时送出两个键',
@@ -1156,9 +1198,38 @@ const zhCN: SiteCopy = {
         body:
           '屏幕键盘同样能被改键：**File → Config → Remap keyboard keys** 会让它进入改键模式，横幅写着 *Remap: tap a key, then pick what it sends*，普通按键被点亮，而修饰键暗下去。点你想改的那个键，选它该送出什么，那个键就改写成新的样子——**Reset to default** 能把它还原。**Done**（或者返回键）退出改键模式，按键重新开始打字。这些映射和别的设置一样，按游戏记住。',
       },
+      {
+        title: '1.0.0.28 里，声音安静下来，也干净了',
+        body:
+          '这一次发布没有改功能，只改了两处声音。PC 扬声器现在直接关到零，而不是停在一个低电平上——以前关掉它会在每个哔声后面留下 -15% FS 的直流台阶，而把它走完要大约 4.5 秒，那就是每个音效后面那一声闷响。而采样率与混音器不同的声道现在重新做插值了：OPL 和 PC 扬声器是 44100 Hz，混音器是 48000 Hz，而重采样以前是每三个采样点取一个，不是插值，于是载波的高次谐波又折回音频带里，每个持续的 FM 音都发毛。应用本身没有改，也不用配置什么。存档格式同样没有变——所以早期版本写的每个存档都照常能读，而 APK 用的是同一把签名钥匙，直接盖在 1.0.0.27 上装就行。',
+      },
     ],
     walk: [
-      {img: '/img/playground/01-files-panel-empty.png', caption: '全新安装：文件面板是空的，金色的「Install a bundle (.zip)」按钮开始导入。'},
+      {img: '/img/playground/v2/01-playground.png', caption: '这一页顶上的 WhereQ-DOSBox 卡片：它是什么、GitHub 上的源码链接，以及 ↓ Download the APK 那个按钮——签名的构建从这里取，不是从应用商店。', portrait: true, heading: '1.0.0.28 里的路线'},
+      {img: '/img/playground/v2/02-pclegends-home.png', caption: '它背后的档案馆：1,898 个 DOS 游戏包，每一个都有自己的页面——文件清单、日期、入口文件和校验值，都是从游戏包里读出来的。', portrait: true},
+      {img: '/img/playground/v2/03-pclegends-bundle.png', caption: '其中一款游戏的页面——偷金子（Lode Runner），那个专偷金子的——同一个页面上就有游戏包下载，还有导入它的那条命令。', portrait: true},
+      {img: '/img/playground/v2/04-launcher-icon.png', caption: '桌面上的 WhereQ-DOSBox 图标：那个 >_ 标记，以及它打开的应用。', portrait: true},
+      {img: '/img/playground/v2/05-files-panel-empty.png', caption: '第一次运行：文件面板是空的，金色的 Install a bundle (.zip) 按钮就是全部的安装步骤。版本号印在面板底部——WhereQ-DOSBox 1.0.0.28。'},
+      {img: '/img/playground/v2/06-picker-download.png', caption: 'Android 自己的文件选择器，停在「下载」文件夹，选中了 tou-jin-zi.zip——正是你刚从那个游戏的页面取下来的游戏包。', portrait: true},
+      {img: '/img/playground/v2/07-bundle-installed.png', caption: '装好了：入口文件 LR.COM、大小，以及 Play / States / Launch… / Remove 几个按钮。应用说它会一直留着，版本号照旧印在面板底部。'},
+      {img: '/img/playground/v2/08-dos-prompt.png', caption: 'DOSBox 的欢迎横幅与 C:\> 提示符，下方是屏幕键盘。'},
+      {img: '/img/playground/v2/09-game-running.png', caption: '偷金子（Lode Runner）在 WhereQ-DOSBox 里跑着，四周是屏幕键盘。什么也不走网络：这个应用连联网权限都没要。'},
+      {img: '/img/playground/v2/10-game-mode-hint.png', caption: '游戏模式第一次打开时会告诉你改键在哪里：每个按键——以及方向键——都能改成这个游戏在读的键。对话框后面，Hybrid 档案已经摆好了。'},
+      {img: '/img/playground/v2/11-game-mode-hybrid.png', caption: '游戏模式，Hybrid 档案：八向方向键、L/R-CLICK 与轨迹球；顶栏上是带着字母 H 的金色档案按钮、绿色存档键（软盘图标），以及 ESC 键。'},
+      {img: '/img/playground/v2/12-game-mode-action.png', caption: 'Action 档案：右边一列六个按键——USE、ENT、JUMP、E、金色的 FIRE 与 R——每一个都写着自己要送的键。档案按钮现在显示字母 A。'},
+      {img: '/img/playground/v2/13-combo-builder.png', caption: '组合键的构造器：勾上要一起按住的修饰键——Ctrl、Alt 或 Shift——再选基础键。'},
+      {img: '/img/playground/v2/14-combo-applied.png', caption: '那个按键现在送出 Ctrl+1，而且它自己就写着短名字：C-1。'},
+      {img: '/img/playground/v2/15-dpad-custom.png', caption: '方向键设成 CUSTOM：按钮上写着 CUSTOM，每条臂都写着自己要送的键——向上现在是 I。'},
+      {img: '/img/playground/v2/16-key-remap-modal.png', caption: '改键模式下的屏幕键盘：横幅写着 Remap: tap a key, then pick what it sends，普通按键被点亮，修饰键暗着。'},
+      {img: '/img/playground/v2/17-key-remap-action.png', caption: '在 Action 档案里，手柄上的每一个按键都开同一张表：Reset to default、⌨ Press a key…、Ctrl / Alt / Shift + key… (combo)，后面是它能送的那些键——这里是 SPACE 和 ENT。'},
+      {img: '/img/playground/v2/18-key-capture.png', caption: '「Press a key…」会把键盘调成捕获模式：横幅请你按一个键，而 Cancel 让原来的映射原封不动。'},
+      {img: '/img/playground/v2/19-key-remap-mapped.png', caption: '六个按键被教成了 决战富士山（Karateka）读的字母——左边一列 Q、A、Z，右边一列 W、S、X——游戏就在它们后面。'},
+      {img: '/img/playground/v2/20-states-slot.png', caption: '浮在运行中的游戏上的存档面板：五个档位，每一行都有自己的 Save 和 Load，也都标着保存时的时间——这里是档位 1「1 分钟前」，其余还是空的。'},
+      {img: '/img/playground/v2/21-saves-offer.png', caption: '第一次保存之后，应用会问你要不要把存档再存一份到你自己选的文件夹里。'},
+      {img: '/img/playground/v2/22-folder-permission.png', caption: 'Android 不会把整个「下载」文件夹交给一个应用，所以应用自己去建了一个，再向你要访问权。', portrait: true},
+      {img: '/img/playground/v2/23-config-dialog.png', caption: 'Config 里的 Saves folder 对话框：文件夹已经选定，每个存档都被压缩一份存进去，而 Change folder 就是换另一个的按钮。'},
+      {img: '/img/playground/v2/24-files-panel-resume.png', caption: '文件面板上多了一条绿色的 Resume——jue-zhan-fu-shi-shan · 档位 1 · 2 分钟前——所以存档撑得住离开应用，还写着自己有多老。'},
+      {img: '/img/playground/01-files-panel-empty.png', caption: '全新安装：文件面板是空的，金色的「Install a bundle (.zip)」按钮开始导入。', heading: '同一条路线，在更早的版本里'},
       {img: '/img/playground/02-picker-download.png', caption: 'Android 文件选择器停在「下载」文件夹，选中了 tou-jin-zi.zip——正是 PC Legends 上 偷金子（Lode Runner）页面所链接的那个游戏包。', portrait: true},
       {img: '/img/playground/03-bundle-installed.png', caption: '安装完成：它的入口文件 LR.COM、大小，以及 Play / States / Launch… / Remove 几个按钮。'},
       {img: '/img/playground/04-notification-permission.png', caption: 'Android 只会问一次要不要允许通知——前台服务需要它，除此之外再没有别的询问。'},
@@ -1216,6 +1287,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-16',
+        dateLabel: '2026年12月16日',
+        title: '游乐场现在照着 1.0.0.28 的走法走',
+        body:
+          '游乐场那一页还写着走查基于 WhereQ-DOSBox 1.0.0.26，配的也是那一版当时的图。前面二十四张图换成了 1.0.0.28 一步步走出来的路线：从这一页顶上的卡片下载签名 APK、装上游戏包、游戏跑起来、手柄、六个被教成 决战富士山（Karateka）所读字母的按键、存档面板、存档文件夹，以及那条写着自己有多老的 Resume。版本号就印在应用印它的地方——文件面板底部写着 WhereQ-DOSBox 1.0.0.28。后面那四十五张旧图留着，排在更早的版本里，并且加了一个标题说明这一点。另外还补了一条关于 1.0.0.28 本身的说明：哔声后面那一声闷响没有了，持续的 FM 音也不再发毛。',
+        link: {label: '读游乐场那一页', href: '/playground/'},
+      },
       {
         date: '2026-12-16',
         dateLabel: '2026年12月16日',

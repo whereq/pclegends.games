@@ -39,6 +39,24 @@ export default function Playground(): React.JSX.Element {
   const play = copy.playground;
   const {compare} = copy.about;
 
+  // The walkthrough runs in blocks: a frame may carry the heading of the
+  // block it opens. The frame numbers keep counting across the blocks.
+  const walkGroups: {
+    heading?: string;
+    frames: {frame: (typeof play.walk)[number]; no: number}[];
+  }[] = [];
+  play.walk.forEach((frame, index) => {
+    const entry = {frame, no: index + 1};
+    const last = walkGroups[walkGroups.length - 1];
+    if (frame.heading) {
+      walkGroups.push({heading: frame.heading, frames: [entry]});
+    } else if (last) {
+      last.frames.push(entry);
+    } else {
+      walkGroups.push({frames: [entry]});
+    }
+  });
+
   return (
     <Layout title={play.title} description={play.description}>
       <main className={styles.page}>
@@ -147,25 +165,32 @@ export default function Playground(): React.JSX.Element {
             ))}
           </div>
 
-          <ol className={styles.walk}>
-            {play.walk.map((frame, index) => (
-              <li
-                className={`${styles.walkFrame} ${frame.portrait ? styles.walkPortrait : ''}`}
-                key={frame.img}>
-                <figure className={styles.walkFig}>
-                  <span className={styles.walkNum}>{String(index + 1).padStart(2, '0')}</span>
-                  <img
-                    className={styles.walkImg}
-                    src={frame.img}
-                    alt={frame.caption}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  <figcaption className={styles.walkCaption}>{frame.caption}</figcaption>
-                </figure>
-              </li>
-            ))}
-          </ol>
+          {walkGroups.map((group) => (
+            <div className={styles.walkGroup} key={group.heading ?? 'walk'}>
+              {group.heading ? (
+                <h3 className={styles.walkGroupTitle}>{group.heading}</h3>
+              ) : null}
+              <ol className={styles.walk}>
+                {group.frames.map(({frame, no}) => (
+                  <li
+                    className={`${styles.walkFrame} ${frame.portrait ? styles.walkPortrait : ''}`}
+                    key={frame.img}>
+                    <figure className={styles.walkFig}>
+                      <span className={styles.walkNum}>{String(no).padStart(2, '0')}</span>
+                      <img
+                        className={styles.walkImg}
+                        src={frame.img}
+                        alt={frame.caption}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <figcaption className={styles.walkCaption}>{frame.caption}</figcaption>
+                    </figure>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
         </section>
 
         <aside className={styles.notice}>
