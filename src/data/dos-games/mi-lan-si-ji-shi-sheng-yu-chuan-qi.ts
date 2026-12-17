@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-an-de-gong-zheng", name: "黑暗的公证", nameEn: "Blind Justice"},
+    {id: "hei-an-tian-shi", name: "黑暗天使", nameEn: "Dark Seraphim"},
+    {id: "lei-jing-ai-deng-shi-jie", name: "雷景:艾登世界"},
+    {id: "lei-nuo-ni-dou-ji-shi-mi-cheng-de-guo-du", name: "雷诺尼都纪事(迷城的国度)", nameEn: "Revival Xanadu"},
+    {id: "mo-fa-gong-zhu-da-mao-xian", name: "魔法公主大冒险", nameEn: "Princess Mononoke Adventure"},
+    {id: "mo-yu-chuan-qi-shi-zhi-yu-yan-zhe-1-1", name: "魔域传奇:石之预言者1.1"},
+    {id: "shen-shi-lu-bei-pan-yu-hui-mie", name: "神示录背叛与毁灭", nameEn: "God Said- Betrayal and Destruction"},
+    {id: "shi-bao", name: "石堡", nameEn: "Stonekeep"},
+  ],
 };
 
 export default entry;

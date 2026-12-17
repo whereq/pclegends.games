@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wu-xian-kong-jian", name: "无限空间", nameEn: "Genesia"},
+    {id: "ya-ma-xun-xiao-dao", name: "亚马逊小道", nameEn: "The Amazon Trail"},
+    {id: "yab-bang-qiu", name: "YAB棒球", nameEn: "Y.A.B. Baseball"},
+    {id: "yin-he-fei-jiang-xian-feng-zi-liao-pian", name: "银河飞将先锋+资料片", nameEn: "Wing Commander: Privateer"},
+    {id: "zhi-ye-bang-qiu-lian-sai", name: "职业棒球联赛", nameEn: "Pro League Baseball"},
+    {id: "zhong-hua-zhi-bang", name: "中华职棒", nameEn: "Chinese Professional Baseball"},
+    {id: "zhuang-jia-shou-hu", name: "装甲守护", nameEn: "Armour"},
+    {id: "zu-qiu-jing-li-ren", name: "足球经理人", nameEn: "European Champions"},
+  ],
 };
 
 export default entry;

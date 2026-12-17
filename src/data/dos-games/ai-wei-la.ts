@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-ri-chuan-shuo", name: "魔日传说"},
+    {id: "pi-li-you-ling-jian", name: "霹雳幽灵剑"},
+    {id: "xian-jing-chuan-qi-2-wang-zhe-zhi-ting", name: "仙境传奇2亡者之庁", nameEn: "Faery Tale Adventure II: Halls of the Dead"},
+    {id: "jian-xia-qing-yuan", name: "剑侠情缘", nameEn: "The Legend of Swordman"},
+    {id: "xia-ke-ying-xiong-zhuan", name: "侠客英雄传", nameEn: "Paladin of the Ancient China"},
+    {id: "di-xia-chuang-shi-ji", name: "地下创世纪", nameEn: "Ultima Underworld: The Stygian Abyss"},
+    {id: "a-ka-ni-ya-zhi-di-ming-yun-zhi-ren", name: "阿卡尼亚之地命运之刃", nameEn: "Realms of Arkania: Blade of Destiny"},
+    {id: "an-zhi-wen-zhang", name: "暗之纹章", nameEn: "Menzoberranzan"},
+  ],
 };
 
 export default entry;

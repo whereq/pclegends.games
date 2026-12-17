@@ -162,6 +162,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-ni-wei-sheng", name: "模拟卫生", nameEn: "Health"},
+    {id: "nong-nu-cheng-shi", name: "农奴城市", nameEn: "Serf City: Life is Feudal"},
+    {id: "pi-sa-da-heng", name: "披萨大亨", nameEn: "Pizza Tycoon"},
+    {id: "sai-ma", name: "赛马", nameEn: "Good to Firm"},
+    {id: "si-ke-qi-sai", name: "斯科奇赛", nameEn: "Scorcher"},
+    {id: "si-wang-sai-che", name: "死亡赛车", nameEn: "Deadly Racer"},
+    {id: "tai-ping-yang-tu-ji", name: "太平洋突击", nameEn: "Pacific General"},
+    {id: "tong-dao", name: "通道"},
+  ],
 };
 
 export default entry;

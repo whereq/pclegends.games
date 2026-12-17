@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-chong", name: "战虫", nameEn: "Battle Bugs"},
+    {id: "dong-xue-zhan-zheng", name: "洞穴战争", nameEn: "Cave Wars"},
+    {id: "ming-ling-yu-zheng-fu", name: "命令与征服", nameEn: "Tiberian Dawn"},
+    {id: "ming-ling-yu-zheng-fu-zheng-he-ban", name: "命令与征服整合版", nameEn: "Command & Conquer"},
+    {id: "tu-ji", name: "突击"},
+    {id: "feng-xue-jiang-shan", name: "风雪江山", nameEn: "War Diary"},
+    {id: "guang-tou-da-zhan", name: "光头大战", nameEn: "Baldies"},
+    {id: "xue-yu-mo-fa", name: "血与魔法", nameEn: "Blood & Magic"},
+  ],
 };
 
 export default entry;

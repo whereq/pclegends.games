@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xiao-gui-dang-jia-2", name: "小鬼当家2", nameEn: "Home Alone 2"},
+    {id: "hui-tian-mie-di", name: "毁天灭地"},
+    {id: "jin-shu-bian-yi-ren", name: "金属变异人", nameEn: "Metal Mutant"},
+    {id: "jue-zhan-fu-shi-shan", name: "决战富士山", nameEn: "Karateka"},
+    {id: "zhan-dou-da-shi", name: "战斗大师", nameEn: "Battlemaster"},
+    {id: "he-neng-wu-shi", name: "核能武士"},
+    {id: "lan-se-guai-mo", name: "蓝色怪魔", nameEn: "Demon Blue"},
+    {id: "luo-te-zhan-ji", name: "罗特战机", nameEn: "Rotor"},
+  ],
 };
 
 export default entry;

@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tai-ping-yang-wang-pai-fei-xing-yuan", name: "太平洋王牌飞行员", nameEn: "Ace of the Pacific"},
+    {id: "tai-ping-yang-wang-pai-fei-xing-yuan-zi-liao-pian", name: "太平洋王牌飞行员+资料片", nameEn: "Ace of the Pacific"},
+    {id: "tian-lu-sai-che", name: "天路赛车"},
+    {id: "tian-tang-he-ren-jian", name: "天堂和人间", nameEn: "Heaven & Earth"},
+    {id: "wai-tai-kong", name: "外太空", nameEn: "Outer Ridge"},
+    {id: "wai-xing-ao-lin-pi-ke", name: "外星奥林匹克", nameEn: "Alien Olympics"},
+    {id: "wei-ruan-fei-xing-mo-ni-3-ge-zi-liao-pian", name: "微软飞行模拟+3个资料片", nameEn: "Microsoft Flight Simulator 5.0"},
+    {id: "wei-ruan-tai-kong-mo-ni", name: "微软太空模拟", nameEn: "Microsoft Space Simulator"},
+  ],
 };
 
 export default entry;

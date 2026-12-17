@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tu-ji-mei-shao-nv", name: "突击美少女", nameEn: "Totsugeki! Mix"},
+    {id: "tun-dou-ren", name: "吞豆人", nameEn: "Gobman"},
+    {id: "wei-xian-jie-dao", name: "危险街道", nameEn: "Dangerous Streets"},
+    {id: "wei-xing-ji-qi-1", name: "微型机器1", nameEn: "Micro Machines"},
+    {id: "xi-you-ji", name: "西游记", nameEn: "The Journey to the West"},
+    {id: "xing-ji-zhi-chui", name: "星际之锤", nameEn: "Star Hammer"},
+    {id: "xing-qiu-lie-hen", name: "星球裂痕", nameEn: "The Rift"},
+    {id: "xing-qiu-tu-ji", name: "星球突击", nameEn: "Planet Strike"},
+  ],
 };
 
 export default entry;

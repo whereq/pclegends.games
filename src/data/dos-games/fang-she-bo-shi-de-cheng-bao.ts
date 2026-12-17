@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "dou-shen-chuan", name: "斗神传", nameEn: "Battle Arena Toshinden"},
+    {id: "du-pin-zhan-zheng", name: "毒品战争", nameEn: "Drug Wars"},
+    {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
+    {id: "dui-shou", name: "对手", nameEn: "Antagony"},
+    {id: "fx-zhan-shi", name: "FX战士", nameEn: "FX Fighter"},
+    {id: "gang-tie-zhi-xue", name: "钢铁之血", nameEn: "Iron Blood"},
+    {id: "ge-ming-li-liang", name: "革命力量", nameEn: "Revolution Force"},
+    {id: "gu-guai-xiao-da-dang", name: "古怪小搭档", nameEn: "Doofus"},
+  ],
 };
 
 export default entry;

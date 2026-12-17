@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhu-luo-ji-sheng-zhan", name: "侏罗纪圣战", nameEn: "Jurassic War"},
+    {id: "yi-dian-feng-bao", name: "伊甸风暴", nameEn: "EDEN"},
+    {id: "tuan-ju", name: "团聚", nameEn: "Reunion"},
+    {id: "jun-bei-jing-sai", name: "军备竞赛", nameEn: "A.R.S.E.N.A.L - Taste the Power"},
+    {id: "sha-qiu-mo-bao-2", name: "沙丘魔堡2", nameEn: "Dune II: The Building of a Dynasty"},
+    {id: "sha-qiu-mo-bao-2-guang-die-ban-1-07", name: "沙丘魔堡2光碟版1.07", nameEn: "Dune II: The Building of a Dynasty"},
+    {id: "sha-qiu-mo-bao-2-jia-qiang-ban", name: "沙丘魔堡2加强版", nameEn: "Dune II: The Building of a Dynasty"},
+    {id: "mo-shou-zheng-ba-2", name: "魔兽争霸2", nameEn: "Warcraft II: Tides of Darkness"},
+  ],
 };
 
 export default entry;

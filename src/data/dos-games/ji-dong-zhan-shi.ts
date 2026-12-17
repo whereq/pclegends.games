@@ -160,6 +160,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "de-jun-zong-bu-mod-li-ming", name: "德军总部MOD-黎明", nameEn: "Wolfenstein 3D Dawn"},
+    {id: "de-jun-zong-bu-mod-roman", name: "德军总部MOD-ROMAN", nameEn: "Romanstein"},
+    {id: "gang-tie-yi-zhi", name: "钢铁意志", nameEn: "Nerves of Steel"},
+    {id: "gu-guai-zhi-meng", name: "古怪之梦"},
+    {id: "ji-xie-fa-shi", name: "机械法师", nameEn: "CyberMage"},
+    {id: "jian-shang-jia", name: "鉴赏家"},
+    {id: "jiao-tong-ju-2192", name: "交通局2192", nameEn: "Traffic Department 2192"},
+    {id: "li-shi-jie-lang-nv", name: "里世界/狼女"},
+  ],
 };
 
 export default entry;

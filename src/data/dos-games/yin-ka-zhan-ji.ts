@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xing-ji-you-qi-bing", name: "星际游骑兵", nameEn: "Star Rangers"},
+    {id: "xing-qiu-da-zhan-x-zhan-ji", name: "星球大战X战机", nameEn: "X-Wing"},
+    {id: "ye-ren-sheng-cun-3", name: "野人生存3", nameEn: "Clonk 3.4 Radikal"},
+    {id: "yin-he-fei-jiang-xun-lian-ying", name: "银河飞将训练营", nameEn: "Wing Commander Academy"},
+    {id: "yin-ka-zhan-ji-2", name: "因卡战机2"},
+    {id: "zhong-ji-su-du", name: "终极速度", nameEn: "Terminal Velocity"},
+    {id: "zhuang-zhi-ling-yun", name: "壮志凌云", nameEn: "Top Gun: Fire at Will"},
+    {id: "ban-qiu-97", name: "板球97", nameEn: "Cricket 97"},
+  ],
 };
 
 export default entry;

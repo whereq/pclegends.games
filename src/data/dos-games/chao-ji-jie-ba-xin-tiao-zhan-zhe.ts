@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhen-ren-kuai-da-2", name: "真人快打2", nameEn: "Mortal Kombat II"},
+    {id: "zhong-duan-kong-ju", name: "终端恐惧"},
+    {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
+    {id: "bei-ji-xing-dong", name: "北极行动"},
+    {id: "cong-lin-da-zuo-zhan", name: "丛林大作战", nameEn: "Body Harvest"},
+    {id: "cong-lin-li-xian-ji", name: "丛林历险记", nameEn: "Hugo III: Jungle of Doom!"},
+    {id: "da-di-zhi-nu", name: "大地之怒", nameEn: "Wrath of Earth"},
+    {id: "da-ma-nong-fu", name: "大麻农夫"},
+  ],
 };
 
 export default entry;

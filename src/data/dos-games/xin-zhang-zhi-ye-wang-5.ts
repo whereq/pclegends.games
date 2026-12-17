@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shang-di-zhi-chui", name: "上帝之锤", nameEn: "Hammer of the Gods"},
+    {id: "tie-suo-de-xing-qun", name: "铁锁的星群"},
+    {id: "wang-wei-ji-cheng-zhe", name: "王位继承者", nameEn: "Heirs to the Throne"},
+    {id: "xin-zhang-zhi-ye-wang-4", name: "信长之野望4", nameEn: "Nobunaga's Ambition IV: Lord of Darkness"},
+    {id: "xin-zhang-zhi-ye-wang-ba-wang-chuan", name: "信长之野望·霸王传"},
+    {id: "xuan-ju-feng-yun", name: "选举风云"},
+    {id: "ya-se-wang-hao-hua-ban", name: "亚瑟王豪华版", nameEn: "King Arthur's K.O.R.T."},
+    {id: "yi-xing-yi-ji", name: "异星遗迹", nameEn: "Alien Legacy"},
+  ],
 };
 
 export default entry;

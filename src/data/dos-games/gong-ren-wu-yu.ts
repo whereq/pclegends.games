@@ -162,6 +162,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wei-cheng-zheng-ba", name: "微城争霸", nameEn: "Siege"},
+    {id: "wei-cheng-zheng-ba-ying-ban-zi-liao-pian", name: "微城争霸英版+资料片", nameEn: "Siege"},
+    {id: "wei-cheng-zheng-ba-zhan-gou-zhong-wen", name: "微城争霸战狗(中文)", nameEn: "Siege"},
+    {id: "shi-mian-mai-fu", name: "十面埋伏", nameEn: "Ambush at Sorinor"},
+    {id: "si-wang-ju-chang", name: "死亡剧场", nameEn: "Theatre of Death"},
+    {id: "zhan-chong", name: "战虫", nameEn: "Battle Bugs"},
+    {id: "dong-xue-zhan-zheng", name: "洞穴战争", nameEn: "Cave Wars"},
+    {id: "ming-ling-yu-zheng-fu", name: "命令与征服", nameEn: "Tiberian Dawn"},
+  ],
 };
 
 export default entry;

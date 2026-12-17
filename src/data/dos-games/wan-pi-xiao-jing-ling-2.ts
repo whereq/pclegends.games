@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhi-huan-wang", name: "指环王", nameEn: "The Lord of the Rings, Volume One"},
+    {id: "long-xue-li-xian-ji-2", name: "龙穴历险记2", nameEn: "Dragon's Lair II: Time Warp"},
+    {id: "long-xue-li-xian-ji-3", name: "龙穴历险记3", nameEn: "Dragon's Lair III: The Curse of Mordread"},
+    {id: "wan-pi-xiao-jing-ling", name: "顽皮小精灵", nameEn: "Gobliiins"},
+    {id: "bei-lian-hu-sha-ren-shi-jian", name: "悲恋湖杀人事件", nameEn: "Sad Lake"},
+    {id: "wan-pi-xiao-jing-ling-3", name: "顽皮小精灵3", nameEn: "Goblins 3"},
+    {id: "sha-qiu-mo-bao-guang-die-ban", name: "沙丘魔堡光碟版", nameEn: "Dune"},
+    {id: "rong-yao-zhi-lu-2", name: "荣耀之路2", nameEn: "Quest for Glory II: Trial by Fire"},
+  ],
 };
 
 export default entry;

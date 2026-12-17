@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "lian-pu-fang-kuai", name: "脸谱方块", nameEn: "Faces"},
+    {id: "ren-sheng-ju-chang", name: "人生剧场", nameEn: "Jones in the Fast Lane"},
+    {id: "shang-hai-ma-jiang-jie-long", name: "上海麻将接龙", nameEn: "Shanghai II: Dragon's Eye"},
+    {id: "yuan-zi-tui-xiang-zi", name: "原子推箱子", nameEn: "Atomix"},
+    {id: "chao-ji-e-luo-si-fang-kuai", name: "超级俄罗斯方块", nameEn: "Super Tetris"},
+    {id: "chi-dou-ren-shan-zhai-ban", name: "吃豆人山寨版", nameEn: "CD-Man"},
+    {id: "dvorak-da-zi", name: "Dvorak打字", nameEn: "Dvorak on Typing"},
+    {id: "ka-men-mei-guo-shi-kong-zhi-lv", name: "卡门美国时空之旅", nameEn: "Where in Time and America Is Carmen Sandiego?"},
+  ],
 };
 
 export default entry;

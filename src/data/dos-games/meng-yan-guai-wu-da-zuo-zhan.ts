@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "kong-long-gui-lai", name: "恐龙归来"},
+    {id: "kuai-da-zhi-zun", name: "快打至尊", nameEn: "Super Fighter"},
+    {id: "long-zhan-ji-x", name: "龙战记X", nameEn: "Xargon"},
+    {id: "mao-he-lao-shu-2", name: "猫和老鼠2", nameEn: "Tom and Jerry 2"},
+    {id: "mo-dao-zi", name: "魔道子", nameEn: "Prince of Evil"},
+    {id: "mo-fa-shao-nian", name: "魔法少年", nameEn: "Magic Boy"},
+    {id: "mortal-kombat", name: "真人快打", nameEn: "Mortal Kombat"},
+    {id: "na-su-mao-xian", name: "那苏冒险", nameEn: "Nashua"},
+  ],
 };
 
 export default entry;

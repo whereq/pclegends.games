@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "nan-ji-da-mao-xian", name: "南极大冒险"},
+    {id: "pu-pu-chuang-tong-guan", name: "噗噗闯通关", nameEn: "Bubu"},
+    {id: "quan-dou-shi", name: "拳斗士", nameEn: "Fistfight"},
+    {id: "she-dou", name: "射豆"},
+    {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
+    {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
+    {id: "tian-xia-wu-di", name: "天下无敌"},
+    {id: "tian-xuan-di-zhuan", name: "天旋地转", nameEn: "Descent"},
+  ],
 };
 
 export default entry;

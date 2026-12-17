@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "e-meng-3d", name: "噩梦3D"},
+    {id: "feng-shen-bang-ge-dou", name: "封神榜格斗"},
+    {id: "gao-su-lie-ren", name: "高速猎人", nameEn: "Highway Hunter"},
+    {id: "ge-dou-quan-wang", name: "格斗拳王", nameEn: "Act of Fighter"},
+    {id: "huan-ying-ying-xiong", name: "幻影英雄"},
+    {id: "huang-gua-zhan-zheng-san-bu-qu", name: "黄瓜战争三部曲", nameEn: "Pickle Wars"},
+    {id: "ji-qi-ren-jue-qi", name: "机器人崛起", nameEn: "Robots"},
+    {id: "jian-di-xing-dong", name: "歼敌行动", nameEn: "BodyCount"},
+  ],
 };
 
 export default entry;

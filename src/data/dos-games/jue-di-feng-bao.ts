@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ge-sha-ling", name: "格杀令", nameEn: "Black Sign"},
+    {id: "gong-ren-wu-yu-2", name: "工人物语2", nameEn: "The Settlers II"},
+    {id: "huan-jie-ba-zhe", name: "幻界霸者", nameEn: "Alchemist"},
+    {id: "jian-zhu-da-shi", name: "建筑大师", nameEn: "Constructor"},
+    {id: "ri-mo", name: "日没", nameEn: "Sunset"},
+    {id: "xing-qiu-zhi-hui-ge-ming", name: "星球指挥革命", nameEn: "Star Command"},
+    {id: "zhu-luo-ji-sheng-zhan", name: "侏罗纪圣战", nameEn: "Jurassic War"},
+    {id: "yi-dian-feng-bao", name: "伊甸风暴", nameEn: "EDEN"},
+  ],
 };
 
 export default entry;

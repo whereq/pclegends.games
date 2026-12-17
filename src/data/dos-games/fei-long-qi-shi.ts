@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wei-te-zi-you-sai-che", name: "维特自由赛车", nameEn: "Test Drive II: The Duel"},
+    {id: "xue-zhong-chu-ji", name: "雪中出击", nameEn: "Snow Strike"},
+    {id: "zhuang-jia-xiong-shi", name: "装甲雄狮", nameEn: "Tank"},
+    {id: "chao-ji-chao-yue-jing-su", name: "超级超越竞速", nameEn: "Trout Run"},
+    {id: "ji-zhan-m-xing-yun", name: "激战M星云", nameEn: "Star Control"},
+    {id: "lan-qiu-jing-li", name: "篮球经理", nameEn: "The Basket Manager"},
+    {id: "lei-ji-zhan-ji", name: "雷击战机", nameEn: "Thunderstrike"},
+    {id: "lie-sha-hong-se-shi-yue", name: "猎杀红色十月", nameEn: "The Hunt for Red October"},
+  ],
 };
 
 export default entry;

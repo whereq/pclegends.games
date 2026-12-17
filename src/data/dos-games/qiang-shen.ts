@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "li-wu", name: "礼物", nameEn: "Present"},
+    {id: "ma-bo-de-liao-li", name: "马玻的料理", nameEn: "Marble Cooking"},
+    {id: "mei-shao-nv-te-qin-zu", name: "美少女特勤组", nameEn: "Gun Blaze"},
+    {id: "mi-zou-du-shi", name: "迷走都市", nameEn: "Runaway City"},
+    {id: "tong-ji-sheng-1", name: "同级生1", nameEn: "Nanpa"},
+    {id: "wu-ji-shen-chuan-shuo", name: "武姬神传说", nameEn: "Variable Geo"},
+    {id: "xue-mao", name: "雪猫", nameEn: "Snow Cat"},
+    {id: "zhuan-xiao-sheng-tian-shi-men-de-wu-hou-2", name: "转校生-天使们的午后2"},
+  ],
 };
 
 export default entry;

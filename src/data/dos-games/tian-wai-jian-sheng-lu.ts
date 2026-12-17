@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qi-men-dun-jia-zhi-jiu-wu-zhen-long", name: "奇门遁甲之九五真龙", nameEn: "Ming - Born Emperor"},
+    {id: "sheng-cheng-jie", name: "圣城劫", nameEn: "Forbidden City Robbery"},
+    {id: "shi-kong-yi-bian", name: "时空异变"},
+    {id: "shi-luo-de-feng-yin", name: "失落的封印"},
+    {id: "wu-lin-qi-xia-chuan", name: "武林奇侠传"},
+    {id: "wu-zhuang-yuan-huang-fei-hong", name: "武状元黄飞鸿", nameEn: "Once Upon a Time in China"},
+    {id: "xi-you-ji-wai-zhuan", name: "西游记外传"},
+    {id: "xiao-ao-jiang-hu", name: "笑傲江湖", nameEn: "The Smiling Proud Wanderer"},
+  ],
 };
 
 export default entry;

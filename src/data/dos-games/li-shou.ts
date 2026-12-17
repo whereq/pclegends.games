@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mei-li-you-xi", name: "魅力游戏", nameEn: "Fascination"},
+    {id: "shi-liu-zhang-ji-ma-jiang", name: "十六张姬麻将"},
+    {id: "3x3-zhi-yan", name: "3x3只眼", nameEn: "3x3 Eyes"},
+    {id: "he-yuan-qi-jia-yi-zu-ri", name: "河源崎家一族(日)"},
+    {id: "meng-jian-po", name: "梦见坡"},
+    {id: "tong-ji-sheng-2", name: "同级生 2"},
+    {id: "yi-zuo-ri", name: "遗作(日）"},
+    {id: "zhuan-xiao-sheng", name: "转校生", nameEn: "Tenkou"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yu-yan-wei-jin-zhi-zi", name: "预言维金之子", nameEn: "Prophecy I: The Viking Child"},
+    {id: "zhi-hui-guan-ji-en-6", name: "指挥官基恩6", nameEn: "Commander Keen 6"},
+    {id: "a-ka-te-zi", name: "阿卡特兹", nameEn: "Alcatraz"},
+    {id: "chong-fan-de-jun-zong-bu-3d", name: "重返德军总部3D", nameEn: "Wolfenstein 3D"},
+    {id: "da-zhuan-kuai", name: "打砖块", nameEn: "Aquanoid"},
+    {id: "di-yi-wu-shi", name: "第一武士", nameEn: "The First Samurai"},
+    {id: "hu-zhan-ji", name: "狐战机"},
+    {id: "ji-dou-zhan-shi", name: "激斗战士", nameEn: "Fighter"},
+  ],
 };
 
 export default entry;

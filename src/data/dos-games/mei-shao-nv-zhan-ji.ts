@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ma-ji-zhi-huan", name: "玛吉之环", nameEn: "Rings of the Magi"},
+    {id: "ma-jiang-da-shi", name: "麻将大师", nameEn: "Mahjong Master"},
+    {id: "ma-li-ao-you-xi-zhan", name: "马里奥游戏展", nameEn: "Mario's Game Gallery"},
+    {id: "mang-zhan", name: "盲战", nameEn: "Blind Wars"},
+    {id: "mo-dao-da-fu-weng", name: "魔岛大富翁", nameEn: "Evil Island's Richman"},
+    {id: "nv-huang-du-chang", name: "女皇赌场", nameEn: "4 Queens Computer Casino"},
+    {id: "sen-lin-xiao-jing-ling", name: "森林小精灵"},
+    {id: "shen-jing-dan-zhu-tai", name: "神经弹珠台", nameEn: "Psycho Pinball"},
+  ],
 };
 
 export default entry;

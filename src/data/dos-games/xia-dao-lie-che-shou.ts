@@ -162,6 +162,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
+    {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
+    {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
+    {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
+    {id: "xiao-mi-feng", name: "小蜜蜂", nameEn: "Galaxia"},
+    {id: "xiao-peng-you-qi-da-jiao", name: "小朋友齐打交"},
+    {id: "xin-pu-sen-da-zhan-wai-xing-ren", name: "辛普森大战外星人", nameEn: "The Simpsons: Bart vs. the Space Mutants"},
+    {id: "yin-di-an-na-qiong-si-atlantisact", name: "印第安那琼斯AtlantisAct", nameEn: "Indiana Jones and the Fate of Atlantis: The Action Game"},
+  ],
 };
 
 export default entry;

@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuang-shi-ji-5", name: "创世纪5", nameEn: "Ultima V: Worlds of Ultima"},
+    {id: "fei-lun-yong-shi", name: "飞轮勇士", nameEn: "Autoduel"},
+    {id: "feng-xing-zhe", name: "风行者", nameEn: "Windwalker"},
+    {id: "mo-fa-men-2", name: "魔法门2", nameEn: "Might and Magic II: The Ancient Throne"},
+    {id: "yi-su", name: "伊苏", nameEn: "Ys I"},
+    {id: "you-cheng-bao-zang", name: "幽城宝藏", nameEn: "Hillsfar"},
+    {id: "you-ling-guan", name: "幽灵馆"},
+    {id: "ba-ke-luo-jie-mo-ri-dao-shu", name: "巴克罗杰末日倒数", nameEn: "Buck Rogers: Countdown to Doomsday"},
+  ],
 };
 
 export default entry;

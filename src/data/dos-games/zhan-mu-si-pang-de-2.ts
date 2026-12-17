@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xun-zhao-ji-liu-bo-shi", name: "寻找激流博士", nameEn: "Riptide"},
+    {id: "yao-gun-shao-lin-zhi-qi-xia-wu-yi", name: "摇滚少林之七侠五义", nameEn: "Legend of Seven Paladins 3D"},
+    {id: "yi-jiao-tu", name: "异教徒", nameEn: "Heretic"},
+    {id: "yu-zhou-ying-xiong", name: "宇宙英雄", nameEn: "The Universe Hero"},
+    {id: "zhen-bao-zhu-xiao-zi-2", name: "珍宝珠小子2", nameEn: "Zool 2"},
+    {id: "zhen-ren-kuai-da-2", name: "真人快打2", nameEn: "Mortal Kombat II"},
+    {id: "zhong-duan-kong-ju", name: "终端恐惧"},
+    {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xia-dao-lie-che-shou", name: "侠盗猎车手", nameEn: "Grand Theft Auto"},
+    {id: "xiao-mi-feng", name: "小蜜蜂", nameEn: "Galaxia"},
+    {id: "xiao-peng-you-qi-da-jiao", name: "小朋友齐打交"},
+    {id: "xin-pu-sen-da-zhan-wai-xing-ren", name: "辛普森大战外星人", nameEn: "The Simpsons: Bart vs. the Space Mutants"},
+    {id: "zui-hou-de-wu-shi", name: "最后的武士"},
+    {id: "ji-an-na-jie-mei", name: "吉安娜姐妹", nameEn: "Giana Sisters 32K"},
+    {id: "pen-qi-bei-bao", name: "喷气背包", nameEn: "Jetpack"},
+    {id: "ren-jian-dao-shao-nian-yan-chi-xia", name: "人间道少年燕赤霞", nameEn: "Tao"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xi-tong-zhen-dang", name: "系统震荡", nameEn: "System Shock"},
+    {id: "xiao-jing-ling-li-xian", name: "小精灵历险"},
+    {id: "zhi-hui-guan-ji-en-10-min-jian-ban", name: "指挥官基恩10民间版", nameEn: "Commander Keen in Secret of the Oracle"},
+    {id: "chao-ji-xing-chen", name: "超级星尘", nameEn: "Super Stardust 96"},
+    {id: "hui-mie-zhan-shi-heng-ban", name: "毁灭战士横版", nameEn: "Doom 2D"},
+    {id: "huo-jian-che", name: "火箭车"},
+    {id: "lei-dian-tu", name: "雷电兔"},
+    {id: "li-zhi-nu-pu", name: "力之奴仆", nameEn: "Power Slave"},
+  ],
 };
 
 export default entry;

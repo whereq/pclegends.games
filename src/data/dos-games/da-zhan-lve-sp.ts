@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhi-min-di-guo", name: "殖民帝国", nameEn: "Sid Meier's Colonization"},
+    {id: "zhong-yang-qing-bao-ju", name: "中央情报局", nameEn: "Central Intelligence"},
+    {id: "zhuang-jia-yuan-shuai", name: "装甲元帅", nameEn: "Panzer General"},
+    {id: "chun-qiu-zheng-ba-chuan-2", name: "春秋争霸传2", nameEn: "Chunqiuzhengbachuan2"},
+    {id: "duo-qi-da-zhan", name: "夺旗大战", nameEn: "Capture the Flag"},
+    {id: "gang-tie-zhi-lu-1", name: "钢铁之路1", nameEn: "Steel Panthers"},
+    {id: "gao-ji-wen-ming", name: "高级文明", nameEn: "Advanced Civilization"},
+    {id: "guo-wang-de-en-ci", name: "国王的恩赐", nameEn: "King's Bounty"},
+  ],
 };
 
 export default entry;

@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xi-xiao-chun-qiu", name: "嬉笑春秋"},
+    {id: "xi-yang-tiao-qi-gong-xiang-ban", name: "西洋跳棋(共享版)", nameEn: "Argo Checkers"},
+    {id: "xiang-qi-e-luo-si", name: "象棋俄罗斯", nameEn: "Chetris"},
+    {id: "xing-qiu-da-zhan-guo-ji-xiang-qi", name: "星球大战国际象棋", nameEn: "Star Wars Chess"},
+    {id: "zhan-di-da-heng", name: "战地大亨", nameEn: "King-Men"},
+    {id: "boppin-wu-li-you-xi", name: "BOPPIN物理游戏", nameEn: "Boppin'"},
+    {id: "chuang-shi-dan-zhu-tai", name: "创世弹珠台", nameEn: "Tsumera"},
+    {id: "e-luo-si-fang-kuai-jing-dian-ban", name: "俄罗斯方块经典版", nameEn: "Tetris Classic"},
+  ],
 };
 
 export default entry;

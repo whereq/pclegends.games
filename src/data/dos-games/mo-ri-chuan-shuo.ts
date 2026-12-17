@@ -155,6 +155,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-qing-chuan", name: "天晴传"},
+    {id: "wei-guang-2000", name: "微光2000", nameEn: "Twilight 2000"},
+    {id: "xi-chu-ba-wang", name: "西楚霸王", nameEn: "West King"},
+    {id: "ji-yin-fen-lie", name: "基因分裂", nameEn: "Gene Splicing"},
+    {id: "pi-li-you-ling-jian", name: "霹雳幽灵剑"},
+    {id: "xian-jing-chuan-qi-2-wang-zhe-zhi-ting", name: "仙境传奇2亡者之庁", nameEn: "Faery Tale Adventure II: Halls of the Dead"},
+    {id: "jian-xia-qing-yuan", name: "剑侠情缘", nameEn: "The Legend of Swordman"},
+    {id: "ai-wei-la", name: "艾薇拉", nameEn: "Elvira: Mistress of the Dark"},
+  ],
 };
 
 export default entry;

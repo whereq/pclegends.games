@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-shi-di-guo", name: "天使帝国", nameEn: "Empire of Angels"},
+    {id: "chi-bi-zhi-zhan", name: "赤壁之战", nameEn: "Battle of Red Cliffs"},
+    {id: "tun-shi-tian-di-2", name: "吞食天地2", nameEn: "Sangoku 2"},
+    {id: "wo-long-chuan", name: "卧龙传", nameEn: "Biography of wolong"},
+    {id: "mo-yu-chuan-shuo-bo-si-zhan-ji", name: "魔域传说Ⅳ：波斯战记"},
+    {id: "sanguo-yingjie-zhuan", name: "三国志英杰传", nameEn: "Romance of the Three Kingdoms Heroic Legend"},
+    {id: "tai-ge-li-zhi-chuan", name: "太阁立志传", nameEn: "Taikō Risshiden"},
+    {id: "yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi", name: "炎龙骑士团II‧黄金城之谜", nameEn: "Flame Dragon 2: Legend of Golden Castle"},
+  ],
 };
 
 export default entry;

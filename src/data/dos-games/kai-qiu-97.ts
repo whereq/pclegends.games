@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "han-wei-xiong-ying", name: "捍卫雄鹰"},
+    {id: "hua-liu-xiao-sai-che", name: "滑溜小赛车", nameEn: "Slicks"},
+    {id: "huang-hou", name: "皇后", nameEn: "Queen"},
+    {id: "ji-xian-tu-xi", name: "极限突袭", nameEn: "Battle Isle 3"},
+    {id: "lie-sha-qian-hang", name: "猎杀潜航", nameEn: "Silent Hunter"},
+    {id: "nba-zhi-bo", name: "NBA直播", nameEn: "TV Sports Basketball"},
+    {id: "nv-shen-xue-yuan", name: "女神学院"},
+    {id: "re-li-che-sai", name: "热力车赛", nameEn: "Ignition"},
+  ],
 };
 
 export default entry;

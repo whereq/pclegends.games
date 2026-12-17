@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wu-ye-ling-zhu", name: "午夜领主", nameEn: "Midnight Lord"},
+    {id: "xian-jian-qi-xia-chuan-guang-pan-ban", name: "仙剑奇侠传光盘版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "xiao-sha-mi", name: "小沙弥"},
+    {id: "xing-xing-bian-ji", name: "行星边际", nameEn: "Planet Edge"},
+    {id: "xuan-yuan-jian-wai-zhuan-feng-zhi-wu-2", name: "轩辕剑外传：枫之舞", nameEn: "Sword of Xuan Yuan II"},
+    {id: "xue-shi-ai-ren-chuan-qi", name: "血石矮人传奇", nameEn: "Bloodstone: An Epic Dwarven Tale"},
+    {id: "yi-ci-yuan-zhi-lv", name: "异次元之旅"},
+    {id: "yi-ji-1-si-wang-shou-wang", name: "遗迹1死亡守望", nameEn: "Ancients I: The Deathwatch"},
+  ],
 };
 
 export default entry;

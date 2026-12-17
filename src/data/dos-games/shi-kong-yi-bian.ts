@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-jie-zhao-huan", name: "魔界召唤", nameEn: "The Summoning"},
+    {id: "mo-yan-sha-ji-3-xue-zhan-zha-nuo-er", name: "魔眼杀机3血战扎诺尔", nameEn: "Eye of the Beholder III: Assault on Myth Drannor"},
+    {id: "qi-men-dun-jia-zhi-jiu-wu-zhen-long", name: "奇门遁甲之九五真龙", nameEn: "Ming - Born Emperor"},
+    {id: "sheng-cheng-jie", name: "圣城劫", nameEn: "Forbidden City Robbery"},
+    {id: "shi-luo-de-feng-yin", name: "失落的封印"},
+    {id: "tian-wai-jian-sheng-lu", name: "天外剑圣录"},
+    {id: "wu-lin-qi-xia-chuan", name: "武林奇侠传"},
+    {id: "wu-zhuang-yuan-huang-fei-hong", name: "武状元黄飞鸿", nameEn: "Once Upon a Time in China"},
+  ],
 };
 
 export default entry;

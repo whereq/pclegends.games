@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yan-shui-jing", name: "魔眼水晶", nameEn: "Legend"},
+    {id: "hai-mu-da", name: "海姆达", nameEn: "Heimdall"},
+    {id: "hai-mu-da-2", name: "海姆达2", nameEn: "Heimdall 2: The Gates of Asgard"},
+    {id: "mo-yan-sha-ji", name: "魔眼杀机", nameEn: "Eye of the Beholder"},
+    {id: "e-mo-zhi-men", name: "恶魔之门", nameEn: "Daemonsgate"},
+    {id: "sheng-yu-chuan-shuo", name: "圣域传说", nameEn: "The Legend of Mystic Zone"},
+    {id: "xian-jian-qi-xia-chuan-jia-qiang-ban", name: "仙剑奇侠传加强版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "xian-jian-qi-xia-chuan-meng-huan-ban", name: "仙剑奇侠传梦幻版", nameEn: "The Legend of Sword and Fairy"},
+  ],
 };
 
 export default entry;

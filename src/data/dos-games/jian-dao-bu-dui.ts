@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-jia-bu-dui", name: "机甲部队", nameEn: "Earthsiege"},
+    {id: "ji-jia-zhan-shi-2-gu-yong-bing", name: "机甲战士2雇佣兵", nameEn: "MechWarrior 2: Mercenaries"},
+    {id: "ji-pin-fei-che", name: "极品飞车", nameEn: "Need for Speed"},
+    {id: "ji-zhan-m-xing-yun-2", name: "激战M星云2", nameEn: "Star Control II"},
+    {id: "jiu-jin-shan-jing-che-da-sai", name: "旧金山警车大赛", nameEn: "Cisco Heat"},
+    {id: "kai-qiu-96", name: "开球96", nameEn: "Kick Off 96"},
+    {id: "kong-long-gong-yuan-da-heng", name: "恐龙公园大亨", nameEn: "DinoPark Tycoon"},
+    {id: "kong-zhong-jue-dou", name: "空中决斗", nameEn: "Fighter Duel"},
+  ],
 };
 
 export default entry;

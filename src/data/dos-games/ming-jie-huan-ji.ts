@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "da-hang-hai-2", name: "大航海2", nameEn: "Uncharted Waters II"},
+    {id: "hei-ri-wei-ji-2", name: "黑日危机2", nameEn: "Dark Sun: Wake of the Ravager"},
+    {id: "lu-ding-ji", name: "鹿鼎记", nameEn: "The Deer and the Cauldron"},
+    {id: "mi-gong-luo-ge", name: "迷宫罗格", nameEn: "Forgotten Realms: Dungeon Hack"},
+    {id: "mo-ri-bao-dian", name: "末日宝典"},
+    {id: "mo-wu-wang", name: "魔武王", nameEn: "Dark Knight Saga"},
+    {id: "mo-yan-feng-yin", name: "魔眼封印", nameEn: "Seal"},
+    {id: "mo-yu-chuan-qi-shi-te-ka-de-cai-bao-1-2", name: "魔域传奇:史特卡的财宝1.2"},
+  ],
 };
 
 export default entry;

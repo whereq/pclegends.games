@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chi-dou-ren-shan-zhai-ban", name: "吃豆人山寨版", nameEn: "CD-Man"},
+    {id: "dvorak-da-zi", name: "Dvorak打字", nameEn: "Dvorak on Typing"},
+    {id: "ka-men-mei-guo-shi-kong-zhi-lv", name: "卡门美国时空之旅", nameEn: "Where in Time and America Is Carmen Sandiego?"},
+    {id: "qi-pu-si-de-tiao-zhan", name: "其普斯的挑战", nameEn: "Chip's Challenge"},
+    {id: "bu-ke-si-yi-de-ji-qi", name: "不可思议的机器", nameEn: "The Incredible Machine"},
+    {id: "chi-lun-you-xi", name: "齿轮游戏", nameEn: "Gear"},
+    {id: "chu-da-di-2", name: "锄大地2", nameEn: "Spade 2"},
+    {id: "fei-die-ren-wu", name: "飞碟任务", nameEn: "Mission: UFO"},
+  ],
 };
 
 export default entry;

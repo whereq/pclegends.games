@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "su-du-qiu-2", name: "速度球2", nameEn: "Speedball 2"},
+    {id: "wen-ming", name: "文明", nameEn: "Civilization"},
+    {id: "ye-ji-zhan-ji", name: "耶基战机", nameEn: "Chuck Yeager's Air Combat"},
+    {id: "zai-du-chu-ji", name: "再度出击", nameEn: "Strike II"},
+    {id: "bang-qiu-da-lian-meng-3", name: "棒球大联盟3", nameEn: "HardBall III"},
+    {id: "bei-tai-ping-yang-hai-zhan", name: "北太平洋海战"},
+    {id: "chao-ji-hua-xue-2", name: "超级滑雪2", nameEn: "Super Ski 2"},
+    {id: "chao-ji-ke-man-qi", name: "超级科曼奇", nameEn: "Comanche: Maximum Overkill"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yin-he-ying-xiong-zhuan-shuo-4ex", name: "银河英雄传说4EX", nameEn: "Space War Simulation 4 EX"},
+    {id: "zheng-fu-ad1086", name: "征服：AD1086", nameEn: "Conqueror 1086AD"},
+    {id: "shui-hu-zhuan", name: "水浒传", nameEn: "Bandit Kings of Ancient China"},
+    {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
+    {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
+    {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
+    {id: "mo-shou-da-zhan-lve", name: "魔兽大战略"},
+    {id: "san-guo-yan-yi-1-jia-qiang-ban", name: "三国演义1加强版", nameEn: "Romance of the Three Kingdoms"},
+  ],
 };
 
 export default entry;

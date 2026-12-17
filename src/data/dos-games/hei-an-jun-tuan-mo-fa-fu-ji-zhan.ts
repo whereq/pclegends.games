@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-3-ri-wen", name: "斩3(日文)", nameEn: "Zan"},
+    {id: "zhan-dou-xing-dong-2", name: "战斗行动2", nameEn: "Operation Combat 2"},
+    {id: "bao-li-xin-di-jia", name: "暴力辛迪加", nameEn: "Syndicate"},
+    {id: "da-hang-hai-shi-dai-2", name: "大航海时代2", nameEn: "Uncharted Waters II"},
+    {id: "kai-sa-li-zhi-chuan", name: "凯撒立志传", nameEn: "Kaiser"},
+    {id: "mei-guo-e-meng", name: "美国噩梦"},
+    {id: "mo-fa-tian-shi", name: "魔法天师", nameEn: "Master of Magic"},
+    {id: "mo-huan-ba-zhu", name: "魔幻霸主"},
+  ],
 };
 
 export default entry;

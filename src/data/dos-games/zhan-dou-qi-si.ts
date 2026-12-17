@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xing-ji-tong-zhi-zhe", name: "星际统治者", nameEn: "Imperium Galactica"},
+    {id: "yin-he-ba-zhu-2", name: "银河霸主2", nameEn: "Master of Orion II"},
+    {id: "ying-lun-ba-zhu-2-zi-liao-pian", name: "英伦霸主2+资料片", nameEn: "Lords of the Realm 2"},
+    {id: "you-fu-3-tian-qi-guang-die-ban", name: "幽浮3天启光碟版", nameEn: "X-COM: Apocalypse"},
+    {id: "zhan-guo-shi-dai", name: "战国时代"},
+    {id: "zhan-li-pin", name: "战利品", nameEn: "Conquestador"},
+    {id: "zhan-shen-2-hao-hua-ban", name: "战神2豪华版", nameEn: "Warlords II"},
+    {id: "zhan-shen-2-ying-ban-bian-ji-qi", name: "战神2英版+编辑器", nameEn: "Warlords II"},
+  ],
 };
 
 export default entry;

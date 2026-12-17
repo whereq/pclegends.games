@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shui-guan-gong", name: "水管工", nameEn: "Pipe Dream"},
+    {id: "yi-xing-fang-kuai", name: "异形方块", nameEn: "Alien Block"},
+    {id: "zhan-qi-1-guo-ji-xiang-qi", name: "战棋1-国际象棋", nameEn: "Battle Chess"},
+    {id: "bai-zhan-bai-sheng", name: "百战百胜"},
+    {id: "jue-zhan-e-luo-si", name: "决战俄罗斯", nameEn: "Face to Face"},
+    {id: "kong-long-qi", name: "恐龙棋", nameEn: "Dino Wars"},
+    {id: "lian-pu-fang-kuai", name: "脸谱方块", nameEn: "Faces"},
+    {id: "ren-sheng-ju-chang", name: "人生剧场", nameEn: "Jones in the Fast Lane"},
+  ],
 };
 
 export default entry;

@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "si-wang-fei-che", name: "死亡飞车", nameEn: "Carmageddon"},
+    {id: "wang-qiu-xun-lian", name: "网球训练", nameEn: "Tennis Elbow"},
+    {id: "xing-lin-ye-feng-kuang-zhu-ti-yi-yuan-tai-ban", name: "杏林也疯狂(主题医院台版)", nameEn: "Theme Hospital"},
+    {id: "zhen-shi-zu-qiu-ju-le-bu-ban", name: "真实足球俱乐部版", nameEn: "Actua Soccer Club Edition"},
+    {id: "hu-xiao-sai-che", name: "呼啸赛车"},
+    {id: "yin-he-fei-jiang-1", name: "银河飞将1", nameEn: "Wing Commander"},
+    {id: "gan-guan-zu-qiu", name: "感官足球", nameEn: "Sensible Soccer"},
+    {id: "hu-xiao-la-li-sai", name: "呼啸拉力赛"},
+  ],
 };
 
 export default entry;

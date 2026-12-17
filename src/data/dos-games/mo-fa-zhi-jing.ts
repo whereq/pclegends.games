@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "guo-wang-de-zhuo-you", name: "国王的桌游"},
+    {id: "3d-mo-fang", name: "3D魔方", nameEn: "3DCUBE"},
+    {id: "ka-men-shi-jie-zhi-lv", name: "卡门世界之旅", nameEn: "Where in the World Is Carmen Sandiego?"},
+    {id: "ma-li-ao-bu-jian-le", name: "马里奥不见了", nameEn: "Mario Is Missing"},
+    {id: "ke-lai-de-mao-xian", name: "克莱德冒险", nameEn: "Clyde's Adventure"},
+    {id: "shi-yu-zuan", name: "石与钻", nameEn: "Rocks'n'Diamonds"},
+    {id: "bu-ke-si-yi-de-ji-qi-tuo-zhan-bao", name: "不可思议的机器拓展包", nameEn: "The Incredible Machine: Even More Contraptions"},
+    {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
+  ],
 };
 
 export default entry;

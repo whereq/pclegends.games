@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
+    {id: "shu-xue-da-zuo-zhan", name: "数学大作战", nameEn: "Mega Math"},
+    {id: "si-chuan-sheng-3", name: "四川省3", nameEn: "Sichuan Province3"},
+    {id: "yi-bu-zhi-yao", name: "一步之遥", nameEn: "One Step Beyond"},
+    {id: "biao-che-xiao-zi", name: "飚车小子"},
+    {id: "bo-bi-jiao-ni-guo-ji-xiang-qi", name: "博比教你国际象棋", nameEn: "Bobby Fischer Teaches Chess"},
+    {id: "chi-dou-ren-shi-kong-zhi-lv", name: "吃豆人时空之旅", nameEn: "Pac-in-Time"},
+    {id: "fu-jia-tian-xia", name: "富甲天下", nameEn: "The Millionaire of Three Kingdoms"},
+  ],
 };
 
 export default entry;

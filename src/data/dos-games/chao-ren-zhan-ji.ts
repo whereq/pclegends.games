@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xie-shen-da-di", name: "邪神大地", nameEn: "Eviland"},
+    {id: "da-di-chuan-shuo-hei-an-wang-zuo", name: "大地传说黑暗王座", nameEn: "Lands of Lore: Throne of Chaos"},
+    {id: "da-ye-feng-yun", name: "大野风云"},
+    {id: "yi-xing-luo-ji", name: "异星逻辑", nameEn: "Alien Logic: SkyRealms of Jorune"},
+    {id: "han-tian-shen-ta", name: "撼天神塔", nameEn: "Brandish"},
+    {id: "han-tian-shen-ta-vt", name: "撼天神塔VT", nameEn: "Brandish VT"},
+    {id: "jue-yin-mo-qin", name: "绝音魔琴", nameEn: "Hope"},
+    {id: "shen-diao-xia-lv", name: "神雕侠侣", nameEn: "The Return of the Condor Heroes"},
+  ],
 };
 
 export default entry;

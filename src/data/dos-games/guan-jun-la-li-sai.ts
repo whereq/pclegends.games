@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "a-ka-ni-ya-zhi-di-li-wa-yin-ying", name: "阿卡尼亚之地莉娃阴影", nameEn: "Realms of Arkania III: Shadows Over Riva"},
+    {id: "qq-san-guo-zhi", name: "QQ三国志"},
+    {id: "tun-shi-tian-di-4", name: "吞食天地4", nameEn: "Devour World 4"},
+    {id: "jiang-nan-cai-zi-tang-bo-hu", name: "江南才子唐伯虎", nameEn: "JiangNan talent TANG BOHU"},
+    {id: "ji-su-kuang-biao", name: "急速狂飙", nameEn: "Speed Haste"},
+    {id: "chao-ji-ji-che-sai", name: "超级机车赛", nameEn: "Superbike Challenge"},
+    {id: "688-gong-ji-qian-ting", name: "688攻击潜艇", nameEn: "688 Attack Sub"},
+    {id: "chao-yue-jing-su", name: "超越竞速", nameEn: "Out Run"},
+  ],
 };
 
 export default entry;

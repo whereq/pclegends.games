@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shen-zhou-ba-jian", name: "神州八剑", nameEn: "The Other Side of the Predella"},
+    {id: "xue-wu", name: "血巫", nameEn: "Bloodwych"},
+    {id: "yi-ren-dao", name: "伊忍道", nameEn: "Inindo: Way of the Ninja"},
+    {id: "zhu-shen-de-huang-hun", name: "诸神的黄昏", nameEn: "Dusk of the Gods"},
+    {id: "chuang-shi-ji-7-shang-hei-yue-zhi-men", name: "创世纪7上黑月之门", nameEn: "Ultima VII: The Black Gate"},
+    {id: "fei-tu", name: "废土", nameEn: "Wasteland"},
+    {id: "hei-an-zhi-di", name: "黑暗之地", nameEn: "Darklands"},
+    {id: "hu-po-zhi-xing", name: "琥珀之星", nameEn: "Amber"},
+  ],
 };
 
 export default entry;

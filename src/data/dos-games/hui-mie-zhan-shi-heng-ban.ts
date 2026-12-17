@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xiao-jing-ling-li-xian", name: "小精灵历险"},
+    {id: "zhi-hui-guan-ji-en-10-min-jian-ban", name: "指挥官基恩10民间版", nameEn: "Commander Keen in Secret of the Oracle"},
+    {id: "chao-ji-xing-chen", name: "超级星尘", nameEn: "Super Stardust 96"},
+    {id: "ji-chao-hao-quan", name: "极超豪拳"},
+    {id: "huo-jian-che", name: "火箭车"},
+    {id: "lei-dian-tu", name: "雷电兔"},
+    {id: "li-zhi-nu-pu", name: "力之奴仆", nameEn: "Power Slave"},
+    {id: "ren-zhe-shan-dong-ren", name: "忍者山洞人", nameEn: "Joe & Mac"},
+  ],
 };
 
 export default entry;

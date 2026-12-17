@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gu-da-lu-wu-yu", name: "古大陆物语", nameEn: "Farland Story"},
+    {id: "tian-shi-di-guo-2", name: "天使帝国2", nameEn: "Empire of Angels II"},
+    {id: "san-guo-zhi-xiong-ba-tian-xia", name: "三国志雄霸天下", nameEn: "The Conqueror"},
+    {id: "san-guo-ying-xiong-zhuan", name: "三国英雄传"},
+    {id: "tai-ping-tian-guo", name: "太平天国", nameEn: "The Crisis"},
+    {id: "gu-wen-ming-ba-wang-chuan", name: "古文明霸王传", nameEn: "Lord Of Ancient Kingdom"},
+    {id: "sheng-shao-nv-zhan-dui", name: "圣少女战队", nameEn: "Lakers"},
+    {id: "tai-kong-nv-yao", name: "太空女妖"},
+  ],
 };
 
 export default entry;

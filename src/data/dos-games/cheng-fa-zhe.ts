@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhuo-gui-gan-si-dui-2", name: "捉鬼敢死队2", nameEn: "Ghostbusters II"},
+    {id: "bao-zang-xian-jing", name: "宝藏陷阱"},
+    {id: "bian-fu-xia-dian-ying-ban", name: "蝙蝠侠电影版", nameEn: "Batman: The Movie"},
+    {id: "chao-fan-zhi-zhu-xia", name: "超凡蜘蛛侠", nameEn: "The Amazing Spider-Man"},
+    {id: "di-si-ni-duo-bao-qi-bing", name: "迪斯尼夺宝奇兵", nameEn: "DuckTales: The Quest for Gold"},
+    {id: "fan-zui-lang-chao", name: "犯罪浪潮", nameEn: "Crime Wave"},
+    {id: "fei-long-chuan-qi", name: "飞龙传奇"},
+    {id: "fu-xiao-gong-ji", name: "拂晓攻击", nameEn: "Down Raider"},
+  ],
 };
 
 export default entry;

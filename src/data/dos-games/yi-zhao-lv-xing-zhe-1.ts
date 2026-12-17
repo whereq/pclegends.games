@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "an-zhi-wen-zhang", name: "暗之纹章", nameEn: "Menzoberranzan"},
+    {id: "mo-fa-gong-zhu", name: "魔法公主", nameEn: "Princess Mononoke Adventure"},
+    {id: "ai-wei-la-2", name: "艾薇拉2", nameEn: "Elvira II: The Jaws of Cerberus"},
+    {id: "chuang-shi-ji-wai-zhuan-1-huang-wu-di-guo", name: "创世纪外传1荒芜帝国", nameEn: "The Savage Empire"},
+    {id: "ying-xiong-zhuan-shuo-2", name: "英雄传说2", nameEn: "The Legend Of Heroes 2"},
+    {id: "ying-xiong-zhuan-shuo-4", name: "英雄传说4", nameEn: "The Legend Of Heroes 4"},
+    {id: "san-jie-yu-bang-pei-zhi-mi", name: "三界谕：邦沛之迷"},
+    {id: "mei-shao-nv-meng-gong-chang-2", name: "美少女梦工厂 2"},
+  ],
 };
 
 export default entry;

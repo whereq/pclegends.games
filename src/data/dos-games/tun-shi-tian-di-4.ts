@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "psy-you-ji", name: "PSY幽记", nameEn: "Manji"},
+    {id: "wu-shu-2", name: "巫术2", nameEn: "Wizardry II: The Knight of Diamonds"},
+    {id: "a-ka-ni-ya-zhi-di-li-wa-yin-ying", name: "阿卡尼亚之地莉娃阴影", nameEn: "Realms of Arkania III: Shadows Over Riva"},
+    {id: "qq-san-guo-zhi", name: "QQ三国志"},
+    {id: "jiang-nan-cai-zi-tang-bo-hu", name: "江南才子唐伯虎", nameEn: "JiangNan talent TANG BOHU"},
+    {id: "guan-jun-la-li-sai", name: "冠军拉力赛", nameEn: "Rally Championships"},
+    {id: "ji-su-kuang-biao", name: "急速狂飙", nameEn: "Speed Haste"},
+    {id: "chao-ji-ji-che-sai", name: "超级机车赛", nameEn: "Superbike Challenge"},
+  ],
 };
 
 export default entry;

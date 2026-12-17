@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bu-gei-tang-jiu-dao-dan", name: "不给糖就捣蛋", nameEn: "Trick or Treat"},
+    {id: "chao-ji-ying-xiong-lian-meng", name: "超级英雄联盟", nameEn: "Superhero League of Hoboken"},
+    {id: "cong-qian-you-pian-lin", name: "从前有片林", nameEn: "Once Upon a Forest"},
+    {id: "die-xing-shi-jie-2", name: "碟形世界2", nameEn: "Discworld II"},
+    {id: "fu-er-mo-si-2-mei-gui-wen-shen", name: "福尔摩斯2玫瑰纹身", nameEn: "The Lost Files of Sherlock Holmes: Case of the Rose Tattoo"},
+    {id: "fu-gui-lie-che", name: "富贵列车"},
+    {id: "gu-guai-xing-qiu-yi-te-lan", name: "古怪星球伊特兰"},
+    {id: "gui-wu-wen-zi-mao-xian", name: "鬼屋文字冒险", nameEn: "Bones"},
+  ],
 };
 
 export default entry;

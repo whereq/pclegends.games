@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "a320-kong-zhong-ke-ji", name: "A320空中客机", nameEn: "A320 Airbus"},
+    {id: "chao-ji-ka-ding-che", name: "超级卡丁车", nameEn: "Super Karts"},
+    {id: "chao-yue-void-xing", name: "超越Void星", nameEn: "Radix: Beyond the Void"},
+    {id: "tu-xi-zhi-hui-guan", name: "突袭指挥官", nameEn: "Strike Commander"},
+    {id: "bao-ying", name: "报应", nameEn: "Retribution"},
+    {id: "jie-qiu-da-guan-lan", name: "街球大灌篮", nameEn: "Jammit"},
+    {id: "kong-zhong-xun-luo", name: "空中巡逻"},
+    {id: "nba-jia-nian-hua", name: "NBA嘉年华", nameEn: "NBA Jam Tournament Edition"},
+  ],
 };
 
 export default entry;

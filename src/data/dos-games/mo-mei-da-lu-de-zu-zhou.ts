@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jue-zhan-huang-ling", name: "决战皇陵"},
+    {id: "ke-su-lu-chuan-shuo-mo-ying-ha-lei", name: "克苏鲁传说魔影哈雷", nameEn: "Shadow of the Comet: Call of the Cthulhu"},
+    {id: "long-zhi-wang-guo", name: "龙之王国", nameEn: "Dragonsphere"},
+    {id: "mo-fa-shi-xi-meng", name: "魔法师西蒙", nameEn: "Simon the Sorcerer"},
+    {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
+    {id: "qi-miao-de-zha-ke", name: "奇妙的扎克", nameEn: "Zack"},
+    {id: "qian-xian-yao-ji-shi", name: "前线药剂师", nameEn: "Freddy Pharkas, Frontier Pharmacist"},
+    {id: "re-dai-yu-lin-de-mi-mi", name: "热带雨林的秘密", nameEn: "EcoQuest II: The Lost Secret of the Rainforest"},
+  ],
 };
 
 export default entry;

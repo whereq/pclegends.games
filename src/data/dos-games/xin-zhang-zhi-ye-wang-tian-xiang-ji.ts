@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ri-shi", name: "日蚀", nameEn: "Eclipse"},
+    {id: "tie-xue-lian-meng", name: "铁血联盟", nameEn: "Jagged Alliance"},
+    {id: "tu-po-3", name: "突破3", nameEn: "Breach 3"},
+    {id: "xin-zhang-zhi-ye-wang-6", name: "信长之野望6", nameEn: "Nobunaga no Yabou 6: Tenshouki"},
+    {id: "xing-bie-zhan-zheng", name: "性别战争", nameEn: "Gender Wars"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-3", name: "银河英雄传说3", nameEn: "Legend of the Galactic Heroes III"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-iii-sp", name: "银河英雄传说III SP"},
+    {id: "zhi-pei-li-liang", name: "支配力量", nameEn: "Ascendancy"},
+  ],
 };
 
 export default entry;

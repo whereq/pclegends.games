@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zuo-luo", name: "佐罗", nameEn: "Zorro"},
+    {id: "3d-yun-shi", name: "3D陨石", nameEn: "Astro3D"},
+    {id: "3d-zha-dan-ren", name: "3D炸弹人", nameEn: "3D Bomber"},
+    {id: "66-qu", name: "66区", nameEn: "Zone 66"},
+    {id: "ao-ni-da-zuo-zhan-2", name: "奥尼大作战2", nameEn: "Arnie 2"},
+    {id: "bai-zhan-tian-chong", name: "百战天虫", nameEn: "Worms"},
+    {id: "bai-zhan-tian-chong-guang-die-ban", name: "百战天虫光碟版", nameEn: "Worms"},
+    {id: "bao-bo-tao-li-di-yu", name: "鲍勃逃离地狱", nameEn: "Construction Bob Escapes from Hell"},
+  ],
 };
 
 export default entry;

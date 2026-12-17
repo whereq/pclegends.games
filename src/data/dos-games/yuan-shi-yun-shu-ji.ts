@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yong-yuan-de-bian-fu-xia", name: "永远的蝙蝠侠", nameEn: "Batman Forever"},
+    {id: "you-you-da-zuo-zhan", name: "悠悠大作战", nameEn: "Yogho Yogho"},
+    {id: "yu-zhou-wang-pai", name: "宇宙王牌", nameEn: "Space Ace"},
+    {id: "yu-zhou-wang-pai-2", name: "宇宙王牌2", nameEn: "Space Ace II"},
+    {id: "zhan-cao-chu-gen", name: "斩草除根", nameEn: "Eradicator"},
+    {id: "zhan-dou-zhi-nu", name: "战斗之怒", nameEn: "Battle Wrath"},
+    {id: "zhan-xian-1981", name: "战线1981", nameEn: "Border Zone"},
+    {id: "zhi-ming-tiao-zhan", name: "致命挑战", nameEn: "Fatal Challenge"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xing-gan-e-luo-si", name: "性感俄罗斯", nameEn: "Sex Tetris"},
+    {id: "xue-yuan-tui-mo-chuan", name: "学园退魔传", nameEn: "Gakuen Taimaden Reiko"},
+    {id: "yao-ta-2189", name: "妖塔2189"},
+    {id: "yi-jiao-cheng-shi", name: "一角城市", nameEn: "Dime City"},
+    {id: "xiang-jiao-ju-le-bu", name: "香蕉俱乐部", nameEn: "Kouryaku Banana"},
+    {id: "xiao-hui-de-xing-zhi-shi", name: "小惠的性知识"},
+    {id: "yao-ji-dui", name: "妖击队"},
+    {id: "zhi-ming-du-yao", name: "致命毒药", nameEn: "Poison"},
+  ],
 };
 
 export default entry;

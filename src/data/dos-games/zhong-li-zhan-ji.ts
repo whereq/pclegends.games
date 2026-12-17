@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yin-he-fei-jiang-a-man-da", name: "银河飞将阿曼达", nameEn: "Wing Commander Armada"},
+    {id: "yun-shu-da-heng", name: "运输大亨", nameEn: "Transport Tycoon"},
+    {id: "zhan-shu-fei-xing-shi-yan", name: "战术飞行试验", nameEn: "TFX"},
+    {id: "zhi-sheng-xian-shi", name: "智圣鲜师"},
+    {id: "zu-qiu-chao-ji-ming-xing", name: "足球超级明星", nameEn: "Soccer Superstars"},
+    {id: "an-se", name: "暗色", nameEn: "Darker"},
+    {id: "bing-qiu-95", name: "冰球95", nameEn: "Brett Hull Hockey '95"},
+    {id: "da-hai-shang", name: "大海商", nameEn: "High Seas Trader"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xian-xing-yi-xing", name: "氙星异形", nameEn: "Xenon"},
+    {id: "xiao-mi-feng-chu-dai", name: "小蜜蜂初代"},
+    {id: "xin-lang-ren-mo-tian-lou", name: "新狼人摩天楼"},
+    {id: "xing-ji-pao-shou", name: "星际炮手", nameEn: "Stargunner"},
+    {id: "xing-qiu-da-zhan-jue-di-fan-ji", name: "星球大战绝地反击", nameEn: "Super Star Wars"},
+    {id: "xing-qiu-zhi-huo", name: "星球之火", nameEn: "Starfire"},
+    {id: "yi-lei-cha-li-xian-ji", name: "伊雷查历险记", nameEn: "Eracha"},
+    {id: "yi-xing-fan-zhi", name: "异形繁殖", nameEn: "Alien Breed"},
+  ],
 };
 
 export default entry;

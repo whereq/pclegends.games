@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "1000-mi-li-ya", name: "1000米利亚", nameEn: "1000 Miglia"},
+    {id: "4d-wang-qiu", name: "4D网球", nameEn: "4D Sports Tennis"},
+    {id: "yi-ji-fang-cheng-shi-sai-che", name: "一级方程式赛车", nameEn: "Grand Prix Unlimited"},
+    {id: "na-si-ka-sai-che-1", name: "纳斯卡赛车1", nameEn: "NASCAR Racing"},
+    {id: "1-0-zu-qiu-jing-li", name: "1-0足球经理", nameEn: "One Nil"},
+    {id: "na-si-ka-sai-che-2", name: "纳斯卡赛车2", nameEn: "NASCAR Racing 2"},
+    {id: "3d-zhuo-shang-ti-yu", name: "3D桌上体育", nameEn: "Table Sports"},
+    {id: "lei-tai-mei-shao-nv-tian-shi-shuai-jiao", name: "擂台美少女/天使摔角"},
+  ],
 };
 
 export default entry;

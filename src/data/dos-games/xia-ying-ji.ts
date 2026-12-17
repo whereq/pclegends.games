@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "nan-song-ying-lie-chuan", name: "南宋英烈传"},
+    {id: "ru-lai-jin-gang-quan-chuan-qi", name: "如来金刚拳传奇"},
+    {id: "shi-luo-zhi-di-ying-xiong-shi-dai", name: "失落之地英雄时代"},
+    {id: "wu-shu-7-shi-luo-de-jia-di-ya", name: "巫术7失落的加帝亚", nameEn: "Wizardry VII: Crusaders of the Dark Savant"},
+    {id: "ying-xiong-shi-ming", name: "英雄使命", nameEn: "HeroQuest"},
+    {id: "yong-zhe-dou-e-long", name: "勇者斗恶龙", nameEn: "Dragon Fighter"},
+    {id: "zhou-yu-duan-zao", name: "咒语锻造"},
+    {id: "zong-heng-qi-hai", name: "纵横七海"},
+  ],
 };
 
 export default entry;

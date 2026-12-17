@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-ni-da-lou", name: "模拟大楼", nameEn: "HR2 the Simulator"},
+    {id: "mo-ni-sheng-ming", name: "模拟生命", nameEn: "SimLife"},
+    {id: "si-wang-la-li-sai", name: "死亡拉力赛", nameEn: "Death Rally"},
+    {id: "tie-xue-gan-lan-qiu", name: "铁血橄榄球", nameEn: "Blood Bowl"},
+    {id: "yue-qiu-zhi-hui-guan", name: "月球指挥官", nameEn: "Lunar Commander"},
+    {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
+    {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
+    {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
+  ],
 };
 
 export default entry;

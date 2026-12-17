@@ -155,6 +155,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yu-zhou-shi-zi-jun", name: "宇宙十字军", nameEn: "Space Crusade"},
+    {id: "zhong-ji-ren-wu", name: "终极任务", nameEn: "Ultimate mission"},
+    {id: "chi-tian-zhi-yi", name: "炽天之翼", nameEn: "Fire Wing- The Endless Legend"},
+    {id: "chuang-shi-feng-mo-chuan", name: "创世封魔传"},
+    {id: "sheng-zhan-feng-yun-lu", name: "圣战风云录"},
+    {id: "hua-mu-lan", name: "花木兰"},
+    {id: "tou-hao-tong-ji-fan", name: "头号通缉犯", nameEn: "The Most Wanted Man"},
+    {id: "zhou-yu-jiao-cha", name: "咒语交叉", nameEn: "Spellcross"},
+  ],
 };
 
 export default entry;

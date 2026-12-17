@@ -160,6 +160,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-shi-ren-wu", name: "天使任务"},
+    {id: "wu-shu-1", name: "巫术1", nameEn: "Wizardry: Proving Grounds of the Mad Overlord"},
+    {id: "wu-shu-3", name: "巫术3", nameEn: "Wizardry III: Legacy of Llylgamyn"},
+    {id: "wu-shu-4", name: "巫术4", nameEn: "Wizardry IV: The Return of Werdna"},
+    {id: "wu-shu-6", name: "巫术6", nameEn: "Wizardry VI: Bane of the Cosmic Forge"},
+    {id: "wu-ye-ling-zhu", name: "午夜领主", nameEn: "Midnight Lord"},
+    {id: "xian-jian-qi-xia-chuan-guang-pan-ban", name: "仙剑奇侠传光盘版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "xiao-sha-mi", name: "小沙弥"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-yu-huo", name: "地狱火", nameEn: "Hellfire Zone"},
+    {id: "dian-zi-xia", name: "电子侠", nameEn: "Electro Man"},
+    {id: "ding-ding-zai-xi-zang", name: "丁丁在西藏", nameEn: "Tintin in Tibet"},
+    {id: "dou-shen-chuan", name: "斗神传", nameEn: "Battle Arena Toshinden"},
+    {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
+    {id: "dui-shou", name: "对手", nameEn: "Antagony"},
+    {id: "fang-she-bo-shi-de-cheng-bao", name: "放射博士的城堡", nameEn: "The Fortress of Dr. Radiaki"},
+    {id: "fx-zhan-shi", name: "FX战士", nameEn: "FX Fighter"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "97-chao-shao-nv", name: "97超少女", nameEn: "Super Girl"},
+    {id: "ma-que-huan-xiang-qu-2", name: "麻雀幻想曲2", nameEn: "Mahjong Fantasia 2"},
+    {id: "pin-tu-da-shi", name: "拼图大师", nameEn: "Pixel Puzzle"},
+    {id: "zha-dan-ren-x", name: "炸弹人X", nameEn: "BOMB'X"},
+    {id: "hei-jie-ke-s", name: "黑杰克S", nameEn: "Strip Blackjack"},
+    {id: "ma-jiang-qing-qu-wu", name: "麻将情趣屋", nameEn: "Mahjong House"},
+    {id: "meng-wang", name: "梦网", nameEn: "DreamWeb"},
+    {id: "mo-gong-jiu-mei-bao-shi", name: "魔宫救美宝石", nameEn: "PAB"},
+  ],
 };
 
 export default entry;

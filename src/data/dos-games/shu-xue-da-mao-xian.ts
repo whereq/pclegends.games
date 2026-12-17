@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-shu-cai-qiu", name: "魔术彩球", nameEn: "X-ROCK"},
+    {id: "mo-shu-fang-kuai", name: "魔术方块", nameEn: "Beyond"},
+    {id: "ou-zhou-nv-huang-pu-ke", name: "欧洲女皇扑克", nameEn: "Emile"},
+    {id: "peng-peng-qiu", name: "碰碰球", nameEn: "Hitball"},
+    {id: "e-luo-si-fang-kuai", name: "俄罗斯方块", nameEn: "Tetris"},
+    {id: "mei-shao-nv-pu-ke", name: "美少女扑克", nameEn: "Girl Pocker"},
+    {id: "huan-le-jie-long", name: "欢乐接龙", nameEn: "Poker Relay"},
+    {id: "lan-se-tian-shi", name: "蓝色天使", nameEn: "Blue Angel 69"},
+  ],
 };
 
 export default entry;

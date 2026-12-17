@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wan-mei-jiang-jun-2", name: "完美将军2", nameEn: "Perfect General 2"},
+    {id: "wu-jin-de-ye-xin", name: "无尽的野心", nameEn: "Inordinate Desire"},
+    {id: "wu-jin-kong-jian", name: "无尽空间", nameEn: "Ultimate Domain"},
+    {id: "xin-di-jia-zhan-zheng", name: "辛迪加战争", nameEn: "Syndicate Wars"},
+    {id: "xing-ji-lian-meng", name: "星际联盟", nameEn: "Fragile Allegiance"},
+    {id: "xing-ji-tong-zhi-zhe", name: "星际统治者", nameEn: "Imperium Galactica"},
+    {id: "yin-he-ba-zhu-2", name: "银河霸主2", nameEn: "Master of Orion II"},
+    {id: "ying-lun-ba-zhu-2-zi-liao-pian", name: "英伦霸主2+资料片", nameEn: "Lords of the Realm 2"},
+  ],
 };
 
 export default entry;

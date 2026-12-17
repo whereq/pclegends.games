@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "nu-zhi-ji-yi", name: "怒之机翼", nameEn: "Wings of Fury"},
+    {id: "qi-xing-mo-fa-shi", name: "七星魔法使", nameEn: "Sorcerian"},
+    {id: "ren", name: "忍", nameEn: "Shinobi"},
+    {id: "ren-zhe-shen-gui", name: "忍者神龟", nameEn: "Teenage Mutant Ninja Turtles"},
+    {id: "wei-xian-de-li-ke-2", name: "危险的里克2", nameEn: "Rick Dangerous 2"},
+    {id: "yun-guo-xiao-jing-ling", name: "云国小精灵", nameEn: "Cloud Kingdom"},
+    {id: "bei-yi-wang-de-shi-jie", name: "被遗忘的世界", nameEn: "Forgotten Worlds"},
+    {id: "d-ji-hua", name: "D计划", nameEn: "D/Generation"},
+  ],
 };
 
 export default entry;

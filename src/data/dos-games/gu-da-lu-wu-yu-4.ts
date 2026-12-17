@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "san-guo-ying-jie-chuan", name: "三国英杰传", nameEn: "Romance of the Three Kingdoms Heroic Legend"},
+    {id: "yan-long-qi-shi-tuan-2", name: "炎龙骑士团2", nameEn: "Flame Dragon 2"},
+    {id: "2001-te-qian-dui", name: "2001特遣队", nameEn: "Mission- The Spirit of Justice"},
+    {id: "a-man-ni-kai-guo-qi-shi-lu", name: "阿曼尼开国启示录", nameEn: "Amaranth KH"},
+    {id: "tian-shi-q-nv-xue-yuan", name: "天使Q女学院", nameEn: "Tianshiqnüxueyuan"},
+    {id: "gu-da-lu-wu-yu-5-guang-pan-ban", name: "古大陆物语5光盘版", nameEn: "Farland Story 5"},
+    {id: "yan-long-qi-shi-tuan-wai-zhuan", name: "炎龙骑士团外传", nameEn: "Flame Dragon Plus"},
+    {id: "chao-shi-kong-ying-xiong-zhuan-shuo", name: "超时空英雄传说"},
+  ],
 };
 
 export default entry;

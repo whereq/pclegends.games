@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hao-lai-wu-mou-sha-an", name: "好莱坞谋杀案", nameEn: "The Hollywood Murders"},
+    {id: "hei-se-jie-qu", name: "黑色街区", nameEn: "Black Sect"},
+    {id: "hei-xing-zheng-yi-shi-zhe", name: "黑星正义使者", nameEn: "Blackstar: Agent of Justice"},
+    {id: "hong-se-di-yu-na-cui-bei-lun", name: "红色地狱纳粹悖论", nameEn: "Red Hell"},
+    {id: "ji-yin-ji-qi", name: "基因机器", nameEn: "The Gene Machine"},
+    {id: "jie-jiu-hua-sheng-dun", name: "解救华盛顿", nameEn: "Free D.C.!"},
+    {id: "jing-cha-gu-shi-1-zhong-zhi-ban", name: "警察故事1重制版", nameEn: "Police Quest"},
+    {id: "ju-ku-wen-zi-mao-xian", name: "巨窟文字冒险", nameEn: "Adventure in Humongous Cave"},
+  ],
 };
 
 export default entry;

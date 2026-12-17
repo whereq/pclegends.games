@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuang-shi-ji-7-shang-hei-yue-zhi-men", name: "创世纪7上黑月之门", nameEn: "Ultima VII: The Black Gate"},
+    {id: "fei-tu", name: "废土", nameEn: "Wasteland"},
+    {id: "hei-an-zhi-di", name: "黑暗之地", nameEn: "Darklands"},
+    {id: "hu-po-zhi-xing", name: "琥珀之星", nameEn: "Amber"},
+    {id: "mi-gong-da-shi", name: "迷宫大师", nameEn: "Dungeon Master"},
+    {id: "mo-shen-zhan-ji", name: "魔神战记"},
+    {id: "nan-song-ying-lie-chuan", name: "南宋英烈传"},
+    {id: "ru-lai-jin-gang-quan-chuan-qi", name: "如来金刚拳传奇"},
+  ],
 };
 
 export default entry;

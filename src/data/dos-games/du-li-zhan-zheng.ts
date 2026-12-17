@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wu-tuo-bang-guo-jia-jue-qi", name: "乌托邦国家崛起", nameEn: "Utopia: The Creation of a Nation"},
+    {id: "yin-he-jian-dui", name: "银河舰队", nameEn: "Galaxy Fleet"},
+    {id: "cheng-ji-si-han-3", name: "成吉思汗3", nameEn: "Genghis Khan II: Clan of the Gray Wolf"},
+    {id: "da-shi-dai-de-gu-shi", name: "大时代的故事"},
+    {id: "gang-tie-chong-tu", name: "钢铁冲突", nameEn: "Clash of Steel"},
+    {id: "li-shi-da-zhan-yi", name: "历史大战役"},
+    {id: "meng-huan-guo-du", name: "梦幻国度"},
+    {id: "mo-fa-huang-guan", name: "魔法皇冠", nameEn: "Royal Blood"},
+  ],
 };
 
 export default entry;

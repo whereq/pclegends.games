@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhen-tan-lao-la-2", name: "侦探劳拉2", nameEn: "Laura Bow II: The Dagger of Amon Ra"},
+    {id: "bei-fu-li-shan-ren", name: "贝弗利山人", nameEn: "The Beverly Hillbillies"},
+    {id: "bian-fu-xia-gui-lai", name: "蝙蝠侠归来", nameEn: "Batman Returns"},
+    {id: "e-mo-jin-di-ying-wen-ban", name: "恶魔禁地英文版", nameEn: "Veil of Darkness"},
+    {id: "gui-wu-mo-ying-wan-sheng-jie-te-bie-pian", name: "鬼屋魔影万圣节特别篇", nameEn: "Jack in the Dark"},
+    {id: "hei-an-zhi-gu", name: "黑暗之蛊", nameEn: "Dark Seed"},
+    {id: "huan-xiang-kong-jian-6", name: "幻想空间6", nameEn: "Leisure Suit Larry 6: Shape Up or Slip Out!"},
+    {id: "jue-zhan-huang-ling", name: "决战皇陵"},
+  ],
 };
 
 export default entry;

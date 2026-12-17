@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "lan-se-xing-dong", name: "蓝色行动", nameEn: "Blue Force"},
+    {id: "ming-ri-zhi-xing-2", name: "明日之星2", nameEn: "Star Maker 2"},
+    {id: "nan-hai-ba-zhu", name: "南海霸主", nameEn: "Oil Master"},
+    {id: "qing-shao-bang-yang-wei-ji", name: "青少棒扬威记", nameEn: "Virtual Reality Baseball"},
+    {id: "a320-kong-zhong-ke-ji", name: "A320空中客机", nameEn: "A320 Airbus"},
+    {id: "chao-ji-ka-ding-che", name: "超级卡丁车", nameEn: "Super Karts"},
+    {id: "chao-yue-void-xing", name: "超越Void星", nameEn: "Radix: Beyond the Void"},
+    {id: "tu-xi-zhi-hui-guan", name: "突袭指挥官", nameEn: "Strike Commander"},
+  ],
 };
 
 export default entry;

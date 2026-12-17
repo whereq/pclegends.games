@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-jie-da-zhan", name: "世界大战", nameEn: "Evasive Action"},
+    {id: "si-ke-qi-sai", name: "斯科奇赛", nameEn: "Scorcher"},
+    {id: "si-wang-sai-che", name: "死亡赛车", nameEn: "Deadly Racer"},
+    {id: "tai-ping-yang-tu-ji", name: "太平洋突击", nameEn: "Pacific General"},
+    {id: "wang-pai-qian-ting-zi-liao-pian", name: "王牌潜艇+资料片", nameEn: "Aces of the Deep"},
+    {id: "xing-qiu-da-zhan-tai-zhan-ji", name: "星球大战钛战机", nameEn: "TIE Fighter"},
+    {id: "xu-ni-gao-er-fu", name: "虚拟高尔夫", nameEn: "Carnoustie Scottish Open Golf Tournament"},
+    {id: "yi-da-li-zu-qiu-jing-li", name: "意大利足球经理", nameEn: "Championship Manager Italia"},
+  ],
 };
 
 export default entry;

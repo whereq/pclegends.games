@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuan-shuo-shi-dai", name: "传说时代", nameEn: "Times of Lore"},
+    {id: "da-tang-ying-xiong-zhuan", name: "大唐英雄传"},
+    {id: "han-tian-shen-ta-2", name: "撼天神塔2", nameEn: "Brandish 2: The Planet Buster"},
+    {id: "huan-shi-xi-tan", name: "幻世喜谭", nameEn: "Gensei Kitan"},
+    {id: "jin-yan-feng-yun-lu", name: "禁烟风云录"},
+    {id: "mo-fa-men-3-huan-dao-li-xian-ji", name: "魔法门3幻岛历险记", nameEn: "Might and Magic III: Isles of Terra"},
+    {id: "pan-bian-ke-lang-duo", name: "叛变克朗多", nameEn: "Betrayal at Krondor"},
+    {id: "qi-ying-xiong-wai-zhuan-wang-zhe-zhi-shi", name: "七英雄外传王者之师", nameEn: "TTN SEVEN"},
+  ],
 };
 
 export default entry;

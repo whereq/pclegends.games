@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhong-guo", name: "中国", nameEn: "Everlasting Empire"},
+    {id: "zhong-guo-min-hang", name: "中国民航"},
+    {id: "zhong-guo-qiu-wang", name: "中国球王", nameEn: "Chinese king of soccer"},
+    {id: "tai-hai-fang-wei-zhan", name: "台海防卫战"},
+    {id: "cheng-ji-si-han", name: "成吉思汗", nameEn: "Genghis Khan"},
+    {id: "xin-zhang-zhi-ye-wang", name: "信长之野望", nameEn: "Nobunaga's Ambition"},
+    {id: "tian-xia-yi-tong", name: "天下一统"},
+    {id: "bai-fu-zhang-luo-ma-fang-yu", name: "百夫长罗马防御", nameEn: "Centurion: Defender of Rome"},
+  ],
 };
 
 export default entry;

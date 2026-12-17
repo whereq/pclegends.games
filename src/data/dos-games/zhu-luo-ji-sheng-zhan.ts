@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jian-zhu-da-shi", name: "建筑大师", nameEn: "Constructor"},
+    {id: "jue-di-feng-bao", name: "绝地风暴", nameEn: "KKnD"},
+    {id: "ri-mo", name: "日没", nameEn: "Sunset"},
+    {id: "xing-qiu-zhi-hui-ge-ming", name: "星球指挥革命", nameEn: "Star Command"},
+    {id: "yi-dian-feng-bao", name: "伊甸风暴", nameEn: "EDEN"},
+    {id: "tuan-ju", name: "团聚", nameEn: "Reunion"},
+    {id: "jun-bei-jing-sai", name: "军备竞赛", nameEn: "A.R.S.E.N.A.L - Taste the Power"},
+    {id: "mo-kong-ba-chuan", name: "魔空霸传", nameEn: "The End of the World"},
+  ],
 };
 
 export default entry;

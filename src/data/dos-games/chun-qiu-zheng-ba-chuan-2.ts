@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-zheng-wang-guo", name: "战争王国", nameEn: "Kingdom at War"},
+    {id: "zhi-min-di-guo", name: "殖民帝国", nameEn: "Sid Meier's Colonization"},
+    {id: "zhong-yang-qing-bao-ju", name: "中央情报局", nameEn: "Central Intelligence"},
+    {id: "zhuang-jia-yuan-shuai", name: "装甲元帅", nameEn: "Panzer General"},
+    {id: "da-zhan-lve-sp", name: "大战略SP", nameEn: "The World War Commander in Chief"},
+    {id: "duo-qi-da-zhan", name: "夺旗大战", nameEn: "Capture the Flag"},
+    {id: "gang-tie-zhi-lu-1", name: "钢铁之路1", nameEn: "Steel Panthers"},
+    {id: "gao-ji-wen-ming", name: "高级文明", nameEn: "Advanced Civilization"},
+  ],
 };
 
 export default entry;

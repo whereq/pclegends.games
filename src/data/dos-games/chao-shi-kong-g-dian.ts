@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-can-bian", name: "天蚕变", nameEn: "Silk"},
+    {id: "ai-zhi-wu-yu", name: "爱之物语", nameEn: "Invitation from Fantastic Stories"},
+    {id: "ai-zhi-wu-yu-3", name: "爱之物语3", nameEn: "Invitation from Fantastic Stories 3"},
+    {id: "ai-zhi-wu-yu-2", name: "爱之物语2", nameEn: "Invitation from Fantastic Stories 2"},
+    {id: "ba-nv-shen-wu-yu", name: "八女神物语", nameEn: "EIGHT"},
+    {id: "long-qi-shi-3", name: "龙骑士3", nameEn: "Knights of Xentar"},
+    {id: "jian-mang-luo-man-shi", name: "剑芒罗曼史", nameEn: "The Last Crusader"},
+    {id: "qi-ying-xiong-wu-yu", name: "七英雄物语", nameEn: "Nanaei"},
+  ],
 };
 
 export default entry;

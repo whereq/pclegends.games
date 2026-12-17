@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ding-ding-li-xian-ji-tai-yang-zhi-zui", name: "丁丁历险记太阳之罪", nameEn: "Tintin: Prisoners of the Sun"},
+    {id: "feng-shen-chuan-cheng", name: "风神传承", nameEn: "Stormbringer"},
+    {id: "ti-er-zhan-ji-2000", name: "提尔战机2000", nameEn: "Tyrian 2000"},
+    {id: "xin-pu-sen-yi-jia-2-gu-guai-zhi-wu", name: "辛普森一家2古怪之屋", nameEn: "Bart Simpson's House of Weirdness"},
+    {id: "zhan-ji-tu-xi", name: "战机突袭", nameEn: "JetStrike"},
+    {id: "zhi-gao-tai-quan-dao-guan-jun-sai", name: "至高跆拳道冠军赛", nameEn: "Best of the Best"},
+    {id: "zhi-hui-guan-ji-en-3-5", name: "指挥官基恩3.5", nameEn: "Commander Keen in Keen Dreams"},
+    {id: "zhi-hui-guan-ji-en-4", name: "指挥官基恩4", nameEn: "Commander Keen 4"},
+  ],
 };
 
 export default entry;

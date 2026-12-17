@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bu-lie-xing-dong", name: "捕猎行动", nameEn: "Still Hunt"},
+    {id: "chao-ji-jie-ba-2", name: "超级街霸2", nameEn: "Super Street Fighter II Turbo"},
+    {id: "da-jin-gang", name: "大金刚", nameEn: "Donkey Kong"},
+    {id: "de-jun-zong-bu-ming-yun-zhi-mao", name: "德军总部命运之矛", nameEn: "Spear of Destiny"},
+    {id: "di-xia-ke-li-mu-lin-gong", name: "地下克里姆林宫", nameEn: "Dungeons of Kremlin"},
+    {id: "hong-mao-2", name: "红猫2", nameEn: "Red Cat 2"},
+    {id: "huo-xing-nv-shen", name: "火星女神", nameEn: "Vinyl Goddess From Mars"},
+    {id: "lan-jing-ling", name: "蓝精灵", nameEn: "The Smurfs"},
+  ],
 };
 
 export default entry;

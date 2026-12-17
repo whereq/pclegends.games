@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qiao-pai-mvp", name: "桥牌MVP", nameEn: "MVP Bridge"},
+    {id: "qing-se-de-guo-shi", name: "青涩的果实"},
+    {id: "shi-shi-dan-zhu-tai", name: "史诗弹珠台", nameEn: "Epic Pinball"},
+    {id: "chao-ji-xue-yuan-ma-que", name: "超级学院麻雀", nameEn: "Super Campus MaChueh"},
+    {id: "chao-ji-wu-zi-qi", name: "超级五子棋"},
+    {id: "da-fu-weng-huan-you-shi-jie", name: "大富翁环游世界"},
+    {id: "da-fu-weng-2", name: "大富翁2", nameEn: "Richman 2"},
+    {id: "qiao-pai", name: "桥牌", nameEn: "Bicycle Bridge"},
+  ],
 };
 
 export default entry;

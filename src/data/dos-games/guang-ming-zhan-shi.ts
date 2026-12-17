@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "te-qin-ji-jia-dui", name: "特勤机甲队", nameEn: "Power Dolls"},
+    {id: "zhan-zheng-zhi-dao", name: "战争之岛", nameEn: "Battle Isle"},
+    {id: "zhan-zheng-zhi-dao-1993", name: "战争之岛1993", nameEn: "Battle Isle 2"},
+    {id: "fei-ying-qi-shi", name: "飞鹰骑士", nameEn: "Eagle Knight"},
+    {id: "jing-ling-huan-jie", name: "精灵幻界"},
+    {id: "mo-jie-zhi-quan-hui-shi-chuan-qi", name: "魔界之泉灰石传奇", nameEn: "Demon's Fountain - Gray Stone"},
+    {id: "sheng-shao-nv-zhan-dui-2", name: "圣少女战队2", nameEn: "Lakers 2"},
+    {id: "chuang-shi-ji-shen", name: "创世机神", nameEn: "Cyber Guardian"},
+  ],
 };
 
 export default entry;

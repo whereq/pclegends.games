@@ -37,6 +37,18 @@
 #
 set -euo pipefail
 
+# The first N lines of a text, without a pipe into `head`.
+#
+# `git status --short | head -20` is the obvious way to write it, and under
+# `pipefail` it is a trap: once `head` has its 20 lines it exits, the writer
+# is killed by SIGPIPE (exit 141) when it has more than a pipe-buffer left to
+# write, the pipeline fails, and `set -e` ends the release without a word —
+# right after the list, before the prompt. It only bites a big release (a
+# regenerated catalogue is ~1,900 files), which is how it went unseen.
+first_lines() {
+  sed -n "1,${1}p" <<< "$2"
+}
+
 # ── args ──────────────────────────────────────────────────────────────────
 MSG=""
 SRC=""
@@ -145,7 +157,8 @@ fi
 if [[ -n "${RELEASE_TAG:-}" ]]; then
   TAG="$RELEASE_TAG"
 else
-  LATEST="$(git tag -l 'v[0-9]*.[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | head -1)"
+  TAGS="$(git tag -l 'v[0-9]*.[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname)"
+  LATEST="$(sed -n '1p' <<< "$TAGS")"
   if [[ -z "$LATEST" ]]; then
     TAG="v1.0.0.0"
   else
@@ -166,7 +179,7 @@ if [[ "$FROM_MAIN" -eq 1 ]]; then
     echo "  commit  : $PENDING file(s) in the working tree"
     echo "  message : $MSG"
     # Show what is about to be committed — it is all of it.
-    git status --short | head -20
+    first_lines 20 "$(git status --short)"
     if [[ "$PENDING" -gt 20 ]]; then
       echo "  ... and $(($PENDING - 20)) more"
     fi
@@ -177,7 +190,7 @@ else
   echo "  release $SRC  ->  $MAIN"
   if [[ "$PENDING" -gt 0 ]]; then
     echo "  commit  : $PENDING file(s) in the working tree, on $SRC first"
-    git status --short | head -20
+    first_lines 20 "$(git status --short)"
     if [[ "$PENDING" -gt 20 ]]; then
       echo "  ... and $(($PENDING - 20)) more"
     fi
@@ -188,7 +201,7 @@ else
   fi
   if [[ "$MAIN_AHEAD" -gt 0 ]]; then
     echo "  also    : $MAIN_AHEAD commit(s) on local $MAIN not yet on origin ship with it:"
-    git log --oneline "origin/$MAIN..$MAIN" | head -10 | sed 's/^/            /'
+    first_lines 10 "$(git log --oneline "origin/$MAIN..$MAIN")" | sed 's/^/            /'
   fi
   echo "  message : $MSG"
 fi

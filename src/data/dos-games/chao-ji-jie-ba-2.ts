@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yong-yuan-de-lei-man", name: "永远的雷曼", nameEn: "Rayman Forever"},
+    {id: "yong-yuan-de-lei-man-zi-zhi-guan", name: "永远的雷曼自制关", nameEn: "Rayman Forever"},
+    {id: "zhi-hui-guan-ji-en-7-min-jian-ban", name: "指挥官基恩7民间版", nameEn: "Commander Keen 7"},
+    {id: "bu-lie-xing-dong", name: "捕猎行动", nameEn: "Still Hunt"},
+    {id: "da-jin-gang", name: "大金刚", nameEn: "Donkey Kong"},
+    {id: "de-jun-zong-bu-ming-yun-zhi-mao", name: "德军总部命运之矛", nameEn: "Spear of Destiny"},
+    {id: "di-si-dan-kuai-can-shi-jie", name: "蒂斯蛋快餐世界", nameEn: "Fast Food Dizzy"},
+    {id: "di-xia-ke-li-mu-lin-gong", name: "地下克里姆林宫", nameEn: "Dungeons of Kremlin"},
+  ],
 };
 
 export default entry;

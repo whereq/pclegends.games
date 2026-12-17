@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-jia-zhan-shen", name: "机甲战神"},
+    {id: "ji-xie-zhan-dui", name: "机械战队", nameEn: "Cyberdogs"},
+    {id: "jian-qiu-luo", name: "剪秋罗", nameEn: "Lychnis"},
+    {id: "jin-yong-kuai-da", name: "金庸快打", nameEn: "Kin Yeo Fighting Game"},
+    {id: "long-ba-san-he-hui-zi-liao-pian", name: "龙霸三合会资料片", nameEn: "Rise of the Triad"},
+    {id: "luo-ke-ren-x", name: "洛克人X", nameEn: "Mega Man X"},
+    {id: "nan-ji-da-mao-xian", name: "南极大冒险"},
+    {id: "pu-pu-chuang-tong-guan", name: "噗噗闯通关", nameEn: "Bubu"},
+  ],
 };
 
 export default entry;

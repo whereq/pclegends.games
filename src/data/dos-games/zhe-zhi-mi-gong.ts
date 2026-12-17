@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xi-yang-lu-jun-qi", name: "西洋陆军棋", nameEn: "Stratego"},
+    {id: "xing-yun-du-chang", name: "幸运赌场", nameEn: "Beat the House"},
+    {id: "yi-zhi-wen-ti-ji", name: "益智问题集", nameEn: "Kids' Trivia"},
+    {id: "yuan-su-qiu", name: "元素球", nameEn: "Elements"},
+    {id: "zheng-zong-tai-wan-16-zhang-ma-jiang", name: "正宗台湾16张麻将", nameEn: "Taiwan 16brands Mahjong"},
+    {id: "bao-xiao-bao-ling-qiu", name: "爆笑保龄球", nameEn: "Panda Bowling"},
+    {id: "bu-ke-si-yi-de-ji-qi-2", name: "不可思议的机器2", nameEn: "The Incredible Machine 2"},
+    {id: "chao-ji-da-fu-weng", name: "超级大富翁", nameEn: "Super Monopoly"},
+  ],
 };
 
 export default entry;

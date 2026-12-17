@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sai-bo-hua-ban-xiao-zi", name: "赛博滑板小子", nameEn: "Cyril Cyberpunk"},
+    {id: "bo-si-wang-zi-2", name: "波斯王子2", nameEn: "Prince of Persia 2"},
+    {id: "zhi-hui-guan-ji-en-8-min-jian-ban", name: "指挥官基恩8民间版", nameEn: "Commander Keen 8"},
+    {id: "di-si-dan-dan-huang-wang-zi", name: "蒂斯蛋蛋黄王子", nameEn: "Dizzy: Prince of the Yolkfolk"},
+    {id: "mo-fa-fei-tan", name: "魔法飞毯", nameEn: "Magic Carpet"},
+    {id: "pce-he-ji-zhi-xing-pce-wen-jian-ming", name: "PCE合集(执行PCE+文件名)", nameEn: "Magic Engine"},
+    {id: "shang-gu-juan-zhou-chuan-qi", name: "上古卷轴传奇", nameEn: "An Elder Scrolls Legend: Battlespire"},
+    {id: "shui-hu-zhuan-zhi-liang-shan-ying-xiong", name: "水浒传之梁山英雄"},
+  ],
 };
 
 export default entry;

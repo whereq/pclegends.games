@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sha-chu-ji-xie-cheng", name: "杀出机械城"},
+    {id: "wei-xian-de-li-ke-2", name: "危险的里克2", nameEn: "Rick Dangerous 2"},
+    {id: "yun-guo-xiao-jing-ling", name: "云国小精灵", nameEn: "Cloud Kingdom"},
+    {id: "bei-yi-wang-de-shi-jie", name: "被遗忘的世界", nameEn: "Forgotten Worlds"},
+    {id: "dang-mo-ping-yao-zhi", name: "荡魔平妖志", nameEn: "Wrath"},
+    {id: "huo-hu-mao-xian", name: "火狐冒险"},
+    {id: "jie-tou-di-xia-ge-dou", name: "街头地下格斗", nameEn: "Pit-Fighter"},
+    {id: "lei-she-tan-ke", name: "镭射坦克"},
+  ],
 };
 
 export default entry;

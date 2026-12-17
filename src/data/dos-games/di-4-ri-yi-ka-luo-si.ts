@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "can-ku-shi-jie", name: "残酷世界", nameEn: "Cruel World"},
+    {id: "can-sha-xing-dong", name: "残杀行动", nameEn: "Carnage"},
+    {id: "chao-ji-wa", name: "超级蛙", nameEn: "Superfrog"},
+    {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
+    {id: "di-si-dan-pao-pao-mao-xian", name: "蒂斯蛋泡泡冒险", nameEn: "Bubble Dizzy"},
+    {id: "di-yu-fu-fei-zhi-lv", name: "地狱付费之旅", nameEn: "Hell to Pay"},
+    {id: "di-yu-huo", name: "地狱火", nameEn: "Hellfire Zone"},
+    {id: "dian-zi-xia", name: "电子侠", nameEn: "Electro Man"},
+  ],
 };
 
 export default entry;

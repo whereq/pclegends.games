@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shang-gu-juan-zhou-1-jing-ji-chang", name: "上古卷轴1竞技场", nameEn: "The Elder Scrolls: Arena"},
+    {id: "wan-li-chang-cheng-bian-cheng-qi-xia", name: "万里长城边城奇侠"},
+    {id: "xuan-yuan-jian-2", name: "轩辕剑2", nameEn: "Xuan-Yuan Sword 2"},
+    {id: "yao-mo-dao", name: "妖魔道"},
+    {id: "yi-sa-3-yong-heng-zhi-men", name: "以撒3永恒之门", nameEn: "Ishar 3: The Seven Gates of Infinity"},
+    {id: "yi-tian-tu-long-ji", name: "倚天屠龙记", nameEn: "Heaven Sword and Dragon Saber"},
+    {id: "zhan-dou-wu-shi", name: "战斗巫师", nameEn: "WarWizard"},
+    {id: "a-man-ni-si-chuan-shuo-3", name: "阿曼尼斯传说3", nameEn: "Amaranth III"},
+  ],
 };
 
 export default entry;

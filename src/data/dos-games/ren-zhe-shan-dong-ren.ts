@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hui-mie-zhan-shi-heng-ban", name: "毁灭战士横版", nameEn: "Doom 2D"},
+    {id: "huo-jian-che", name: "火箭车"},
+    {id: "lei-dian-tu", name: "雷电兔"},
+    {id: "li-zhi-nu-pu", name: "力之奴仆", nameEn: "Power Slave"},
+    {id: "te-jing-pan-guan", name: "特警判官", nameEn: "Judge Dredd"},
+    {id: "tie-xue-nong-fu-zai-du-chu-ji", name: "铁血农夫再度出击", nameEn: "Redneck Rampage 2"},
+    {id: "yong-yuan-de-lei-man", name: "永远的雷曼", nameEn: "Rayman Forever"},
+    {id: "yong-yuan-de-lei-man-zi-zhi-guan", name: "永远的雷曼自制关", nameEn: "Rayman Forever"},
+  ],
 };
 
 export default entry;

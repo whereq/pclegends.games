@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qu-guai-xiao-wu-shi", name: "趣怪小巫师", nameEn: "Hocus Pocus"},
+    {id: "sa-ba-ba-zhi-hui-guan", name: "萨巴巴指挥官", nameEn: "Suburban Commando"},
+    {id: "shen-mi-zhi-ta", name: "神秘之塔", nameEn: "Mystic Towers"},
+    {id: "sheng-si-jue-dou-2097", name: "生死决斗2097", nameEn: "One Must Fall 2097"},
+    {id: "tun-dou-ren", name: "吞豆人", nameEn: "Gobman"},
+    {id: "wei-xian-jie-dao", name: "危险街道", nameEn: "Dangerous Streets"},
+    {id: "wei-xing-ji-qi-1", name: "微型机器1", nameEn: "Micro Machines"},
+    {id: "wei-zi-tu", name: "威兹兔", nameEn: "Whizz"},
+  ],
 };
 
 export default entry;

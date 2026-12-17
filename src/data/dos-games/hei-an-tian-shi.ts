@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "de-lu-yi-e-mo-zhi-xin", name: "德鲁伊恶魔之心", nameEn: "Druid: Daemons of the Mind"},
+    {id: "fei-wang-chuan-2", name: "绯王传2", nameEn: "Hiouden - Maou Tachi tono Chikai II"},
+    {id: "feng-zi", name: "疯子", nameEn: "Madman"},
+    {id: "hei-an-de-gong-zheng", name: "黑暗的公证", nameEn: "Blind Justice"},
+    {id: "lei-jing-ai-deng-shi-jie", name: "雷景:艾登世界"},
+    {id: "lei-nuo-ni-dou-ji-shi-mi-cheng-de-guo-du", name: "雷诺尼都纪事(迷城的国度)", nameEn: "Revival Xanadu"},
+    {id: "mi-lan-si-ji-shi-sheng-yu-chuan-qi", name: "米兰斯纪事-圣域传奇"},
+    {id: "mo-fa-gong-zhu-da-mao-xian", name: "魔法公主大冒险", nameEn: "Princess Mononoke Adventure"},
+  ],
 };
 
 export default entry;

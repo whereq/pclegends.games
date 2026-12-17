@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "feng-shen-yan-yi", name: "封神演义", nameEn: "Investiture of the Gods"},
+    {id: "gao-xiao-mo-ying", name: "高校魔影", nameEn: "High School Devil's Shadow"},
+    {id: "meng-huan-tian-shi", name: "梦幻天使", nameEn: "Fancy Angels"},
+    {id: "mo-fa-shi-ji-2", name: "魔法世纪2", nameEn: "Magic Century 2"},
+    {id: "zhan-zheng-zhi-dao", name: "战争之岛", nameEn: "Battle Isle"},
+    {id: "zhan-zheng-zhi-dao-1993", name: "战争之岛1993", nameEn: "Battle Isle 2"},
+    {id: "fei-ying-qi-shi", name: "飞鹰骑士", nameEn: "Eagle Knight"},
+    {id: "guang-ming-zhan-shi", name: "光明战史", nameEn: "Dragon Force"},
+  ],
 };
 
 export default entry;

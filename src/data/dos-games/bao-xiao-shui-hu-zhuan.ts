@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "feng-kuang-xiao-lv-shu-3", name: "疯狂小旅鼠3", nameEn: "Lemmings 3: The Lemmings Chronicles"},
+    {id: "1830-tie-lu-gong-jue", name: "1830铁路公爵", nameEn: "1830"},
+    {id: "da-fu-weng-cheng-shi-ying-xiong", name: "大富翁城市英雄"},
+    {id: "da-fu-weng-1", name: "大富翁1", nameEn: "Richman"},
+    {id: "zha-dan-chao-ren", name: "炸弹超人", nameEn: "Super Bomberman"},
+    {id: "feng-kuang-da-lu", name: "疯狂大陆", nameEn: "Mega lo Mania"},
+    {id: "kong-zhan-yi-shu", name: "空战艺术", nameEn: "The Ancient Art of War in the Skies"},
+    {id: "shang-di-ye-feng-kuang", name: "上帝也疯狂", nameEn: "Populous"},
+  ],
 };
 
 export default entry;

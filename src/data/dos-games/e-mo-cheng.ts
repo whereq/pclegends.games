@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-kong-zhan-shi", name: "时空战士", nameEn: "Space Harrier"},
+    {id: "ta-luo-si-de-jing-jue", name: "塔罗斯的警觉", nameEn: "Vigilance on Talos V"},
+    {id: "zui-hou-de-ren-zhe", name: "最后的忍者", nameEn: "The Last Ninja"},
+    {id: "chu-ji-fei-long", name: "出击飞龙", nameEn: "Strider"},
+    {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
+    {id: "hu-ren-dui-kai-er-te-ren", name: "湖人对凯尔特人", nameEn: "Lakers versus Celtics and the NBA Playoffs"},
+    {id: "meng-gui-jie", name: "猛鬼街", nameEn: "A Nightmare on Elm Street"},
+    {id: "pang-zi-zhi-nu", name: "胖子之怒", nameEn: "Tongue of the Fatman"},
+  ],
 };
 
 export default entry;

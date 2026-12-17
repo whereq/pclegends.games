@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-long-ba-bu", name: "天龙八部", nameEn: "Demi-Gods and Semi-Devils"},
+    {id: "tian-shi-zhong-kui", name: "天师钟馗"},
+    {id: "wu-long-yuan", name: "乌龙院"},
+    {id: "xia-ke-ying-xiong-zhuan-3", name: "侠客英雄传3"},
+    {id: "xie-shen", name: "邪神"},
+    {id: "zhu-shen-feng-yin", name: "诸神封印"},
+    {id: "chuang-shi-ji-8", name: "创世纪8", nameEn: "Ultima VIII: Pagan"},
+    {id: "hong-se-shui-jing-shi", name: "红色水晶石", nameEn: "Red Crystal"},
+  ],
 };
 
 export default entry;

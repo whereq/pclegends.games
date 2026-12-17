@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "li-zhi-nu-pu", name: "力之奴仆", nameEn: "Power Slave"},
+    {id: "ren-zhe-shan-dong-ren", name: "忍者山洞人", nameEn: "Joe & Mac"},
+    {id: "te-jing-pan-guan", name: "特警判官", nameEn: "Judge Dredd"},
+    {id: "tie-xue-nong-fu-zai-du-chu-ji", name: "铁血农夫再度出击", nameEn: "Redneck Rampage 2"},
+    {id: "yong-yuan-de-lei-man-zi-zhi-guan", name: "永远的雷曼自制关", nameEn: "Rayman Forever"},
+    {id: "zhi-hui-guan-ji-en-7-min-jian-ban", name: "指挥官基恩7民间版", nameEn: "Commander Keen 7"},
+    {id: "bu-lie-xing-dong", name: "捕猎行动", nameEn: "Still Hunt"},
+    {id: "chao-ji-jie-ba-2", name: "超级街霸2", nameEn: "Super Street Fighter II Turbo"},
+  ],
 };
 
 export default entry;

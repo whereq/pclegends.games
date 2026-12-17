@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "san-guo-zhi-xiong-ba-tian-xia", name: "三国志雄霸天下", nameEn: "The Conqueror"},
+    {id: "san-guo-ying-xiong-zhuan", name: "三国英雄传"},
+    {id: "tun-shi-tian-di-3", name: "吞食天地3", nameEn: "Sango 3"},
+    {id: "tai-ping-tian-guo", name: "太平天国", nameEn: "The Crisis"},
+    {id: "sheng-shao-nv-zhan-dui", name: "圣少女战队", nameEn: "Lakers"},
+    {id: "tai-kong-nv-yao", name: "太空女妖"},
+    {id: "mei-nv-quan", name: "美女拳", nameEn: "Handsome"},
+    {id: "mo-jie-sheng-nv-chuan", name: "魔界圣女传", nameEn: "Kumi"},
+  ],
 };
 
 export default entry;

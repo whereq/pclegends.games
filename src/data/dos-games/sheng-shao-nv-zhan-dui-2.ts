@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fei-ying-qi-shi", name: "飞鹰骑士", nameEn: "Eagle Knight"},
+    {id: "guang-ming-zhan-shi", name: "光明战史", nameEn: "Dragon Force"},
+    {id: "jing-ling-huan-jie", name: "精灵幻界"},
+    {id: "mo-jie-zhi-quan-hui-shi-chuan-qi", name: "魔界之泉灰石传奇", nameEn: "Demon's Fountain - Gray Stone"},
+    {id: "chuang-shi-ji-shen", name: "创世机神", nameEn: "Cyber Guardian"},
+    {id: "kong-long-shi-ji", name: "恐龙世纪"},
+    {id: "lie-yan-gang-lang-chuan", name: "烈焰钢狼传", nameEn: "Metal Wolf"},
+    {id: "long-teng-san-guo", name: "龙腾三国", nameEn: "Dragon Sango"},
+  ],
 };
 
 export default entry;

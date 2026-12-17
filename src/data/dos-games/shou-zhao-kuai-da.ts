@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-kong-you-xia", name: "时空游侠", nameEn: "Time Commando"},
+    {id: "shi-luo-de-wei-jing-ren-2", name: "失落的维京人2", nameEn: "The Lost Vikings 2"},
+    {id: "shi-ti", name: "实体", nameEn: "Entity"},
+    {id: "shi-zi-an-bi-si", name: "狮子安必斯", nameEn: "Abmis the Lion"},
+    {id: "shuai-jiao-lian-meng-1995", name: "摔角联盟1995", nameEn: "WWF WrestleMania: The Arcade Game"},
+    {id: "shui-guan-ma-li-ao", name: "水管马里奥", nameEn: "Mario Bros."},
+    {id: "si-xing-zhan-jiang", name: "死星战将", nameEn: "Dark Forces"},
+    {id: "tai-ke-zhan-zheng", name: "泰克战争", nameEn: "William Shatner's TekWar"},
+  ],
 };
 
 export default entry;

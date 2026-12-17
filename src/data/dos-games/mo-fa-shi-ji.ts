@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhu-ti-yi-yuan", name: "主题医院", nameEn: "Theme Hospital"},
+    {id: "zui-hou-qi-xian", name: "最后期限", nameEn: "Deadline"},
+    {id: "yong-bing-1-tie-ge-bu-dui", name: "佣兵1铁格部队", nameEn: "Tegel's Mercenaries"},
+    {id: "ji-guang-bu-dui", name: "激光部队", nameEn: "Laser Squad"},
+    {id: "te-qin-ji-jia-dui-2", name: "特勤机甲队2", nameEn: "Power Dolls 2"},
+    {id: "dang-kou-xiong-shi", name: "荡寇雄狮", nameEn: "Front Lines"},
+    {id: "feng-shen-yan-yi", name: "封神演义", nameEn: "Investiture of the Gods"},
+    {id: "gao-xiao-mo-ying", name: "高校魔影", nameEn: "High School Devil's Shadow"},
+  ],
 };
 
 export default entry;

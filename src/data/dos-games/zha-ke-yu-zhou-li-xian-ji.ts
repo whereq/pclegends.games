@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tiao-tiao-tiao", name: "跳跳跳", nameEn: "Jump"},
+    {id: "wang-hun-fu-chou", name: "亡魂复仇", nameEn: "Cadaver"},
+    {id: "wei-xian-cong-lin", name: "危险丛林", nameEn: "Risky Woods"},
+    {id: "wu-shi-da-gan-guo", name: "巫师大坩埚", nameEn: "Super Cauldron"},
+    {id: "zhi-hui-guan-ji-en-3", name: "指挥官基恩3", nameEn: "Commander Keen 3"},
+    {id: "zhi-hui-guan-ji-en-5", name: "指挥官基恩5", nameEn: "Commander Keen 5"},
+    {id: "zhong-jie-zhe-2029", name: "终结者2029", nameEn: "The Terminator"},
+    {id: "zhua-zhu-ta-men", name: "抓住他们", nameEn: "Catch 'Em"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fei-die-ren-wu", name: "飞碟任务", nameEn: "Mission: UFO"},
+    {id: "hai-yang-duo-mi-nuo", name: "海洋多米诺"},
+    {id: "huan-le-cheng-shi", name: "欢乐城市", nameEn: "Happy City"},
+    {id: "ka-men-mei-guo-zhi-lv", name: "卡门美国之旅", nameEn: "Where in the USA Is Carmen Sandiego?"},
+    {id: "qiang-shou-qi", name: "强手棋", nameEn: "Monopoly Deluxe"},
+    {id: "ren-lei-jin-hua-1-2", name: "人类进化1+2", nameEn: "The Humans"},
+    {id: "she-bo", name: "射波"},
+    {id: "wai-xing-da-fu-weng", name: "外星大富翁", nameEn: "Traders"},
+  ],
 };
 
 export default entry;

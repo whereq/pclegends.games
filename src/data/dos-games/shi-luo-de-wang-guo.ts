@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "liang-zi-bo-shi-zhi-dao", name: "量子博士之岛", nameEn: "Quandry"},
+    {id: "ma-ya-yong-shi-de-zu-zhou", name: "玛雅勇士的诅咒"},
+    {id: "ni-pang-shi-wu-suo", name: "尼旁事务所"},
+    {id: "sheng-zhan-lu", name: "圣战录", nameEn: "Ash"},
+    {id: "shou-mo-lie-ren", name: "狩魔猎人"},
+    {id: "tao-li-feng-ren-yuan", name: "逃离疯人院", nameEn: "Escape from Delirium"},
+    {id: "tie-gou-chuan-zhang", name: "铁钩船长", nameEn: "Hook"},
+    {id: "tong-lu-1", name: "通路1", nameEn: "Gateway"},
+  ],
 };
 
 export default entry;

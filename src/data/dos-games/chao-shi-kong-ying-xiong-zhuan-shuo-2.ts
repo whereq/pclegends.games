@@ -155,6 +155,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-shi-q-nv-xue-yuan", name: "天使Q女学院", nameEn: "Tianshiqnüxueyuan"},
+    {id: "gu-da-lu-wu-yu-5-guang-pan-ban", name: "古大陆物语5光盘版", nameEn: "Farland Story 5"},
+    {id: "yan-long-qi-shi-tuan-wai-zhuan", name: "炎龙骑士团外传", nameEn: "Flame Dragon Plus"},
+    {id: "chao-shi-kong-ying-xiong-zhuan-shuo", name: "超时空英雄传说"},
+    {id: "chao-shi-kong-ying-xiong-zhuan-shuo-2sp", name: "超时空英雄传说2SP"},
+    {id: "gu-da-lu-wu-yu", name: "古大陆物语", nameEn: "Farland Story"},
+    {id: "tian-shi-di-guo-2", name: "天使帝国2", nameEn: "Empire of Angels II"},
+    {id: "san-guo-zhi-xiong-ba-tian-xia", name: "三国志雄霸天下", nameEn: "The Conqueror"},
+  ],
 };
 
 export default entry;

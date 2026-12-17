@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mei-shao-nv-meng-gong-chang", name: "美少女梦工厂", nameEn: "Princess Maker"},
+    {id: "mo-ni-chui-diao", name: "模拟垂钓", nameEn: "Big Game Fishing"},
+    {id: "mo-ni-di-qiu", name: "模拟地球", nameEn: "SimEarth"},
+    {id: "mo-ni-ma-yi", name: "模拟蚂蚁", nameEn: "SimAnt"},
+    {id: "su-du-qiu", name: "速度球", nameEn: "Speedball"},
+    {id: "su-du-qiu-2", name: "速度球2", nameEn: "Speedball 2"},
+    {id: "wen-ming", name: "文明", nameEn: "Civilization"},
+    {id: "ye-ji-zhan-ji", name: "耶基战机", nameEn: "Chuck Yeager's Air Combat"},
+  ],
 };
 
 export default entry;

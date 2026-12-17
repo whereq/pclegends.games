@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xian-jian-qi-xia-chuan", name: "仙剑奇侠传", nameEn: "The Legend of Sword and Fairy"},
+    {id: "xie-shen", name: "邪神"},
+    {id: "zhu-shen-feng-yin", name: "诸神封印"},
+    {id: "chuang-shi-ji-8", name: "创世纪8", nameEn: "Ultima VIII: Pagan"},
+    {id: "ling-jian-chuan-qi", name: "灵剑传奇", nameEn: "Sword Legend"},
+    {id: "shi-luo-de-da-di", name: "失落的大地", nameEn: "The Story of Atria Land"},
+    {id: "tie-xue-yong-bing", name: "铁血佣兵", nameEn: "Mercenaries"},
+    {id: "xie-ling-shi-ji", name: "邪灵世纪"},
+  ],
 };
 
 export default entry;

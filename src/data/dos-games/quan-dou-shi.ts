@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "long-ba-san-he-hui-zi-liao-pian", name: "龙霸三合会资料片", nameEn: "Rise of the Triad"},
+    {id: "luo-ke-ren-x", name: "洛克人X", nameEn: "Mega Man X"},
+    {id: "nan-ji-da-mao-xian", name: "南极大冒险"},
+    {id: "pu-pu-chuang-tong-guan", name: "噗噗闯通关", nameEn: "Bubu"},
+    {id: "she-dou", name: "射豆"},
+    {id: "shi-kong-te-qin-zu", name: "时空特勤组", nameEn: "Time Circle"},
+    {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
+    {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
+  ],
 };
 
 export default entry;

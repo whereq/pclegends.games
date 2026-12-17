@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "huan-xiang-qi-xia-chuan", name: "幻想奇侠传", nameEn: "Huanxiangqixiachuan"},
+    {id: "jin-yan-feng-yun-lu", name: "禁烟风云录"},
+    {id: "mo-fa-men-3-huan-dao-li-xian-ji", name: "魔法门3幻岛历险记", nameEn: "Might and Magic III: Isles of Terra"},
+    {id: "pan-bian-ke-lang-duo", name: "叛变克朗多", nameEn: "Betrayal at Krondor"},
+    {id: "shang-gu-juan-zhou-2-bi-shou-yu", name: "上古卷轴2匕首雨", nameEn: "The Elder Scrolls II: Daggerfall"},
+    {id: "shen-jian-you-xia-chuan", name: "神剑游侠传"},
+    {id: "sheng-guang-dao", name: "圣光岛", nameEn: "Holy Island"},
+    {id: "shui-hu-zhuan-shao-nian-ying-xiong", name: "水浒传少年英雄"},
+  ],
 };
 
 export default entry;

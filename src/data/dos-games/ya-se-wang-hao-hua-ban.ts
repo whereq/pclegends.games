@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xin-zhang-zhi-ye-wang-4", name: "信长之野望4", nameEn: "Nobunaga's Ambition IV: Lord of Darkness"},
+    {id: "xin-zhang-zhi-ye-wang-5", name: "信长之野望5", nameEn: "Nobunaga no Yabō: Haouden"},
+    {id: "xin-zhang-zhi-ye-wang-ba-wang-chuan", name: "信长之野望·霸王传"},
+    {id: "xuan-ju-feng-yun", name: "选举风云"},
+    {id: "yi-xing-yi-ji", name: "异星遗迹", nameEn: "Alien Legacy"},
+    {id: "ying-lun-ba-zhu", name: "英伦霸主", nameEn: "Lords of the Realm"},
+    {id: "you-fu-1-wei-zhi-di-ren", name: "幽浮1未知敌人", nameEn: "UFO: Enemy Unknown"},
+    {id: "zhan-shen-2", name: "战神2", nameEn: "Warlords II"},
+  ],
 };
 
 export default entry;

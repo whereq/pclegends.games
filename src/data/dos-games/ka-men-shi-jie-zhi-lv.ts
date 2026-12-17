@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jiang-hu-ren-wo-xing", name: "江湖任我行", nameEn: "Jiang Hu Stalker"},
+    {id: "lei-mi-tu-chuan-qi", name: "雷米兔传奇", nameEn: "Legend of Myra"},
+    {id: "guo-wang-de-zhuo-you", name: "国王的桌游"},
+    {id: "3d-mo-fang", name: "3D魔方", nameEn: "3DCUBE"},
+    {id: "ma-li-ao-bu-jian-le", name: "马里奥不见了", nameEn: "Mario Is Missing"},
+    {id: "mo-fa-zhi-jing", name: "魔法之镜", nameEn: "Mirror Magic"},
+    {id: "ke-lai-de-mao-xian", name: "克莱德冒险", nameEn: "Clyde's Adventure"},
+    {id: "shi-yu-zuan", name: "石与钻", nameEn: "Rocks'n'Diamonds"},
+  ],
 };
 
 export default entry;

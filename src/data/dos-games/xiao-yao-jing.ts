@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "luo-te-si-ji-xie-ren", name: "罗特斯机械人", nameEn: "RotoscapE"},
+    {id: "rs2", name: "RS2", nameEn: "RS2"},
+    {id: "wu-zi-xu", name: "伍子胥"},
+    {id: "xiao-mo-guai-2", name: "小魔怪2", nameEn: "Gremlins 2"},
+    {id: "xin-pu-sen-xiao-chou-wu", name: "辛普森小丑屋", nameEn: "The Krusty Super Fun House"},
+    {id: "wan-pi-mao", name: "顽皮猫", nameEn: "Alley Cat"},
+    {id: "feng-kuang-da-hui-mie", name: "疯狂大毁灭", nameEn: "Rampage"},
+    {id: "xiao-gui-dang-jia-2", name: "小鬼当家2", nameEn: "Home Alone 2"},
+  ],
 };
 
 export default entry;

@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "quan-dou-shi", name: "拳斗士", nameEn: "Fistfight"},
+    {id: "she-dou", name: "射豆"},
+    {id: "shi-kong-te-qin-zu", name: "时空特勤组", nameEn: "Time Circle"},
+    {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
+    {id: "tian-xia-wu-di", name: "天下无敌"},
+    {id: "tian-xuan-di-zhuan", name: "天旋地转", nameEn: "Descent"},
+    {id: "wan-an-zuo-zhan", name: "湾岸作战", nameEn: "Desert Strike"},
+    {id: "wei-xing-ji-qi-2", name: "微型机器2", nameEn: "Micro Machines 2"},
+  ],
 };
 
 export default entry;

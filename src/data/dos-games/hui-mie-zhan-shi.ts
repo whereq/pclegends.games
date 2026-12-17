@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fei-hu-dui", name: "飞虎队", nameEn: "Flying Tigers"},
+    {id: "fei-hu-dui-2", name: "飞虎队2", nameEn: "Flying Tigers II"},
+    {id: "feng-yun-tian-xia-san-guo-pian", name: "风云天下三国篇"},
+    {id: "hong-huang-ge-dou", name: "洪荒格斗", nameEn: "Primal Rage"},
+    {id: "ji-jia-zhan-shen", name: "机甲战神"},
+    {id: "ji-xie-zhan-dui", name: "机械战队", nameEn: "Cyberdogs"},
+    {id: "jian-qiu-luo", name: "剪秋罗", nameEn: "Lychnis"},
+    {id: "jin-yong-kuai-da", name: "金庸快打", nameEn: "Kin Yeo Fighting Game"},
+  ],
 };
 
 export default entry;

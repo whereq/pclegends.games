@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xi-you-ji", name: "西游记", nameEn: "The Journey to the West"},
+    {id: "xing-ji-zhi-chui", name: "星际之锤", nameEn: "Star Hammer"},
+    {id: "xing-qiu-lie-hen", name: "星球裂痕", nameEn: "The Rift"},
+    {id: "xing-qiu-tu-ji", name: "星球突击", nameEn: "Planet Strike"},
+    {id: "yao-gun-shao-lin-zhi-qi-xia-wu-yi", name: "摇滚少林之七侠五义", nameEn: "Legend of Seven Paladins 3D"},
+    {id: "yi-jiao-tu", name: "异教徒", nameEn: "Heretic"},
+    {id: "yu-zhou-ying-xiong", name: "宇宙英雄", nameEn: "The Universe Hero"},
+    {id: "zhan-mu-si-pang-de-2", name: "詹姆斯庞德2", nameEn: "James Pond 2: Codename Robocod"},
+  ],
 };
 
 export default entry;

@@ -162,6 +162,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-luo-zhi-di-ying-xiong-shi-dai", name: "失落之地英雄时代"},
+    {id: "wu-shu-7-shi-luo-de-jia-di-ya", name: "巫术7失落的加帝亚", nameEn: "Wizardry VII: Crusaders of the Dark Savant"},
+    {id: "xia-ying-ji", name: "侠影记"},
+    {id: "ying-xiong-shi-ming", name: "英雄使命", nameEn: "HeroQuest"},
+    {id: "zhou-yu-duan-zao", name: "咒语锻造"},
+    {id: "zong-heng-qi-hai", name: "纵横七海"},
+    {id: "bei-yi-wang-zhi-di", name: "被遗忘之地", nameEn: "AD&D Unlimited Adventures"},
+    {id: "chuan-shuo-kong-ju-zhi-ye", name: "传说恐惧之夜", nameEn: "The Legacy"},
+  ],
 };
 
 export default entry;

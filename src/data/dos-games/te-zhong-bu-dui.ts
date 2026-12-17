@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zha-dan-chao-ren", name: "炸弹超人", nameEn: "Super Bomberman"},
+    {id: "feng-kuang-da-lu", name: "疯狂大陆", nameEn: "Mega lo Mania"},
+    {id: "kong-zhan-yi-shu", name: "空战艺术", nameEn: "The Ancient Art of War in the Skies"},
+    {id: "shang-di-ye-feng-kuang", name: "上帝也疯狂", nameEn: "Populous"},
+    {id: "wei-cheng-zheng-ba", name: "微城争霸", nameEn: "Siege"},
+    {id: "wei-cheng-zheng-ba-ying-ban-zi-liao-pian", name: "微城争霸英版+资料片", nameEn: "Siege"},
+    {id: "wei-cheng-zheng-ba-zhan-gou-zhong-wen", name: "微城争霸战狗(中文)", nameEn: "Siege"},
+    {id: "shi-mian-mai-fu", name: "十面埋伏", nameEn: "Ambush at Sorinor"},
+  ],
 };
 
 export default entry;

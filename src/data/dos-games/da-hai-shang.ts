@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhong-li-zhan-ji", name: "重力战机", nameEn: "Delta V"},
+    {id: "zu-qiu-chao-ji-ming-xing", name: "足球超级明星", nameEn: "Soccer Superstars"},
+    {id: "an-se", name: "暗色", nameEn: "Darker"},
+    {id: "bing-qiu-95", name: "冰球95", nameEn: "Brett Hull Hockey '95"},
+    {id: "dan-sheng", name: "诞生", nameEn: "Debut"},
+    {id: "dan-zhen-tan-ke", name: "弹震坦克", nameEn: "Shellshock"},
+    {id: "du-li-sai-che-2", name: "独立赛车2", nameEn: "Indianapolis 500: The Simulation"},
+    {id: "feng-kuang-yi-yuan-2", name: "疯狂医院2", nameEn: "Crazy Doctor 2"},
+  ],
 };
 
 export default entry;

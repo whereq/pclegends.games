@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yao-mo-dao", name: "妖魔道"},
+    {id: "yi-jiao-wu-shi-rpg", name: "异教巫师RPG", nameEn: "Hexx"},
+    {id: "yi-sa-3-yong-heng-zhi-men", name: "以撒3永恒之门", nameEn: "Ishar 3: The Seven Gates of Infinity"},
+    {id: "yi-tian-tu-long-ji", name: "倚天屠龙记", nameEn: "Heaven Sword and Dragon Saber"},
+    {id: "a-man-ni-si-chuan-shuo-3", name: "阿曼尼斯传说3", nameEn: "Amaranth III"},
+    {id: "bian-jing-bao-zang", name: "边境宝藏", nameEn: "Gateway to the Savage Frontier"},
+    {id: "chao-wei-lai-shao-nv", name: "超未来少女", nameEn: "Dolly"},
+    {id: "de-lu-yi-e-mo-zhi-xin", name: "德鲁伊恶魔之心", nameEn: "Druid: Daemons of the Mind"},
+  ],
 };
 
 export default entry;

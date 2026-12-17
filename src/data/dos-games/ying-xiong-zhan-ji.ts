@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "han-tian-shen-ta", name: "撼天神塔", nameEn: "Brandish"},
+    {id: "han-tian-shen-ta-vt", name: "撼天神塔VT", nameEn: "Brandish VT"},
+    {id: "jue-yin-mo-qin", name: "绝音魔琴", nameEn: "Hope"},
+    {id: "shen-diao-xia-lv", name: "神雕侠侣", nameEn: "The Return of the Condor Heroes"},
+    {id: "ying-xiong-zhuan-shuo-1", name: "英雄传说1", nameEn: "The Legend of Heroes"},
+    {id: "tian-qing-chuan", name: "天晴传"},
+    {id: "wei-guang-2000", name: "微光2000", nameEn: "Twilight 2000"},
+    {id: "xi-chu-ba-wang", name: "西楚霸王", nameEn: "West King"},
+  ],
 };
 
 export default entry;

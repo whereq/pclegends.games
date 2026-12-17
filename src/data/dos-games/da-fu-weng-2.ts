@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ji-xue-yuan-ma-que", name: "超级学院麻雀", nameEn: "Super Campus MaChueh"},
+    {id: "chao-ji-xue-yuan-ma-que-hai-wai-ban", name: "超级学园麻雀海外版", nameEn: "Super School Mahjong 2 - Overseas Edition"},
+    {id: "chao-ji-wu-zi-qi", name: "超级五子棋"},
+    {id: "da-fu-weng-huan-you-shi-jie", name: "大富翁环游世界"},
+    {id: "qiao-pai", name: "桥牌", nameEn: "Bicycle Bridge"},
+    {id: "an-qi-zhu-luo-ji", name: "暗棋侏罗纪", nameEn: "Jurassic Chess"},
+    {id: "bao-xiao-san-guo-zhi", name: "爆笑三国志"},
+    {id: "feng-kuang-xiao-lv-shu", name: "疯狂小旅鼠", nameEn: "Lemmings"},
+  ],
 };
 
 export default entry;

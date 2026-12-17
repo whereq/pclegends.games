@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yin-he-fei-jiang-xun-lian-ying", name: "银河飞将训练营", nameEn: "Wing Commander Academy"},
+    {id: "yin-ka-zhan-ji", name: "因卡战机"},
+    {id: "yin-ka-zhan-ji-2", name: "因卡战机2"},
+    {id: "zhong-ji-su-du", name: "终极速度", nameEn: "Terminal Velocity"},
+    {id: "ban-qiu-97", name: "板球97", nameEn: "Cricket 97"},
+    {id: "die-xue-sai-che", name: "喋血赛车"},
+    {id: "gan-guan-zu-qiu-95", name: "感官足球95", nameEn: "Sensible World of Soccer"},
+    {id: "gt-sai-che-97", name: "GT赛车97", nameEn: "GT Racing 97"},
+  ],
 };
 
 export default entry;

@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wu-zhuang-yuan-huang-fei-hong", name: "武状元黄飞鸿", nameEn: "Once Upon a Time in China"},
+    {id: "xi-you-ji-wai-zhuan", name: "西游记外传"},
+    {id: "xiao-ao-jiang-hu", name: "笑傲江湖", nameEn: "The Smiling Proud Wanderer"},
+    {id: "xie-shen-chuan-shuo", name: "邪神传说", nameEn: "Legend of Evil God"},
+    {id: "yi-yu-shen-bing-zhu-shen-zu-zhou", name: "异域神兵诸神诅咒"},
+    {id: "yong-shi-chuan-qi", name: "勇士传奇", nameEn: "Legends of Valour"},
+    {id: "yong-zhe-dou-e-long-3", name: "勇者斗恶龙3", nameEn: "Dragon Quest III"},
+    {id: "da-hang-hai-2", name: "大航海2", nameEn: "Uncharted Waters II"},
+  ],
 };
 
 export default entry;

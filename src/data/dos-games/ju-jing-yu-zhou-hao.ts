@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "feng-chen-san-xia-zhi-jin-jian-shi-zhe", name: "风尘三侠之金剑使者"},
+    {id: "gu-shi-ji-wai-zhuan-ri-wen", name: "古事记外传(日文)", nameEn: "Kamigami no Daichi"},
+    {id: "hei-ri-wei-ji", name: "黑日危机", nameEn: "Dark Sun: Shattered Lands"},
+    {id: "jiang-hu-wai-zhuan", name: "江湖外传"},
+    {id: "luan-shi-fu-mo-lu", name: "乱世伏魔录"},
+    {id: "mo-fa-men-4-xing-yun-zhi-mi", name: "魔法门4星云之谜", nameEn: "Might and Magic IV: Clouds of Xeen"},
+    {id: "mo-jie-zhao-huan", name: "魔界召唤", nameEn: "The Summoning"},
+    {id: "mo-yan-sha-ji-3-xue-zhan-zha-nuo-er", name: "魔眼杀机3血战扎诺尔", nameEn: "Eye of the Beholder III: Assault on Myth Drannor"},
+  ],
 };
 
 export default entry;

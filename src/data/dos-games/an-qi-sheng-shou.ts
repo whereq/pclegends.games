@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-shen-2-ying-ban-bian-ji-qi", name: "战神2英版+编辑器", nameEn: "Warlords II"},
+    {id: "zhan-zheng-you-xi", name: "战争游戏", nameEn: "Airborn"},
+    {id: "zhan-zheng-you-xi-he-ji", name: "战争游戏合集", nameEn: "The Definitive Wargame Collection"},
+    {id: "zhong-zu-mie-jue", name: "种族灭绝", nameEn: "Genocide"},
+    {id: "gang-tie-zhi-lu-3", name: "钢铁之路3", nameEn: "Steel Panthers III: Brigade Commander"},
+    {id: "shang-gu-ying-xiong-zhuan", name: "上古英雄传", nameEn: "King War"},
+    {id: "sheng-zhan-wu-yu", name: "圣战物语", nameEn: "Duel Succession"},
+    {id: "feng-yun-ba-zhu", name: "风云霸主", nameEn: "PowerMonger"},
+  ],
 };
 
 export default entry;

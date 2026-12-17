@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bao-bo-tao-li-di-yu", name: "鲍勃逃离地狱", nameEn: "Construction Bob Escapes from Hell"},
+    {id: "bao-bo-tiao-yue-yin-zi", name: "鲍勃跳跃因子", nameEn: "Construction Bob in the Bouncing Factory"},
+    {id: "bei-duo-fen-er-shi-quan", name: "贝多芬二世犬", nameEn: "Beethoven the 2nd"},
+    {id: "bing-yu-huo", name: "冰与火", nameEn: "Fire & Ice"},
+    {id: "can-sha-xing-dong", name: "残杀行动", nameEn: "Carnage"},
+    {id: "chao-ji-wa", name: "超级蛙", nameEn: "Superfrog"},
+    {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
+    {id: "di-4-ri-yi-ka-luo-si", name: "第4日伊卡洛斯", nameEn: "Icarus 4"},
+  ],
 };
 
 export default entry;

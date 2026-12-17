@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qi-da-huang-jin-zhi-cheng", name: "七大黄金之城", nameEn: "Seven Cities of Gold"},
+    {id: "ti-du-zhi-jue-duan-2", name: "提督之决断2"},
+    {id: "xiang-liu-ji", name: "项刘记", nameEn: "Rise of the Phoenix"},
+    {id: "xin-zhang-zhi-ye-wang-2", name: "信长之野望2", nameEn: "Nobunaga's Ambition 2"},
+    {id: "zhan-3-ri-wen", name: "斩3(日文)", nameEn: "Zan"},
+    {id: "zhan-dou-xing-dong-2", name: "战斗行动2", nameEn: "Operation Combat 2"},
+    {id: "bao-li-xin-di-jia", name: "暴力辛迪加", nameEn: "Syndicate"},
+    {id: "da-hang-hai-shi-dai-2", name: "大航海时代2", nameEn: "Uncharted Waters II"},
+  ],
 };
 
 export default entry;

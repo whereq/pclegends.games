@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "lei-niao", name: "雷鸟", nameEn: "Thunderhawk"},
+    {id: "mo-ni-cheng-shi-1989", name: "模拟城市(1989)", nameEn: "SimCity"},
+    {id: "shi-kong-jia-shi-2", name: "失控驾驶2", nameEn: "Fire & Forget II"},
+    {id: "wei-te-zi-you-sai-che", name: "维特自由赛车", nameEn: "Test Drive II: The Duel"},
+    {id: "zhuang-jia-xiong-shi", name: "装甲雄狮", nameEn: "Tank"},
+    {id: "chao-ji-chao-yue-jing-su", name: "超级超越竞速", nameEn: "Trout Run"},
+    {id: "fei-long-qi-shi", name: "飞龙骑士", nameEn: "DragonStrike"},
+    {id: "ji-zhan-m-xing-yun", name: "激战M星云", nameEn: "Star Control"},
+  ],
 };
 
 export default entry;

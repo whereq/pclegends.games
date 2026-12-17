@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-jie-xun-hui-sai-che", name: "世界巡回赛车", nameEn: "World Circuit"},
+    {id: "shi-shi-xing-zhan", name: "史诗星战", nameEn: "Epic"},
+    {id: "si-te-la-qi-hao", name: "斯特拉七号", nameEn: "Stellar 7"},
+    {id: "tang-lang-zhan-ji", name: "螳螂战机", nameEn: "Mantis"},
+    {id: "wu-jing-tian-bu-ze", name: "物竞天不择", nameEn: "SimEarth"},
+    {id: "wu-xian-kong-jian", name: "无限空间", nameEn: "Genesia"},
+    {id: "ya-ma-xun-xiao-dao", name: "亚马逊小道", nameEn: "The Amazon Trail"},
+    {id: "yab-bang-qiu", name: "YAB棒球", nameEn: "Y.A.B. Baseball"},
+  ],
 };
 
 export default entry;

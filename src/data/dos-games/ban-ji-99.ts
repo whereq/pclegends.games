@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tou-jin-zi", name: "偷金子", nameEn: "Lode Runner"},
+    {id: "wu-xian-zhi-lei-tai-sai", name: "无限制擂台赛"},
+    {id: "xue-ji", name: "血祭", nameEn: "Blood"},
+    {id: "bai-zhan-di-chong", name: "百战地虫", nameEn: "Liero"},
+    {id: "ding-ding-li-xian-ji-tai-yang-zhi-zui", name: "丁丁历险记太阳之罪", nameEn: "Tintin: Prisoners of the Sun"},
+    {id: "feng-shen-chuan-cheng", name: "风神传承", nameEn: "Stormbringer"},
+    {id: "ti-er-zhan-ji-2000", name: "提尔战机2000", nameEn: "Tyrian 2000"},
+    {id: "xin-pu-sen-yi-jia-2-gu-guai-zhi-wu", name: "辛普森一家2古怪之屋", nameEn: "Bart Simpson's House of Weirdness"},
+  ],
 };
 
 export default entry;

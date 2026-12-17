@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
+    {id: "hui-mie-gong-jue-2", name: "毁灭公爵2", nameEn: "Duke Nukem II"},
+    {id: "ji-du-xing-jing", name: "缉毒刑警", nameEn: "Narco Police"},
+    {id: "ji-er-zai-cong-lin", name: "吉尔在丛林", nameEn: "Jill of the Jungle"},
+    {id: "kuai-da-zhi-zun", name: "快打至尊", nameEn: "Super Fighter"},
+    {id: "long-zhan-ji-x", name: "龙战记X", nameEn: "Xargon"},
+    {id: "mao-he-lao-shu-2", name: "猫和老鼠2", nameEn: "Tom and Jerry 2"},
+    {id: "meng-yan-guai-wu-da-zuo-zhan", name: "梦魇怪物大作战", nameEn: "Monster Bash"},
+  ],
 };
 
 export default entry;

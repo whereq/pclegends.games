@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "feng-yun-ba-zhu", name: "风云霸主", nameEn: "PowerMonger"},
+    {id: "luo-ma-quan-li-zhi-lu", name: "罗马权利之路", nameEn: "Rome: Pathway to Power"},
+    {id: "ran-shao-shi-ke", name: "燃烧时刻"},
+    {id: "xin-shi-jie-zheng-fu-zhe", name: "新世界征服者", nameEn: "Conquest of the New World"},
+    {id: "di-guo-hao-hua-ban", name: "帝国豪华版", nameEn: "Empire Deluxe"},
+    {id: "gang-tie-qi-shi-tuan", name: "钢铁骑士团", nameEn: "Glodia"},
+    {id: "liu-bei-chuan", name: "刘备传"},
+    {id: "max-ji-xie-tu-xi", name: "MAX机械突袭", nameEn: "M.A.X"},
+  ],
 };
 
 export default entry;

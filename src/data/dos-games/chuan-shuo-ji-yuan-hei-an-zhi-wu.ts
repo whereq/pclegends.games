@@ -155,6 +155,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "a-wa-long", name: "阿瓦隆", nameEn: "Avalon"},
+    {id: "bai-yin-ta-li-si-man-chuan-qi", name: "白银塔里斯曼传奇", nameEn: "Legend of the Silver Talisman"},
+    {id: "bing-cheng-chuan-qi-3", name: "冰城传奇3", nameEn: "The Bard's Tale III: Thief of Fate"},
+    {id: "bo-shi-dun-shou-wei-zhe", name: "波士顿守卫者"},
+    {id: "chuan-shuo-yong-shi", name: "传说勇士", nameEn: "Warriors of Legend"},
+    {id: "gang-tie-xin-tiao", name: "钢铁信条", nameEn: "Disciples of Steel"},
+    {id: "gu-yong-zhi-qiang", name: "雇佣之枪", nameEn: "Hired Guns"},
+    {id: "gui-ma-xiao-ying-xiong", name: "鬼马小英雄", nameEn: "Monk"},
+  ],
 };
 
 export default entry;

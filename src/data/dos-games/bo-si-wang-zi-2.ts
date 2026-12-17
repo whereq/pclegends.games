@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-si-dan-meng-huan-zhi-lv", name: "蒂斯蛋梦幻之旅", nameEn: "The Fantastic Adventures of Dizzy"},
+    {id: "an-lang-gong-xiang-ban", name: "暗狼(共享版)", nameEn: "Darkwolf"},
+    {id: "bo-si-wang-zi", name: "波斯王子", nameEn: "Prince of Persia"},
+    {id: "sai-bo-hua-ban-xiao-zi", name: "赛博滑板小子", nameEn: "Cyril Cyberpunk"},
+    {id: "zhi-hui-guan-ji-en-8-min-jian-ban", name: "指挥官基恩8民间版", nameEn: "Commander Keen 8"},
+    {id: "di-si-dan-dan-huang-wang-zi", name: "蒂斯蛋蛋黄王子", nameEn: "Dizzy: Prince of the Yolkfolk"},
+    {id: "di-si-dan-meng-huan-shi-jie", name: "蒂斯蛋梦幻世界", nameEn: "Fantasy World Dizzy"},
+    {id: "mo-fa-fei-tan", name: "魔法飞毯", nameEn: "Magic Carpet"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuan-shuo-kong-ju-zhi-ye", name: "传说恐惧之夜", nameEn: "The Legacy"},
+    {id: "chuang-shi-ji-7-xia-ju-she-zhi-dao", name: "创世纪7下巨蛇之岛", nameEn: "Ultima VII Part Two: The Serpent's Isle"},
+    {id: "di-xia-chuang-shi-ji-2", name: "地下创世纪2", nameEn: "Ultima Underworld II: Labyrinth of Worlds"},
+    {id: "feng-chen-san-xia-zhi-jin-jian-shi-zhe", name: "风尘三侠之金剑使者"},
+    {id: "hei-ri-wei-ji", name: "黑日危机", nameEn: "Dark Sun: Shattered Lands"},
+    {id: "jiang-hu-wai-zhuan", name: "江湖外传"},
+    {id: "ju-jing-yu-zhou-hao", name: "巨鲸宇宙号", nameEn: "Whale's Voyage"},
+    {id: "luan-shi-fu-mo-lu", name: "乱世伏魔录"},
+  ],
 };
 
 export default entry;

@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "lu-fu-de-mi-mi-wu-qi", name: "卢夫的秘密武器", nameEn: "Secret Weapons of the Luftwaffe"},
+    {id: "man-lian-chuan-qi", name: "曼联传奇", nameEn: "Manchester United: The Double"},
+    {id: "mei-gui-qi-shi", name: "玫瑰骑士", nameEn: "Rose Knight"},
+    {id: "mei-guo-hai-jun-zhan-ji", name: "美国海军战机", nameEn: "US Navy Fighters"},
+    {id: "nuo-man-ji-hua-93", name: "诺曼计划93", nameEn: "Nomad"},
+    {id: "ou-zhou-zu-qiu-96", name: "欧洲足球96", nameEn: "Eurochamp 96"},
+    {id: "sen-lin-jiu-huo-yuan", name: "森林救火员", nameEn: "Firestorm"},
+    {id: "sha-mo-yong-shi", name: "沙漠勇士"},
+  ],
 };
 
 export default entry;

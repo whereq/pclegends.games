@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shang-gu-juan-zhou-1-hao-hua-ban", name: "上古卷轴1豪华版", nameEn: "The Elder Scrolls: Arena"},
+    {id: "shen-jian-chuan-shuo", name: "神剑传说", nameEn: "Legend of the SWORD II - LIAR"},
+    {id: "shen-mi-zhi-ge", name: "神秘之歌", nameEn: "Mysterious Song"},
+    {id: "shen-yu", name: "神谕", nameEn: "Oracle"},
+    {id: "shu-shan-jian-xia-chuan-zhi-zi-jing-shuang-jian-lu", name: "蜀山剑侠传之紫菁双剑录"},
+    {id: "shuang-zi-cheng-ming-yun", name: "双子城命运"},
+    {id: "si-hai-mao-xian-jia", name: "四海冒险家"},
+    {id: "si-wang-qi-shi", name: "死亡骑士", nameEn: "Death Knights of Krynn"},
+  ],
 };
 
 export default entry;

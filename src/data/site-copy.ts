@@ -78,6 +78,8 @@ export type SiteCopy = {
     playedThrough: string;
     atAGlance: (name: string) => string;
     seeAlso: string;
+    /** The heading over a game's "more like this" links. */
+    related: string;
     noticeTitle: string;
     noticeText: string;
     originalTitle: string;
@@ -331,6 +333,7 @@ const en: SiteCopy = {
     playedThrough: 'Played through',
     atAGlance: (name) => `${name} at a glance`,
     seeAlso: 'See also',
+    related: 'More like this',
     noticeTitle: 'About this download',
     noticeText:
       'The archive on this page is published for study, communication and preservation only. It is the work of its authors and publishers, who hold the rights in it; publishing it here claims none of those rights and waives none of them. If you believe this download breaks a licence, a copyright or any other right, tell us and we will take it down.',
@@ -703,6 +706,14 @@ const en: SiteCopy = {
       {
         date: '2026-12-17',
         dateLabel: '17 Dec 2026',
+        title: 'Every game page links to eight more like it',
+        body:
+          'Near the foot of every game page there is now a More like this list: the eight games beside it in the catalogue, the same kind of game and from about the same years. Until now the only way to a game page was the catalogue, one list of 1,898 links; now every game is linked from about eight others, so a reader who liked one has somewhere to go next — and so does a search engine, which until now had found nearly a thousand of these pages only in the sitemap and not yet read them.',
+        link: {label: 'Open the catalogue', href: '/dos-games/'},
+      },
+      {
+        date: '2026-12-17',
+        dateLabel: '17 Dec 2026',
         title: 'A way to support the archive',
         body:
           'There is now a page that says how to support PC Legends, and a ☕ Support button in the header of every page that opens it. Each game page carries a short card near its foot that points the same way, and so does the footer. The support page lists where to chip in — Buy Me a Coffee today, with more on the way — what the money goes to, and the ways to help that cost nothing. The site stays free, with no account and nothing held back; the platforms open in a new tab, and nothing from them loads on these pages.',
@@ -1057,6 +1068,7 @@ const zhCN: SiteCopy = {
     playedThrough: '已通关',
     atAGlance: (name) => `${name} 速览`,
     seeAlso: '相关链接',
+    related: '同类游戏',
     noticeTitle: '关于这次下载',
     noticeText:
       '本页的归档文件仅供学习、交流与保存之用。它是原作者与出版方的作品，相关权利归其所有；在此发布既不主张这些权利，也不放弃这些权利。如果你认为这个下载侵犯了许可、著作权或其他权利，请与我们联系，我们会将其下架。',
@@ -1426,6 +1438,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-17',
+        dateLabel: '2026年12月17日',
+        title: '每个游戏页面都链接到八款同类游戏',
+        body:
+          '现在每个游戏页面靠近底部都有一个「同类游戏」列表：目录里挨着它的八款游戏，同一类、年代也相近。以前进入游戏页面的唯一途径是目录——一张 1,898 个链接的列表；现在每款游戏都被另外大约八款游戏链接着，喜欢某一款的读者有了下一个去处——搜索引擎也是，此前它只在站点地图里发现了将近一千个这样的页面，还没去读它们。',
+        link: {label: '打开目录', href: '/dos-games/'},
+      },
       {
         date: '2026-12-17',
         dateLabel: '2026年12月17日',

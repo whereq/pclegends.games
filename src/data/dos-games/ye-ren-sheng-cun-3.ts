@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xin-xing-9-long-ji-gui-lai", name: "新星9龙机归来", nameEn: "Nova 9"},
+    {id: "xing-he-jian-zhang-li-xian-ji", name: "星河舰长历险记", nameEn: "Command Adventures: Starship"},
+    {id: "xing-ji-you-qi-bing", name: "星际游骑兵", nameEn: "Star Rangers"},
+    {id: "xing-qiu-da-zhan-x-zhan-ji", name: "星球大战X战机", nameEn: "X-Wing"},
+    {id: "yin-he-fei-jiang-xun-lian-ying", name: "银河飞将训练营", nameEn: "Wing Commander Academy"},
+    {id: "yin-ka-zhan-ji", name: "因卡战机"},
+    {id: "yin-ka-zhan-ji-2", name: "因卡战机2"},
+    {id: "zhong-ji-su-du", name: "终极速度", nameEn: "Terminal Velocity"},
+  ],
 };
 
 export default entry;

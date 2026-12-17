@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhuan-xiao-sheng-tian-shi-men-de-wu-hou-2", name: "转校生-天使们的午后2"},
+    {id: "es-fang-cheng-shi", name: "ES方程式"},
+    {id: "huan-le-tian-shi", name: "欢乐天使", nameEn: "Ayumi's Adventure"},
+    {id: "jiao-de-ke-ren", name: "娇的客人"},
+    {id: "lan-se-shi-liu-shi", name: "蓝色石榴石", nameEn: "Blue Garnet"},
+    {id: "men-jue-xing-ji-wang-chuan-shuo", name: "闷绝性技王传说"},
+    {id: "san-jie-mei", name: "三姐妹", nameEn: "Three Sisters' Story"},
+    {id: "wu-ming-zhi-de-jiao-ke-shu", name: "无名指的教科书", nameEn: "A Textbook of Ring Finger"},
+  ],
 };
 
 export default entry;

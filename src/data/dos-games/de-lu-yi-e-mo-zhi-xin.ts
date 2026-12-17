@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-dou-wu-shi", name: "战斗巫师", nameEn: "WarWizard"},
+    {id: "a-man-ni-si-chuan-shuo-3", name: "阿曼尼斯传说3", nameEn: "Amaranth III"},
+    {id: "bian-jing-bao-zang", name: "边境宝藏", nameEn: "Gateway to the Savage Frontier"},
+    {id: "chao-wei-lai-shao-nv", name: "超未来少女", nameEn: "Dolly"},
+    {id: "fei-wang-chuan-2", name: "绯王传2", nameEn: "Hiouden - Maou Tachi tono Chikai II"},
+    {id: "feng-zi", name: "疯子", nameEn: "Madman"},
+    {id: "hei-an-de-gong-zheng", name: "黑暗的公证", nameEn: "Blind Justice"},
+    {id: "hei-an-tian-shi", name: "黑暗天使", nameEn: "Dark Seraphim"},
+  ],
 };
 
 export default entry;

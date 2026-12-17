@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-xing-kong-ju-zheng", name: "异形恐惧症", nameEn: "Alien Phobia"},
+    {id: "yi-xing-san-bu-qu", name: "异形三部曲", nameEn: "Alien Trilogy"},
+    {id: "yi-xing-yin-mou", name: "异形阴谋", nameEn: "Alien Cabal"},
+    {id: "yin-di-an-gong-zhu", name: "印第安公主"},
+    {id: "yong-yuan-de-bian-fu-xia", name: "永远的蝙蝠侠", nameEn: "Batman Forever"},
+    {id: "you-you-da-zuo-zhan", name: "悠悠大作战", nameEn: "Yogho Yogho"},
+    {id: "yu-zhou-wang-pai", name: "宇宙王牌", nameEn: "Space Ace"},
+    {id: "yu-zhou-wang-pai-2", name: "宇宙王牌2", nameEn: "Space Ace II"},
+  ],
 };
 
 export default entry;

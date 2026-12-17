@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-an-zhi-xin", name: "黑暗之心", nameEn: "Dark Heart of Uukrul"},
+    {id: "long-zhi-dao", name: "龙之道", nameEn: "Drakkhen"},
+    {id: "shen-jian-feng-mo", name: "神剑封魔", nameEn: "Zeliard"},
+    {id: "shi-bu-liang-li", name: "势不两立", nameEn: "Bad Blood"},
+    {id: "yong-zhe-dou-e-long-2", name: "勇者斗恶龙2", nameEn: "Dragon Fighter II"},
+    {id: "bu-xiu-zhi-ren", name: "不朽之人", nameEn: "The Immortal"},
+    {id: "da-hang-hai-1", name: "大航海1", nameEn: "Uncharted Waters"},
+    {id: "dian-nao-mo-yu", name: "电脑魔域", nameEn: "Fantasy Zone of the Computer"},
+  ],
 };
 
 export default entry;

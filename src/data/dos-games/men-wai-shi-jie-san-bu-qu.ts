@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jue-dou-shi", name: "角斗士", nameEn: "Gladiator"},
+    {id: "ken-de-mi-gong", name: "肯的迷宫", nameEn: "Ken's Labyrinth"},
+    {id: "kong-long-kuai-da", name: "恐龙快打", nameEn: "Fighting Dragon"},
+    {id: "lei-shen-zhi-chui", name: "雷神之锤", nameEn: "Quake"},
+    {id: "meng-you-xiao-zi", name: "梦游小子", nameEn: "Sleepwalker"},
+    {id: "ming-yun-zhi-mao-zhong-zhi-ban", name: "命运之矛重制版", nameEn: "Spear Resurrection"},
+    {id: "mo-fa-fei-tan-2", name: "魔法飞毯2", nameEn: "Magic Carpet: Hidden Worlds"},
+    {id: "mo-fa-fei-tan-plus", name: "魔法飞毯PLUS", nameEn: "Magic Carpet"},
+  ],
 };
 
 export default entry;

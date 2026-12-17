@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yan-xie-shen-ying-ban", name: "魔眼邪神英版", nameEn: "Celtic Tales: Balor of Evil Eye"},
+    {id: "ri-shi", name: "日蚀", nameEn: "Eclipse"},
+    {id: "tie-xue-lian-meng", name: "铁血联盟", nameEn: "Jagged Alliance"},
+    {id: "tu-po-3", name: "突破3", nameEn: "Breach 3"},
+    {id: "xin-zhang-zhi-ye-wang-tian-xiang-ji", name: "信长之野望·天翔记"},
+    {id: "xing-bie-zhan-zheng", name: "性别战争", nameEn: "Gender Wars"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-3", name: "银河英雄传说3", nameEn: "Legend of the Galactic Heroes III"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-iii-sp", name: "银河英雄传说III SP"},
+  ],
 };
 
 export default entry;

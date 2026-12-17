@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-su", name: "伊苏", nameEn: "Ys I"},
+    {id: "you-cheng-bao-zang", name: "幽城宝藏", nameEn: "Hillsfar"},
+    {id: "you-ling-guan", name: "幽灵馆"},
+    {id: "ba-ke-luo-jie-mo-ri-dao-shu", name: "巴克罗杰末日倒数", nameEn: "Buck Rogers: Countdown to Doomsday"},
+    {id: "hei-an-mi-gong", name: "黑暗迷宫", nameEn: "DarkSpyre"},
+    {id: "hei-an-zhi-xin", name: "黑暗之心", nameEn: "Dark Heart of Uukrul"},
+    {id: "long-zhi-dao", name: "龙之道", nameEn: "Drakkhen"},
+    {id: "shen-jian-feng-mo", name: "神剑封魔", nameEn: "Zeliard"},
+  ],
 };
 
 export default entry;

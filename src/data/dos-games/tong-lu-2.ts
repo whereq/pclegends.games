@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "re-dai-yu-lin-de-mi-mi", name: "热带雨林的秘密", nameEn: "EcoQuest II: The Lost Secret of the Rainforest"},
+    {id: "sha-zhi-qi", name: "纱之器", nameEn: "Loom"},
+    {id: "shan-mu-he-ma-ke-si", name: "山姆和马克思", nameEn: "Sam & Max Hit the Road"},
+    {id: "si-wang-zhi-ye", name: "死亡之夜", nameEn: "In the Dead of Night"},
+    {id: "wu-shi-xue-xiao-2-ru-xue-ji", name: "巫师学校2入学记", nameEn: "Spellcasting 201: The Sorcerer's Appliance"},
+    {id: "xiao-la-jiao-shi-kong-zhi-lv", name: "小辣椒时空之旅"},
+    {id: "ye-zhi-wang-ling", name: "夜之亡灵", nameEn: "Dylan Dog"},
+    {id: "zhen-hong-de-sha-yi", name: "真红的杀意"},
+  ],
 };
 
 export default entry;

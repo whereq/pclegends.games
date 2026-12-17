@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "si-wang-la-li-sai", name: "死亡拉力赛", nameEn: "Death Rally"},
+    {id: "tie-xue-gan-lan-qiu", name: "铁血橄榄球", nameEn: "Blood Bowl"},
+    {id: "xing-cheng-lv-zhou-ji-hua", name: "星城绿洲计划", nameEn: "OASIS Project"},
+    {id: "yue-qiu-zhi-hui-guan", name: "月球指挥官", nameEn: "Lunar Commander"},
+    {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
+    {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
+    {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
+    {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},
+  ],
 };
 
 export default entry;

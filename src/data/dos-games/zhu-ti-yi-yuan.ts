@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "cheng-ji-si-han-ying-ban", name: "成吉思汗英版", nameEn: "Genghis Khan II: Clan of the Gray Wolf"},
+    {id: "san-guo-zhi-4-jia-qiang-ban", name: "三国志4加强版", nameEn: "Romance of the Three Kingdoms IV: Wall of Fire"},
+    {id: "hang-kong-ba-ye-2", name: "航空霸业2", nameEn: "Aerobiz 2"},
+    {id: "yun-biao-tian-xia", name: "运镖天下"},
+    {id: "zui-hou-qi-xian", name: "最后期限", nameEn: "Deadline"},
+    {id: "yong-bing-1-tie-ge-bu-dui", name: "佣兵1铁格部队", nameEn: "Tegel's Mercenaries"},
+    {id: "ji-guang-bu-dui", name: "激光部队", nameEn: "Laser Squad"},
+    {id: "mo-fa-shi-ji", name: "魔法世纪", nameEn: "Magic Century"},
+  ],
 };
 
 export default entry;

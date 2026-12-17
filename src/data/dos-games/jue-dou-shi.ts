@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "huo-jian-shou", name: "火箭手", nameEn: "The Rocketeer"},
+    {id: "huo-xian-jiao-cha", name: "火线交叉", nameEn: "Strife"},
+    {id: "ji-er-zai-cong-lin-3-he-1", name: "吉尔在丛林3合1", nameEn: "Jill of the Jungle: The Complete Trilogy"},
+    {id: "jin-ji-guan-tou", name: "紧急关头", nameEn: "Extrémis"},
+    {id: "ken-de-mi-gong", name: "肯的迷宫", nameEn: "Ken's Labyrinth"},
+    {id: "kong-long-kuai-da", name: "恐龙快打", nameEn: "Fighting Dragon"},
+    {id: "lei-shen-zhi-chui", name: "雷神之锤", nameEn: "Quake"},
+    {id: "men-wai-shi-jie-san-bu-qu", name: "门外世界三部曲", nameEn: "GateWorld"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shu-ke-da-de-mo-fa-cheng-bao", name: "舒克达的魔法城堡"},
+    {id: "shuang-lu-qi", name: "双陆棋", nameEn: "eXtreme Gammon"},
+    {id: "shun-shi-zhen-mi-ti", name: "顺时针谜题", nameEn: "Clockwiser"},
+    {id: "xi-yang-lu-jun-qi", name: "西洋陆军棋", nameEn: "Stratego"},
+    {id: "yi-zhi-wen-ti-ji", name: "益智问题集", nameEn: "Kids' Trivia"},
+    {id: "yuan-su-qiu", name: "元素球", nameEn: "Elements"},
+    {id: "zhe-zhi-mi-gong", name: "折纸迷宫", nameEn: "Origamo"},
+    {id: "zheng-zong-tai-wan-16-zhang-ma-jiang", name: "正宗台湾16张麻将", nameEn: "Taiwan 16brands Mahjong"},
+  ],
 };
 
 export default entry;

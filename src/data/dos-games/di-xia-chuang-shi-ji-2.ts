@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zong-heng-qi-hai", name: "纵横七海"},
+    {id: "bei-yi-wang-zhi-di", name: "被遗忘之地", nameEn: "AD&D Unlimited Adventures"},
+    {id: "chuan-shuo-kong-ju-zhi-ye", name: "传说恐惧之夜", nameEn: "The Legacy"},
+    {id: "chuang-shi-ji-7-xia-ju-she-zhi-dao", name: "创世纪7下巨蛇之岛", nameEn: "Ultima VII Part Two: The Serpent's Isle"},
+    {id: "feng-chen-san-xia-zhi-jin-jian-shi-zhe", name: "风尘三侠之金剑使者"},
+    {id: "gu-shi-ji-wai-zhuan-ri-wen", name: "古事记外传(日文)", nameEn: "Kamigami no Daichi"},
+    {id: "hei-ri-wei-ji", name: "黑日危机", nameEn: "Dark Sun: Shattered Lands"},
+    {id: "jiang-hu-wai-zhuan", name: "江湖外传"},
+  ],
 };
 
 export default entry;

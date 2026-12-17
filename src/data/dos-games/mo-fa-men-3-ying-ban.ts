@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "li-ming-tie-zhen", name: "黎明铁砧", nameEn: "Anvil of Dawn"},
+    {id: "liu-bo-wen-chuan-qi", name: "刘伯温传奇"},
+    {id: "mei-du-sha-gui-lai", name: "美杜莎归来", nameEn: "The Return of Medusa"},
+    {id: "mi-gong-da-shi-2", name: "迷宫大师2", nameEn: "Dungeon Master II: The Legend of Skullkeep"},
+    {id: "mo-fa-men-4-5-ying-ban", name: "魔法门4+5英版", nameEn: "Might and Magic: Xeen"},
+    {id: "mo-fa-men-xing-yun-zhi-jian", name: "魔法门星云之剑", nameEn: "Swords of Xeen"},
+    {id: "mo-shen-zhan-ji-2", name: "魔神战记2"},
+    {id: "mo-zhan", name: "魔栈", nameEn: "Evil Gate"},
+  ],
 };
 
 export default entry;

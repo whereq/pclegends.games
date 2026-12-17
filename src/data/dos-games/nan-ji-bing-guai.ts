@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-13-zhi-ju", name: "第13支局", nameEn: "Bureau 13"},
+    {id: "di-wu-ge-huo-qiang-shou", name: "第五个火枪手", nameEn: "The Fifth Musketeer"},
+    {id: "guan-jian-ren-wu", name: "关键任务", nameEn: "Mission Critical"},
+    {id: "kai-tang-shou-jie-ke", name: "开膛手杰克", nameEn: "Ripper"},
+    {id: "shao-nian-zhen-tan", name: "少年侦探", nameEn: "Teen Agent"},
+    {id: "shi-kong-bei-lun", name: "时空悖论", nameEn: "Time Paradox"},
+    {id: "bian-tai-sha-shou", name: "变态杀手", nameEn: "Psycho Killer"},
+    {id: "bu-gei-tang-jiu-dao-dan", name: "不给糖就捣蛋", nameEn: "Trick or Treat"},
+  ],
 };
 
 export default entry;

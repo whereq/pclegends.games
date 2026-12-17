@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mi-gong-da-shi-2", name: "迷宫大师2", nameEn: "Dungeon Master II: The Legend of Skullkeep"},
+    {id: "mo-fa-men-3-ying-ban", name: "魔法门3英版", nameEn: "Might and Magic III: Isles of Terra"},
+    {id: "mo-fa-men-4-5-ying-ban", name: "魔法门4+5英版", nameEn: "Might and Magic: Xeen"},
+    {id: "mo-fa-men-xing-yun-zhi-jian", name: "魔法门星云之剑", nameEn: "Swords of Xeen"},
+    {id: "mo-zhan", name: "魔栈", nameEn: "Evil Gate"},
+    {id: "san-jie-lun-bang-pei-zhi-mi", name: "三界论-邦沛之谜", nameEn: "Three Realms encyclical: Bangpei Mystery"},
+    {id: "shang-gu-juan-zhou-1-hao-hua-ban", name: "上古卷轴1豪华版", nameEn: "The Elder Scrolls: Arena"},
+    {id: "shen-jian-chuan-shuo", name: "神剑传说", nameEn: "Legend of the SWORD II - LIAR"},
+  ],
 };
 
 export default entry;

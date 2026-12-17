@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xian-jian-qi-xia-chuan-jia-qiang-ban", name: "仙剑奇侠传加强版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "xian-jian-qi-xia-chuan-meng-huan-ban", name: "仙剑奇侠传梦幻版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "han-tian-shen-ta-3", name: "撼天神塔3", nameEn: "Brandish 3: Spirit of Balcan"},
+    {id: "xie-shen-da-di", name: "邪神大地", nameEn: "Eviland"},
+    {id: "da-ye-feng-yun", name: "大野风云"},
+    {id: "yi-xing-luo-ji", name: "异星逻辑", nameEn: "Alien Logic: SkyRealms of Jorune"},
+    {id: "chao-ren-zhan-ji", name: "超人战记", nameEn: "Heroic Poetry - Super Mars"},
+    {id: "han-tian-shen-ta", name: "撼天神塔", nameEn: "Brandish"},
+  ],
 };
 
 export default entry;

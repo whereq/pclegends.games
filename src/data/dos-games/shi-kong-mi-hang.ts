@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yu-yan-2", name: "预言", nameEn: "Ween: The Prophecy"},
+    {id: "yu-zhou-da-mao-xian", name: "宇宙大冒险"},
+    {id: "zui-e-du-shi", name: "罪恶都市", nameEn: "Crime City"},
+    {id: "sha-la-na-zhi-jian", name: "沙拉那之剑", nameEn: "Shannara"},
+    {id: "tong-meng-shi-hun-ye-mi-er-cheng", name: "童梦失魂夜/迷儿城"},
+    {id: "wu-shi-xue-xiao-3-chun-jia", name: "巫师学校3春假", nameEn: "Spellcasting 301: Spring Break"},
+    {id: "yin-di-an-na-qiong-si-ya-te-lan-di-si", name: "印第安那琼斯亚特兰蒂斯", nameEn: "Indiana Jones and the Fate of Atlantis"},
+    {id: "zhong-guo-zhi-xin", name: "中国之心", nameEn: "Heart of China"},
+  ],
 };
 
 export default entry;

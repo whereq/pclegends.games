@@ -343,6 +343,32 @@
 }
 .linkList a:hover { color: var(--pcl-amber-hover); }
 
+/* More like this — a grid of plain links to neighbouring games. */
+.relatedList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.relatedLink {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  border: 1px solid var(--pcl-border);
+  border-radius: 2px;
+  background: var(--pcl-bg-1);
+  text-decoration: none;
+  transition: border-color 0.15s ease;
+}
+.relatedLink:hover { border-color: var(--pcl-amber); text-decoration: none; }
+.relatedName { color: var(--pcl-amber); font-weight: 600; font-size: 15px; overflow-wrap: anywhere; }
+.relatedSub { color: var(--pcl-muted); font-size: 13px; overflow-wrap: anywhere; }
+
 .contactText {
   margin: 0 0 16px;
   color: var(--pcl-body);
@@ -421,6 +447,8 @@
   .specRow { border-right: 0; }
   .btn { flex: 1 1 auto; justify-content: center; }
   .ados { flex-direction: column; gap: 12px; padding: 18px; }
+  .relatedList { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .relatedLink { padding: 8px 10px; }
   .support { flex-direction: column; align-items: stretch; gap: 12px; padding: 16px 18px; }
   .adosMark { width: 44px; height: 44px; }
 }

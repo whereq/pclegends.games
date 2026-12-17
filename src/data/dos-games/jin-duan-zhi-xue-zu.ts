@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "long-qi-shi-3", name: "龙骑士3", nameEn: "Knights of Xentar"},
+    {id: "jian-mang-luo-man-shi", name: "剑芒罗曼史", nameEn: "The Last Crusader"},
+    {id: "qi-ying-xiong-wu-yu", name: "七英雄物语", nameEn: "Nanaei"},
+    {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
+    {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
+    {id: "yu-pu-tuan", name: "玉蒲团"},
+    {id: "long-qi-shi-4", name: "龙骑士4", nameEn: "Dragon Knight 4"},
+    {id: "ba-nv-shen-wu-yu-2", name: "八女神物语2", nameEn: "EIGHT2"},
+  ],
 };
 
 export default entry;

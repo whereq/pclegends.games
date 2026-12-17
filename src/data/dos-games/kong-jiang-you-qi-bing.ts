@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-jie-feng-yun", name: "黑街风云", nameEn: "Bad Street Brawler"},
+    {id: "huo-yan-zhi-li", name: "火焰之力", nameEn: "Firepower"},
+    {id: "ju-shou-qin-xi", name: "巨兽侵袭", nameEn: "Aargh!"},
+    {id: "ka-nuo-fu", name: "卡诺夫", nameEn: "Karnov"},
+    {id: "shi-kong-zhan-shi", name: "时空战士", nameEn: "Space Harrier"},
+    {id: "ta-luo-si-de-jing-jue", name: "塔罗斯的警觉", nameEn: "Vigilance on Talos V"},
+    {id: "zui-hou-de-ren-zhe", name: "最后的忍者", nameEn: "The Last Ninja"},
+    {id: "chu-ji-fei-long", name: "出击飞龙", nameEn: "Strider"},
+  ],
 };
 
 export default entry;

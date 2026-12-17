@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tie-xue-lian-meng", name: "铁血联盟", nameEn: "Jagged Alliance"},
+    {id: "tu-po-3", name: "突破3", nameEn: "Breach 3"},
+    {id: "xin-zhang-zhi-ye-wang-6", name: "信长之野望6", nameEn: "Nobunaga no Yabou 6: Tenshouki"},
+    {id: "xin-zhang-zhi-ye-wang-tian-xiang-ji", name: "信长之野望·天翔记"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-3", name: "银河英雄传说3", nameEn: "Legend of the Galactic Heroes III"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-iii-sp", name: "银河英雄传说III SP"},
+    {id: "zhi-pei-li-liang", name: "支配力量", nameEn: "Ascendancy"},
+    {id: "2601-di-guo-lian-he-jian-dui", name: "2601帝国联合舰队", nameEn: "2601"},
+  ],
 };
 
 export default entry;

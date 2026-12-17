@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
+    {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},
+    {id: "b17-fei-xing-bao-lei", name: "B17飞行堡垒", nameEn: "B-17 Flying Fortress"},
+    {id: "zu-ye", name: "卒业", nameEn: "Graduation"},
+    {id: "shi-yan-jia-shi", name: "试验驾驶", nameEn: "Test Drive"},
+    {id: "shi-yan-jia-shi-2", name: "试验驾驶2", nameEn: "Test Drive II: The Duel"},
+    {id: "shi-yan-jia-shi-3", name: "试验驾驶3", nameEn: "Test Drive III: The Passion"},
+    {id: "1000-gong-li", name: "1000公里", nameEn: "1000 Miglia"},
+  ],
 };
 
 export default entry;

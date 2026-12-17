@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yin-mou-lun", name: "阴谋论", nameEn: "KGB"},
+    {id: "you-huo", name: "诱惑", nameEn: "Lure of the Temptress"},
+    {id: "you-lun-xiong-an", name: "游轮凶案", nameEn: "Cruise for a Corpse"},
+    {id: "yu-guo-de-kong-bu-zhi-wu-3", name: "雨果的恐怖之屋3", nameEn: "Hugo III, Jungle of Doom!"},
+    {id: "bei-fu-li-shan-ren", name: "贝弗利山人", nameEn: "The Beverly Hillbillies"},
+    {id: "bian-fu-xia-gui-lai", name: "蝙蝠侠归来", nameEn: "Batman Returns"},
+    {id: "e-mo-jin-di-ying-wen-ban", name: "恶魔禁地英文版", nameEn: "Veil of Darkness"},
+    {id: "fu-er-mo-si-shi-luo-de-wen-jian", name: "福尔摩斯失落的文件", nameEn: "The Lost Files of Sherlock Holmes: The Case of the Serrated Scalpel"},
+  ],
 };
 
 export default entry;

@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bing-qiu-95", name: "冰球95", nameEn: "Brett Hull Hockey '95"},
+    {id: "da-hai-shang", name: "大海商", nameEn: "High Seas Trader"},
+    {id: "dan-sheng", name: "诞生", nameEn: "Debut"},
+    {id: "dan-zhen-tan-ke", name: "弹震坦克", nameEn: "Shellshock"},
+    {id: "feng-kuang-yi-yuan-2", name: "疯狂医院2", nameEn: "Crazy Doctor 2"},
+    {id: "fifa1996", name: "FIFA1996", nameEn: "FIFA International Soccer 96"},
+    {id: "ge-li-qu-2-ma-lu-ying-xiong", name: "隔离区2马路英雄", nameEn: "Road Warrior"},
+    {id: "gong-yuan-qian-che-sai", name: "公元前车赛", nameEn: "B.C. Racers"},
+  ],
 };
 
 export default entry;

@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jiang-hu-wai-zhuan", name: "江湖外传"},
+    {id: "ju-jing-yu-zhou-hao", name: "巨鲸宇宙号", nameEn: "Whale's Voyage"},
+    {id: "luan-shi-fu-mo-lu", name: "乱世伏魔录"},
+    {id: "mo-fa-men-4-xing-yun-zhi-mi", name: "魔法门4星云之谜", nameEn: "Might and Magic IV: Clouds of Xeen"},
+    {id: "mo-yan-sha-ji-3-xue-zhan-zha-nuo-er", name: "魔眼杀机3血战扎诺尔", nameEn: "Eye of the Beholder III: Assault on Myth Drannor"},
+    {id: "qi-men-dun-jia-zhi-jiu-wu-zhen-long", name: "奇门遁甲之九五真龙", nameEn: "Ming - Born Emperor"},
+    {id: "sheng-cheng-jie", name: "圣城劫", nameEn: "Forbidden City Robbery"},
+    {id: "shi-kong-yi-bian", name: "时空异变"},
+  ],
 };
 
 export default entry;

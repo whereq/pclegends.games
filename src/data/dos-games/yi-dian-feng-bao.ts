@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jue-di-feng-bao", name: "绝地风暴", nameEn: "KKnD"},
+    {id: "ri-mo", name: "日没", nameEn: "Sunset"},
+    {id: "xing-qiu-zhi-hui-ge-ming", name: "星球指挥革命", nameEn: "Star Command"},
+    {id: "zhu-luo-ji-sheng-zhan", name: "侏罗纪圣战", nameEn: "Jurassic War"},
+    {id: "tuan-ju", name: "团聚", nameEn: "Reunion"},
+    {id: "jun-bei-jing-sai", name: "军备竞赛", nameEn: "A.R.S.E.N.A.L - Taste the Power"},
+    {id: "mo-kong-ba-chuan", name: "魔空霸传", nameEn: "The End of the World"},
+    {id: "sha-qiu-mo-bao-2", name: "沙丘魔堡2", nameEn: "Dune II: The Building of a Dynasty"},
+  ],
 };
 
 export default entry;

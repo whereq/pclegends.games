@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ai-di-si-mo-fa-da-mao-xian", name: "艾蒂丝魔法大冒险", nameEn: "Adith the forgotten alchemy"},
+    {id: "yi-xing-ba-gong", name: "异形巴贡", nameEn: "Bargon Attack"},
+    {id: "tu-ying-yi-an", name: "秃鹰疑案", nameEn: "The Case of the Cautious Condor"},
+    {id: "yi-xing-shi-jian", name: "异形事件", nameEn: "Alien Incident"},
+    {id: "jue-di-zhong-shen-de-zu-zhou", name: "绝地-众神的诅咒", nameEn: "Heaven's Dawn"},
+    {id: "ke-xue-xiao-fei-xia", name: "科学小飞侠", nameEn: "Gatchaman"},
+    {id: "shui-hu-ying-xiong-zhuan-zhi-huo-zhi-hun", name: "水浒英雄传之火之魂"},
+    {id: "wu-sheng-kuang-xiao", name: "无声狂啸", nameEn: "I Have No Mouth, and I Must Scream"},
+  ],
 };
 
 export default entry;

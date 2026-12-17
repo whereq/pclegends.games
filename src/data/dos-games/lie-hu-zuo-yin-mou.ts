@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shui-hu-ying-xiong-zhuan-zhi-huo-zhi-hun", name: "水浒英雄传之火之魂"},
+    {id: "wu-sheng-kuang-xiao", name: "无声狂啸", nameEn: "I Have No Mouth, and I Must Scream"},
+    {id: "yi-xing-sou-qi", name: "异星搜奇", nameEn: "The Dig"},
+    {id: "ai-shang-luo-man-shi", name: "哀伤罗曼史"},
+    {id: "shuang-zi-xing-chuan-qi-2", name: "双子星传奇2", nameEn: "Twinsen's Odyssey"},
+    {id: "ren-mian-e", name: "人面蛾", nameEn: "Moth"},
+    {id: "wu-jin-de-hei-an", name: "无尽的黑暗", nameEn: "The Last Half of Darkness"},
+    {id: "xiao-chou-he-mi", name: "小丑荷米", nameEn: "Homey"},
+  ],
 };
 
 export default entry;

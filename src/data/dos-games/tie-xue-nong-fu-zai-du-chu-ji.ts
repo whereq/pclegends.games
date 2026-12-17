@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "lei-dian-tu", name: "雷电兔"},
+    {id: "li-zhi-nu-pu", name: "力之奴仆", nameEn: "Power Slave"},
+    {id: "ren-zhe-shan-dong-ren", name: "忍者山洞人", nameEn: "Joe & Mac"},
+    {id: "te-jing-pan-guan", name: "特警判官", nameEn: "Judge Dredd"},
+    {id: "yong-yuan-de-lei-man", name: "永远的雷曼", nameEn: "Rayman Forever"},
+    {id: "yong-yuan-de-lei-man-zi-zhi-guan", name: "永远的雷曼自制关", nameEn: "Rayman Forever"},
+    {id: "zhi-hui-guan-ji-en-7-min-jian-ban", name: "指挥官基恩7民间版", nameEn: "Commander Keen 7"},
+    {id: "bu-lie-xing-dong", name: "捕猎行动", nameEn: "Still Hunt"},
+  ],
 };
 
 export default entry;

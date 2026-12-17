@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "nba-jia-nian-hua", name: "NBA嘉年华", nameEn: "NBA Jam Tournament Edition"},
+    {id: "zhu-ti-gong-yuan-guang-die-ban", name: "主题公园光碟版", nameEn: "Theme Park"},
+    {id: "chou-you-sai-che", name: "臭鼬赛车", nameEn: "Skunny K"},
+    {id: "hai-dao-huang-jin-ban", name: "海盗黄金版", nameEn: "Pirates! Gold"},
+    {id: "mo-ni-sheng-ming", name: "模拟生命", nameEn: "SimLife"},
+    {id: "si-wang-la-li-sai", name: "死亡拉力赛", nameEn: "Death Rally"},
+    {id: "tie-xue-gan-lan-qiu", name: "铁血橄榄球", nameEn: "Blood Bowl"},
+    {id: "xing-cheng-lv-zhou-ji-hua", name: "星城绿洲计划", nameEn: "OASIS Project"},
+  ],
 };
 
 export default entry;

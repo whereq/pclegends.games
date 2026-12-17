@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hong-se-yue-ye-la-li-sai", name: "红色越野拉力赛", nameEn: "Big Red Racing"},
+    {id: "hua-liu-5000", name: "滑流5000", nameEn: "Slipstream 5000"},
+    {id: "hua-xue-chang", name: "滑雪场"},
+    {id: "hui-mie-jing-ji-chang", name: "毁灭竞技场", nameEn: "Destruction Derby"},
+    {id: "ji-jia-zhan-shi-2-xiong-hun-yi-ji", name: "机甲战士2熊魂遗迹", nameEn: "MechWarrior 2: Ghost Bear's Legacy"},
+    {id: "jia-a-feng-yun", name: "甲A风云", nameEn: "FC96"},
+    {id: "jie-ji-bao-ling", name: "街机保龄", nameEn: "King Pin"},
+    {id: "jin-li-sai-che", name: "劲力赛车"},
+  ],
 };
 
 export default entry;

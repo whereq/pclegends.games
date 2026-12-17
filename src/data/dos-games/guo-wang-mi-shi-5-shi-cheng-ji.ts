@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-xing-da-jin-ji", name: "异形大进击", nameEn: "Zak McKracken and the Alien Mindbenders"},
+    {id: "huan-xiang-kong-jian-3", name: "幻想空间3", nameEn: "Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals"},
+    {id: "yu-guo-de-kong-bu-zhi-wu-1", name: "雨果的恐怖之屋1", nameEn: "Hugo's House of Horrors"},
+    {id: "fei-yue-feng-ren-yuan", name: "飞跃疯人院", nameEn: "Countdown to Oblivion"},
+    {id: "jiao-cuo-de-ming-yun", name: "交错的命运", nameEn: "Altered Destiny"},
+    {id: "long-xue-li-xian-ji", name: "龙穴历险记", nameEn: "Dragon's Lair"},
+    {id: "long-zhi-jue-qi", name: "龙之崛起", nameEn: "Rise of the Dragon"},
+    {id: "wei-lai-zhan-zheng-shi-jian-lv-zhe", name: "未来战争时间旅者", nameEn: "Future Wars - Time Travellers"},
+  ],
 };
 
 export default entry;

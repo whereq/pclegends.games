@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "rong-yao-zhi-jian", name: "荣耀之剑", nameEn: "Sword of Honour"},
+    {id: "sai-er-da-jing-dian-ban", name: "赛尔达经典版", nameEn: "Zelda Classic"},
+    {id: "sha-bao", name: "沙暴", nameEn: "Sand Storm"},
+    {id: "sha-ke-lang", name: "沙克狼", nameEn: "Shakii the Wolf"},
+    {id: "sha-sheng-yi-xing", name: "杀生异形", nameEn: "Xenophage"},
+    {id: "sheng-dan-can-sha", name: "圣诞残杀", nameEn: "Xmas Carnage"},
+    {id: "shi-jie-shuai-jiao-lian-meng", name: "世界摔角联盟", nameEn: "WWF in Your House"},
+    {id: "shi-kong-sha-lu", name: "时空杀戮", nameEn: "TimeSlaughter"},
+  ],
 };
 
 export default entry;

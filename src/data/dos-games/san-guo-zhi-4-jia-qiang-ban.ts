@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-fa-men-ying-xiong-wu-di", name: "魔法门英雄无敌", nameEn: "Heroes of Might and Magic"},
+    {id: "mo-fa-men-ying-xiong-wu-di-2", name: "魔法门英雄无敌2", nameEn: "Heroes of Might and Magic II"},
+    {id: "mo-fa-men-ying-xiong-wu-di-2-zhong-wen", name: "魔法门英雄无敌2中文", nameEn: "Heroes of Might and Magic II"},
+    {id: "cheng-ji-si-han-ying-ban", name: "成吉思汗英版", nameEn: "Genghis Khan II: Clan of the Gray Wolf"},
+    {id: "hang-kong-ba-ye-2", name: "航空霸业2", nameEn: "Aerobiz 2"},
+    {id: "yun-biao-tian-xia", name: "运镖天下"},
+    {id: "zhu-ti-yi-yuan", name: "主题医院", nameEn: "Theme Hospital"},
+    {id: "zui-hou-qi-xian", name: "最后期限", nameEn: "Deadline"},
+  ],
 };
 
 export default entry;

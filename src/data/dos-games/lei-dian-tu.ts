@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ji-xing-chen", name: "超级星尘", nameEn: "Super Stardust 96"},
+    {id: "ji-chao-hao-quan", name: "极超豪拳"},
+    {id: "hui-mie-zhan-shi-heng-ban", name: "毁灭战士横版", nameEn: "Doom 2D"},
+    {id: "huo-jian-che", name: "火箭车"},
+    {id: "li-zhi-nu-pu", name: "力之奴仆", nameEn: "Power Slave"},
+    {id: "ren-zhe-shan-dong-ren", name: "忍者山洞人", nameEn: "Joe & Mac"},
+    {id: "te-jing-pan-guan", name: "特警判官", nameEn: "Judge Dredd"},
+    {id: "tie-xue-nong-fu-zai-du-chu-ji", name: "铁血农夫再度出击", nameEn: "Redneck Rampage 2"},
+  ],
 };
 
 export default entry;

@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-zheng-zhi-dao-2020", name: "战争之岛2020", nameEn: "Battle Isle 2"},
+    {id: "yin-he-ying-xiong", name: "银河英雄", nameEn: "Bounty Troop"},
+    {id: "de-chuan-jia-kang", name: "德川家康", nameEn: "Ieyasu"},
+    {id: "mo-fa-jun-tuan", name: "魔法军团", nameEn: "Warlocks"},
+    {id: "ya-li-shi-wang-wu-yu", name: "亚里士王物语", nameEn: "The Story of King Aress"},
+    {id: "zhan-zheng-zhi-qi", name: "战争之旗"},
+    {id: "zui-hou-wu-li", name: "最后武力", nameEn: "Final Force"},
+    {id: "chao-shi-kong-yao-sai", name: "超时空要塞", nameEn: "The Super Dimension Fortress Macross"},
+  ],
 };
 
 export default entry;

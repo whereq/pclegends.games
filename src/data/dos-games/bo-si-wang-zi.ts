@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yu-guo", name: "雨果", nameEn: "Hugo's House of Horrors"},
+    {id: "de-ku-la-chuan-shuo", name: "德库拉传说", nameEn: "Bram Stoker's Dracula"},
+    {id: "di-si-dan-meng-huan-zhi-lv", name: "蒂斯蛋梦幻之旅", nameEn: "The Fantastic Adventures of Dizzy"},
+    {id: "an-lang-gong-xiang-ban", name: "暗狼(共享版)", nameEn: "Darkwolf"},
+    {id: "sai-bo-hua-ban-xiao-zi", name: "赛博滑板小子", nameEn: "Cyril Cyberpunk"},
+    {id: "bo-si-wang-zi-2", name: "波斯王子2", nameEn: "Prince of Persia 2"},
+    {id: "zhi-hui-guan-ji-en-8-min-jian-ban", name: "指挥官基恩8民间版", nameEn: "Commander Keen 8"},
+    {id: "di-si-dan-dan-huang-wang-zi", name: "蒂斯蛋蛋黄王子", nameEn: "Dizzy: Prince of the Yolkfolk"},
+  ],
 };
 
 export default entry;

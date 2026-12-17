@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "guan-jun-la-li-sai", name: "冠军拉力赛", nameEn: "Rally Championships"},
+    {id: "ji-su-kuang-biao", name: "急速狂飙", nameEn: "Speed Haste"},
+    {id: "chao-ji-ji-che-sai", name: "超级机车赛", nameEn: "Superbike Challenge"},
+    {id: "688-gong-ji-qian-ting", name: "688攻击潜艇", nameEn: "688 Attack Sub"},
+    {id: "fang-cheng-shi-sai-che", name: "方程式赛车", nameEn: "Grand Prix Circuit"},
+    {id: "feng-chi-dian-che", name: "风驰电掣", nameEn: "Indianapolis 500: The Simulation"},
+    {id: "feng-kuang-sai-che-2", name: "疯狂赛车2", nameEn: "Crazy Cars II"},
+    {id: "he-lan-ren-de-shi-luo-zhi-kuang", name: "荷兰人的失落之矿", nameEn: "The Lost Dutchman Mine"},
+  ],
 };
 
 export default entry;

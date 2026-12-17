@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xie-ling-shi-ji", name: "邪灵世纪"},
+    {id: "xing-yue-qi-yuan", name: "星月奇缘"},
+    {id: "mo-yan-shui-jing", name: "魔眼水晶", nameEn: "Legend"},
+    {id: "hai-mu-da", name: "海姆达", nameEn: "Heimdall"},
+    {id: "mo-yan-sha-ji", name: "魔眼杀机", nameEn: "Eye of the Beholder"},
+    {id: "a-mao-a-gou", name: "阿猫阿狗", nameEn: "Tun Town"},
+    {id: "e-mo-zhi-men", name: "恶魔之门", nameEn: "Daemonsgate"},
+    {id: "sheng-yu-chuan-shuo", name: "圣域传说", nameEn: "The Legend of Mystic Zone"},
+  ],
 };
 
 export default entry;

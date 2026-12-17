@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gang-tie-zhi-lu-2", name: "钢铁之路2", nameEn: "Steel Panthers II: Modern Battles"},
+    {id: "gang-tie-zhi-xin", name: "钢铁之心", nameEn: "IronSeed"},
+    {id: "gao-bao-chou-zhan-jiang", name: "高报酬战将", nameEn: "High Reward"},
+    {id: "gui-zu", name: "贵族", nameEn: "The Patrician"},
+    {id: "hui-jin-di-guo", name: "灰烬帝国", nameEn: "Ashes of Empire"},
+    {id: "ming-yun-zhi-zhan", name: "命运之战"},
+    {id: "mo-fa-fu-ji", name: "魔法伏击", nameEn: "Ambush at Sorinor"},
+    {id: "mo-huan-jiang-jun", name: "魔幻将军", nameEn: "Fantasy General"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tai-kong-nv-yao", name: "太空女妖"},
+    {id: "mei-nv-quan", name: "美女拳", nameEn: "Handsome"},
+    {id: "mo-jie-sheng-nv-chuan", name: "魔界圣女传", nameEn: "Kumi"},
+    {id: "yi-ji", name: "艺妓", nameEn: "Geisha"},
+    {id: "hong-se-you-huo", name: "红色诱惑", nameEn: "RED"},
+    {id: "lei-ke-si", name: "雷克斯", nameEn: "Rex Nebular and the Cosmic Gender Bender"},
+    {id: "xin-mei-nv-quan", name: "新美女拳", nameEn: "Beauty and Fist"},
+    {id: "yan-jing-she-ren-wu", name: "眼镜蛇任务", nameEn: "Cobra Mission"},
+  ],
 };
 
 export default entry;

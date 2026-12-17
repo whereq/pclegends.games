@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ma-li-ang-de-sai-che-tiao-zhan", name: "马里昂的赛车挑战", nameEn: "Daytona USA"},
+    {id: "mei-shao-nv-meng-gong-chang", name: "美少女梦工厂", nameEn: "Princess Maker"},
+    {id: "mo-ni-chui-diao", name: "模拟垂钓", nameEn: "Big Game Fishing"},
+    {id: "mo-ni-di-qiu", name: "模拟地球", nameEn: "SimEarth"},
+    {id: "na-cui-fei-xing-mi-shi-zi-liao-pian", name: "纳粹飞行秘史+资料片", nameEn: "B-17 Flying Fortress"},
+    {id: "su-du-qiu", name: "速度球", nameEn: "Speedball"},
+    {id: "su-du-qiu-2", name: "速度球2", nameEn: "Speedball 2"},
+    {id: "wen-ming", name: "文明", nameEn: "Civilization"},
+  ],
 };
 
 export default entry;

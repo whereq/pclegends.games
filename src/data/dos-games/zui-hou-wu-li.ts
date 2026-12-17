@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-fa-jun-tuan", name: "魔法军团", nameEn: "Warlocks"},
+    {id: "shan-hai-jing", name: "山海经"},
+    {id: "ya-li-shi-wang-wu-yu", name: "亚里士王物语", nameEn: "The Story of King Aress"},
+    {id: "zhan-zheng-zhi-qi", name: "战争之旗"},
+    {id: "chao-shi-kong-yao-sai", name: "超时空要塞", nameEn: "The Super Dimension Fortress Macross"},
+    {id: "xuan-yuan-sheng-zhan-lu", name: "轩辕圣战录"},
+    {id: "da-song-ying-hao-yue-fei-chuan", name: "大宋英豪岳飞传"},
+    {id: "zhong-yuan-biao-ju", name: "中原镖局"},
+  ],
 };
 
 export default entry;

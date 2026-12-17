@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-fa-fei-tan-2", name: "魔法飞毯2", nameEn: "Magic Carpet: Hidden Worlds"},
+    {id: "mo-fa-fei-tan-plus", name: "魔法飞毯PLUS", nameEn: "Magic Carpet"},
+    {id: "mo-fa-shi-lian", name: "魔法试炼", nameEn: "Trial by Magic"},
+    {id: "mo-ri-zhan-shen", name: "末日战神"},
+    {id: "mo-tuo-che-yue-ye-sai", name: "摩托车越野赛", nameEn: "Action SuperCross"},
+    {id: "mu-xue-zu-zhou", name: "墓穴诅咒", nameEn: "Curse of the Catacombs"},
+    {id: "qi-huan-you-xi-san-he-yi", name: "奇幻游戏三合一"},
+    {id: "qian-zhao-hong-zha", name: "千兆轰炸", nameEn: "Epic"},
+  ],
 };
 
 export default entry;

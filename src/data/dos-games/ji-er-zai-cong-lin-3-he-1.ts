@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hun-dun-ji-jia-1", name: "混沌机甲1", nameEn: "Bedlam"},
+    {id: "hun-dun-zhi-di", name: "混沌之地", nameEn: "Realms of Chaos"},
+    {id: "huo-jian-shou", name: "火箭手", nameEn: "The Rocketeer"},
+    {id: "huo-xian-jiao-cha", name: "火线交叉", nameEn: "Strife"},
+    {id: "jin-ji-guan-tou", name: "紧急关头", nameEn: "Extrémis"},
+    {id: "jue-dou-shi", name: "角斗士", nameEn: "Gladiator"},
+    {id: "ken-de-mi-gong", name: "肯的迷宫", nameEn: "Ken's Labyrinth"},
+    {id: "kong-long-kuai-da", name: "恐龙快打", nameEn: "Fighting Dragon"},
+  ],
 };
 
 export default entry;

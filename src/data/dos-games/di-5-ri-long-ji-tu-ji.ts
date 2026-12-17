@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "cong-lin-da-zuo-zhan", name: "丛林大作战", nameEn: "Body Harvest"},
+    {id: "cong-lin-li-xian-ji", name: "丛林历险记", nameEn: "Hugo III: Jungle of Doom!"},
+    {id: "da-di-zhi-nu", name: "大地之怒", nameEn: "Wrath of Earth"},
+    {id: "da-ma-nong-fu", name: "大麻农夫"},
+    {id: "du-shi-fei-ya", name: "都市飞鸭"},
+    {id: "dun-ru-hei-an", name: "遁入黑暗", nameEn: "Fade to Black"},
+    {id: "fei-hu-dui", name: "飞虎队", nameEn: "Flying Tigers"},
+    {id: "fei-hu-dui-2", name: "飞虎队2", nameEn: "Flying Tigers II"},
+  ],
 };
 
 export default entry;

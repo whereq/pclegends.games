@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shuang-jie-long-3", name: "双截龙3", nameEn: "Double Dragon III: The Rosetta Stone"},
+    {id: "song-bao-tong", name: "送报童", nameEn: "Paperboy 2"},
+    {id: "song-shu-ao-si-ka", name: "松鼠奥斯卡", nameEn: "Oscar"},
+    {id: "tiao-tiao-tiao", name: "跳跳跳", nameEn: "Jump"},
+    {id: "wei-xian-cong-lin", name: "危险丛林", nameEn: "Risky Woods"},
+    {id: "wu-shi-da-gan-guo", name: "巫师大坩埚", nameEn: "Super Cauldron"},
+    {id: "zha-ke-yu-zhou-li-xian-ji", name: "扎克宇宙历险记", nameEn: "Cosmo's Cosmic Adventure"},
+    {id: "zhi-hui-guan-ji-en-3", name: "指挥官基恩3", nameEn: "Commander Keen 3"},
+  ],
 };
 
 export default entry;

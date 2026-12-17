@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ge-dou-han-jiang", name: "格斗悍将", nameEn: "Tough Guy"},
+    {id: "si-wang-dao", name: "死亡岛", nameEn: "Discworld II: The Missing Dungeons"},
+    {id: "si-wang-dao-gao", name: "死亡祷告", nameEn: "Anubis"},
+    {id: "xatax-zhan-ji", name: "XATAX战机", nameEn: "Xatax"},
+    {id: "fu-lu-shuang-ba-tian", name: "福禄双霸天", nameEn: "Blues Brothers"},
+    {id: "sheng-jing-dui-zhang", name: "圣经队长", nameEn: "Captain Bible in Dome of Darkness"},
+    {id: "wai-xing-han-jiang-2", name: "外星悍将2", nameEn: "Turrican II"},
+    {id: "bing-leng-zhi-meng", name: "冰冷之梦", nameEn: "Cold Dreams"},
+  ],
 };
 
 export default entry;

@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tun-shi-tian-di-3", name: "吞食天地3", nameEn: "Sango 3"},
+    {id: "tai-ping-tian-guo", name: "太平天国", nameEn: "The Crisis"},
+    {id: "gu-wen-ming-ba-wang-chuan", name: "古文明霸王传", nameEn: "Lord Of Ancient Kingdom"},
+    {id: "sheng-shao-nv-zhan-dui", name: "圣少女战队", nameEn: "Lakers"},
+    {id: "mei-nv-quan", name: "美女拳", nameEn: "Handsome"},
+    {id: "mo-jie-sheng-nv-chuan", name: "魔界圣女传", nameEn: "Kumi"},
+    {id: "yi-ji", name: "艺妓", nameEn: "Geisha"},
+    {id: "feng-xiang-du-fang", name: "蜂箱赌坊", nameEn: "La Colmena"},
+  ],
 };
 
 export default entry;

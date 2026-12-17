@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-shou-zheng-ba-2-zhong-wen-ban", name: "魔兽争霸2中文版", nameEn: "Warcraft II: Tides of Darkness (Chinese Edition)"},
+    {id: "mo-shou-zheng-ba-1", name: "魔兽争霸1", nameEn: "Warcraft: Orcs & Humans"},
+    {id: "san-guo-feng-yun", name: "三国风云"},
+    {id: "zhi-min-ji-hua", name: "殖民计划", nameEn: "Colonial plan"},
+    {id: "liao-zhai-zhi-yi", name: "聊斋志异"},
+    {id: "liao-zhai-zhi-yi-you-gu-chuan-qi", name: "聊斋志异幽谷传奇"},
+    {id: "chuang-shi-ji-3", name: "创世纪3", nameEn: "Ultima III: Exodus"},
+    {id: "chuan-shuo-da-lu-di-wang-zhi-zi", name: "传说大陆帝王之子", nameEn: "Worlds of Legend: Son of the Empire"},
+  ],
 };
 
 export default entry;

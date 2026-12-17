@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tu-ji", name: "突击"},
+    {id: "feng-xue-jiang-shan", name: "风雪江山", nameEn: "War Diary"},
+    {id: "guang-tou-da-zhan", name: "光头大战", nameEn: "Baldies"},
+    {id: "xue-yu-mo-fa", name: "血与魔法", nameEn: "Blood & Magic"},
+    {id: "zhan-di-ri-ji", name: "战地日记", nameEn: "War Diary"},
+    {id: "chao-kong-ba-chuan", name: "超空霸传", nameEn: "Underlien Safetyzone"},
+    {id: "di-qiu-2140", name: "地球2140", nameEn: "Earth 2140"},
+    {id: "ge-sha-ling", name: "格杀令", nameEn: "Black Sign"},
+  ],
 };
 
 export default entry;

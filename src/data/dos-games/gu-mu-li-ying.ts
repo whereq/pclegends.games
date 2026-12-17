@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fx-zhan-shi", name: "FX战士", nameEn: "FX Fighter"},
+    {id: "gang-tie-zhi-xue", name: "钢铁之血", nameEn: "Iron Blood"},
+    {id: "ge-ming-li-liang", name: "革命力量", nameEn: "Revolution Force"},
+    {id: "gu-guai-xiao-da-dang", name: "古怪小搭档", nameEn: "Doofus"},
+    {id: "guan-lan-jin-gang", name: "灌篮金刚", nameEn: "King Kong 10"},
+    {id: "guo-du-sha-lu-92", name: "过度杀戮92", nameEn: "Overkill"},
+    {id: "guo-ji-ren-zhe-tu", name: "国际忍者兔"},
+    {id: "hai-tan-dou-ren-zhe", name: "海滩斗忍者", nameEn: "Surf Ninjas"},
+  ],
 };
 
 export default entry;

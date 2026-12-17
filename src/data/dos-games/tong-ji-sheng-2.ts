@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "3x3-zhi-yan", name: "3x3只眼", nameEn: "3x3 Eyes"},
+    {id: "he-yuan-qi-jia-yi-zu-ri", name: "河源崎家一族(日)"},
+    {id: "li-shou", name: "丽兽", nameEn: "Twin Road"},
+    {id: "meng-jian-po", name: "梦见坡"},
+    {id: "yi-zuo-ri", name: "遗作(日）"},
+    {id: "zhuan-xiao-sheng", name: "转校生", nameEn: "Tenkou"},
+    {id: "zhuan-xiao-sheng-tian-shi-men-de-wu-hou", name: "转校生-天使们的午后"},
+    {id: "yes-hg", name: "YES！HG", nameEn: "YES!HG"},
+  ],
 };
 
 export default entry;

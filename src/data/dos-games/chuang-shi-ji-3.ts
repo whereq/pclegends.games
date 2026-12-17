@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhi-min-ji-hua", name: "殖民计划", nameEn: "Colonial plan"},
+    {id: "chuang-shi-ji-2", name: "创世纪2", nameEn: "Ultima II: The Revenge of the Enchantress"},
+    {id: "liao-zhai-zhi-yi", name: "聊斋志异"},
+    {id: "liao-zhai-zhi-yi-you-gu-chuan-qi", name: "聊斋志异幽谷传奇"},
+    {id: "chuan-shuo-da-lu-di-wang-zhi-zi", name: "传说大陆帝王之子", nameEn: "Worlds of Legend: Son of the Empire"},
+    {id: "xing-ji-hang-jian", name: "星际航舰", nameEn: "Starflight"},
+    {id: "bing-cheng-chuan-qi", name: "冰城传奇", nameEn: "The Bard's Tale"},
+    {id: "chuang-shi-ji-1-1987rm-ban", name: "创世纪1(1987RM版)", nameEn: "Ultima I: The First Age of Darkness"},
+  ],
 };
 
 export default entry;

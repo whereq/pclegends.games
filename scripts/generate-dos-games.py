@@ -635,8 +635,47 @@ const entry: AtlasEntry = {
     handle.write('  ],\n')
     write_sections(handle, entry['sections'])
     write_sections(handle, entry['sectionsZh'], key='sectionsZh', indent='  ')
+    if entry.get('similar'):
+        handle.write('  similar: [\n')
+        for item in entry['similar']:
+            name_en = f', nameEn: {ts(item["nameEn"])}' if item.get('nameEn') else ''
+            handle.write(f'    {{id: {ts(item["id"])}, name: {ts(item["name"])}{name_en}}},\n')
+        handle.write('  ],\n')
     handle.write('};\n\n')
     handle.write('export default entry;\n')
+
+
+SIMILAR_COUNT = 8
+
+
+def similar_games(index_rows):
+    """The "more like this" links of every game: slug → eight games.
+
+    The whole catalogue is laid out in one line, sorted by category (the
+    game's full set of types, "simulation · sports"), then by year, then by
+    slug — so games of a kind sit together, oldest first. A game links to
+    its neighbours on that line: four on each side, or more on one side at
+    the two ends.
+
+    Neighbours rather than a ranking: a ranking would send every link to the
+    same few famous games, while neighbours on one line link to each other —
+    every game gets about as many links in as it has out, and no page in the
+    archive is reachable only from the catalogue. The order is fixed, so a
+    regeneration writes the same links.
+    """
+    def order(row):
+        return (tuple(row.get('types') or []), str(row.get('year') or '9999'), row['id'])
+
+    line = sorted(index_rows, key=order)
+    result = {}
+    for at, row in enumerate(line):
+        start = max(0, min(at - SIMILAR_COUNT // 2, len(line) - SIMILAR_COUNT - 1))
+        picks = [other for other in line[start:start + SIMILAR_COUNT + 1] if other is not row]
+        result[row['id']] = [
+            {'id': p['id'], 'name': p['name'], 'nameEn': p.get('nameEn')}
+            for p in picks[:SIMILAR_COUNT]
+        ]
+    return result
 
 
 def read_updated_file(path):
@@ -748,6 +787,7 @@ def main():
 
     taken = set()
     written = set()
+    pending_modules = []
     entries = []
     index_rows = []
     manifest = []
@@ -867,24 +907,9 @@ def main():
 
         written.add(slug)
 
-        page = os.path.join(args.pages, f'{slug}.ts')
-        # The module is rendered into memory first, so it can be compared with
-        # the one on disk before anything is written. Same bytes → the page
-        # has not changed, and it keeps its date. Different bytes → it changed
-        # today, and the file is rewritten.
-        module = io.StringIO()
-        write_full_entry(module, entry)
-        content = module.getvalue()
-        existing = ''
-        if os.path.exists(page):
-            with open(page, encoding='utf-8') as handle:
-                existing = handle.read()
-        if content != existing:
-            with open(page, 'w', encoding='utf-8') as handle:
-                handle.write(content)
-            updated[slug] = today
-        else:
-            updated[slug] = previous_updated.get(slug, today)
+        # The module is written once every game is known — its "more like
+        # this" links need the whole catalogue (see `similar_games`).
+        pending_modules.append((slug, entry))
 
         # The card plate is no longer written to a file. It is drawn in the
         # browser by `src/components/DosGames/GameMark.tsx` from the accent and
@@ -992,6 +1017,30 @@ def main():
     source_hash = played_source_hash()
     for slug in MANUAL_SLUGS.values():
         if source_hash != previous_hash:
+            updated[slug] = today
+        else:
+            updated[slug] = previous_updated.get(slug, today)
+
+    # ── the modules, with their "more like this" links ───────────
+    #
+    # Each module is rendered into memory first, so it can be compared with
+    # the one on disk before anything is written. Same bytes → the page has
+    # not changed, and it keeps its date. Different bytes → it changed today,
+    # and the file is rewritten.
+    similar = similar_games(index_rows)
+    for slug, entry in pending_modules:
+        entry['similar'] = similar.get(slug, [])
+        page = os.path.join(args.pages, f'{slug}.ts')
+        module = io.StringIO()
+        write_full_entry(module, entry)
+        content = module.getvalue()
+        existing = ''
+        if os.path.exists(page):
+            with open(page, encoding='utf-8') as handle:
+                existing = handle.read()
+        if content != existing:
+            with open(page, 'w', encoding='utf-8') as handle:
+                handle.write(content)
             updated[slug] = today
         else:
             updated[slug] = previous_updated.get(slug, today)

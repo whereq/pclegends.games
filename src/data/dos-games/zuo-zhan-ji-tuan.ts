@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shang-gu-juan-zhou-chuan-qi", name: "上古卷轴传奇", nameEn: "An Elder Scrolls Legend: Battlespire"},
+    {id: "shui-hu-zhuan-zhi-liang-shan-ying-xiong", name: "水浒传之梁山英雄"},
+    {id: "an-ying-shu-shi", name: "暗影术士", nameEn: "Shadowcaster"},
+    {id: "shuang-jie-long-2", name: "双截龙2", nameEn: "Double Dragon II: The Revenge"},
+    {id: "zuan-di-xiao-jing-ling", name: "钻地小精灵"},
+    {id: "an-ying-wu-shi", name: "暗影武士", nameEn: "Shadow Warrior"},
+    {id: "shuang-jie-long", name: "双截龙", nameEn: "Double Dragon"},
+    {id: "die-xing-shi-jie", name: "碟形世界", nameEn: "Discworld"},
+  ],
 };
 
 export default entry;

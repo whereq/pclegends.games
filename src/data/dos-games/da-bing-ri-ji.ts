@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ai-ji-tong-zhi-zhe", name: "埃及统治者", nameEn: "Ramses"},
+    {id: "ba-shi-di-guo", name: "巴士帝国"},
+    {id: "bang-qiu-da-lian-meng-4", name: "棒球大联盟4", nameEn: "HardBall 4"},
+    {id: "bu-luo", name: "部落", nameEn: "The Horde"},
+    {id: "di-qiu-wei-gong", name: "地球围攻", nameEn: "Metaltech: Earthsiege"},
+    {id: "di-te-lv-qi-che-da-heng", name: "底特律汽车大亨", nameEn: "Detroit"},
+    {id: "dong-zuo-zu-qiu", name: "动作足球"},
+    {id: "f1-sai-che-1994", name: "F1赛车1994", nameEn: "Formula One"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-qiu-wei-gong", name: "地球围攻", nameEn: "Metaltech: Earthsiege"},
+    {id: "di-te-lv-qi-che-da-heng", name: "底特律汽车大亨", nameEn: "Detroit"},
+    {id: "dong-zuo-zu-qiu", name: "动作足球"},
+    {id: "f1-sai-che-1994", name: "F1赛车1994", nameEn: "Formula One"},
+    {id: "fei-kong-ting", name: "飞空艇", nameEn: "Zeppelin: Giants of the Sky"},
+    {id: "fu-te-mo-ni-jia-shi", name: "福特模拟驾驶", nameEn: "The Ford Simulator"},
+    {id: "gang-tie-zhi-quan", name: "钢铁之拳", nameEn: "Armored Fist"},
+    {id: "ge-li-qu-1", name: "隔离区1", nameEn: "Quarantine"},
+  ],
 };
 
 export default entry;

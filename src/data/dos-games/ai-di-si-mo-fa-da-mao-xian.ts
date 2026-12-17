@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wei-en-de-yu-yan", name: "韦恩的预言", nameEn: "Ween: The Prophecy"},
+    {id: "yi-gong-de-jia-qi", name: "伊贡的假期", nameEn: "Igor: Objective Uikokahonia"},
+    {id: "yu-zhou-chuan-qi-7", name: "宇宙传奇7", nameEn: "Space Quest V"},
+    {id: "zhi-huan-wang-2", name: "指环王2", nameEn: "The Lord of the Rings, Volume Two: The Two Towers"},
+    {id: "yi-xing-ba-gong", name: "异形巴贡", nameEn: "Bargon Attack"},
+    {id: "tu-ying-yi-an", name: "秃鹰疑案", nameEn: "The Case of the Cautious Condor"},
+    {id: "yi-xing-shi-jian", name: "异形事件", nameEn: "Alien Incident"},
+    {id: "zan-si-de-tong-ban", name: "赞斯的同伴", nameEn: "The Companions of Xanth"},
+  ],
 };
 
 export default entry;

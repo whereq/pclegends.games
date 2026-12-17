@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jue-zhan-e-luo-si", name: "决战俄罗斯", nameEn: "Face to Face"},
+    {id: "kong-long-qi", name: "恐龙棋", nameEn: "Dino Wars"},
+    {id: "lian-pu-fang-kuai", name: "脸谱方块", nameEn: "Faces"},
+    {id: "ren-sheng-ju-chang", name: "人生剧场", nameEn: "Jones in the Fast Lane"},
+    {id: "yuan-zi-tui-xiang-zi", name: "原子推箱子", nameEn: "Atomix"},
+    {id: "zhan-qi-2-zhong-guo-xiang-qi", name: "战棋2-中国象棋", nameEn: "Battle Chess 2"},
+    {id: "chao-ji-e-luo-si-fang-kuai", name: "超级俄罗斯方块", nameEn: "Super Tetris"},
+    {id: "chi-dou-ren-shan-zhai-ban", name: "吃豆人山寨版", nameEn: "CD-Man"},
+  ],
 };
 
 export default entry;

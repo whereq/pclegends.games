@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xian-jing-chuan-qi-1", name: "仙境传奇1", nameEn: "Faery Tale Adventure"},
+    {id: "yi-su", name: "伊苏", nameEn: "Ys I"},
+    {id: "you-cheng-bao-zang", name: "幽城宝藏", nameEn: "Hillsfar"},
+    {id: "you-ling-guan", name: "幽灵馆"},
+    {id: "chuang-shi-ji-6", name: "创世纪6", nameEn: "Ultima VI: The False Prophet"},
+    {id: "hei-an-mi-gong", name: "黑暗迷宫", nameEn: "DarkSpyre"},
+    {id: "hei-an-zhi-xin", name: "黑暗之心", nameEn: "Dark Heart of Uukrul"},
+    {id: "long-zhi-dao", name: "龙之道", nameEn: "Drakkhen"},
+  ],
 };
 
 export default entry;

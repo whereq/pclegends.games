@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
+    {id: "wei-qi-da-zhan", name: "围棋大战"},
+    {id: "wei-qi-jing-hua", name: "围棋精华", nameEn: "Nemesis"},
+    {id: "zheng-zong-tai-wan-16-zhang-ma-jiang-2", name: "正宗台湾16张麻将2", nameEn: "Taiwan Mahjong 2"},
+    {id: "fu-jia-tian-xia-2", name: "富甲天下2", nameEn: "The Millionaire of 3 Kingdoms2"},
+    {id: "jiang-hu-ren-wo-xing", name: "江湖任我行", nameEn: "Jiang Hu Stalker"},
+    {id: "lei-mi-tu-chuan-qi", name: "雷米兔传奇", nameEn: "Legend of Myra"},
+    {id: "guo-wang-de-zhuo-you", name: "国王的桌游"},
+  ],
 };
 
 export default entry;

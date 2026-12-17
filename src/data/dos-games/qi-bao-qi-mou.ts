@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hong-mao-2", name: "红猫2", nameEn: "Red Cat 2"},
+    {id: "huo-xing-nv-shen", name: "火星女神", nameEn: "Vinyl Goddess From Mars"},
+    {id: "lan-jing-ling", name: "蓝精灵", nameEn: "The Smurfs"},
+    {id: "mai-dang-lao-shi-jie", name: "麦当劳世界", nameEn: "MacDonaldland PC"},
+    {id: "shen-hai-tai-tan-ni-ke", name: "深海泰坦尼克"},
+    {id: "zhi-hui-guan-ji-en-9-min-jian-ban", name: "指挥官基恩9民间版", nameEn: "Commander Keen 9"},
+    {id: "zhong-ji-zhan-shi", name: "终极战士", nameEn: "Mars 3D"},
+    {id: "ai-wei-la-dong-zuo-ban", name: "艾薇拉动作版", nameEn: "Elvira: Mistress of the Dark"},
+  ],
 };
 
 export default entry;

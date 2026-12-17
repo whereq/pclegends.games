@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "you-fu-3-tian-qi-guang-die-ban", name: "幽浮3天启光碟版", nameEn: "X-COM: Apocalypse"},
+    {id: "zhan-dou-qi-si", name: "战斗起司", nameEn: "Battle Cheese"},
+    {id: "zhan-guo-shi-dai", name: "战国时代"},
+    {id: "zhan-li-pin", name: "战利品", nameEn: "Conquestador"},
+    {id: "zhan-shen-2-ying-ban-bian-ji-qi", name: "战神2英版+编辑器", nameEn: "Warlords II"},
+    {id: "zhan-zheng-you-xi", name: "战争游戏", nameEn: "Airborn"},
+    {id: "zhan-zheng-you-xi-he-ji", name: "战争游戏合集", nameEn: "The Definitive Wargame Collection"},
+    {id: "zhong-zu-mie-jue", name: "种族灭绝", nameEn: "Genocide"},
+  ],
 };
 
 export default entry;

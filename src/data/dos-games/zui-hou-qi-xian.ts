@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "san-guo-zhi-4-jia-qiang-ban", name: "三国志4加强版", nameEn: "Romance of the Three Kingdoms IV: Wall of Fire"},
+    {id: "hang-kong-ba-ye-2", name: "航空霸业2", nameEn: "Aerobiz 2"},
+    {id: "yun-biao-tian-xia", name: "运镖天下"},
+    {id: "zhu-ti-yi-yuan", name: "主题医院", nameEn: "Theme Hospital"},
+    {id: "yong-bing-1-tie-ge-bu-dui", name: "佣兵1铁格部队", nameEn: "Tegel's Mercenaries"},
+    {id: "ji-guang-bu-dui", name: "激光部队", nameEn: "Laser Squad"},
+    {id: "mo-fa-shi-ji", name: "魔法世纪", nameEn: "Magic Century"},
+    {id: "te-qin-ji-jia-dui-2", name: "特勤机甲队2", nameEn: "Power Dolls 2"},
+  ],
 };
 
 export default entry;

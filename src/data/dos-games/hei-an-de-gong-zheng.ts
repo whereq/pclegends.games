@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-wei-lai-shao-nv", name: "超未来少女", nameEn: "Dolly"},
+    {id: "de-lu-yi-e-mo-zhi-xin", name: "德鲁伊恶魔之心", nameEn: "Druid: Daemons of the Mind"},
+    {id: "fei-wang-chuan-2", name: "绯王传2", nameEn: "Hiouden - Maou Tachi tono Chikai II"},
+    {id: "feng-zi", name: "疯子", nameEn: "Madman"},
+    {id: "hei-an-tian-shi", name: "黑暗天使", nameEn: "Dark Seraphim"},
+    {id: "lei-jing-ai-deng-shi-jie", name: "雷景:艾登世界"},
+    {id: "lei-nuo-ni-dou-ji-shi-mi-cheng-de-guo-du", name: "雷诺尼都纪事(迷城的国度)", nameEn: "Revival Xanadu"},
+    {id: "mi-lan-si-ji-shi-sheng-yu-chuan-qi", name: "米兰斯纪事-圣域传奇"},
+  ],
 };
 
 export default entry;

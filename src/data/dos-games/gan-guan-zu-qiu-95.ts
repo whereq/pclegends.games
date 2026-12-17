@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhong-ji-su-du", name: "终极速度", nameEn: "Terminal Velocity"},
+    {id: "zhuang-zhi-ling-yun", name: "壮志凌云", nameEn: "Top Gun: Fire at Will"},
+    {id: "ban-qiu-97", name: "板球97", nameEn: "Cricket 97"},
+    {id: "die-xue-sai-che", name: "喋血赛车"},
+    {id: "gt-sai-che-97", name: "GT赛车97", nameEn: "GT Racing 97"},
+    {id: "guan-lan-96", name: "灌篮96", nameEn: "Slam 'N' Jam '96"},
+    {id: "han-wei-xiong-ying", name: "捍卫雄鹰"},
+    {id: "hua-liu-xiao-sai-che", name: "滑溜小赛车", nameEn: "Slicks"},
+  ],
 };
 
 export default entry;

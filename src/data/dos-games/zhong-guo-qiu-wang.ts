@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tai-wan-mo-ni-xuan-zhan", name: "台湾模拟选战"},
+    {id: "ye-ren-sheng-cun-2", name: "野人生存2", nameEn: "Clonk A.P.E."},
+    {id: "zhong-guo", name: "中国", nameEn: "Everlasting Empire"},
+    {id: "zhong-guo-min-hang", name: "中国民航"},
+    {id: "tai-hai-fang-wei-zhan", name: "台海防卫战"},
+    {id: "da-ming-ying-xiong-zhuan", name: "大明英雄传", nameEn: "Da Ming Ying Xiong Zhuan - Long Teng Tian Xia"},
+    {id: "cheng-ji-si-han", name: "成吉思汗", nameEn: "Genghis Khan"},
+    {id: "xin-zhang-zhi-ye-wang", name: "信长之野望", nameEn: "Nobunaga's Ambition"},
+  ],
 };
 
 export default entry;

@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ling-yi-ge-shi-jie", name: "另一个世界", nameEn: "Another World"},
+    {id: "mo-yi-ru-qin", name: "魔异入侵"},
+    {id: "nao-bo-shi-zhi-dao", name: "脑博士之岛", nameEn: "The Island of Dr. Brain"},
+    {id: "nv-shen-zhi-yi", name: "女神之翼"},
+    {id: "she-nv", name: "蛇女", nameEn: "Daughter of Serpents"},
+    {id: "shi-luo-de-shi-zu", name: "失落的氏族", nameEn: "Lost Tribe"},
+    {id: "tai-kong-di-9-ji-hua", name: "太空第9计划", nameEn: "Plan 9"},
+    {id: "xia-ri-wu-yu", name: "夏日物语", nameEn: "Summer Story"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "a-mao-a-gou", name: "阿猫阿狗", nameEn: "Tun Town"},
+    {id: "e-mo-zhi-men", name: "恶魔之门", nameEn: "Daemonsgate"},
+    {id: "sheng-yu-chuan-shuo", name: "圣域传说", nameEn: "The Legend of Mystic Zone"},
+    {id: "xian-jian-qi-xia-chuan-jia-qiang-ban", name: "仙剑奇侠传加强版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "han-tian-shen-ta-3", name: "撼天神塔3", nameEn: "Brandish 3: Spirit of Balcan"},
+    {id: "xie-shen-da-di", name: "邪神大地", nameEn: "Eviland"},
+    {id: "da-di-chuan-shuo-hei-an-wang-zuo", name: "大地传说黑暗王座", nameEn: "Lands of Lore: Throne of Chaos"},
+    {id: "da-ye-feng-yun", name: "大野风云"},
+  ],
 };
 
 export default entry;

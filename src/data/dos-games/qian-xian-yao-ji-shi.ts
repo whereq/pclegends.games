@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-fa-shi-xi-meng", name: "魔法师西蒙", nameEn: "Simon the Sorcerer"},
+    {id: "mo-mei-da-lu-de-zu-zhou", name: "魔魅大陆的诅咒", nameEn: "Curse of Enchantia"},
+    {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
+    {id: "qi-miao-de-zha-ke", name: "奇妙的扎克", nameEn: "Zack"},
+    {id: "re-dai-yu-lin-de-mi-mi", name: "热带雨林的秘密", nameEn: "EcoQuest II: The Lost Secret of the Rainforest"},
+    {id: "sha-zhi-qi", name: "纱之器", nameEn: "Loom"},
+    {id: "shan-mu-he-ma-ke-si", name: "山姆和马克思", nameEn: "Sam & Max Hit the Road"},
+    {id: "si-wang-zhi-ye", name: "死亡之夜", nameEn: "In the Dead of Night"},
+  ],
 };
 
 export default entry;

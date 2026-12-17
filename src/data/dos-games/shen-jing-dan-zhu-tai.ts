@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mei-shao-nv-zhan-ji", name: "美少女战记", nameEn: "Beauty Girl"},
+    {id: "mo-dao-da-fu-weng", name: "魔岛大富翁", nameEn: "Evil Island's Richman"},
+    {id: "nv-huang-du-chang", name: "女皇赌场", nameEn: "4 Queens Computer Casino"},
+    {id: "sen-lin-xiao-jing-ling", name: "森林小精灵"},
+    {id: "sheng-dan-xiao-lv-shu", name: "圣诞小旅鼠", nameEn: "Xmas Lemmings"},
+    {id: "shi-qi-shi-dai", name: "石器时代", nameEn: "Stone Age"},
+    {id: "shui-jing-mi-gong", name: "水晶迷宫", nameEn: "Crystal Maze"},
+    {id: "xi-yi-chao-ren", name: "蜥蜴超人", nameEn: "L-Man"},
+  ],
 };
 
 export default entry;

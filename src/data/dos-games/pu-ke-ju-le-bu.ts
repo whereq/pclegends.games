@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "guo-ji-xiang-qi-wu-shu-dui-jue", name: "国际象棋巫术对决", nameEn: "Archon Ultra"},
+    {id: "jue-jin-zhe", name: "掘金者", nameEn: "Diggers"},
+    {id: "lei-shen", name: "雷神", nameEn: "God of Thunder"},
+    {id: "mei-nv-zhong-jie-zhe", name: "美女终结者", nameEn: "LOVE"},
+    {id: "qiu-hun-365-ri", name: "求婚365日", nameEn: "Wooing 365 Days"},
+    {id: "san-guo-ma-jiang", name: "三国麻将", nameEn: "Three Kingdoms Mahjong"},
+    {id: "shu-ke-da-de-mo-fa-cheng-bao", name: "舒克达的魔法城堡"},
+    {id: "shuang-lu-qi", name: "双陆棋", nameEn: "eXtreme Gammon"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wu-sheng-kuang-xiao", name: "无声狂啸", nameEn: "I Have No Mouth, and I Must Scream"},
+    {id: "yi-xing-sou-qi", name: "异星搜奇", nameEn: "The Dig"},
+    {id: "ai-shang-luo-man-shi", name: "哀伤罗曼史"},
+    {id: "lie-hu-zuo-yin-mou", name: "猎户座阴谋", nameEn: "The Orion Conspiracy"},
+    {id: "ren-mian-e", name: "人面蛾", nameEn: "Moth"},
+    {id: "wu-jin-de-hei-an", name: "无尽的黑暗", nameEn: "The Last Half of Darkness"},
+    {id: "xiao-chou-he-mi", name: "小丑荷米", nameEn: "Homey"},
+    {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
+  ],
 };
 
 export default entry;

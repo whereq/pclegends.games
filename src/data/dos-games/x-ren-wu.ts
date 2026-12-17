@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
+    {id: "wo-shi-mi-en", name: "我是米恩", nameEn: "I.M. Meen"},
+    {id: "wu-mo-tian-jing-2", name: "巫魔天境2", nameEn: "Witchaven II"},
+    {id: "wu-zhuang-huan-ji", name: "武装还击"},
+    {id: "xian-xing-yi-xing", name: "氙星异形", nameEn: "Xenon"},
+    {id: "xiao-mi-feng-chu-dai", name: "小蜜蜂初代"},
+    {id: "xin-lang-ren-mo-tian-lou", name: "新狼人摩天楼"},
+    {id: "xing-ji-pao-shou", name: "星际炮手", nameEn: "Stargunner"},
+  ],
 };
 
 export default entry;

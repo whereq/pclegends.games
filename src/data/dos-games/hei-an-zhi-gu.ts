@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bian-fu-xia-gui-lai", name: "蝙蝠侠归来", nameEn: "Batman Returns"},
+    {id: "e-mo-jin-di-ying-wen-ban", name: "恶魔禁地英文版", nameEn: "Veil of Darkness"},
+    {id: "fu-er-mo-si-shi-luo-de-wen-jian", name: "福尔摩斯失落的文件", nameEn: "The Lost Files of Sherlock Holmes: The Case of the Serrated Scalpel"},
+    {id: "gui-wu-mo-ying-wan-sheng-jie-te-bie-pian", name: "鬼屋魔影万圣节特别篇", nameEn: "Jack in the Dark"},
+    {id: "huan-xiang-kong-jian-6", name: "幻想空间6", nameEn: "Leisure Suit Larry 6: Shape Up or Slip Out!"},
+    {id: "jue-zhan-huang-ling", name: "决战皇陵"},
+    {id: "ke-su-lu-chuan-shuo-mo-ying-ha-lei", name: "克苏鲁传说魔影哈雷", nameEn: "Shadow of the Comet: Call of the Cthulhu"},
+    {id: "long-zhi-wang-guo", name: "龙之王国", nameEn: "Dragonsphere"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xatax-zhan-ji", name: "XATAX战机", nameEn: "Xatax"},
+    {id: "chi-dou-ren-chu-dai", name: "吃豆人初代", nameEn: "Pac-Man"},
+    {id: "fu-lu-shuang-ba-tian", name: "福禄双霸天", nameEn: "Blues Brothers"},
+    {id: "sheng-jing-dui-zhang", name: "圣经队长", nameEn: "Captain Bible in Dome of Darkness"},
+    {id: "bing-leng-zhi-meng", name: "冰冷之梦", nameEn: "Cold Dreams"},
+    {id: "hong-mao-1", name: "红猫1", nameEn: "Red Cat"},
+    {id: "ka-tong-kuai-da", name: "卡通快打", nameEn: "Pee & Gity"},
+    {id: "ma-li-jie-mei", name: "玛丽姐妹", nameEn: "Sister Mary"},
+  ],
 };
 
 export default entry;

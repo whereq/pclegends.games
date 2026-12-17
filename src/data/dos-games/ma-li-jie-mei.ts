@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wai-xing-han-jiang-2", name: "外星悍将2", nameEn: "Turrican II"},
+    {id: "bing-leng-zhi-meng", name: "冰冷之梦", nameEn: "Cold Dreams"},
+    {id: "hong-mao-1", name: "红猫1", nameEn: "Red Cat"},
+    {id: "ka-tong-kuai-da", name: "卡通快打", nameEn: "Pee & Gity"},
+    {id: "sheng-hua-han-jiang", name: "生化悍将", nameEn: "Cyberia"},
+    {id: "tai-la-zhi-huo", name: "泰拉之火"},
+    {id: "wu-hui-de-shi-zi-jun", name: "无悔的十字军", nameEn: "Crusader: No Remorse"},
+    {id: "wu-hui-de-shi-zi-jun-2", name: "无悔的十字军2", nameEn: "Crusader: No Remorse"},
+  ],
 };
 
 export default entry;

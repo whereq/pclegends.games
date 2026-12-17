@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shuang-zi-xing-chuan-qi-da-xiao-bu-liang", name: "双子星传奇/大小不良"},
+    {id: "si-wang-zhi-men", name: "死亡之门", nameEn: "Daemon's Gate"},
+    {id: "tian-di-wu-yong", name: "天地无用", nameEn: "TENCHIMUYO!RYO-OHKI"},
+    {id: "xian-suo", name: "线索", nameEn: "The Clue!"},
+    {id: "ying-yan-chuan-shuo-lun-dun", name: "鹰眼传说:伦敦"},
+    {id: "chu-liu-xiang-chuan-qi", name: "楚留香传奇"},
+    {id: "di-13-zhi-ju", name: "第13支局", nameEn: "Bureau 13"},
+    {id: "di-wu-ge-huo-qiang-shou", name: "第五个火枪手", nameEn: "The Fifth Musketeer"},
+  ],
 };
 
 export default entry;

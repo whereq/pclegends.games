@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hong-se-you-huo", name: "红色诱惑", nameEn: "RED"},
+    {id: "lei-ke-si", name: "雷克斯", nameEn: "Rex Nebular and the Cosmic Gender Bender"},
+    {id: "xin-mei-nv-quan", name: "新美女拳", nameEn: "Beauty and Fist"},
+    {id: "yan-jing-she-ren-wu", name: "眼镜蛇任务", nameEn: "Cobra Mission"},
+    {id: "ma-que-huan-xiang-qu-2", name: "麻雀幻想曲2", nameEn: "Mahjong Fantasia 2"},
+    {id: "pin-tu-da-shi", name: "拼图大师", nameEn: "Pixel Puzzle"},
+    {id: "zha-dan-ren-x", name: "炸弹人X", nameEn: "BOMB'X"},
+    {id: "dian-ying-gong-fang", name: "电影工坊"},
+  ],
 };
 
 export default entry;

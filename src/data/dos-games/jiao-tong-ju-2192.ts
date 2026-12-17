@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gu-guai-zhi-meng", name: "古怪之梦"},
+    {id: "ji-dong-zhan-shi", name: "机动战士", nameEn: "Thexder"},
+    {id: "ji-xie-fa-shi", name: "机械法师", nameEn: "CyberMage"},
+    {id: "jian-shang-jia", name: "鉴赏家"},
+    {id: "li-shi-jie-lang-nv", name: "里世界/狼女"},
+    {id: "mo-yu-mi-zong", name: "魔域迷踪", nameEn: "Ecstatica"},
+    {id: "wu-mo-tian-jing", name: "巫魔天境", nameEn: "Witchaven"},
+    {id: "zhi-hui-guan-ji-en-1", name: "指挥官基恩1", nameEn: "Commander Keen in Marooned on Mars"},
+  ],
 };
 
 export default entry;

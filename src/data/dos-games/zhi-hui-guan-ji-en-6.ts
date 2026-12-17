@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xiao-gui-dang-jia", name: "小鬼当家", nameEn: "Home Alone"},
+    {id: "xiao-zhang-quan-wang", name: "嚣张拳王"},
+    {id: "xin-pu-sen-yi-jia", name: "辛普森一家", nameEn: "The Simpsons: The Arcade Game"},
+    {id: "yu-yan-wei-jin-zhi-zi", name: "预言维金之子", nameEn: "Prophecy I: The Viking Child"},
+    {id: "a-ka-te-zi", name: "阿卡特兹", nameEn: "Alcatraz"},
+    {id: "chong-fan-de-jun-zong-bu-3d", name: "重返德军总部3D", nameEn: "Wolfenstein 3D"},
+    {id: "da-lan-ke-chu-ji", name: "达兰科出击", nameEn: "Doctor Who"},
+    {id: "da-zhuan-kuai", name: "打砖块", nameEn: "Aquanoid"},
+  ],
 };
 
 export default entry;

@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "max-ji-xie-tu-xi", name: "MAX机械突袭", nameEn: "M.A.X"},
+    {id: "da-zhan-yi", name: "大战役", nameEn: "Campaign"},
+    {id: "da-zhan-yi-2", name: "大战役2", nameEn: "Campaign II"},
+    {id: "di-guo-2", name: "帝国2", nameEn: "Empire II"},
+    {id: "you-fu-2-shen-hai-zhi-mi-ti", name: "幽浮2深海之谜题", nameEn: "X-COM: Terror from the Deep"},
+    {id: "zhen-bao-te-qian-dui", name: "镇暴特遣队"},
+    {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
+    {id: "long-ba-tian-xia", name: "龙霸天下"},
+  ],
 };
 
 export default entry;

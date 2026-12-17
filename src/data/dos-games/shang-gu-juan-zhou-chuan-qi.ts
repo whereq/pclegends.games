@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-si-dan-dan-huang-wang-zi", name: "蒂斯蛋蛋黄王子", nameEn: "Dizzy: Prince of the Yolkfolk"},
+    {id: "di-si-dan-meng-huan-shi-jie", name: "蒂斯蛋梦幻世界", nameEn: "Fantasy World Dizzy"},
+    {id: "mo-fa-fei-tan", name: "魔法飞毯", nameEn: "Magic Carpet"},
+    {id: "pce-he-ji-zhi-xing-pce-wen-jian-ming", name: "PCE合集(执行PCE+文件名)", nameEn: "Magic Engine"},
+    {id: "shui-hu-zhuan-zhi-liang-shan-ying-xiong", name: "水浒传之梁山英雄"},
+    {id: "an-ying-shu-shi", name: "暗影术士", nameEn: "Shadowcaster"},
+    {id: "shuang-jie-long-2", name: "双截龙2", nameEn: "Double Dragon II: The Revenge"},
+    {id: "zuo-zhan-ji-tuan", name: "作战集团", nameEn: "Corporation"},
+  ],
 };
 
 export default entry;

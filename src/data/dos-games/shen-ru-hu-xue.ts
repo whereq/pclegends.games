@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-dou-da-shi", name: "战斗大师", nameEn: "Battlemaster"},
+    {id: "he-neng-wu-shi", name: "核能武士"},
+    {id: "lan-se-guai-mo", name: "蓝色怪魔", nameEn: "Demon Blue"},
+    {id: "luo-te-zhan-ji", name: "罗特战机", nameEn: "Rotor"},
+    {id: "chang-qiang-ying-xiong", name: "长枪英雄", nameEn: "Goldmoon"},
+    {id: "hei-jie-feng-yun", name: "黑街风云", nameEn: "Bad Street Brawler"},
+    {id: "huo-yan-zhi-li", name: "火焰之力", nameEn: "Firepower"},
+    {id: "ju-shou-qin-xi", name: "巨兽侵袭", nameEn: "Aargh!"},
+  ],
 };
 
 export default entry;

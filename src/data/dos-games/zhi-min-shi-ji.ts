@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yue-qiu-zhi-hui-guan", name: "月球指挥官", nameEn: "Lunar Commander"},
+    {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
+    {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
+    {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
+    {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},
+    {id: "b17-fei-xing-bao-lei", name: "B17飞行堡垒", nameEn: "B-17 Flying Fortress"},
+    {id: "zu-ye", name: "卒业", nameEn: "Graduation"},
+    {id: "zhong-guan-cun-qi-shi-lu", name: "中关村启示录"},
+  ],
 };
 
 export default entry;

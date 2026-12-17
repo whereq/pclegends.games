@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "pin-tu-da-shi", name: "拼图大师", nameEn: "Pixel Puzzle"},
+    {id: "zha-dan-ren-x", name: "炸弹人X", nameEn: "BOMB'X"},
+    {id: "dian-ying-gong-fang", name: "电影工坊"},
+    {id: "hei-jie-ke-s", name: "黑杰克S", nameEn: "Strip Blackjack"},
+    {id: "meng-wang", name: "梦网", nameEn: "DreamWeb"},
+    {id: "mo-gong-jiu-mei-bao-shi", name: "魔宫救美宝石", nameEn: "PAB"},
+    {id: "mo-long-ji-shi", name: "魔龙纪事", nameEn: "Quintia Road 2"},
+    {id: "mo-shi-ying-xiong-chuan-shuo-2", name: "魔石英雄传说2", nameEn: "Mirage 2"},
+  ],
 };
 
 export default entry;

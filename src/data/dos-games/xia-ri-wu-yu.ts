@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qi-tan-jia-jie-te-quan-qiu-kong-huang", name: "奇探加杰特全球恐慌", nameEn: "Inspector Gadget"},
+    {id: "she-nv", name: "蛇女", nameEn: "Daughter of Serpents"},
+    {id: "shi-luo-de-shi-zu", name: "失落的氏族", nameEn: "Lost Tribe"},
+    {id: "tai-kong-di-9-ji-hua", name: "太空第9计划", nameEn: "Plan 9"},
+    {id: "xing-ji-diao-cha-ju-2", name: "星际调查局2", nameEn: "The Koshan Conspiracy"},
+    {id: "ya-ma-xun-yi-dian-yuan-shou-wei-zhe", name: "亚马逊伊甸园守卫者", nameEn: "Amazon: Guardians of Eden"},
+    {id: "yin-mou-lun", name: "阴谋论", nameEn: "KGB"},
+    {id: "you-huo", name: "诱惑", nameEn: "Lure of the Temptress"},
+  ],
 };
 
 export default entry;

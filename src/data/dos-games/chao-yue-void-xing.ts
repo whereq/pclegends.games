@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qing-shao-bang-yang-wei-ji", name: "青少棒扬威记", nameEn: "Virtual Reality Baseball"},
+    {id: "tie-lu-a-ji-hua-zi-liao-pian", name: "铁路A计划+资料篇", nameEn: "A-Train"},
+    {id: "a320-kong-zhong-ke-ji", name: "A320空中客机", nameEn: "A320 Airbus"},
+    {id: "chao-ji-ka-ding-che", name: "超级卡丁车", nameEn: "Super Karts"},
+    {id: "tu-xi-zhi-hui-guan", name: "突袭指挥官", nameEn: "Strike Commander"},
+    {id: "zhu-ti-gong-yuan-ci-die-ban", name: "主题公园磁碟版", nameEn: "Theme Park"},
+    {id: "bao-ying", name: "报应", nameEn: "Retribution"},
+    {id: "jie-qiu-da-guan-lan", name: "街球大灌篮", nameEn: "Jammit"},
+  ],
 };
 
 export default entry;

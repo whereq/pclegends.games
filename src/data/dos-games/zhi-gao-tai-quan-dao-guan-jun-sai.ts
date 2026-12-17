@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ti-er-zhan-ji-2000", name: "提尔战机2000", nameEn: "Tyrian 2000"},
+    {id: "xin-pu-sen-yi-jia-2-gu-guai-zhi-wu", name: "辛普森一家2古怪之屋", nameEn: "Bart Simpson's House of Weirdness"},
+    {id: "yue-qiu-xun-luo", name: "月球巡逻", nameEn: "Moon Patrol"},
+    {id: "zhan-ji-tu-xi", name: "战机突袭", nameEn: "JetStrike"},
+    {id: "zhi-hui-guan-ji-en-3-5", name: "指挥官基恩3.5", nameEn: "Commander Keen in Keen Dreams"},
+    {id: "zhi-hui-guan-ji-en-4", name: "指挥官基恩4", nameEn: "Commander Keen 4"},
+    {id: "nve-sha-yi-xing", name: "虐杀异形", nameEn: "Abuse"},
+    {id: "xian-hai-zhi-ren", name: "陷害之人", nameEn: "Framed"},
+  ],
 };
 
 export default entry;

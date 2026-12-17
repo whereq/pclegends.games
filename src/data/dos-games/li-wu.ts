@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "te-lei-sha", name: "特蕾莎"},
+    {id: "xing-gan-zhan-shi", name: "性感战士"},
+    {id: "guang-ming-sheng-shi-tuan", name: "光明圣使团", nameEn: "Mission"},
+    {id: "jin-ji", name: "禁忌", nameEn: "Taboo"},
+    {id: "ma-bo-de-liao-li", name: "马玻的料理", nameEn: "Marble Cooking"},
+    {id: "mei-shao-nv-te-qin-zu", name: "美少女特勤组", nameEn: "Gun Blaze"},
+    {id: "mi-zou-du-shi", name: "迷走都市", nameEn: "Runaway City"},
+    {id: "qiang-shen", name: "枪神", nameEn: "Travel Gunner"},
+  ],
 };
 
 export default entry;

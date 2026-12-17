@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
+    {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
+    {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
+    {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
+    {id: "b17-fei-xing-bao-lei", name: "B17飞行堡垒", nameEn: "B-17 Flying Fortress"},
+    {id: "zu-ye", name: "卒业", nameEn: "Graduation"},
+    {id: "zhong-guan-cun-qi-shi-lu", name: "中关村启示录"},
+    {id: "shi-yan-jia-shi", name: "试验驾驶", nameEn: "Test Drive"},
+  ],
 };
 
 export default entry;

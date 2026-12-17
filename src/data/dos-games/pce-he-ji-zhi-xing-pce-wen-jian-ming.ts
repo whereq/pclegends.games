@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhi-hui-guan-ji-en-8-min-jian-ban", name: "指挥官基恩8民间版", nameEn: "Commander Keen 8"},
+    {id: "di-si-dan-dan-huang-wang-zi", name: "蒂斯蛋蛋黄王子", nameEn: "Dizzy: Prince of the Yolkfolk"},
+    {id: "di-si-dan-meng-huan-shi-jie", name: "蒂斯蛋梦幻世界", nameEn: "Fantasy World Dizzy"},
+    {id: "mo-fa-fei-tan", name: "魔法飞毯", nameEn: "Magic Carpet"},
+    {id: "shang-gu-juan-zhou-chuan-qi", name: "上古卷轴传奇", nameEn: "An Elder Scrolls Legend: Battlespire"},
+    {id: "shui-hu-zhuan-zhi-liang-shan-ying-xiong", name: "水浒传之梁山英雄"},
+    {id: "an-ying-shu-shi", name: "暗影术士", nameEn: "Shadowcaster"},
+    {id: "shuang-jie-long-2", name: "双截龙2", nameEn: "Double Dragon II: The Revenge"},
+  ],
 };
 
 export default entry;

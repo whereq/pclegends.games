@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "1-0-zu-qiu-jing-li", name: "1-0足球经理", nameEn: "One Nil"},
+    {id: "na-si-ka-sai-che-2", name: "纳斯卡赛车2", nameEn: "NASCAR Racing 2"},
+    {id: "3d-zhuo-shang-ti-yu", name: "3D桌上体育", nameEn: "Table Sports"},
+    {id: "lei-tai-mei-shao-nv-tian-shi-shuai-jiao", name: "擂台美少女/天使摔角"},
+    {id: "ye-ren-sheng-cun-2", name: "野人生存2", nameEn: "Clonk A.P.E."},
+    {id: "zhong-guo", name: "中国", nameEn: "Everlasting Empire"},
+    {id: "zhong-guo-min-hang", name: "中国民航"},
+    {id: "zhong-guo-qiu-wang", name: "中国球王", nameEn: "Chinese king of soccer"},
+  ],
 };
 
 export default entry;

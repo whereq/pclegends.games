@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "huan-xiang-kong-jian-2", name: "幻想空间2", nameEn: "Leisure Suit Larry II"},
+    {id: "jing-cha-gu-shi-2", name: "警察故事2", nameEn: "Police Quest 2: The Vengeance"},
+    {id: "yi-xing-da-jin-ji", name: "异形大进击", nameEn: "Zak McKracken and the Alien Mindbenders"},
+    {id: "huan-xiang-kong-jian-3", name: "幻想空间3", nameEn: "Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals"},
+    {id: "fei-yue-feng-ren-yuan", name: "飞跃疯人院", nameEn: "Countdown to Oblivion"},
+    {id: "guo-wang-mi-shi-5-shi-cheng-ji", name: "国王密使5失城记", nameEn: "King's Quest V: Absence Makes the Heart Go Yonder"},
+    {id: "jiao-cuo-de-ming-yun", name: "交错的命运", nameEn: "Altered Destiny"},
+    {id: "long-xue-li-xian-ji", name: "龙穴历险记", nameEn: "Dragon's Lair"},
+  ],
 };
 
 export default entry;

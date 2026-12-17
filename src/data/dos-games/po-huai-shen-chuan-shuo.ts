@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-an-yuan-su", name: "黑暗元素", nameEn: "Obitus"},
+    {id: "jiang-mo-yong-shi", name: "降魔勇士", nameEn: "Conan the Cimmerian"},
+    {id: "mao-xian-zhi-hun", name: "冒险之魂", nameEn: "Spirit of Adventure"},
+    {id: "mo-yan-sha-ji-2-yin-yue-chuan-qi", name: "魔眼杀机2隐月传奇", nameEn: "Eye of the Beholder II: The Legend of Darkmoon"},
+    {id: "shen-zhou-ba-jian", name: "神州八剑", nameEn: "The Other Side of the Predella"},
+    {id: "xue-wu", name: "血巫", nameEn: "Bloodwych"},
+    {id: "yi-ren-dao", name: "伊忍道", nameEn: "Inindo: Way of the Ninja"},
+    {id: "zhu-shen-de-huang-hun", name: "诸神的黄昏", nameEn: "Dusk of the Gods"},
+  ],
 };
 
 export default entry;

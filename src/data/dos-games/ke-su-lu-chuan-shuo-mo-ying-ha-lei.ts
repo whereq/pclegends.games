@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gui-wu-mo-ying-wan-sheng-jie-te-bie-pian", name: "鬼屋魔影万圣节特别篇", nameEn: "Jack in the Dark"},
+    {id: "hei-an-zhi-gu", name: "黑暗之蛊", nameEn: "Dark Seed"},
+    {id: "huan-xiang-kong-jian-6", name: "幻想空间6", nameEn: "Leisure Suit Larry 6: Shape Up or Slip Out!"},
+    {id: "jue-zhan-huang-ling", name: "决战皇陵"},
+    {id: "long-zhi-wang-guo", name: "龙之王国", nameEn: "Dragonsphere"},
+    {id: "mo-fa-shi-xi-meng", name: "魔法师西蒙", nameEn: "Simon the Sorcerer"},
+    {id: "mo-mei-da-lu-de-zu-zhou", name: "魔魅大陆的诅咒", nameEn: "Curse of Enchantia"},
+    {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
+  ],
 };
 
 export default entry;

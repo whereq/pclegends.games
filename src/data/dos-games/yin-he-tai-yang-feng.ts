@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-zhao-lv-xing-zhe-2", name: "亿兆旅行者2", nameEn: "MegaTraveller 2: Quest for the Ancients"},
+    {id: "yin-duo-rui-chuan-qi-1", name: "银多瑞传奇1", nameEn: "Yendorian Tales Book I"},
+    {id: "yin-duo-rui-chuan-qi-2", name: "银多瑞传奇2", nameEn: "Yendorian Tales Book I - Chapter 2"},
+    {id: "yin-duo-rui-chuan-qi-3", name: "银多瑞传奇3", nameEn: "Yendorian Tales - Tyrants of Thaine"},
+    {id: "ying-xiong-zhuan-shuo-3", name: "英雄传说3", nameEn: "The Legend Of Heroes 3"},
+    {id: "yong-heng-zhi-zhu-1", name: "永恒之烛1"},
+    {id: "yong-heng-zhi-zhu-2", name: "永恒之烛2"},
+    {id: "yong-heng-zhi-zhu-3", name: "永恒之烛3"},
+  ],
 };
 
 export default entry;

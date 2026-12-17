@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tai-kong-ji-hua", name: "太空计划"},
+    {id: "te-ji-zhi-dao", name: "特技之岛", nameEn: "Stunt Island"},
+    {id: "yu-mi-fei-ji-da-zhan-wai-xing-ren", name: "玉米飞机大战外星人", nameEn: "Corncob 3D"},
+    {id: "1869-da-hang-hai", name: "1869大航海", nameEn: "1869"},
+    {id: "du-li-che-sai", name: "独立车赛", nameEn: "Indianapolis 500: The Simulation"},
+    {id: "feng-kuang-gan-lan-qiu", name: "疯狂橄榄球", nameEn: "Brutal Sports Football"},
+    {id: "feng-kuang-sai-che-3", name: "疯狂赛车3", nameEn: "Crazy Cars 3"},
+    {id: "feng-kuang-yi-yuan", name: "疯狂医院", nameEn: "Crazy Doctor"},
+  ],
 };
 
 export default entry;

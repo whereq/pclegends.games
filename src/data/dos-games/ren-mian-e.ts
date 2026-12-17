@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-xing-sou-qi", name: "异星搜奇", nameEn: "The Dig"},
+    {id: "ai-shang-luo-man-shi", name: "哀伤罗曼史"},
+    {id: "lie-hu-zuo-yin-mou", name: "猎户座阴谋", nameEn: "The Orion Conspiracy"},
+    {id: "shuang-zi-xing-chuan-qi-2", name: "双子星传奇2", nameEn: "Twinsen's Odyssey"},
+    {id: "wu-jin-de-hei-an", name: "无尽的黑暗", nameEn: "The Last Half of Darkness"},
+    {id: "xiao-chou-he-mi", name: "小丑荷米", nameEn: "Homey"},
+    {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
+    {id: "feng-gou-wei-lian-de-di-xia-cheng-zhi-lv", name: "疯狗威廉的地下城之旅", nameEn: "The Adventures of Maddog Williams in the Dungeons of Duridian"},
+  ],
 };
 
 export default entry;

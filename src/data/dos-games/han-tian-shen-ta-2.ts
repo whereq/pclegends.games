@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yong-heng-zhi-zhu-2", name: "永恒之烛2"},
+    {id: "yong-heng-zhi-zhu-3", name: "永恒之烛3"},
+    {id: "chuan-shuo-shi-dai", name: "传说时代", nameEn: "Times of Lore"},
+    {id: "da-tang-ying-xiong-zhuan", name: "大唐英雄传"},
+    {id: "huan-shi-xi-tan", name: "幻世喜谭", nameEn: "Gensei Kitan"},
+    {id: "huan-xiang-qi-xia-chuan", name: "幻想奇侠传", nameEn: "Huanxiangqixiachuan"},
+    {id: "jin-yan-feng-yun-lu", name: "禁烟风云录"},
+    {id: "mo-fa-men-3-huan-dao-li-xian-ji", name: "魔法门3幻岛历险记", nameEn: "Might and Magic III: Isles of Terra"},
+  ],
 };
 
 export default entry;

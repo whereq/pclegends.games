@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wan-pi-xiao-jing-ling-3", name: "顽皮小精灵3", nameEn: "Goblins 3"},
+    {id: "sha-qiu-mo-bao-guang-die-ban", name: "沙丘魔堡光碟版", nameEn: "Dune"},
+    {id: "rong-yao-zhi-lu-2", name: "荣耀之路2", nameEn: "Quest for Glory II: Trial by Fire"},
+    {id: "rong-yao-zhi-lu-1", name: "荣耀之路1", nameEn: "Quest for Glory I: So You Want To Be A Hero"},
+    {id: "she-diao-ying-xiong-zhuan", name: "射雕英雄传", nameEn: "The Legend of the Condor Heroes"},
+    {id: "rong-yao-zhi-lu-4", name: "荣耀之路4", nameEn: "Quest for Glory IV: Shadows of Darkness"},
+    {id: "sha-qiu-mo-bao", name: "沙丘魔堡", nameEn: "Dune"},
+    {id: "huan-xiang-kong-jian", name: "幻想空间", nameEn: "Leisure Suit Larry in the Land of the Lounge Lizards"},
+  ],
 };
 
 export default entry;

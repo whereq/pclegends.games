@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wu-xian-zhi-lei-tai-sai", name: "无限制擂台赛"},
+    {id: "xue-ji", name: "血祭", nameEn: "Blood"},
+    {id: "bai-zhan-di-chong", name: "百战地虫", nameEn: "Liero"},
+    {id: "ban-ji-99", name: "班级99", nameEn: "Class 99"},
+    {id: "feng-shen-chuan-cheng", name: "风神传承", nameEn: "Stormbringer"},
+    {id: "ti-er-zhan-ji-2000", name: "提尔战机2000", nameEn: "Tyrian 2000"},
+    {id: "xin-pu-sen-yi-jia-2-gu-guai-zhi-wu", name: "辛普森一家2古怪之屋", nameEn: "Bart Simpson's House of Weirdness"},
+    {id: "yue-qiu-xun-luo", name: "月球巡逻", nameEn: "Moon Patrol"},
+  ],
 };
 
 export default entry;

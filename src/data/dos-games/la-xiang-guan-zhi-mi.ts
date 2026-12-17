@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gui-wu-mo-ying", name: "鬼屋魔影", nameEn: "Alone in the Dark"},
+    {id: "guo-wang-mi-shi-6-xi-wang-zhi-lv", name: "国王密使6希望之旅", nameEn: "King's Quest VI: Heir Today, Gone Tomorrow"},
+    {id: "huo-xing-ren-bei-wang-lu", name: "火星人备忘录", nameEn: "Martian Memorandum"},
+    {id: "kai-lan-di-ya-chuan-qi", name: "凯兰蒂亚传奇", nameEn: "The Legend of Kyrandia"},
+    {id: "ling-yi-ge-shi-jie", name: "另一个世界", nameEn: "Another World"},
+    {id: "mo-yi-ru-qin", name: "魔异入侵"},
+    {id: "nao-bo-shi-zhi-dao", name: "脑博士之岛", nameEn: "The Island of Dr. Brain"},
+    {id: "nv-shen-zhi-yi", name: "女神之翼"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-jiao-cheng-shi", name: "一角城市", nameEn: "Dime City"},
+    {id: "pi-li-jiao-wa", name: "霹雳娇娃", nameEn: "Dies Irae"},
+    {id: "xiang-jiao-ju-le-bu", name: "香蕉俱乐部", nameEn: "Kouryaku Banana"},
+    {id: "xiao-hui-de-xing-zhi-shi", name: "小惠的性知识"},
+    {id: "zhi-ming-du-yao", name: "致命毒药", nameEn: "Poison"},
+    {id: "xing-gan-ji-qi", name: "性感机器", nameEn: "Sexy Droids"},
+    {id: "hei-zhi-duan-zhang", name: "黑之断章", nameEn: "The Literary Fragment"},
+    {id: "hong-lou-meng-zhi-shi-er-jin-chai", name: "红楼梦之十二金钗", nameEn: "Dream of the Red Chamber"},
+  ],
 };
 
 export default entry;

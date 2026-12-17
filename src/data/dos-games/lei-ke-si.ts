@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-jie-sheng-nv-chuan", name: "魔界圣女传", nameEn: "Kumi"},
+    {id: "yi-ji", name: "艺妓", nameEn: "Geisha"},
+    {id: "feng-xiang-du-fang", name: "蜂箱赌坊", nameEn: "La Colmena"},
+    {id: "hong-se-you-huo", name: "红色诱惑", nameEn: "RED"},
+    {id: "xin-mei-nv-quan", name: "新美女拳", nameEn: "Beauty and Fist"},
+    {id: "yan-jing-she-ren-wu", name: "眼镜蛇任务", nameEn: "Cobra Mission"},
+    {id: "97-chao-shao-nv", name: "97超少女", nameEn: "Super Girl"},
+    {id: "ma-que-huan-xiang-qu-2", name: "麻雀幻想曲2", nameEn: "Mahjong Fantasia 2"},
+  ],
 };
 
 export default entry;

@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yi-ru-qin", name: "魔异入侵"},
+    {id: "nao-bo-shi-zhi-dao", name: "脑博士之岛", nameEn: "The Island of Dr. Brain"},
+    {id: "nv-shen-zhi-yi", name: "女神之翼"},
+    {id: "qi-tan-jia-jie-te-quan-qiu-kong-huang", name: "奇探加杰特全球恐慌", nameEn: "Inspector Gadget"},
+    {id: "shi-luo-de-shi-zu", name: "失落的氏族", nameEn: "Lost Tribe"},
+    {id: "tai-kong-di-9-ji-hua", name: "太空第9计划", nameEn: "Plan 9"},
+    {id: "xia-ri-wu-yu", name: "夏日物语", nameEn: "Summer Story"},
+    {id: "xing-ji-diao-cha-ju-2", name: "星际调查局2", nameEn: "The Koshan Conspiracy"},
+  ],
 };
 
 export default entry;

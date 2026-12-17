@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-jie-zhi-quan-hui-shi-chuan-qi", name: "魔界之泉灰石传奇", nameEn: "Demon's Fountain - Gray Stone"},
+    {id: "sheng-shao-nv-zhan-dui-2", name: "圣少女战队2", nameEn: "Lakers 2"},
+    {id: "chuang-shi-ji-shen", name: "创世机神", nameEn: "Cyber Guardian"},
+    {id: "kong-long-shi-ji", name: "恐龙世纪"},
+    {id: "long-teng-san-guo", name: "龙腾三国", nameEn: "Dragon Sango"},
+    {id: "mo-jie-zhi-quan-dong-luan-mo-dou", name: "魔界之泉动乱魔都", nameEn: "Graystone Saga The Dark Storm Of Morza"},
+    {id: "nectaris", name: "Nectaris", nameEn: "Nectaris"},
+    {id: "sheng-shao-nv-zhan-dui-3", name: "圣少女战队3", nameEn: "Lakers 3"},
+  ],
 };
 
 export default entry;

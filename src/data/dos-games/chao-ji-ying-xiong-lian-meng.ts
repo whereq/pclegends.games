@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shao-nian-zhen-tan", name: "少年侦探", nameEn: "Teen Agent"},
+    {id: "shi-kong-bei-lun", name: "时空悖论", nameEn: "Time Paradox"},
+    {id: "bian-tai-sha-shou", name: "变态杀手", nameEn: "Psycho Killer"},
+    {id: "bu-gei-tang-jiu-dao-dan", name: "不给糖就捣蛋", nameEn: "Trick or Treat"},
+    {id: "cong-qian-you-pian-lin", name: "从前有片林", nameEn: "Once Upon a Forest"},
+    {id: "die-xing-shi-jie-2", name: "碟形世界2", nameEn: "Discworld II"},
+    {id: "feng-yu-he-an-liu", name: "风语河岸柳", nameEn: "Winds in the Willows"},
+    {id: "fu-er-mo-si-2-mei-gui-wen-shen", name: "福尔摩斯2玫瑰纹身", nameEn: "The Lost Files of Sherlock Holmes: Case of the Rose Tattoo"},
+  ],
 };
 
 export default entry;

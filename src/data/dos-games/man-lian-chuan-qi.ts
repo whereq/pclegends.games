@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "lei-ji-zhan-ji-2", name: "雷击战机2", nameEn: "Thunderhawk 2"},
+    {id: "li-ti-kuang-biao", name: "立体狂飚", nameEn: "Hi-Octane"},
+    {id: "lian-yu-fei-xing", name: "炼狱飞行", nameEn: "Inferno"},
+    {id: "lu-fu-de-mi-mi-wu-qi", name: "卢夫的秘密武器", nameEn: "Secret Weapons of the Luftwaffe"},
+    {id: "mei-gui-qi-shi", name: "玫瑰骑士", nameEn: "Rose Knight"},
+    {id: "mei-guo-hai-jun-zhan-ji", name: "美国海军战机", nameEn: "US Navy Fighters"},
+    {id: "mo-ni-cheng-shi-2000-zeng-qiang-ban", name: "模拟城市2000增强版", nameEn: "SimCity 2000"},
+    {id: "nuo-man-ji-hua-93", name: "诺曼计划93", nameEn: "Nomad"},
+  ],
 };
 
 export default entry;

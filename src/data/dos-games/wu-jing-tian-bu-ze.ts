@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-shi-xing-zhan", name: "史诗星战", nameEn: "Epic"},
+    {id: "si-te-la-qi-hao", name: "斯特拉七号", nameEn: "Stellar 7"},
+    {id: "tang-lang-zhan-ji", name: "螳螂战机", nameEn: "Mantis"},
+    {id: "wang-luo-la-li-sai", name: "网络拉力赛", nameEn: "Network Q RAC Rally"},
+    {id: "wu-xian-kong-jian", name: "无限空间", nameEn: "Genesia"},
+    {id: "ya-ma-xun-xiao-dao", name: "亚马逊小道", nameEn: "The Amazon Trail"},
+    {id: "yab-bang-qiu", name: "YAB棒球", nameEn: "Y.A.B. Baseball"},
+    {id: "yin-he-fei-jiang-xian-feng-zi-liao-pian", name: "银河飞将先锋+资料片", nameEn: "Wing Commander: Privateer"},
+  ],
 };
 
 export default entry;

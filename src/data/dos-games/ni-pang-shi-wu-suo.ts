@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ka-la-han-shi-kong-sha-long", name: "卡拉汉时空沙龙", nameEn: "Callahan's Crosstime Saloon"},
+    {id: "lan-bing", name: "蓝冰", nameEn: "Blue Ice"},
+    {id: "liang-zi-bo-shi-zhi-dao", name: "量子博士之岛", nameEn: "Quandry"},
+    {id: "ma-ya-yong-shi-de-zu-zhou", name: "玛雅勇士的诅咒"},
+    {id: "sheng-zhan-lu", name: "圣战录", nameEn: "Ash"},
+    {id: "shi-luo-de-wang-guo", name: "失落的王国"},
+    {id: "shou-mo-lie-ren", name: "狩魔猎人"},
+    {id: "tao-li-feng-ren-yuan", name: "逃离疯人院", nameEn: "Escape from Delirium"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ren-zhe-long-jian-chuan-1", name: "忍者龙剑传1", nameEn: "Ninja Gaiden"},
+    {id: "ren-zhe-tu", name: "忍者兔", nameEn: "Ninja Rabbits"},
+    {id: "rong-yao-zhi-jian", name: "荣耀之剑", nameEn: "Sword of Honour"},
+    {id: "sai-er-da-jing-dian-ban", name: "赛尔达经典版", nameEn: "Zelda Classic"},
+    {id: "sha-ke-lang", name: "沙克狼", nameEn: "Shakii the Wolf"},
+    {id: "sha-lu-ji-qi", name: "杀戮机器", nameEn: "Amok"},
+    {id: "sha-sheng-yi-xing", name: "杀生异形", nameEn: "Xenophage"},
+    {id: "sheng-dan-can-sha", name: "圣诞残杀", nameEn: "Xmas Carnage"},
+  ],
 };
 
 export default entry;

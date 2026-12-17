@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yan-xie-shen", name: "魔眼邪神", nameEn: "Celtic Tales - Balor of Evil Eye"},
+    {id: "rong-yao-zhan-chang", name: "荣耀战场", nameEn: "Fields of Glory"},
+    {id: "san-guo-yan-yi-2", name: "三国演义2", nameEn: "The Rising Dinasty2"},
+    {id: "san-guo-zhi-1", name: "三国志1", nameEn: "Romance of the Three Kingdoms"},
+    {id: "san-guo-zhi-v", name: "三国志V"},
+    {id: "san-guo-zhi-v-wei-li-jia-qiang-ban", name: "三国志V 威力加强版"},
+    {id: "sha-zhi-zhan-xian", name: "沙之战线", nameEn: "A Line in the Sand"},
+    {id: "shi-zi-jun-quan-li-zhi-zhan", name: "十字军权利之战", nameEn: "Crusade"},
+  ],
 };
 
 export default entry;

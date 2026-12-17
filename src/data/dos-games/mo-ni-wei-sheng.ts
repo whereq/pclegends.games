@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "li-ming-te-jing", name: "黎明特警", nameEn: "Dawn Patrol"},
+    {id: "mo-fa-da-di", name: "魔法大帝", nameEn: "Master of Magic"},
+    {id: "mo-ni-dong-wu-yuan", name: "模拟动物园", nameEn: "Zoo Simulation"},
+    {id: "mo-ni-nong-chang", name: "模拟农场", nameEn: "Sim Farm"},
+    {id: "nong-nu-cheng-shi", name: "农奴城市", nameEn: "Serf City: Life is Feudal"},
+    {id: "pi-sa-da-heng", name: "披萨大亨", nameEn: "Pizza Tycoon"},
+    {id: "sai-ma", name: "赛马", nameEn: "Good to Firm"},
+    {id: "shi-jie-da-zhan", name: "世界大战", nameEn: "Evasive Action"},
+  ],
 };
 
 export default entry;

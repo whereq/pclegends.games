@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "dui-kang-zhan-zheng", name: "对抗战争", nameEn: "Earthsiege"},
+    {id: "fei-zhou-tan-xian-2", name: "非洲探险2", nameEn: "Crazy Adventure in Africa2"},
+    {id: "feng-bao-ling-zhu", name: "风暴领主", nameEn: "Storm Master"},
+    {id: "gang-tie-shi-zi", name: "钢铁十字", nameEn: "Iron Cross"},
+    {id: "gang-tie-zhi-xin", name: "钢铁之心", nameEn: "IronSeed"},
+    {id: "gao-bao-chou-zhan-jiang", name: "高报酬战将", nameEn: "High Reward"},
+    {id: "gui-zu", name: "贵族", nameEn: "The Patrician"},
+    {id: "hang-hai-shi-ji", name: "航海世纪", nameEn: "Voyage Century"},
+  ],
 };
 
 export default entry;

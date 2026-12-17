@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ming-jie-huan-ji", name: "冥界幻姬", nameEn: "GHOST"},
+    {id: "mo-ri-bao-dian", name: "末日宝典"},
+    {id: "mo-wu-wang", name: "魔武王", nameEn: "Dark Knight Saga"},
+    {id: "mo-yan-feng-yin", name: "魔眼封印", nameEn: "Seal"},
+    {id: "qi-lin-chuan-shuo", name: "麒麟传说", nameEn: "Kirin"},
+    {id: "sen-ta-yong-shi", name: "森塔勇士", nameEn: "Knights of Xentar"},
+    {id: "shang-gu-juan-zhou-1-jing-ji-chang", name: "上古卷轴1竞技场", nameEn: "The Elder Scrolls: Arena"},
+    {id: "wan-li-chang-cheng-bian-cheng-qi-xia", name: "万里长城边城奇侠"},
+  ],
 };
 
 export default entry;

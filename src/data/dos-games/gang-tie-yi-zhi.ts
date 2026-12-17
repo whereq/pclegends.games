@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "de-jun-zong-bu-mod-carven", name: "德军总部MOD-CARVEN", nameEn: "Romanstein Caverns"},
+    {id: "de-jun-zong-bu-mod-doom-ban", name: "德军总部MOD-DOOM版", nameEn: "Gloomstein"},
+    {id: "de-jun-zong-bu-mod-li-ming", name: "德军总部MOD-黎明", nameEn: "Wolfenstein 3D Dawn"},
+    {id: "de-jun-zong-bu-mod-roman", name: "德军总部MOD-ROMAN", nameEn: "Romanstein"},
+    {id: "gu-guai-zhi-meng", name: "古怪之梦"},
+    {id: "ji-dong-zhan-shi", name: "机动战士", nameEn: "Thexder"},
+    {id: "ji-xie-fa-shi", name: "机械法师", nameEn: "CyberMage"},
+    {id: "jian-shang-jia", name: "鉴赏家"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ju-shou-qin-xi", name: "巨兽侵袭", nameEn: "Aargh!"},
+    {id: "ka-nuo-fu", name: "卡诺夫", nameEn: "Karnov"},
+    {id: "kong-jiang-you-qi-bing", name: "空降游骑兵", nameEn: "Airborne Ranger"},
+    {id: "shi-kong-zhan-shi", name: "时空战士", nameEn: "Space Harrier"},
+    {id: "zui-hou-de-ren-zhe", name: "最后的忍者", nameEn: "The Last Ninja"},
+    {id: "chu-ji-fei-long", name: "出击飞龙", nameEn: "Strider"},
+    {id: "e-mo-cheng", name: "恶魔城", nameEn: "Castlevania"},
+    {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
+  ],
 };
 
 export default entry;

@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "he-lan-ren-de-shi-luo-zhi-kuang", name: "荷兰人的失落之矿", nameEn: "The Lost Dutchman Mine"},
+    {id: "hong-se-feng-bao", name: "红色风暴", nameEn: "Red Storm Rising"},
+    {id: "lei-niao", name: "雷鸟", nameEn: "Thunderhawk"},
+    {id: "mo-ni-cheng-shi-1989", name: "模拟城市(1989)", nameEn: "SimCity"},
+    {id: "wei-te-zi-you-sai-che", name: "维特自由赛车", nameEn: "Test Drive II: The Duel"},
+    {id: "xue-zhong-chu-ji", name: "雪中出击", nameEn: "Snow Strike"},
+    {id: "zhuang-jia-xiong-shi", name: "装甲雄狮", nameEn: "Tank"},
+    {id: "chao-ji-chao-yue-jing-su", name: "超级超越竞速", nameEn: "Trout Run"},
+  ],
 };
 
 export default entry;

@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "san-guo-yan-yi-1-jia-qiang-ban", name: "三国演义1加强版", nameEn: "Romance of the Three Kingdoms"},
+    {id: "mo-fa-men-ying-xiong-wu-di", name: "魔法门英雄无敌", nameEn: "Heroes of Might and Magic"},
+    {id: "mo-fa-men-ying-xiong-wu-di-2", name: "魔法门英雄无敌2", nameEn: "Heroes of Might and Magic II"},
+    {id: "mo-fa-men-ying-xiong-wu-di-2-zhong-wen", name: "魔法门英雄无敌2中文", nameEn: "Heroes of Might and Magic II"},
+    {id: "san-guo-zhi-4-jia-qiang-ban", name: "三国志4加强版", nameEn: "Romance of the Three Kingdoms IV: Wall of Fire"},
+    {id: "hang-kong-ba-ye-2", name: "航空霸业2", nameEn: "Aerobiz 2"},
+    {id: "yun-biao-tian-xia", name: "运镖天下"},
+    {id: "zhu-ti-yi-yuan", name: "主题医院", nameEn: "Theme Hospital"},
+  ],
 };
 
 export default entry;

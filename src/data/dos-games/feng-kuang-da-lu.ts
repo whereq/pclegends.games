@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "da-fu-weng-cheng-shi-ying-xiong", name: "大富翁城市英雄"},
+    {id: "da-fu-weng-1", name: "大富翁1", nameEn: "Richman"},
+    {id: "bao-xiao-shui-hu-zhuan", name: "爆笑水浒传", nameEn: "Rhapsody of Bandits"},
+    {id: "zha-dan-chao-ren", name: "炸弹超人", nameEn: "Super Bomberman"},
+    {id: "kong-zhan-yi-shu", name: "空战艺术", nameEn: "The Ancient Art of War in the Skies"},
+    {id: "shang-di-ye-feng-kuang", name: "上帝也疯狂", nameEn: "Populous"},
+    {id: "te-zhong-bu-dui", name: "特种部队", nameEn: "Special Forces"},
+    {id: "wei-cheng-zheng-ba", name: "微城争霸", nameEn: "Siege"},
+  ],
 };
 
 export default entry;

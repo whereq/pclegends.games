@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhu-ti-yi-yuan-wu-sheng-yin-ban", name: "主题医院 无声音版"},
+    {id: "hu-xiao-sai-che", name: "呼啸赛车"},
+    {id: "yin-he-fei-jiang-1", name: "银河飞将1", nameEn: "Wing Commander"},
+    {id: "gan-guan-zu-qiu", name: "感官足球", nameEn: "Sensible Soccer"},
+    {id: "wu-di-fei-lang", name: "无敌飞狼", nameEn: "Gunship 2000"},
+    {id: "yao-sai", name: "要塞", nameEn: "Stronghold"},
+    {id: "chao-su-jia-shi", name: "超速驾驶", nameEn: "Overdrive"},
+    {id: "ka-tong-sai-che", name: "卡通赛车", nameEn: "Wacky Wheels"},
+  ],
 };
 
 export default entry;

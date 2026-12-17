@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "f1-sai-che-jing-li", name: "F1赛车经理", nameEn: "F1 Manager"},
+    {id: "feng-bao-zhi-yan", name: "风暴之眼", nameEn: "Eye of the Storm"},
+    {id: "gan-lan-qiu-shi-jie-bei-95", name: "橄榄球世界杯95", nameEn: "Rugby World Cup 95"},
+    {id: "guan-jun-zu-qiu-jing-li-2", name: "冠军足球经理2", nameEn: "Championship Manager 2"},
+    {id: "guo-ji-mo-tuo-sai", name: "国际摩托赛"},
+    {id: "hai-jun-chu-ji", name: "海军出击", nameEn: "Navy Strike"},
+    {id: "hai-xia-luo-ge", name: "海下罗格", nameEn: "Sea Rogue"},
+    {id: "hu-xiao-sai-che-2", name: "呼啸赛车2"},
+  ],
 };
 
 export default entry;

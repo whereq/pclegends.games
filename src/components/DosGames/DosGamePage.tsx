@@ -273,6 +273,31 @@ export default function DosGamePage({
             </section>
           )}
 
+          {/* ── More like this — neighbours in the game's own category ── */}
+          {page.similar && page.similar.length > 0 && (
+            <section className={styles.section} id="similar">
+              <h2 className={styles.sectionTitle}>
+                <span className={styles.sectionNum}>≈</span>
+                {copy.game.related}
+              </h2>
+              <ul className={styles.relatedList}>
+                {page.similar.map((game) => {
+                  const names = gameNames(game.name, game.nameEn, chinese);
+                  return (
+                    <li key={game.id}>
+                      <Link className={styles.relatedLink} to={`/dos-games/${game.id}/`}>
+                        <span className={styles.relatedName}>{names.primary}</span>
+                        {names.secondary && (
+                          <span className={styles.relatedSub}>{names.secondary}</span>
+                        )}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          )}
+
           {/* ── A-DOS — the player this page's bundle goes into ── */}
           <aside className={styles.ados}>
             <img className={styles.adosMark} src="/img/a-dos-mark.png" alt="A-DOS" width={56} height={56} />

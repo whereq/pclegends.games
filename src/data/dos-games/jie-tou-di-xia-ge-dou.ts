@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bei-yi-wang-de-shi-jie", name: "被遗忘的世界", nameEn: "Forgotten Worlds"},
+    {id: "d-ji-hua", name: "D计划", nameEn: "D/Generation"},
+    {id: "dang-mo-ping-yao-zhi", name: "荡魔平妖志", nameEn: "Wrath"},
+    {id: "huo-hu-mao-xian", name: "火狐冒险"},
+    {id: "lei-she-tan-ke", name: "镭射坦克"},
+    {id: "mo-ke-ta-li-xian-ji", name: "莫克塔历险记", nameEn: "Moktar Adventure"},
+    {id: "mu-di-sang-shi", name: "墓地丧尸", nameEn: "Horror Zombies from the Crypt"},
+    {id: "pc-yuan-ren", name: "PC原人", nameEn: "Prehistorik"},
+  ],
 };
 
 export default entry;

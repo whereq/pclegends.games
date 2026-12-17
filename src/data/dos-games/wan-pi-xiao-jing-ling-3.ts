@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "long-xue-li-xian-ji-3", name: "龙穴历险记3", nameEn: "Dragon's Lair III: The Curse of Mordread"},
+    {id: "wan-pi-xiao-jing-ling", name: "顽皮小精灵", nameEn: "Gobliiins"},
+    {id: "wan-pi-xiao-jing-ling-2", name: "顽皮小精灵2", nameEn: "Gobliins 2"},
+    {id: "bei-lian-hu-sha-ren-shi-jian", name: "悲恋湖杀人事件", nameEn: "Sad Lake"},
+    {id: "sha-qiu-mo-bao-guang-die-ban", name: "沙丘魔堡光碟版", nameEn: "Dune"},
+    {id: "rong-yao-zhi-lu-2", name: "荣耀之路2", nameEn: "Quest for Glory II: Trial by Fire"},
+    {id: "rong-yao-zhi-lu-1", name: "荣耀之路1", nameEn: "Quest for Glory I: So You Want To Be A Hero"},
+    {id: "rong-yao-zhi-lu-3", name: "荣耀之路3", nameEn: "Quest for Glory III: Wages of War"},
+  ],
 };
 
 export default entry;

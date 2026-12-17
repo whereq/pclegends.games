@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hai-dao-da-zhan", name: "海盗大战"},
+    {id: "han-ni-ba", name: "汉尼拔", nameEn: "Hannibal"},
+    {id: "ji-xie-di-guo", name: "机械帝国", nameEn: "Cyber Empires"},
+    {id: "kong-jun-zhi-hui-guan", name: "空军指挥官", nameEn: "Air Force Commander"},
+    {id: "quan-qiu-xiao-ying", name: "全球效应", nameEn: "Global Effect"},
+    {id: "ri-ben-zhi-zhan", name: "日本之战", nameEn: "Conquest of Japan"},
+    {id: "san-guo-zhi-ii", name: "三国志II"},
+    {id: "shang-gu-shen-bing", name: "上古神兵", nameEn: "Conquered Kingdoms"},
+  ],
 };
 
 export default entry;

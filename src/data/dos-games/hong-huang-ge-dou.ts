@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "dun-ru-hei-an", name: "遁入黑暗", nameEn: "Fade to Black"},
+    {id: "fei-hu-dui", name: "飞虎队", nameEn: "Flying Tigers"},
+    {id: "fei-hu-dui-2", name: "飞虎队2", nameEn: "Flying Tigers II"},
+    {id: "feng-yun-tian-xia-san-guo-pian", name: "风云天下三国篇"},
+    {id: "hui-mie-zhan-shi", name: "毁灭战士", nameEn: "Doom"},
+    {id: "ji-jia-zhan-shen", name: "机甲战神"},
+    {id: "ji-xie-zhan-dui", name: "机械战队", nameEn: "Cyberdogs"},
+    {id: "jian-qiu-luo", name: "剪秋罗", nameEn: "Lychnis"},
+  ],
 };
 
 export default entry;

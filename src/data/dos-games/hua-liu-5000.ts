@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fifa1996", name: "FIFA1996", nameEn: "FIFA International Soccer 96"},
+    {id: "ge-li-qu-2-ma-lu-ying-xiong", name: "隔离区2马路英雄", nameEn: "Road Warrior"},
+    {id: "gong-yuan-qian-che-sai", name: "公元前车赛", nameEn: "B.C. Racers"},
+    {id: "hong-se-yue-ye-la-li-sai", name: "红色越野拉力赛", nameEn: "Big Red Racing"},
+    {id: "hua-xue-chang", name: "滑雪场"},
+    {id: "hui-mie-jing-ji-chang", name: "毁灭竞技场", nameEn: "Destruction Derby"},
+    {id: "ji-jia-zhan-shi-2-di-31-shi-ji", name: "机甲战士2第31世纪", nameEn: "MechWarrior 2: 31st Century Combat"},
+    {id: "ji-jia-zhan-shi-2-xiong-hun-yi-ji", name: "机甲战士2熊魂遗迹", nameEn: "MechWarrior 2: Ghost Bear's Legacy"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-xing-luo-ji", name: "异星逻辑", nameEn: "Alien Logic: SkyRealms of Jorune"},
+    {id: "chao-ren-zhan-ji", name: "超人战记", nameEn: "Heroic Poetry - Super Mars"},
+    {id: "han-tian-shen-ta", name: "撼天神塔", nameEn: "Brandish"},
+    {id: "han-tian-shen-ta-vt", name: "撼天神塔VT", nameEn: "Brandish VT"},
+    {id: "shen-diao-xia-lv", name: "神雕侠侣", nameEn: "The Return of the Condor Heroes"},
+    {id: "ying-xiong-zhan-ji", name: "英雄战记"},
+    {id: "ying-xiong-zhuan-shuo-1", name: "英雄传说1", nameEn: "The Legend of Heroes"},
+    {id: "tian-qing-chuan", name: "天晴传"},
+  ],
 };
 
 export default entry;

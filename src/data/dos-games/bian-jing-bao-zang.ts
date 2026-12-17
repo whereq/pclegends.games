@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-sa-3-yong-heng-zhi-men", name: "以撒3永恒之门", nameEn: "Ishar 3: The Seven Gates of Infinity"},
+    {id: "yi-tian-tu-long-ji", name: "倚天屠龙记", nameEn: "Heaven Sword and Dragon Saber"},
+    {id: "zhan-dou-wu-shi", name: "战斗巫师", nameEn: "WarWizard"},
+    {id: "a-man-ni-si-chuan-shuo-3", name: "阿曼尼斯传说3", nameEn: "Amaranth III"},
+    {id: "chao-wei-lai-shao-nv", name: "超未来少女", nameEn: "Dolly"},
+    {id: "de-lu-yi-e-mo-zhi-xin", name: "德鲁伊恶魔之心", nameEn: "Druid: Daemons of the Mind"},
+    {id: "fei-wang-chuan-2", name: "绯王传2", nameEn: "Hiouden - Maou Tachi tono Chikai II"},
+    {id: "feng-zi", name: "疯子", nameEn: "Madman"},
+  ],
 };
 
 export default entry;

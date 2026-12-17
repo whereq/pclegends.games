@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ni-pang-shi-wu-suo", name: "尼旁事务所"},
+    {id: "sheng-zhan-lu", name: "圣战录", nameEn: "Ash"},
+    {id: "shi-luo-de-wang-guo", name: "失落的王国"},
+    {id: "shou-mo-lie-ren", name: "狩魔猎人"},
+    {id: "tie-gou-chuan-zhang", name: "铁钩船长", nameEn: "Hook"},
+    {id: "tong-lu-1", name: "通路1", nameEn: "Gateway"},
+    {id: "xi-xue-gui-zhi-ta", name: "吸血鬼之塔", nameEn: "Vampiric Tower"},
+    {id: "xiao-e-mo", name: "小恶魔", nameEn: "Little Devil"},
+  ],
 };
 
 export default entry;

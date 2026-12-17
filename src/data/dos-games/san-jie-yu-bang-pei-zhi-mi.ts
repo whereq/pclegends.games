@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuang-shi-ji-wai-zhuan-1-huang-wu-di-guo", name: "创世纪外传1荒芜帝国", nameEn: "The Savage Empire"},
+    {id: "yi-zhao-lv-xing-zhe-1", name: "亿兆旅行者1", nameEn: "MegaTraveller 1: The Zhodani Conspiracy"},
+    {id: "ying-xiong-zhuan-shuo-2", name: "英雄传说2", nameEn: "The Legend Of Heroes 2"},
+    {id: "ying-xiong-zhuan-shuo-4", name: "英雄传说4", nameEn: "The Legend Of Heroes 4"},
+    {id: "mei-shao-nv-meng-gong-chang-2", name: "美少女梦工厂 2"},
+    {id: "tun-shi-tian-di-1", name: "吞食天地1", nameEn: "Sango Fighter"},
+    {id: "tun-shi-tian-di-qing-shan-ban", name: "吞食天地青衫版", nameEn: "Sango Fighter"},
+    {id: "an-ying-zhi-di", name: "暗影之地", nameEn: "Shadowlands"},
+  ],
 };
 
 export default entry;

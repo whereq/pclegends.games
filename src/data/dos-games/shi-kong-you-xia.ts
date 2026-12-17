@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sha-sheng-yi-xing", name: "杀生异形", nameEn: "Xenophage"},
+    {id: "sheng-dan-can-sha", name: "圣诞残杀", nameEn: "Xmas Carnage"},
+    {id: "shi-jie-shuai-jiao-lian-meng", name: "世界摔角联盟", nameEn: "WWF in Your House"},
+    {id: "shi-kong-sha-lu", name: "时空杀戮", nameEn: "TimeSlaughter"},
+    {id: "shi-luo-de-wei-jing-ren-2", name: "失落的维京人2", nameEn: "The Lost Vikings 2"},
+    {id: "shi-ti", name: "实体", nameEn: "Entity"},
+    {id: "shi-zi-an-bi-si", name: "狮子安必斯", nameEn: "Abmis the Lion"},
+    {id: "shou-zhao-kuai-da", name: "兽爪快打", nameEn: "Brutal: Paws of Fury"},
+  ],
 };
 
 export default entry;

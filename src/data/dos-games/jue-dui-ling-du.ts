@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-jia-zhan-shi-2-xiong-hun-yi-ji", name: "机甲战士2熊魂遗迹", nameEn: "MechWarrior 2: Ghost Bear's Legacy"},
+    {id: "jia-a-feng-yun", name: "甲A风云", nameEn: "FC96"},
+    {id: "jie-ji-bao-ling", name: "街机保龄", nameEn: "King Pin"},
+    {id: "jin-li-sai-che", name: "劲力赛车"},
+    {id: "ke-man-qi-2", name: "科曼奇2", nameEn: "Comanche"},
+    {id: "kong-zhan-hei-qi-shi", name: "空战黑骑士", nameEn: "Black Knight"},
+    {id: "ma-chang-da-heng", name: "马场大亨"},
+    {id: "ming-ri-zhi-xing", name: "明日之星", nameEn: "Star Maker"},
+  ],
 };
 
 export default entry;

@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-kong-ba-chuan", name: "魔空霸传", nameEn: "The End of the World"},
+    {id: "sha-qiu-mo-bao-2", name: "沙丘魔堡2", nameEn: "Dune II: The Building of a Dynasty"},
+    {id: "sha-qiu-mo-bao-2-guang-die-ban-1-07", name: "沙丘魔堡2光碟版1.07", nameEn: "Dune II: The Building of a Dynasty"},
+    {id: "sha-qiu-mo-bao-2-jia-qiang-ban", name: "沙丘魔堡2加强版", nameEn: "Dune II: The Building of a Dynasty"},
+    {id: "hong-se-jing-jie", name: "红色警戒", nameEn: "Command & Conquer: Red Alert"},
+    {id: "mo-shou-zheng-ba-2-zi-liao-pian", name: "魔兽争霸2资料篇", nameEn: "Warcraft II: Tides of Darkness"},
+    {id: "mo-shou-zheng-ba-2-zhong-wen-ban", name: "魔兽争霸2中文版", nameEn: "Warcraft II: Tides of Darkness (Chinese Edition)"},
+    {id: "mo-shou-zheng-ba-1", name: "魔兽争霸1", nameEn: "Warcraft: Orcs & Humans"},
+  ],
 };
 
 export default entry;

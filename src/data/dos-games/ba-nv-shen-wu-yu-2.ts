@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
+    {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
+    {id: "yu-pu-tuan", name: "玉蒲团"},
+    {id: "long-qi-shi-4", name: "龙骑士4", nameEn: "Dragon Knight 4"},
+    {id: "shu-fu-zhi-guan", name: "束缚之馆", nameEn: "Kinbaku"},
+    {id: "hua-li-ren-sheng-2", name: "华丽人生2"},
+    {id: "ma-jiang-qing-qu-wu-2", name: "麻将情趣屋2", nameEn: "Mahjong House 2"},
+    {id: "nv-huang-bei-ri", name: "女皇杯(日)", nameEn: "Queen's Cup"},
+  ],
 };
 
 export default entry;

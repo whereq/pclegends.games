@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wei-ruan-tai-kong-mo-ni", name: "微软太空模拟", nameEn: "Microsoft Space Simulator"},
+    {id: "xiao-fang-dui", name: "消防队", nameEn: "FireTeam 2200"},
+    {id: "xin-xing-9-long-ji-gui-lai", name: "新星9龙机归来", nameEn: "Nova 9"},
+    {id: "xing-he-jian-zhang-li-xian-ji", name: "星河舰长历险记", nameEn: "Command Adventures: Starship"},
+    {id: "xing-qiu-da-zhan-x-zhan-ji", name: "星球大战X战机", nameEn: "X-Wing"},
+    {id: "ye-ren-sheng-cun-3", name: "野人生存3", nameEn: "Clonk 3.4 Radikal"},
+    {id: "yin-he-fei-jiang-xun-lian-ying", name: "银河飞将训练营", nameEn: "Wing Commander Academy"},
+    {id: "yin-ka-zhan-ji", name: "因卡战机"},
+  ],
 };
 
 export default entry;

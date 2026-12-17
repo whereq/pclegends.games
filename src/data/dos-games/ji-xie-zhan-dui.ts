@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "feng-yun-tian-xia-san-guo-pian", name: "风云天下三国篇"},
+    {id: "hong-huang-ge-dou", name: "洪荒格斗", nameEn: "Primal Rage"},
+    {id: "hui-mie-zhan-shi", name: "毁灭战士", nameEn: "Doom"},
+    {id: "ji-jia-zhan-shen", name: "机甲战神"},
+    {id: "jian-qiu-luo", name: "剪秋罗", nameEn: "Lychnis"},
+    {id: "jin-yong-kuai-da", name: "金庸快打", nameEn: "Kin Yeo Fighting Game"},
+    {id: "long-ba-san-he-hui", name: "龙霸三合会", nameEn: "Rise of the Triad"},
+    {id: "long-ba-san-he-hui-zi-liao-pian", name: "龙霸三合会资料片", nameEn: "Rise of the Triad"},
+  ],
 };
 
 export default entry;

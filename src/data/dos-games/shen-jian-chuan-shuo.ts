@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-shen-zhan-ji-2", name: "魔神战记2"},
+    {id: "mo-zhan", name: "魔栈", nameEn: "Evil Gate"},
+    {id: "san-jie-lun-bang-pei-zhi-mi", name: "三界论-邦沛之谜", nameEn: "Three Realms encyclical: Bangpei Mystery"},
+    {id: "shang-gu-juan-zhou-1-hao-hua-ban", name: "上古卷轴1豪华版", nameEn: "The Elder Scrolls: Arena"},
+    {id: "shen-mi-zhi-ge", name: "神秘之歌", nameEn: "Mysterious Song"},
+    {id: "shen-yu", name: "神谕", nameEn: "Oracle"},
+    {id: "shou-shi-he-kui-jia", name: "首饰和盔甲", nameEn: "Amulets & Armor"},
+    {id: "shu-shan-jian-xia-chuan-zhi-zi-jing-shuang-jian-lu", name: "蜀山剑侠传之紫菁双剑录"},
+  ],
 };
 
 export default entry;

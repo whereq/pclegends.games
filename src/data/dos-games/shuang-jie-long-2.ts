@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "pce-he-ji-zhi-xing-pce-wen-jian-ming", name: "PCE合集(执行PCE+文件名)", nameEn: "Magic Engine"},
+    {id: "shang-gu-juan-zhou-chuan-qi", name: "上古卷轴传奇", nameEn: "An Elder Scrolls Legend: Battlespire"},
+    {id: "shui-hu-zhuan-zhi-liang-shan-ying-xiong", name: "水浒传之梁山英雄"},
+    {id: "an-ying-shu-shi", name: "暗影术士", nameEn: "Shadowcaster"},
+    {id: "zuo-zhan-ji-tuan", name: "作战集团", nameEn: "Corporation"},
+    {id: "zuan-di-xiao-jing-ling", name: "钻地小精灵"},
+    {id: "an-ying-wu-shi", name: "暗影武士", nameEn: "Shadow Warrior"},
+    {id: "shuang-jie-long", name: "双截龙", nameEn: "Double Dragon"},
+  ],
 };
 
 export default entry;

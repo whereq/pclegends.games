@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-zi-jun-quan-li-zhi-zhan", name: "十字军权利之战", nameEn: "Crusade"},
+    {id: "si-da-lin-ge-lei", name: "斯大林格勒", nameEn: "Stalingrad"},
+    {id: "tie-jia-zhan-jian", name: "铁甲战舰", nameEn: "ATRA"},
+    {id: "tie-xue-lian-meng-si-wang-you-xi", name: "铁血联盟死亡游戏", nameEn: "Jagged Alliance: Deadly Games"},
+    {id: "wu-jin-de-ye-xin", name: "无尽的野心", nameEn: "Inordinate Desire"},
+    {id: "wu-jin-kong-jian", name: "无尽空间", nameEn: "Ultimate Domain"},
+    {id: "xin-di-jia-zhan-zheng", name: "辛迪加战争", nameEn: "Syndicate Wars"},
+    {id: "xing-ji-ba-zhu", name: "星际霸主", nameEn: "Star Lords"},
+  ],
 };
 
 export default entry;

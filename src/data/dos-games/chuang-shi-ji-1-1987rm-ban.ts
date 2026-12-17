@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuang-shi-ji-3", name: "创世纪3", nameEn: "Ultima III: Exodus"},
+    {id: "chuan-shuo-da-lu-di-wang-zhi-zi", name: "传说大陆帝王之子", nameEn: "Worlds of Legend: Son of the Empire"},
+    {id: "xing-ji-hang-jian", name: "星际航舰", nameEn: "Starflight"},
+    {id: "bing-cheng-chuan-qi", name: "冰城传奇", nameEn: "The Bard's Tale"},
+    {id: "chuang-shi-ji-4", name: "创世纪4", nameEn: "Ultima IV: Quest of the Avatar"},
+    {id: "mo-fa-men", name: "魔法门", nameEn: "Might and Magic Book One: The Secret of the Inner Sanctum"},
+    {id: "bing-cheng-chuan-qi-2", name: "冰城传奇2", nameEn: "The Bard's Tale II: The Destiny Knight"},
+    {id: "chuang-shi-ji-5", name: "创世纪5", nameEn: "Ultima V: Worlds of Ultima"},
+  ],
 };
 
 export default entry;

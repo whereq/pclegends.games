@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mu-di-sang-shi", name: "墓地丧尸", nameEn: "Horror Zombies from the Crypt"},
+    {id: "pc-yuan-ren", name: "PC原人", nameEn: "Prehistorik"},
+    {id: "ren-zhe-long-jian-chuan-2", name: "忍者龙剑传2", nameEn: "Ninja Gaiden II: The Dark Sword of Chaos"},
+    {id: "ren-zhe-shen-gui-2-man-ha-dun-zhi-zhan", name: "忍者神龟2曼哈顿之战", nameEn: "Teenage Mutant Ninja Turtles II: The Manhattan Project"},
+    {id: "si-xing-zhi-jian", name: "死刑之剑", nameEn: "Deathbringer: The Sword of Abaddon"},
+    {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
+    {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
+    {id: "xi-yang-feng-shen-bang", name: "西洋封神榜", nameEn: "Gods"},
+  ],
 };
 
 export default entry;

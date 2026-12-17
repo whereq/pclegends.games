@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "da-zhan-lve", name: "大战略", nameEn: "Battle Commander II - The World War"},
+    {id: "di-guo-de-guang-rong", name: "帝国的光荣", nameEn: "Pearl Harbor and Midway Island II"},
+    {id: "ge-lun-bu-fa-xian-zhi-lv", name: "哥伦布发现之旅"},
+    {id: "guo-tu-zheng-ba", name: "国土争霸"},
+    {id: "han-ni-ba", name: "汉尼拔", nameEn: "Hannibal"},
+    {id: "ji-xie-di-guo", name: "机械帝国", nameEn: "Cyber Empires"},
+    {id: "kong-jun-zhi-hui-guan", name: "空军指挥官", nameEn: "Air Force Commander"},
+    {id: "quan-li-zhi-zhan", name: "权利之战", nameEn: "Dominium"},
+  ],
 };
 
 export default entry;

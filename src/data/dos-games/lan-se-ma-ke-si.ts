@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-13-lou", name: "第13楼", nameEn: "Floor 13"},
+    {id: "feng-kuang-dian-shi-tai", name: "疯狂电视台", nameEn: "Mad TV"},
+    {id: "feng-su-xiao-zi", name: "风速小子", nameEn: "GP500 II"},
+    {id: "gp500-mo-tuo-sai", name: "GP500摩托赛", nameEn: "GP500 II"},
+    {id: "ma-li-ang-de-sai-che-tiao-zhan", name: "马里昂的赛车挑战", nameEn: "Daytona USA"},
+    {id: "mei-shao-nv-meng-gong-chang", name: "美少女梦工厂", nameEn: "Princess Maker"},
+    {id: "mo-ni-chui-diao", name: "模拟垂钓", nameEn: "Big Game Fishing"},
+    {id: "mo-ni-di-qiu", name: "模拟地球", nameEn: "SimEarth"},
+  ],
 };
 
 export default entry;

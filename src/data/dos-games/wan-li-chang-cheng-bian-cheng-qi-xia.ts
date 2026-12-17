@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yu-chuan-qi-shi-te-ka-de-cai-bao-1-2", name: "魔域传奇:史特卡的财宝1.2"},
+    {id: "qi-lin-chuan-shuo", name: "麒麟传说", nameEn: "Kirin"},
+    {id: "sen-ta-yong-shi", name: "森塔勇士", nameEn: "Knights of Xentar"},
+    {id: "shang-gu-juan-zhou-1-jing-ji-chang", name: "上古卷轴1竞技场", nameEn: "The Elder Scrolls: Arena"},
+    {id: "xuan-yuan-jian-2", name: "轩辕剑2", nameEn: "Xuan-Yuan Sword 2"},
+    {id: "yao-mo-dao", name: "妖魔道"},
+    {id: "yi-jiao-wu-shi-rpg", name: "异教巫师RPG", nameEn: "Hexx"},
+    {id: "yi-sa-3-yong-heng-zhi-men", name: "以撒3永恒之门", nameEn: "Ishar 3: The Seven Gates of Infinity"},
+  ],
 };
 
 export default entry;

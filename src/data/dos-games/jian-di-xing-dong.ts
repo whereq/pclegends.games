@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "guan-zhuang-shi-jie", name: "管状世界", nameEn: "Tubeworld"},
+    {id: "huan-ying-ying-xiong", name: "幻影英雄"},
+    {id: "huang-gua-zhan-zheng-san-bu-qu", name: "黄瓜战争三部曲", nameEn: "Pickle Wars"},
+    {id: "ji-qi-ren-jue-qi", name: "机器人崛起", nameEn: "Robots"},
+    {id: "ju-feng-ji-jia", name: "飓风机甲", nameEn: "CyClones"},
+    {id: "jue-shi-tu", name: "爵士兔", nameEn: "Jazz Jackrabbit"},
+    {id: "jue-shi-tu-guang-die-zeng-qiang-ban", name: "爵士兔:光碟增强版"},
+    {id: "jue-shi-tu-jia-ri-tu-94", name: "爵士兔:假日兔94"},
+  ],
 };
 
 export default entry;

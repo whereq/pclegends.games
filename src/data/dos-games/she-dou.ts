@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "luo-ke-ren-x", name: "洛克人X", nameEn: "Mega Man X"},
+    {id: "nan-ji-da-mao-xian", name: "南极大冒险"},
+    {id: "pu-pu-chuang-tong-guan", name: "噗噗闯通关", nameEn: "Bubu"},
+    {id: "quan-dou-shi", name: "拳斗士", nameEn: "Fistfight"},
+    {id: "shi-kong-te-qin-zu", name: "时空特勤组", nameEn: "Time Circle"},
+    {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
+    {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
+    {id: "tian-xia-wu-di", name: "天下无敌"},
+  ],
 };
 
 export default entry;

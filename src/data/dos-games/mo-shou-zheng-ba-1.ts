@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-shou-zheng-ba-2", name: "魔兽争霸2", nameEn: "Warcraft II: Tides of Darkness"},
+    {id: "hong-se-jing-jie", name: "红色警戒", nameEn: "Command & Conquer: Red Alert"},
+    {id: "mo-shou-zheng-ba-2-zi-liao-pian", name: "魔兽争霸2资料篇", nameEn: "Warcraft II: Tides of Darkness"},
+    {id: "mo-shou-zheng-ba-2-zhong-wen-ban", name: "魔兽争霸2中文版", nameEn: "Warcraft II: Tides of Darkness (Chinese Edition)"},
+    {id: "san-guo-feng-yun", name: "三国风云"},
+    {id: "zhi-min-ji-hua", name: "殖民计划", nameEn: "Colonial plan"},
+    {id: "chuang-shi-ji-2", name: "创世纪2", nameEn: "Ultima II: The Revenge of the Enchantress"},
+    {id: "liao-zhai-zhi-yi", name: "聊斋志异"},
+  ],
 };
 
 export default entry;

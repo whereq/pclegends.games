@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chen-mo-qian-hang-2", name: "沉默潜航2", nameEn: "Silent Service II"},
+    {id: "e-lei-gang-xiao-dao", name: "俄勒冈小道", nameEn: "The Oregon Trail"},
+    {id: "f15-zhan-dou-ji", name: "F15战斗机", nameEn: "F-15 Strike Eagle III"},
+    {id: "gan-lan-qiu-xiao-lian-meng", name: "橄榄球小联盟", nameEn: "MicroLeague Football 2"},
+    {id: "guo-ji-ti-yu-lian-sai", name: "国际体育联赛"},
+    {id: "hai-bao-tu-ji-dui", name: "海豹突击队", nameEn: "SEAL Team"},
+    {id: "kuang-ye-xi-bu", name: "狂野西部", nameEn: "Wild West"},
+    {id: "tai-kong-ji-hua", name: "太空计划"},
+  ],
 };
 
 export default entry;

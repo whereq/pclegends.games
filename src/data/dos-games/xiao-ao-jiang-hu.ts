@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-wai-jian-sheng-lu", name: "天外剑圣录"},
+    {id: "wu-lin-qi-xia-chuan", name: "武林奇侠传"},
+    {id: "wu-zhuang-yuan-huang-fei-hong", name: "武状元黄飞鸿", nameEn: "Once Upon a Time in China"},
+    {id: "xi-you-ji-wai-zhuan", name: "西游记外传"},
+    {id: "xie-shen-chuan-shuo", name: "邪神传说", nameEn: "Legend of Evil God"},
+    {id: "yi-ci-yuan-zhi-lv-wu-zhe-chuan-shuo", name: "异次元之旅武者传说"},
+    {id: "yi-yu-shen-bing-zhu-shen-zu-zhou", name: "异域神兵诸神诅咒"},
+    {id: "yong-shi-chuan-qi", name: "勇士传奇", nameEn: "Legends of Valour"},
+  ],
 };
 
 export default entry;

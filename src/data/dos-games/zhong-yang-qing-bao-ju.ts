@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "you-fu-1-wei-zhi-di-ren", name: "幽浮1未知敌人", nameEn: "UFO: Enemy Unknown"},
+    {id: "zhan-shen-2", name: "战神2", nameEn: "Warlords II"},
+    {id: "zhan-zheng-wang-guo", name: "战争王国", nameEn: "Kingdom at War"},
+    {id: "zhi-min-di-guo", name: "殖民帝国", nameEn: "Sid Meier's Colonization"},
+    {id: "zhuang-jia-yuan-shuai", name: "装甲元帅", nameEn: "Panzer General"},
+    {id: "chun-qiu-zheng-ba-chuan-2", name: "春秋争霸传2", nameEn: "Chunqiuzhengbachuan2"},
+    {id: "da-zhan-lve-sp", name: "大战略SP", nameEn: "The World War Commander in Chief"},
+    {id: "duo-qi-da-zhan", name: "夺旗大战", nameEn: "Capture the Flag"},
+  ],
 };
 
 export default entry;

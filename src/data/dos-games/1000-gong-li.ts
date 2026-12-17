@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhong-guan-cun-qi-shi-lu", name: "中关村启示录"},
+    {id: "shi-yan-jia-shi", name: "试验驾驶", nameEn: "Test Drive"},
+    {id: "shi-yan-jia-shi-2", name: "试验驾驶2", nameEn: "Test Drive II: The Duel"},
+    {id: "shi-yan-jia-shi-3", name: "试验驾驶3", nameEn: "Test Drive III: The Passion"},
+    {id: "1000-mi-li-ya", name: "1000米利亚", nameEn: "1000 Miglia"},
+    {id: "4d-wang-qiu", name: "4D网球", nameEn: "4D Sports Tennis"},
+    {id: "yi-ji-fang-cheng-shi-sai-che", name: "一级方程式赛车", nameEn: "Grand Prix Unlimited"},
+    {id: "na-si-ka-sai-che-1", name: "纳斯卡赛车1", nameEn: "NASCAR Racing"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-mei-da-lu-de-zu-zhou", name: "魔魅大陆的诅咒", nameEn: "Curse of Enchantia"},
+    {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
+    {id: "qi-miao-de-zha-ke", name: "奇妙的扎克", nameEn: "Zack"},
+    {id: "qian-xian-yao-ji-shi", name: "前线药剂师", nameEn: "Freddy Pharkas, Frontier Pharmacist"},
+    {id: "sha-zhi-qi", name: "纱之器", nameEn: "Loom"},
+    {id: "shan-mu-he-ma-ke-si", name: "山姆和马克思", nameEn: "Sam & Max Hit the Road"},
+    {id: "si-wang-zhi-ye", name: "死亡之夜", nameEn: "In the Dead of Night"},
+    {id: "tong-lu-2", name: "通路2", nameEn: "Gateway II: Homeworld"},
+  ],
 };
 
 export default entry;

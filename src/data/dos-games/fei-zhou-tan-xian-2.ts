@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuan-yue-zhi-zhan", name: "穿越之战", nameEn: "Battles in Time"},
+    {id: "da-zhan-lve-sp2", name: "大战略SP2"},
+    {id: "di-5-jian-dui", name: "第5舰队", nameEn: "5th Fleet"},
+    {id: "dui-kang-zhan-zheng", name: "对抗战争", nameEn: "Earthsiege"},
+    {id: "feng-bao-ling-zhu", name: "风暴领主", nameEn: "Storm Master"},
+    {id: "gang-tie-shi-zi", name: "钢铁十字", nameEn: "Iron Cross"},
+    {id: "gang-tie-zhi-lu-2", name: "钢铁之路2", nameEn: "Steel Panthers II: Modern Battles"},
+    {id: "gang-tie-zhi-xin", name: "钢铁之心", nameEn: "IronSeed"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bo-wu-guan-jing-hun-ye", name: "博物馆惊魂夜", nameEn: "Museum Madness"},
+    {id: "da-hong-da-mao-xian", name: "大红大冒险", nameEn: "Big Red Adventure"},
+    {id: "gui-wu-mo-ying-2", name: "鬼屋魔影2", nameEn: "Alone in the Dark 2"},
+    {id: "kai-lan-di-ya-chuan-qi-2", name: "凯兰蒂亚传奇2", nameEn: "The Legend of Kyrandia 2: Hand of Fate"},
+    {id: "lian-ai-shi-lian-chang", name: "恋爱试炼场", nameEn: "Love Laboratory"},
+    {id: "miao-hu-shen-tan", name: "妙狐神探", nameEn: "Inherit the Earth-Quest for the Orb"},
+    {id: "qing-bai-wu-zui", name: "清白无罪", nameEn: "Innocent Until Caught"},
+    {id: "qing-bai-wu-zui-2", name: "清白无罪2", nameEn: "Guilty"},
+  ],
 };
 
 export default entry;

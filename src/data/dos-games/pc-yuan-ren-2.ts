@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-fa-shao-nian", name: "魔法少年", nameEn: "Magic Boy"},
+    {id: "mortal-kombat", name: "真人快打", nameEn: "Mortal Kombat"},
+    {id: "na-su-mao-xian", name: "那苏冒险", nameEn: "Nashua"},
+    {id: "pao-hui-you-ming-xiao-bing-li-da-gong", name: "炮灰(又名小兵立大功)", nameEn: "Cannon Fodder"},
+    {id: "san-bing-da-zhan", name: "伞兵大战", nameEn: "Night Raid"},
+    {id: "shan-hui-zhui-xun-ji-yi-zhi-lv", name: "闪回-追寻记忆之旅", nameEn: "Flashback"},
+    {id: "shi-luo-de-wei-jing-ren", name: "失落的维京人", nameEn: "The Lost Vikings"},
+    {id: "tan-ke-da-jue-zhan", name: "坦克大决战", nameEn: "Battle Europe"},
+  ],
 };
 
 export default entry;

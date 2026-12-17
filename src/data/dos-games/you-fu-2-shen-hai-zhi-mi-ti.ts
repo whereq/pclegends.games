@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "da-zhan-yi", name: "大战役", nameEn: "Campaign"},
+    {id: "da-zhan-yi-2", name: "大战役2", nameEn: "Campaign II"},
+    {id: "di-guo-2", name: "帝国2", nameEn: "Empire II"},
+    {id: "zhan-zheng-zhi-ren", name: "战争之人", nameEn: "Man of War"},
+    {id: "zhen-bao-te-qian-dui", name: "镇暴特遣队"},
+    {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
+    {id: "long-ba-tian-xia", name: "龙霸天下"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-4ex", name: "银河英雄传说4EX", nameEn: "Space War Simulation 4 EX"},
+  ],
 };
 
 export default entry;

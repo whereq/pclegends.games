@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-zhan-m-xing-yun", name: "激战M星云", nameEn: "Star Control"},
+    {id: "lan-qiu-jing-li", name: "篮球经理", nameEn: "The Basket Manager"},
+    {id: "lei-ji-zhan-ji", name: "雷击战机", nameEn: "Thunderstrike"},
+    {id: "lie-sha-hong-se-shi-yue", name: "猎杀红色十月", nameEn: "The Hunt for Red October"},
+    {id: "te-ji-sai-che", name: "特技赛车", nameEn: "Stunts"},
+    {id: "di-13-lou", name: "第13楼", nameEn: "Floor 13"},
+    {id: "feng-kuang-dian-shi-tai", name: "疯狂电视台", nameEn: "Mad TV"},
+    {id: "feng-su-xiao-zi", name: "风速小子", nameEn: "GP500 II"},
+  ],
 };
 
 export default entry;

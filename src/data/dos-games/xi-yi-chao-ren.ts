@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shen-jing-dan-zhu-tai", name: "神经弹珠台", nameEn: "Psycho Pinball"},
+    {id: "sheng-dan-xiao-lv-shu", name: "圣诞小旅鼠", nameEn: "Xmas Lemmings"},
+    {id: "shi-qi-shi-dai", name: "石器时代", nameEn: "Stone Age"},
+    {id: "shui-jing-mi-gong", name: "水晶迷宫", nameEn: "Crystal Maze"},
+    {id: "xiao-yuan-da-fu-weng", name: "校园大富翁"},
+    {id: "xiong-mao-da-jin-ji", name: "熊猫大进击", nameEn: "Panda- Go Home!"},
+    {id: "yin-se-dan-qiu-95", name: "银色弹球95", nameEn: "Silverball"},
+    {id: "zheng-fen-duo-miao", name: "争分夺秒", nameEn: "Clockwiser"},
+  ],
 };
 
 export default entry;

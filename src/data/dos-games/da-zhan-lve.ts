@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bao-lei-fang-wei-zhan-ling-guo-zhan-yi", name: "堡垒防卫战/领国战役"},
+    {id: "chao-ji-da-zhan-lve", name: "超级大战略", nameEn: "Super Great Strategy"},
+    {id: "chu-han-zhi-zheng-2", name: "楚汉之争2", nameEn: "King of Dragonland II"},
+    {id: "chun-qiu-zheng-ba-chuan", name: "春秋争霸传"},
+    {id: "di-guo-de-guang-rong", name: "帝国的光荣", nameEn: "Pearl Harbor and Midway Island II"},
+    {id: "ge-lun-bu-fa-xian-zhi-lv", name: "哥伦布发现之旅"},
+    {id: "guo-tu-zheng-ba", name: "国土争霸"},
+    {id: "hai-dao-da-zhan", name: "海盗大战"},
+  ],
 };
 
 export default entry;

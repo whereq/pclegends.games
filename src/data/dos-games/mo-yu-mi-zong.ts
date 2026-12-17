@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-xie-fa-shi", name: "机械法师", nameEn: "CyberMage"},
+    {id: "jian-shang-jia", name: "鉴赏家"},
+    {id: "jiao-tong-ju-2192", name: "交通局2192", nameEn: "Traffic Department 2192"},
+    {id: "li-shi-jie-lang-nv", name: "里世界/狼女"},
+    {id: "wu-mo-tian-jing", name: "巫魔天境", nameEn: "Witchaven"},
+    {id: "zhi-hui-guan-ji-en-1", name: "指挥官基恩1", nameEn: "Commander Keen in Marooned on Mars"},
+    {id: "de-jun-zong-bu", name: "德军总部", nameEn: "Castle Wolfenstein"},
+    {id: "ji-er-zai-cong-lin-2-di-xia-mao-xian", name: "吉尔在丛林2地下冒险", nameEn: "Jill of the Jungle: Jill Goes Underground"},
+  ],
 };
 
 export default entry;

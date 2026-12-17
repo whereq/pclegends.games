@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xin-di-jia-zhan-zheng", name: "辛迪加战争", nameEn: "Syndicate Wars"},
+    {id: "xing-ji-ba-zhu", name: "星际霸主", nameEn: "Star Lords"},
+    {id: "xing-ji-lian-meng", name: "星际联盟", nameEn: "Fragile Allegiance"},
+    {id: "xing-ji-tong-zhi-zhe", name: "星际统治者", nameEn: "Imperium Galactica"},
+    {id: "ying-lun-ba-zhu-2-zi-liao-pian", name: "英伦霸主2+资料片", nameEn: "Lords of the Realm 2"},
+    {id: "you-fu-3-tian-qi-guang-die-ban", name: "幽浮3天启光碟版", nameEn: "X-COM: Apocalypse"},
+    {id: "zhan-dou-qi-si", name: "战斗起司", nameEn: "Battle Cheese"},
+    {id: "zhan-guo-shi-dai", name: "战国时代"},
+  ],
 };
 
 export default entry;

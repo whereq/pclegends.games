@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-tuo-che-yue-ye-sai", name: "摩托车越野赛", nameEn: "Action SuperCross"},
+    {id: "mu-xue-zu-zhou", name: "墓穴诅咒", nameEn: "Curse of the Catacombs"},
+    {id: "qi-huan-you-xi-san-he-yi", name: "奇幻游戏三合一"},
+    {id: "qian-zhao-hong-zha", name: "千兆轰炸", nameEn: "Epic"},
+    {id: "qie-ke-si-li-xian-ji-2", name: "切克斯历险记2", nameEn: "Chex Quest 2"},
+    {id: "qiu-yin-ji-mu", name: "蚯蚓吉姆", nameEn: "Earthworm Jim"},
+    {id: "qiu-yin-ji-mu-2", name: "蚯蚓吉姆2", nameEn: "Earthworm Jim 2"},
+    {id: "re-neng-zhan-ji", name: "热能战机", nameEn: "Pyrotechnica"},
+  ],
 };
 
 export default entry;

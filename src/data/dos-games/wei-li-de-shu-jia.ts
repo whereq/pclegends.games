@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "luo-bin-han-da-mao-xian", name: "罗宾汉大冒险", nameEn: "Robin Hood"},
+    {id: "mi-shi-luo-shan-ji", name: "迷失洛杉矶", nameEn: "Les Manley 2: Lost in L.A."},
+    {id: "tao-li-nao-bo-shi-de-cheng-bao", name: "逃离脑博士的城堡", nameEn: "Castle of Dr. Brain"},
+    {id: "tong-hua-xin-bian", name: "童话新编", nameEn: "Mixed-Up Fairy Tales"},
+    {id: "xun-zhao-jing-yu-zuo", name: "寻找鲸鱼座", nameEn: "EcoQuest: The Search for Cetus"},
+    {id: "yu-guo-de-kong-bu-zhi-wu-2", name: "雨果的恐怖之屋2", nameEn: "Hugo II, Whodunit?"},
+    {id: "zhang-gong-chuan-shuo-luo-bin-han", name: "长弓传说－罗宾汉", nameEn: "Conquests of the Longbow: The Legend of Robin Hood"},
+    {id: "bao-li-bao-qi-qi-shi", name: "宝里宝气骑士", nameEn: "Eric the Unready"},
+  ],
 };
 
 export default entry;

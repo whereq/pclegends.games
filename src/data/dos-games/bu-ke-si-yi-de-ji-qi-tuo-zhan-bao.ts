@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ma-li-ao-bu-jian-le", name: "马里奥不见了", nameEn: "Mario Is Missing"},
+    {id: "mo-fa-zhi-jing", name: "魔法之镜", nameEn: "Mirror Magic"},
+    {id: "ke-lai-de-mao-xian", name: "克莱德冒险", nameEn: "Clyde's Adventure"},
+    {id: "shi-yu-zuan", name: "石与钻", nameEn: "Rocks'n'Diamonds"},
+    {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
+    {id: "feng-kuang-shuang-xiang-pao", name: "疯狂双响炮", nameEn: "Crazy Bomber"},
+    {id: "luo-si-ma-li-de-zhan-bu-wu", name: "罗斯玛丽的占卜屋", nameEn: "Rosemary West's House of Fortunes"},
+    {id: "shen-mi-bo-wu-guan", name: "神秘博物馆", nameEn: "Mystery at the Museums"},
+  ],
 };
 
 export default entry;

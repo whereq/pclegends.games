@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "dong-xue-zhan-zheng", name: "洞穴战争", nameEn: "Cave Wars"},
+    {id: "ming-ling-yu-zheng-fu", name: "命令与征服", nameEn: "Tiberian Dawn"},
+    {id: "ming-ling-yu-zheng-fu-zheng-he-ban", name: "命令与征服整合版", nameEn: "Command & Conquer"},
+    {id: "shang-di-ye-feng-kuang-2", name: "上帝也疯狂2", nameEn: "Populous II: Trials of the Olympian Gods"},
+    {id: "feng-xue-jiang-shan", name: "风雪江山", nameEn: "War Diary"},
+    {id: "guang-tou-da-zhan", name: "光头大战", nameEn: "Baldies"},
+    {id: "xue-yu-mo-fa", name: "血与魔法", nameEn: "Blood & Magic"},
+    {id: "z-zi-te-gong-dui", name: "Z字特工队", nameEn: "Z"},
+  ],
 };
 
 export default entry;

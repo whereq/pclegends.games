@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xian-jing-chuan-qi-2-wang-zhe-zhi-ting", name: "仙境传奇2亡者之庁", nameEn: "Faery Tale Adventure II: Halls of the Dead"},
+    {id: "jian-xia-qing-yuan", name: "剑侠情缘", nameEn: "The Legend of Swordman"},
+    {id: "ai-wei-la", name: "艾薇拉", nameEn: "Elvira: Mistress of the Dark"},
+    {id: "xia-ke-ying-xiong-zhuan", name: "侠客英雄传", nameEn: "Paladin of the Ancient China"},
+    {id: "a-ka-ni-ya-zhi-di-ming-yun-zhi-ren", name: "阿卡尼亚之地命运之刃", nameEn: "Realms of Arkania: Blade of Destiny"},
+    {id: "an-zhi-wen-zhang", name: "暗之纹章", nameEn: "Menzoberranzan"},
+    {id: "mo-fa-gong-zhu", name: "魔法公主", nameEn: "Princess Mononoke Adventure"},
+    {id: "ai-wei-la-2", name: "艾薇拉2", nameEn: "Elvira II: The Jaws of Cerberus"},
+  ],
 };
 
 export default entry;

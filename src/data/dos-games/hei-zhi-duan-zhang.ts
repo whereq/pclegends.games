@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xiao-hui-de-xing-zhi-shi", name: "小惠的性知识"},
+    {id: "yao-ji-dui", name: "妖击队"},
+    {id: "zhi-ming-du-yao", name: "致命毒药", nameEn: "Poison"},
+    {id: "xing-gan-ji-qi", name: "性感机器", nameEn: "Sexy Droids"},
+    {id: "hong-lou-meng-zhi-shi-er-jin-chai", name: "红楼梦之十二金钗", nameEn: "Dream of the Red Chamber"},
+    {id: "mei-li-you-xi", name: "魅力游戏", nameEn: "Fascination"},
+    {id: "shi-liu-zhang-ji-ma-jiang", name: "十六张姬麻将"},
+    {id: "3x3-zhi-yan", name: "3x3只眼", nameEn: "3x3 Eyes"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-shou-zheng-ba-2-zi-liao-pian", name: "魔兽争霸2资料篇", nameEn: "Warcraft II: Tides of Darkness"},
+    {id: "mo-shou-zheng-ba-2-zhong-wen-ban", name: "魔兽争霸2中文版", nameEn: "Warcraft II: Tides of Darkness (Chinese Edition)"},
+    {id: "mo-shou-zheng-ba-1", name: "魔兽争霸1", nameEn: "Warcraft: Orcs & Humans"},
+    {id: "san-guo-feng-yun", name: "三国风云"},
+    {id: "chuang-shi-ji-2", name: "创世纪2", nameEn: "Ultima II: The Revenge of the Enchantress"},
+    {id: "liao-zhai-zhi-yi", name: "聊斋志异"},
+    {id: "liao-zhai-zhi-yi-you-gu-chuan-qi", name: "聊斋志异幽谷传奇"},
+    {id: "chuang-shi-ji-3", name: "创世纪3", nameEn: "Ultima III: Exodus"},
+  ],
 };
 
 export default entry;

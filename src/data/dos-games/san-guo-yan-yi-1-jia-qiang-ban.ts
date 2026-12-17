@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
+    {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
+    {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
+    {id: "mo-shou-da-zhan-lve", name: "魔兽大战略"},
+    {id: "mo-fa-men-ying-xiong-wu-di", name: "魔法门英雄无敌", nameEn: "Heroes of Might and Magic"},
+    {id: "mo-fa-men-ying-xiong-wu-di-2", name: "魔法门英雄无敌2", nameEn: "Heroes of Might and Magic II"},
+    {id: "mo-fa-men-ying-xiong-wu-di-2-zhong-wen", name: "魔法门英雄无敌2中文", nameEn: "Heroes of Might and Magic II"},
+    {id: "cheng-ji-si-han-ying-ban", name: "成吉思汗英版", nameEn: "Genghis Khan II: Clan of the Gray Wolf"},
+  ],
 };
 
 export default entry;

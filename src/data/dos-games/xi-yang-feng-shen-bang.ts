@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ren-zhe-shen-gui-3", name: "忍者神龟3", nameEn: "Teenage Mutant Ninja Turtles III: The Tortoise's Lucky Pad"},
+    {id: "si-xing-zhi-jian", name: "死刑之剑", nameEn: "Deathbringer: The Sword of Abaddon"},
+    {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
+    {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
+    {id: "xiao-gui-dang-jia", name: "小鬼当家", nameEn: "Home Alone"},
+    {id: "xiao-zhang-quan-wang", name: "嚣张拳王"},
+    {id: "xin-pu-sen-yi-jia", name: "辛普森一家", nameEn: "The Simpsons: The Arcade Game"},
+    {id: "yu-yan-wei-jin-zhi-zi", name: "预言维金之子", nameEn: "Prophecy I: The Viking Child"},
+  ],
 };
 
 export default entry;

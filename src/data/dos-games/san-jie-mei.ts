@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jiao-de-ke-ren", name: "娇的客人"},
+    {id: "kuang-ye-bei-lun", name: "狂野悖论"},
+    {id: "lan-se-shi-liu-shi", name: "蓝色石榴石", nameEn: "Blue Garnet"},
+    {id: "men-jue-xing-ji-wang-chuan-shuo", name: "闷绝性技王传说"},
+    {id: "wu-ming-zhi-de-jiao-ke-shu", name: "无名指的教科书", nameEn: "A Textbook of Ring Finger"},
+    {id: "xing-gan-e-luo-si", name: "性感俄罗斯", nameEn: "Sex Tetris"},
+    {id: "xue-yuan-tui-mo-chuan", name: "学园退魔传", nameEn: "Gakuen Taimaden Reiko"},
+    {id: "yao-ta-2189", name: "妖塔2189"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-ni-cheng-shi-2000", name: "模拟城市 2000"},
+    {id: "mo-tuo-cheng-shi", name: "摩托城市", nameEn: "Motor City"},
+    {id: "pc-la-li-sai", name: "PC拉力赛", nameEn: "PC Rally"},
+    {id: "qi-che-da-heng", name: "汽车大亨"},
+    {id: "shi-ji-mo-shang-ye-ge-ming", name: "世纪末商业革命", nameEn: "The Superme Corporation"},
+    {id: "shi-jie-xun-hui-gong-lu-sai", name: "世界巡回公路赛"},
+    {id: "si-ren-che-sai", name: "四人车赛"},
+    {id: "si-ren-che-sai-sheng-dan-ban", name: "四人车赛圣诞版"},
+  ],
 };
 
 export default entry;

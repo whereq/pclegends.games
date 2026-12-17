@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ji-ka-ding-che", name: "超级卡丁车", nameEn: "Super Karts"},
+    {id: "chao-yue-void-xing", name: "超越Void星", nameEn: "Radix: Beyond the Void"},
+    {id: "tu-xi-zhi-hui-guan", name: "突袭指挥官", nameEn: "Strike Commander"},
+    {id: "zhu-ti-gong-yuan-ci-die-ban", name: "主题公园磁碟版", nameEn: "Theme Park"},
+    {id: "jie-qiu-da-guan-lan", name: "街球大灌篮", nameEn: "Jammit"},
+    {id: "kong-zhong-xun-luo", name: "空中巡逻"},
+    {id: "nba-jia-nian-hua", name: "NBA嘉年华", nameEn: "NBA Jam Tournament Edition"},
+    {id: "zhu-ti-gong-yuan-guang-die-ban", name: "主题公园光碟版", nameEn: "Theme Park"},
+  ],
 };
 
 export default entry;

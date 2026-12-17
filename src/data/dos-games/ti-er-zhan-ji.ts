@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tai-kong-bian-fu-da-zhan", name: "太空蝙蝠大战", nameEn: "Invasion of the Mutant Space Bats of Doom"},
+    {id: "tai-kong-yong-shi-shu", name: "太空勇士鼠", nameEn: "Galactic Warrior Rats"},
+    {id: "tan-yu-su-qiu", name: "贪欲诉求", nameEn: "In Pursuit of Greed"},
+    {id: "te-gong-gai-zhi-hui-mie-shui-jing", name: "特工盖之毁灭水晶", nameEn: "Guy Spy"},
+    {id: "tian-xuan-di-zhuan-2", name: "天旋地转2", nameEn: "Descent II"},
+    {id: "tie-xue-zhan-shi-2", name: "铁血战士2", nameEn: "Predator 2"},
+    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
+    {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
+  ],
 };
 
 export default entry;

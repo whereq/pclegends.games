@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xi-chu-ba-wang", name: "西楚霸王", nameEn: "West King"},
+    {id: "ji-yin-fen-lie", name: "基因分裂", nameEn: "Gene Splicing"},
+    {id: "mo-ri-chuan-shuo", name: "魔日传说"},
+    {id: "pi-li-you-ling-jian", name: "霹雳幽灵剑"},
+    {id: "jian-xia-qing-yuan", name: "剑侠情缘", nameEn: "The Legend of Swordman"},
+    {id: "ai-wei-la", name: "艾薇拉", nameEn: "Elvira: Mistress of the Dark"},
+    {id: "xia-ke-ying-xiong-zhuan", name: "侠客英雄传", nameEn: "Paladin of the Ancient China"},
+    {id: "di-xia-chuang-shi-ji", name: "地下创世纪", nameEn: "Ultima Underworld: The Stygian Abyss"},
+  ],
 };
 
 export default entry;

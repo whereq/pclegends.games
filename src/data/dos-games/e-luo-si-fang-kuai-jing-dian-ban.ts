@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xu-ni-zhuo-qiu", name: "虚拟桌球", nameEn: "Virtual Pool"},
+    {id: "zhan-di-da-heng", name: "战地大亨", nameEn: "King-Men"},
+    {id: "boppin-wu-li-you-xi", name: "BOPPIN物理游戏", nameEn: "Boppin'"},
+    {id: "chuang-shi-dan-zhu-tai", name: "创世弹珠台", nameEn: "Tsumera"},
+    {id: "feng-kuang-xiao-lv-shu-2", name: "疯狂小旅鼠2", nameEn: "Lemmings 2: The Tribes"},
+    {id: "feng-kuang-xiao-ya", name: "疯狂小鸭", nameEn: "Ducks"},
+    {id: "han-bao-zhan-zheng", name: "汉堡战争", nameEn: "Hamburger War"},
+    {id: "hao-hua-dan-zhu-tai", name: "豪华弹珠台", nameEn: "Pinball Dreams Deluxe"},
+  ],
 };
 
 export default entry;

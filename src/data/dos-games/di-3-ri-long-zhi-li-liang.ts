@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "nve-sha-yi-xing", name: "虐杀异形", nameEn: "Abuse"},
+    {id: "xian-hai-zhi-ren", name: "陷害之人", nameEn: "Framed"},
+    {id: "zhi-hui-guan-ji-en-2", name: "指挥官基恩2", nameEn: "Commander Keen 2"},
+    {id: "chao-ji-ma-li", name: "超级玛丽", nameEn: "Mario & Luigi"},
+    {id: "hei-an-shi-dai-san-bu-qu", name: "黑暗时代三部曲", nameEn: "Dark Ages"},
+    {id: "sheng-hua-wei-xie", name: "生化威胁", nameEn: "Bio Menace"},
+    {id: "zhong-cai-zhe", name: "仲裁者", nameEn: "Interpose"},
+    {id: "xiao-mo-xing-zhi-zhu-kong-ju-zheng", name: "小魔星/蜘蛛恐惧症"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-qi-2-zhong-guo-xiang-qi", name: "战棋2-中国象棋", nameEn: "Battle Chess 2"},
+    {id: "chao-ji-e-luo-si-fang-kuai", name: "超级俄罗斯方块", nameEn: "Super Tetris"},
+    {id: "chi-dou-ren-shan-zhai-ban", name: "吃豆人山寨版", nameEn: "CD-Man"},
+    {id: "dvorak-da-zi", name: "Dvorak打字", nameEn: "Dvorak on Typing"},
+    {id: "qi-pu-si-de-tiao-zhan", name: "其普斯的挑战", nameEn: "Chip's Challenge"},
+    {id: "si-chuan-sheng-2", name: "四川省2", nameEn: "Sichuan Province"},
+    {id: "bu-ke-si-yi-de-ji-qi", name: "不可思议的机器", nameEn: "The Incredible Machine"},
+    {id: "chi-lun-you-xi", name: "齿轮游戏", nameEn: "Gear"},
+  ],
 };
 
 export default entry;

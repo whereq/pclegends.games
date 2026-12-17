@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shui-hu-zhuan-shao-nian-ying-xiong", name: "水浒传少年英雄"},
+    {id: "tian-di-zhi-zi", name: "天帝之子"},
+    {id: "tian-long-ba-bu", name: "天龙八部", nameEn: "Demi-Gods and Semi-Devils"},
+    {id: "tian-shi-zhong-kui", name: "天师钟馗"},
+    {id: "xia-ke-ying-xiong-zhuan-3", name: "侠客英雄传3"},
+    {id: "xian-jian-qi-xia-chuan", name: "仙剑奇侠传", nameEn: "The Legend of Sword and Fairy"},
+    {id: "xie-shen", name: "邪神"},
+    {id: "zhu-shen-feng-yin", name: "诸神封印"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "he-jin-zhuang-bei-2", name: "合金装备2", nameEn: "Metal Gear 2: Solid Snake"},
+    {id: "heng-sao", name: "横扫", nameEn: "Strife"},
+    {id: "hong-liu-jian-ke", name: "洪流剑客", nameEn: "Zyclunt"},
+    {id: "hua-lun-xiao-zi", name: "滑轮小子", nameEn: "Rolling Ronny"},
+    {id: "huan-xiang-huo-yan", name: "幻想火焰", nameEn: "Illusion Blaze"},
+    {id: "huan-xiang-lei-dian", name: "幻象雷电", nameEn: "Mirage Thunder"},
+    {id: "huang-fei-hong-tie-gong-ji-dou-wu-gong", name: "黄飞鸿铁公鸡斗蜈蚣", nameEn: "The Last Hero in China"},
+    {id: "huang-man-yong-shi-ge-dou", name: "荒蛮勇士格斗", nameEn: "Savage Warriors"},
+  ],
 };
 
 export default entry;

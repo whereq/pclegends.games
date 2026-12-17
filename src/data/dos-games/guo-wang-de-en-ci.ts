@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "da-zhan-lve-sp", name: "大战略SP", nameEn: "The World War Commander in Chief"},
+    {id: "duo-qi-da-zhan", name: "夺旗大战", nameEn: "Capture the Flag"},
+    {id: "gang-tie-zhi-lu-1", name: "钢铁之路1", nameEn: "Steel Panthers"},
+    {id: "gao-ji-wen-ming", name: "高级文明", nameEn: "Advanced Civilization"},
+    {id: "hai-shang-chuan-qi", name: "海上传奇", nameEn: "Sea Legends"},
+    {id: "kai-sa-da-di-2", name: "凯撒大帝2", nameEn: "Caesar 2"},
+    {id: "mo-fa-men-ying-xiong-wu-di-zhong-wen", name: "魔法门英雄无敌中文", nameEn: "Heroes of Might and Magic"},
+    {id: "mo-yan-xie-shen-ying-ban", name: "魔眼邪神英版", nameEn: "Celtic Tales: Balor of Evil Eye"},
+  ],
 };
 
 export default entry;

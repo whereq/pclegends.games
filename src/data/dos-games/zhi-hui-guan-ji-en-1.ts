@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jiao-tong-ju-2192", name: "交通局2192", nameEn: "Traffic Department 2192"},
+    {id: "li-shi-jie-lang-nv", name: "里世界/狼女"},
+    {id: "mo-yu-mi-zong", name: "魔域迷踪", nameEn: "Ecstatica"},
+    {id: "wu-mo-tian-jing", name: "巫魔天境", nameEn: "Witchaven"},
+    {id: "de-jun-zong-bu", name: "德军总部", nameEn: "Castle Wolfenstein"},
+    {id: "ji-er-zai-cong-lin-2-di-xia-mao-xian", name: "吉尔在丛林2地下冒险", nameEn: "Jill of the Jungle: Jill Goes Underground"},
+    {id: "yu-guo", name: "雨果", nameEn: "Hugo's House of Horrors"},
+    {id: "de-ku-la-chuan-shuo", name: "德库拉传说", nameEn: "Bram Stoker's Dracula"},
+  ],
 };
 
 export default entry;

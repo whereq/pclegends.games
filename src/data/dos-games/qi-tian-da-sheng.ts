@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "meng-long-zhan-ji", name: "猛龙战机", nameEn: "Raptor"},
+    {id: "ming-yun-zhan-shi-hun-dun-yin-qing", name: "命运战士/混沌引擎"},
+    {id: "mo-dong-wang-zi-hei-se-jing-ji", name: "魔动王子/黑色荆棘"},
+    {id: "pao-hui-2", name: "炮灰2", nameEn: "Cannon Fodder 2"},
+    {id: "qi-xi-xiao-zi", name: "七喜小子", nameEn: "Cool Spot"},
+    {id: "qu-guai-xiao-wu-shi", name: "趣怪小巫师", nameEn: "Hocus Pocus"},
+    {id: "sa-ba-ba-zhi-hui-guan", name: "萨巴巴指挥官", nameEn: "Suburban Commando"},
+    {id: "shen-mi-zhi-ta", name: "神秘之塔", nameEn: "Mystic Towers"},
+  ],
 };
 
 export default entry;

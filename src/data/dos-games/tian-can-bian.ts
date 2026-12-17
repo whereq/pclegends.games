@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ying-hua-de-ji-jie", name: "樱花的季节"},
+    {id: "jin-ping-mei-zhi-tou-qing-bao-jian-2", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
+    {id: "zu-ye-lv-xing", name: "卒业旅行"},
+    {id: "guan-neng-xi-jiao", name: "官能习教"},
+    {id: "ai-zhi-wu-yu", name: "爱之物语", nameEn: "Invitation from Fantastic Stories"},
+    {id: "ai-zhi-wu-yu-3", name: "爱之物语3", nameEn: "Invitation from Fantastic Stories 3"},
+    {id: "ai-zhi-wu-yu-2", name: "爱之物语2", nameEn: "Invitation from Fantastic Stories 2"},
+    {id: "chao-shi-kong-g-dian", name: "超时空G点", nameEn: "Quintia Road"},
+  ],
 };
 
 export default entry;

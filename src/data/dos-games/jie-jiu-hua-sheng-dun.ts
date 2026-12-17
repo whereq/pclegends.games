@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-xing-zheng-yi-shi-zhe", name: "黑星正义使者", nameEn: "Blackstar: Agent of Justice"},
+    {id: "hong-se-di-yu-na-cui-bei-lun", name: "红色地狱纳粹悖论", nameEn: "Red Hell"},
+    {id: "hou-dao-xiao-ying-xiong", name: "猴岛小英雄", nameEn: "Monkey Island"},
+    {id: "ji-yin-ji-qi", name: "基因机器", nameEn: "The Gene Machine"},
+    {id: "jing-cha-gu-shi-1-zhong-zhi-ban", name: "警察故事1重制版", nameEn: "Police Quest"},
+    {id: "ju-ku-wen-zi-mao-xian", name: "巨窟文字冒险", nameEn: "Adventure in Humongous Cave"},
+    {id: "ka-la-han-shi-kong-sha-long", name: "卡拉汉时空沙龙", nameEn: "Callahan's Crosstime Saloon"},
+    {id: "lan-bing", name: "蓝冰", nameEn: "Blue Ice"},
+  ],
 };
 
 export default entry;

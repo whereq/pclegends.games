@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhou-yu-duan-zao", name: "咒语锻造"},
+    {id: "zong-heng-qi-hai", name: "纵横七海"},
+    {id: "bei-yi-wang-zhi-di", name: "被遗忘之地", nameEn: "AD&D Unlimited Adventures"},
+    {id: "chuan-shuo-kong-ju-zhi-ye", name: "传说恐惧之夜", nameEn: "The Legacy"},
+    {id: "di-xia-chuang-shi-ji-2", name: "地下创世纪2", nameEn: "Ultima Underworld II: Labyrinth of Worlds"},
+    {id: "feng-chen-san-xia-zhi-jin-jian-shi-zhe", name: "风尘三侠之金剑使者"},
+    {id: "gu-shi-ji-wai-zhuan-ri-wen", name: "古事记外传(日文)", nameEn: "Kamigami no Daichi"},
+    {id: "hei-ri-wei-ji", name: "黑日危机", nameEn: "Dark Sun: Shattered Lands"},
+  ],
 };
 
 export default entry;

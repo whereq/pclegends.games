@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-jie-shuai-jiao-lian-meng", name: "世界摔角联盟", nameEn: "WWF in Your House"},
+    {id: "shi-kong-sha-lu", name: "时空杀戮", nameEn: "TimeSlaughter"},
+    {id: "shi-kong-you-xia", name: "时空游侠", nameEn: "Time Commando"},
+    {id: "shi-luo-de-wei-jing-ren-2", name: "失落的维京人2", nameEn: "The Lost Vikings 2"},
+    {id: "shi-zi-an-bi-si", name: "狮子安必斯", nameEn: "Abmis the Lion"},
+    {id: "shou-zhao-kuai-da", name: "兽爪快打", nameEn: "Brutal: Paws of Fury"},
+    {id: "shuai-jiao-lian-meng-1995", name: "摔角联盟1995", nameEn: "WWF WrestleMania: The Arcade Game"},
+    {id: "shui-guan-ma-li-ao", name: "水管马里奥", nameEn: "Mario Bros."},
+  ],
 };
 
 export default entry;

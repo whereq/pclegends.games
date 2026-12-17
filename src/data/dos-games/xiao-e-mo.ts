@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tao-li-feng-ren-yuan", name: "逃离疯人院", nameEn: "Escape from Delirium"},
+    {id: "tie-gou-chuan-zhang", name: "铁钩船长", nameEn: "Hook"},
+    {id: "tong-lu-1", name: "通路1", nameEn: "Gateway"},
+    {id: "xi-xue-gui-zhi-ta", name: "吸血鬼之塔", nameEn: "Vampiric Tower"},
+    {id: "xing-ji-mi-hang-cai-jue-yi-shi", name: "星际迷航裁决仪式", nameEn: "Star Trek: Judgment Rites"},
+    {id: "xue-chao", name: "血巢", nameEn: "BloodNet"},
+    {id: "ya-ma-xun-nv-huang-zhi-lv", name: "亚马逊女皇之旅", nameEn: "Flight of the Amazon Queen"},
+    {id: "yi-xing-bing-du", name: "异星病毒", nameEn: "Alien Virus"},
+  ],
 };
 
 export default entry;

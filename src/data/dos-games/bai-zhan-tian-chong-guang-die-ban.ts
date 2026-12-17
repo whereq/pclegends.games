@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "66-qu", name: "66区", nameEn: "Zone 66"},
+    {id: "an-ya-zhan-ji", name: "安雅战机", nameEn: "Arya Vaiv"},
+    {id: "ao-ni-da-zuo-zhan-2", name: "奥尼大作战2", nameEn: "Arnie 2"},
+    {id: "bai-zhan-tian-chong", name: "百战天虫", nameEn: "Worms"},
+    {id: "bao-bo-tao-li-di-yu", name: "鲍勃逃离地狱", nameEn: "Construction Bob Escapes from Hell"},
+    {id: "bao-bo-tiao-yue-yin-zi", name: "鲍勃跳跃因子", nameEn: "Construction Bob in the Bouncing Factory"},
+    {id: "bei-duo-fen-er-shi-quan", name: "贝多芬二世犬", nameEn: "Beethoven the 2nd"},
+    {id: "bing-yu-huo", name: "冰与火", nameEn: "Fire & Ice"},
+  ],
 };
 
 export default entry;

@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhi-sheng-ji-jiu-yuan-dui", name: "直升机救援队", nameEn: "Airlift Rescue"},
+    {id: "zhi-sheng-ji-sou-di-ji", name: "直升机搜敌记", nameEn: "Seek and Destroy"},
+    {id: "zhong-jia-ji-shen", name: "重甲机神", nameEn: "Baryon"},
+    {id: "zhong-jie-zhe-2-she-ji-ban", name: "终结者2射击版", nameEn: "Terminator 2: Judgment Day"},
+    {id: "zu-qiu-xiao-zi", name: "足球小子", nameEn: "Soccer Kid"},
+    {id: "alpha-feng-bao", name: "ALPHA风暴", nameEn: "Alpha Storm"},
+    {id: "bu-lai-ke-zhi-shi-yi-xing-huang-jin", name: "布莱克之石异星黄金", nameEn: "Blake Stone: Aliens of Gold"},
+    {id: "cang-bai-zhi-di", name: "苍白之地", nameEn: "Lurid Land"},
+  ],
 };
 
 export default entry;

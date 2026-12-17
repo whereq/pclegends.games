@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hong-mao-1", name: "红猫1", nameEn: "Red Cat"},
+    {id: "ka-tong-kuai-da", name: "卡通快打", nameEn: "Pee & Gity"},
+    {id: "ma-li-jie-mei", name: "玛丽姐妹", nameEn: "Sister Mary"},
+    {id: "sheng-hua-han-jiang", name: "生化悍将", nameEn: "Cyberia"},
+    {id: "wu-hui-de-shi-zi-jun", name: "无悔的十字军", nameEn: "Crusader: No Remorse"},
+    {id: "wu-hui-de-shi-zi-jun-2", name: "无悔的十字军2", nameEn: "Crusader: No Remorse"},
+    {id: "xi-tong-zhen-dang", name: "系统震荡", nameEn: "System Shock"},
+    {id: "xiao-jing-ling-li-xian", name: "小精灵历险"},
+  ],
 };
 
 export default entry;

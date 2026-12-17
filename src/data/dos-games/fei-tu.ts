@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-ren-dao", name: "伊忍道", nameEn: "Inindo: Way of the Ninja"},
+    {id: "zhu-shen-de-huang-hun", name: "诸神的黄昏", nameEn: "Dusk of the Gods"},
+    {id: "ba-ke-luo-jie-ju-zhen-li-fang", name: "巴克罗杰矩阵立方", nameEn: "Buck Rogers: Matrix Cubed"},
+    {id: "chuang-shi-ji-7-shang-hei-yue-zhi-men", name: "创世纪7上黑月之门", nameEn: "Ultima VII: The Black Gate"},
+    {id: "hei-an-zhi-di", name: "黑暗之地", nameEn: "Darklands"},
+    {id: "hu-po-zhi-xing", name: "琥珀之星", nameEn: "Amber"},
+    {id: "ke-lai-en-de-hei-an-nv-huang", name: "克莱恩的黑暗女皇", nameEn: "Dark Queen of Krynn"},
+    {id: "mi-gong-da-shi", name: "迷宫大师", nameEn: "Dungeon Master"},
+  ],
 };
 
 export default entry;

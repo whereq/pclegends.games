@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sheng-jing-dui-zhang", name: "圣经队长", nameEn: "Captain Bible in Dome of Darkness"},
+    {id: "wai-xing-han-jiang-2", name: "外星悍将2", nameEn: "Turrican II"},
+    {id: "bing-leng-zhi-meng", name: "冰冷之梦", nameEn: "Cold Dreams"},
+    {id: "hong-mao-1", name: "红猫1", nameEn: "Red Cat"},
+    {id: "ma-li-jie-mei", name: "玛丽姐妹", nameEn: "Sister Mary"},
+    {id: "sheng-hua-han-jiang", name: "生化悍将", nameEn: "Cyberia"},
+    {id: "tai-la-zhi-huo", name: "泰拉之火"},
+    {id: "wu-hui-de-shi-zi-jun", name: "无悔的十字军", nameEn: "Crusader: No Remorse"},
+  ],
 };
 
 export default entry;

@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "quan-li-zhi-zhan", name: "权利之战", nameEn: "Dominium"},
+    {id: "quan-qiu-xiao-ying", name: "全球效应", nameEn: "Global Effect"},
+    {id: "ri-ben-zhi-zhan", name: "日本之战", nameEn: "Conquest of Japan"},
+    {id: "san-guo-zhi-ii", name: "三国志II"},
+    {id: "sui-tang-ying-xiong-zhuan", name: "隋唐英雄传"},
+    {id: "wei-jing-zhan-zheng", name: "维京战争", nameEn: "Vikings"},
+    {id: "wu-tuo-bang-guo-jia-jue-qi", name: "乌托邦国家崛起", nameEn: "Utopia: The Creation of a Nation"},
+    {id: "yin-he-jian-dui", name: "银河舰队", nameEn: "Galaxy Fleet"},
+  ],
 };
 
 export default entry;

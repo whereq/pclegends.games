@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jiao-fu", name: "教父", nameEn: "The Godfather"},
+    {id: "jing-cha-gu-shi", name: "警察故事", nameEn: "Police Quest"},
+    {id: "jing-cha-gu-shi-3", name: "警察故事3", nameEn: "Police Quest 3: The Revenge"},
+    {id: "luo-bin-han-da-mao-xian", name: "罗宾汉大冒险", nameEn: "Robin Hood"},
+    {id: "tao-li-nao-bo-shi-de-cheng-bao", name: "逃离脑博士的城堡", nameEn: "Castle of Dr. Brain"},
+    {id: "tong-hua-xin-bian", name: "童话新编", nameEn: "Mixed-Up Fairy Tales"},
+    {id: "wei-li-de-shu-jia", name: "威利的暑假"},
+    {id: "xun-zhao-jing-yu-zuo", name: "寻找鲸鱼座", nameEn: "EcoQuest: The Search for Cetus"},
+  ],
 };
 
 export default entry;

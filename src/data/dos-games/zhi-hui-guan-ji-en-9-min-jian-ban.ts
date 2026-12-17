@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "lan-jing-ling", name: "蓝精灵", nameEn: "The Smurfs"},
+    {id: "mai-dang-lao-shi-jie", name: "麦当劳世界", nameEn: "MacDonaldland PC"},
+    {id: "qi-bao-qi-mou", name: "七宝奇谋", nameEn: "The Goonies"},
+    {id: "shen-hai-tai-tan-ni-ke", name: "深海泰坦尼克"},
+    {id: "zhong-ji-zhan-shi", name: "终极战士", nameEn: "Mars 3D"},
+    {id: "ai-wei-la-dong-zuo-ban", name: "艾薇拉动作版", nameEn: "Elvira: Mistress of the Dark"},
+    {id: "de-jun-zong-bu-mod-carven", name: "德军总部MOD-CARVEN", nameEn: "Romanstein Caverns"},
+    {id: "de-jun-zong-bu-mod-doom-ban", name: "德军总部MOD-DOOM版", nameEn: "Gloomstein"},
+  ],
 };
 
 export default entry;

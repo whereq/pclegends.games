@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gao-bao-chou-zhan-jiang", name: "高报酬战将", nameEn: "High Reward"},
+    {id: "gui-zu", name: "贵族", nameEn: "The Patrician"},
+    {id: "hang-hai-shi-ji", name: "航海世纪", nameEn: "Voyage Century"},
+    {id: "hui-jin-di-guo", name: "灰烬帝国", nameEn: "Ashes of Empire"},
+    {id: "mo-fa-fu-ji", name: "魔法伏击", nameEn: "Ambush at Sorinor"},
+    {id: "mo-huan-jiang-jun", name: "魔幻将军", nameEn: "Fantasy General"},
+    {id: "mo-yan-xie-shen", name: "魔眼邪神", nameEn: "Celtic Tales - Balor of Evil Eye"},
+    {id: "rong-yao-zhan-chang", name: "荣耀战场", nameEn: "Fields of Glory"},
+  ],
 };
 
 export default entry;

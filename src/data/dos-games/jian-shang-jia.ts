@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gang-tie-yi-zhi", name: "钢铁意志", nameEn: "Nerves of Steel"},
+    {id: "gu-guai-zhi-meng", name: "古怪之梦"},
+    {id: "ji-dong-zhan-shi", name: "机动战士", nameEn: "Thexder"},
+    {id: "ji-xie-fa-shi", name: "机械法师", nameEn: "CyberMage"},
+    {id: "jiao-tong-ju-2192", name: "交通局2192", nameEn: "Traffic Department 2192"},
+    {id: "li-shi-jie-lang-nv", name: "里世界/狼女"},
+    {id: "mo-yu-mi-zong", name: "魔域迷踪", nameEn: "Ecstatica"},
+    {id: "wu-mo-tian-jing", name: "巫魔天境", nameEn: "Witchaven"},
+  ],
 };
 
 export default entry;

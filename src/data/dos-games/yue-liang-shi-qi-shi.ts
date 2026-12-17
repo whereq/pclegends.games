@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-luo-de-wei-jing-ren", name: "失落的维京人", nameEn: "The Lost Vikings"},
+    {id: "tan-ke-da-jue-zhan", name: "坦克大决战", nameEn: "Battle Europe"},
+    {id: "wu-jiang-zheng-ba", name: "武将争霸", nameEn: "Sango Fighter"},
+    {id: "yi-xing-can-sha-wan-sheng-jie-ha-li", name: "异形残杀:万圣节哈利"},
+    {id: "zha-dan-dui-zhang", name: "炸弹队长"},
+    {id: "zhan-ji-shao-nv", name: "战机少女", nameEn: "Metal & Lace: The Battle of the Robo Babes"},
+    {id: "zhen-bao-zhu-xiao-zi", name: "珍宝珠小子", nameEn: "Zool"},
+    {id: "zhu-luo-ji-gong-yuan", name: "侏罗纪公园", nameEn: "Jurassic Park"},
+  ],
 };
 
 export default entry;

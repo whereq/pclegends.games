@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bao-zang-xian-jing", name: "宝藏陷阱"},
+    {id: "bian-fu-xia-dian-ying-ban", name: "蝙蝠侠电影版", nameEn: "Batman: The Movie"},
+    {id: "chao-fan-zhi-zhu-xia", name: "超凡蜘蛛侠", nameEn: "The Amazing Spider-Man"},
+    {id: "cheng-fa-zhe", name: "惩罚者", nameEn: "The Punisher"},
+    {id: "fan-zui-lang-chao", name: "犯罪浪潮", nameEn: "Crime Wave"},
+    {id: "fei-long-chuan-qi", name: "飞龙传奇"},
+    {id: "fu-xiao-gong-ji", name: "拂晓攻击", nameEn: "Down Raider"},
+    {id: "hao-meng-lian-chuang", name: "好梦连床"},
+  ],
 };
 
 export default entry;

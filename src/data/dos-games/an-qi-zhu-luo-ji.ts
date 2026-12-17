@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ji-wu-zi-qi", name: "超级五子棋"},
+    {id: "da-fu-weng-huan-you-shi-jie", name: "大富翁环游世界"},
+    {id: "da-fu-weng-2", name: "大富翁2", nameEn: "Richman 2"},
+    {id: "qiao-pai", name: "桥牌", nameEn: "Bicycle Bridge"},
+    {id: "bao-xiao-san-guo-zhi", name: "爆笑三国志"},
+    {id: "feng-kuang-xiao-lv-shu", name: "疯狂小旅鼠", nameEn: "Lemmings"},
+    {id: "feng-kuang-xiao-lv-shu-3", name: "疯狂小旅鼠3", nameEn: "Lemmings 3: The Lemmings Chronicles"},
+    {id: "1830-tie-lu-gong-jue", name: "1830铁路公爵", nameEn: "1830"},
+  ],
 };
 
 export default entry;

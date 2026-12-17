@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "da-hai-zhan", name: "大海战", nameEn: "Battleship"},
+    {id: "di-yu-ye-feng-kuang", name: "地狱也疯狂"},
+    {id: "du-shen-zhi-zun-zhi-zhan", name: "赌神至尊之战"},
+    {id: "heng-ban-e-luo-si-fang-kuai", name: "横版俄罗斯方块", nameEn: "SideTris"},
+    {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
+    {id: "wei-qi-da-zhan", name: "围棋大战"},
+    {id: "wei-qi-jing-hua", name: "围棋精华", nameEn: "Nemesis"},
+    {id: "zheng-zong-tai-wan-16-zhang-ma-jiang-2", name: "正宗台湾16张麻将2", nameEn: "Taiwan Mahjong 2"},
+  ],
 };
 
 export default entry;

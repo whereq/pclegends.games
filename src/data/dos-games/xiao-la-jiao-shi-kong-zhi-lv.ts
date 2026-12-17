@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shan-mu-he-ma-ke-si", name: "山姆和马克思", nameEn: "Sam & Max Hit the Road"},
+    {id: "si-wang-zhi-ye", name: "死亡之夜", nameEn: "In the Dead of Night"},
+    {id: "tong-lu-2", name: "通路2", nameEn: "Gateway II: Homeworld"},
+    {id: "wu-shi-xue-xiao-2-ru-xue-ji", name: "巫师学校2入学记", nameEn: "Spellcasting 201: The Sorcerer's Appliance"},
+    {id: "ye-zhi-wang-ling", name: "夜之亡灵", nameEn: "Dylan Dog"},
+    {id: "zhen-hong-de-sha-yi", name: "真红的杀意"},
+    {id: "bo-wu-guan-jing-hun-ye", name: "博物馆惊魂夜", nameEn: "Museum Madness"},
+    {id: "da-hong-da-mao-xian", name: "大红大冒险", nameEn: "Big Red Adventure"},
+  ],
 };
 
 export default entry;

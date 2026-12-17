@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "feng-gou", name: "疯狗", nameEn: "Mad Dog McCree"},
+    {id: "fu-lu-shuang-ba-tian-2", name: "福禄双霸天2", nameEn: "The Blues Brothers II"},
+    {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
+    {id: "hui-mie-gong-jue-2", name: "毁灭公爵2", nameEn: "Duke Nukem II"},
+    {id: "ji-er-zai-cong-lin", name: "吉尔在丛林", nameEn: "Jill of the Jungle"},
+    {id: "kong-long-gui-lai", name: "恐龙归来"},
+    {id: "kuai-da-zhi-zun", name: "快打至尊", nameEn: "Super Fighter"},
+    {id: "long-zhan-ji-x", name: "龙战记X", nameEn: "Xargon"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ya-ma-xun-nv-huang-zhi-lv", name: "亚马逊女皇之旅", nameEn: "Flight of the Amazon Queen"},
+    {id: "yi-xing-bing-du", name: "异星病毒", nameEn: "Alien Virus"},
+    {id: "yu-yan", name: "寓言", nameEn: "Fable"},
+    {id: "yu-yan-2", name: "预言", nameEn: "Ween: The Prophecy"},
+    {id: "zui-e-du-shi", name: "罪恶都市", nameEn: "Crime City"},
+    {id: "sha-la-na-zhi-jian", name: "沙拉那之剑", nameEn: "Shannara"},
+    {id: "shi-kong-mi-hang", name: "时空迷航", nameEn: "Lost"},
+    {id: "tong-meng-shi-hun-ye-mi-er-cheng", name: "童梦失魂夜/迷儿城"},
+  ],
 };
 
 export default entry;

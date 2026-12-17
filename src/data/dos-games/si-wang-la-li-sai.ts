@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chou-you-sai-che", name: "臭鼬赛车", nameEn: "Skunny K"},
+    {id: "hai-dao-huang-jin-ban", name: "海盗黄金版", nameEn: "Pirates! Gold"},
+    {id: "mo-ni-da-lou", name: "模拟大楼", nameEn: "HR2 the Simulator"},
+    {id: "mo-ni-sheng-ming", name: "模拟生命", nameEn: "SimLife"},
+    {id: "tie-xue-gan-lan-qiu", name: "铁血橄榄球", nameEn: "Blood Bowl"},
+    {id: "xing-cheng-lv-zhou-ji-hua", name: "星城绿洲计划", nameEn: "OASIS Project"},
+    {id: "yue-qiu-zhi-hui-guan", name: "月球指挥官", nameEn: "Lunar Commander"},
+    {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
+  ],
 };
 
 export default entry;

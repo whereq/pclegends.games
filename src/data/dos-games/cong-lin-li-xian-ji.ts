@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
+    {id: "bei-ji-xing-dong", name: "北极行动"},
+    {id: "chao-ji-jie-ba-xin-tiao-zhan-zhe", name: "超级街霸新挑战者", nameEn: "Super Street Fighter II"},
+    {id: "cong-lin-da-zuo-zhan", name: "丛林大作战", nameEn: "Body Harvest"},
+    {id: "da-di-zhi-nu", name: "大地之怒", nameEn: "Wrath of Earth"},
+    {id: "da-ma-nong-fu", name: "大麻农夫"},
+    {id: "di-5-ri-long-ji-tu-ji", name: "第5日龙机突击", nameEn: "The Day 5: Assault Dragon"},
+    {id: "du-shi-fei-ya", name: "都市飞鸭"},
+  ],
 };
 
 export default entry;

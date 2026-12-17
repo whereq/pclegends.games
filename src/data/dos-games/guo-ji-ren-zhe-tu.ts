@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gu-guai-xiao-da-dang", name: "古怪小搭档", nameEn: "Doofus"},
+    {id: "gu-mu-li-ying", name: "古墓丽影", nameEn: "Tomb Raider"},
+    {id: "guan-lan-jin-gang", name: "灌篮金刚", nameEn: "King Kong 10"},
+    {id: "guo-du-sha-lu-92", name: "过度杀戮92", nameEn: "Overkill"},
+    {id: "hai-tan-dou-ren-zhe", name: "海滩斗忍者", nameEn: "Surf Ninjas"},
+    {id: "he-jin-zhuang-bei-2", name: "合金装备2", nameEn: "Metal Gear 2: Solid Snake"},
+    {id: "heng-sao", name: "横扫", nameEn: "Strife"},
+    {id: "hong-liu-jian-ke", name: "洪流剑客", nameEn: "Zyclunt"},
+  ],
 };
 
 export default entry;

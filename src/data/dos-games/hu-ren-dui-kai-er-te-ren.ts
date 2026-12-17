@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zui-hou-de-ren-zhe", name: "最后的忍者", nameEn: "The Last Ninja"},
+    {id: "chu-ji-fei-long", name: "出击飞龙", nameEn: "Strider"},
+    {id: "e-mo-cheng", name: "恶魔城", nameEn: "Castlevania"},
+    {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
+    {id: "meng-gui-jie", name: "猛鬼街", nameEn: "A Nightmare on Elm Street"},
+    {id: "pang-zi-zhi-nu", name: "胖子之怒", nameEn: "Tongue of the Fatman"},
+    {id: "re-xue-ying-pai", name: "热血硬派", nameEn: "Renegade"},
+    {id: "shui-xian-hai-le-tu-zi-luo-jie", name: "谁陷害了兔子罗杰", nameEn: "Who Framed Roger Rabbit"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ji-ma-li", name: "超级玛丽", nameEn: "Mario & Luigi"},
+    {id: "di-3-ri-long-zhi-li-liang", name: "第3日龙之力量", nameEn: "Dragon Force"},
+    {id: "hei-an-shi-dai-san-bu-qu", name: "黑暗时代三部曲", nameEn: "Dark Ages"},
+    {id: "sheng-hua-wei-xie", name: "生化威胁", nameEn: "Bio Menace"},
+    {id: "xiao-mo-xing-zhi-zhu-kong-ju-zheng", name: "小魔星/蜘蛛恐惧症"},
+    {id: "ge-dou-han-jiang", name: "格斗悍将", nameEn: "Tough Guy"},
+    {id: "si-wang-dao", name: "死亡岛", nameEn: "Discworld II: The Missing Dungeons"},
+    {id: "si-wang-dao-gao", name: "死亡祷告", nameEn: "Anubis"},
+  ],
 };
 
 export default entry;

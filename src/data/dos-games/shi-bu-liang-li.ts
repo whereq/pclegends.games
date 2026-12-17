@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-an-mi-gong", name: "黑暗迷宫", nameEn: "DarkSpyre"},
+    {id: "hei-an-zhi-xin", name: "黑暗之心", nameEn: "Dark Heart of Uukrul"},
+    {id: "long-zhi-dao", name: "龙之道", nameEn: "Drakkhen"},
+    {id: "shen-jian-feng-mo", name: "神剑封魔", nameEn: "Zeliard"},
+    {id: "xuan-yuan-jian-1", name: "轩辕剑1", nameEn: "Xuan-Yuan Sword 1"},
+    {id: "yong-zhe-dou-e-long-2", name: "勇者斗恶龙2", nameEn: "Dragon Fighter II"},
+    {id: "bu-xiu-zhi-ren", name: "不朽之人", nameEn: "The Immortal"},
+    {id: "da-hang-hai-1", name: "大航海1", nameEn: "Uncharted Waters"},
+  ],
 };
 
 export default entry;

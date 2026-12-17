@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tian-xia-yi-tong", name: "天下一统"},
+    {id: "bai-fu-zhang-luo-ma-fang-yu", name: "百夫长罗马防御", nameEn: "Centurion: Defender of Rome"},
+    {id: "chu-han-zhi-zheng", name: "楚汉之争", nameEn: "King of Dragonland"},
+    {id: "gai-shi-long-wang", name: "盖世龙王", nameEn: "Dragon Lord"},
+    {id: "kai-sa-da-di", name: "凯撒大帝", nameEn: "Centurion: Defender of Rome"},
+    {id: "tu-po-2", name: "突破2", nameEn: "Breach 2"},
+    {id: "yin-he-di-guo-chuan", name: "银河帝国传", nameEn: "The History of the Empires of the Milky Way"},
+    {id: "yin-he-feng-bao", name: "银河风暴", nameEn: "Renegade Legion: Interceptor"},
+  ],
 };
 
 export default entry;

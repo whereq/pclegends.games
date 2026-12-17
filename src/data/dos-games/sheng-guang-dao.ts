@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "pan-bian-ke-lang-duo", name: "叛变克朗多", nameEn: "Betrayal at Krondor"},
+    {id: "qi-ying-xiong-wai-zhuan-wang-zhe-zhi-shi", name: "七英雄外传王者之师", nameEn: "TTN SEVEN"},
+    {id: "shang-gu-juan-zhou-2-bi-shou-yu", name: "上古卷轴2匕首雨", nameEn: "The Elder Scrolls II: Daggerfall"},
+    {id: "shen-jian-you-xia-chuan", name: "神剑游侠传"},
+    {id: "shui-hu-zhuan-shao-nian-ying-xiong", name: "水浒传少年英雄"},
+    {id: "tian-di-zhi-zi", name: "天帝之子"},
+    {id: "tian-long-ba-bu", name: "天龙八部", nameEn: "Demi-Gods and Semi-Devils"},
+    {id: "tian-shi-zhong-kui", name: "天师钟馗"},
+  ],
 };
 
 export default entry;

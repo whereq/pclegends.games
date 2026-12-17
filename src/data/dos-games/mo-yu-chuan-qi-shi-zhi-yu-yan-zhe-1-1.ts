@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "lei-jing-ai-deng-shi-jie", name: "雷景:艾登世界"},
+    {id: "lei-nuo-ni-dou-ji-shi-mi-cheng-de-guo-du", name: "雷诺尼都纪事(迷城的国度)", nameEn: "Revival Xanadu"},
+    {id: "mi-lan-si-ji-shi-sheng-yu-chuan-qi", name: "米兰斯纪事-圣域传奇"},
+    {id: "mo-fa-gong-zhu-da-mao-xian", name: "魔法公主大冒险", nameEn: "Princess Mononoke Adventure"},
+    {id: "shen-shi-lu-bei-pan-yu-hui-mie", name: "神示录背叛与毁灭", nameEn: "God Said- Betrayal and Destruction"},
+    {id: "shi-bao", name: "石堡", nameEn: "Stonekeep"},
+    {id: "shou-xiang-shou-wei-zhe", name: "兽乡守卫者", nameEn: "Last Guardian"},
+    {id: "tai-kong-lu-bin-xun", name: "太空鲁宾逊", nameEn: "Robinson's Requiem"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "da-zhuan-kuai-2", name: "打砖块2", nameEn: "Arkanoid II: Revenge of DoH"},
+    {id: "he-jin-zhuang-bei", name: "合金装备", nameEn: "Metal Gear"},
+    {id: "jie-tou-ba-wang-1", name: "街头霸王1", nameEn: "Street Fighter"},
+    {id: "luo-te-si-ji-xie-ren", name: "罗特斯机械人", nameEn: "RotoscapE"},
+    {id: "wu-zi-xu", name: "伍子胥"},
+    {id: "xiao-mo-guai-2", name: "小魔怪2", nameEn: "Gremlins 2"},
+    {id: "xiao-yao-jing", name: "小妖精"},
+    {id: "xin-pu-sen-xiao-chou-wu", name: "辛普森小丑屋", nameEn: "The Krusty Super Fun House"},
+  ],
 };
 
 export default entry;

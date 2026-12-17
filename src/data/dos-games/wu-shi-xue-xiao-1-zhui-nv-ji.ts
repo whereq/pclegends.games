@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "she-diao-ying-xiong-zhuan", name: "射雕英雄传", nameEn: "The Legend of the Condor Heroes"},
+    {id: "rong-yao-zhi-lu-4", name: "荣耀之路4", nameEn: "Quest for Glory IV: Shadows of Darkness"},
+    {id: "sha-qiu-mo-bao", name: "沙丘魔堡", nameEn: "Dune"},
+    {id: "huan-xiang-kong-jian", name: "幻想空间", nameEn: "Leisure Suit Larry in the Land of the Lounge Lizards"},
+    {id: "an-ying-zhi-li", name: "暗影之力", nameEn: "ShadowForce"},
+    {id: "mo-shu-cai-qiu", name: "魔术彩球", nameEn: "X-ROCK"},
+    {id: "mo-shu-fang-kuai", name: "魔术方块", nameEn: "Beyond"},
+    {id: "ou-zhou-nv-huang-pu-ke", name: "欧洲女皇扑克", nameEn: "Emile"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
+    {id: "qi-miao-de-zha-ke", name: "奇妙的扎克", nameEn: "Zack"},
+    {id: "qian-xian-yao-ji-shi", name: "前线药剂师", nameEn: "Freddy Pharkas, Frontier Pharmacist"},
+    {id: "re-dai-yu-lin-de-mi-mi", name: "热带雨林的秘密", nameEn: "EcoQuest II: The Lost Secret of the Rainforest"},
+    {id: "shan-mu-he-ma-ke-si", name: "山姆和马克思", nameEn: "Sam & Max Hit the Road"},
+    {id: "si-wang-zhi-ye", name: "死亡之夜", nameEn: "In the Dead of Night"},
+    {id: "tong-lu-2", name: "通路2", nameEn: "Gateway II: Homeworld"},
+    {id: "wu-shi-xue-xiao-2-ru-xue-ji", name: "巫师学校2入学记", nameEn: "Spellcasting 201: The Sorcerer's Appliance"},
+  ],
 };
 
 export default entry;

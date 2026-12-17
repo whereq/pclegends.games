@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tie-xue-yong-bing", name: "铁血佣兵", nameEn: "Mercenaries"},
+    {id: "xie-ling-shi-ji", name: "邪灵世纪"},
+    {id: "xing-yue-qi-yuan", name: "星月奇缘"},
+    {id: "mo-yan-shui-jing", name: "魔眼水晶", nameEn: "Legend"},
+    {id: "hai-mu-da-2", name: "海姆达2", nameEn: "Heimdall 2: The Gates of Asgard"},
+    {id: "mo-yan-sha-ji", name: "魔眼杀机", nameEn: "Eye of the Beholder"},
+    {id: "a-mao-a-gou", name: "阿猫阿狗", nameEn: "Tun Town"},
+    {id: "e-mo-zhi-men", name: "恶魔之门", nameEn: "Daemonsgate"},
+  ],
 };
 
 export default entry;

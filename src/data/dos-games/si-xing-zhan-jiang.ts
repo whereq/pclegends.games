@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-zi-an-bi-si", name: "狮子安必斯", nameEn: "Abmis the Lion"},
+    {id: "shou-zhao-kuai-da", name: "兽爪快打", nameEn: "Brutal: Paws of Fury"},
+    {id: "shuai-jiao-lian-meng-1995", name: "摔角联盟1995", nameEn: "WWF WrestleMania: The Arcade Game"},
+    {id: "shui-guan-ma-li-ao", name: "水管马里奥", nameEn: "Mario Bros."},
+    {id: "tai-ke-zhan-zheng", name: "泰克战争", nameEn: "William Shatner's TekWar"},
+    {id: "tai-kong-bian-fu-da-zhan", name: "太空蝙蝠大战", nameEn: "Invasion of the Mutant Space Bats of Doom"},
+    {id: "tai-kong-yong-shi-shu", name: "太空勇士鼠", nameEn: "Galactic Warrior Rats"},
+    {id: "tan-yu-su-qiu", name: "贪欲诉求", nameEn: "In Pursuit of Greed"},
+  ],
 };
 
 export default entry;

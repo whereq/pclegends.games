@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gang-tie-zhi-quan", name: "钢铁之拳", nameEn: "Armored Fist"},
+    {id: "ge-li-qu-1", name: "隔离区1", nameEn: "Quarantine"},
+    {id: "guo-ji-wang-qiu-lian-sai", name: "国际网球联赛"},
+    {id: "hong-se-nan-jue", name: "红色男爵", nameEn: "Red Baron"},
+    {id: "ji-zhan-wang-luo", name: "机战网络", nameEn: "BattleDrome"},
+    {id: "ka-nai-ji-ren-sheng-zhi-nan", name: "卡耐鸡人生指南", nameEn: "The Designer of Life"},
+    {id: "kua-yue-xing-xing", name: "跨越行星", nameEn: "Star Reach"},
+    {id: "lan-mo-ji-ni-xun-hui-sai", name: "蓝莫吉尼巡回赛"},
+  ],
 };
 
 export default entry;

@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuang-shi-ji-6", name: "创世纪6", nameEn: "Ultima VI: The False Prophet"},
+    {id: "hei-an-mi-gong", name: "黑暗迷宫", nameEn: "DarkSpyre"},
+    {id: "hei-an-zhi-xin", name: "黑暗之心", nameEn: "Dark Heart of Uukrul"},
+    {id: "long-zhi-dao", name: "龙之道", nameEn: "Drakkhen"},
+    {id: "shi-bu-liang-li", name: "势不两立", nameEn: "Bad Blood"},
+    {id: "xuan-yuan-jian-1", name: "轩辕剑1", nameEn: "Xuan-Yuan Sword 1"},
+    {id: "yong-zhe-dou-e-long-2", name: "勇者斗恶龙2", nameEn: "Dragon Fighter II"},
+    {id: "bu-xiu-zhi-ren", name: "不朽之人", nameEn: "The Immortal"},
+  ],
 };
 
 export default entry;

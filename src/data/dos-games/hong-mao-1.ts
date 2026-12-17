@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fu-lu-shuang-ba-tian", name: "福禄双霸天", nameEn: "Blues Brothers"},
+    {id: "sheng-jing-dui-zhang", name: "圣经队长", nameEn: "Captain Bible in Dome of Darkness"},
+    {id: "wai-xing-han-jiang-2", name: "外星悍将2", nameEn: "Turrican II"},
+    {id: "bing-leng-zhi-meng", name: "冰冷之梦", nameEn: "Cold Dreams"},
+    {id: "ka-tong-kuai-da", name: "卡通快打", nameEn: "Pee & Gity"},
+    {id: "ma-li-jie-mei", name: "玛丽姐妹", nameEn: "Sister Mary"},
+    {id: "sheng-hua-han-jiang", name: "生化悍将", nameEn: "Cyberia"},
+    {id: "tai-la-zhi-huo", name: "泰拉之火"},
+  ],
 };
 
 export default entry;

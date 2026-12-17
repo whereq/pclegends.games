@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mi-zou-du-shi", name: "迷走都市", nameEn: "Runaway City"},
+    {id: "qiang-shen", name: "枪神", nameEn: "Travel Gunner"},
+    {id: "tong-ji-sheng-1", name: "同级生1", nameEn: "Nanpa"},
+    {id: "wu-ji-shen-chuan-shuo", name: "武姬神传说", nameEn: "Variable Geo"},
+    {id: "zhuan-xiao-sheng-tian-shi-men-de-wu-hou-2", name: "转校生-天使们的午后2"},
+    {id: "es-fang-cheng-shi", name: "ES方程式"},
+    {id: "huan-le-tian-shi", name: "欢乐天使", nameEn: "Ayumi's Adventure"},
+    {id: "jiao-de-ke-ren", name: "娇的客人"},
+  ],
 };
 
 export default entry;

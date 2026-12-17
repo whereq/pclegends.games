@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yab-bang-qiu", name: "YAB棒球", nameEn: "Y.A.B. Baseball"},
+    {id: "yin-he-fei-jiang-xian-feng-zi-liao-pian", name: "银河飞将先锋+资料片", nameEn: "Wing Commander: Privateer"},
+    {id: "yuan-heng-xing-zhan-zheng-qian-xian", name: "原恒星战争前线", nameEn: "Protostar: War on the Frontier"},
+    {id: "zhi-ye-bang-qiu-lian-sai", name: "职业棒球联赛", nameEn: "Pro League Baseball"},
+    {id: "zhuang-jia-shou-hu", name: "装甲守护", nameEn: "Armour"},
+    {id: "zu-qiu-jing-li-ren", name: "足球经理人", nameEn: "European Champions"},
+    {id: "94-mei-guo-shi-jie-bei", name: "94美国世界杯", nameEn: "World Cup USA 1994"},
+    {id: "ai-ji-tong-zhi-zhe", name: "埃及统治者", nameEn: "Ramses"},
+  ],
 };
 
 export default entry;

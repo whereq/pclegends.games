@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yu-mi-zong", name: "魔域迷踪", nameEn: "Ecstatica"},
+    {id: "wu-mo-tian-jing", name: "巫魔天境", nameEn: "Witchaven"},
+    {id: "zhi-hui-guan-ji-en-1", name: "指挥官基恩1", nameEn: "Commander Keen in Marooned on Mars"},
+    {id: "de-jun-zong-bu", name: "德军总部", nameEn: "Castle Wolfenstein"},
+    {id: "yu-guo", name: "雨果", nameEn: "Hugo's House of Horrors"},
+    {id: "de-ku-la-chuan-shuo", name: "德库拉传说", nameEn: "Bram Stoker's Dracula"},
+    {id: "di-si-dan-meng-huan-zhi-lv", name: "蒂斯蛋梦幻之旅", nameEn: "The Fantastic Adventures of Dizzy"},
+    {id: "an-lang-gong-xiang-ban", name: "暗狼(共享版)", nameEn: "Darkwolf"},
+  ],
 };
 
 export default entry;

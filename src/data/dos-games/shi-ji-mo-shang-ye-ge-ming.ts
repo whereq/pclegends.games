@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-tuo-cheng-shi", name: "摩托城市", nameEn: "Motor City"},
+    {id: "pc-la-li-sai", name: "PC拉力赛", nameEn: "PC Rally"},
+    {id: "qi-che-da-heng", name: "汽车大亨"},
+    {id: "qu-yu-lve-duo", name: "区域掠夺"},
+    {id: "shi-jie-xun-hui-gong-lu-sai", name: "世界巡回公路赛"},
+    {id: "si-ren-che-sai", name: "四人车赛"},
+    {id: "si-ren-che-sai-sheng-dan-ban", name: "四人车赛圣诞版"},
+    {id: "yin-he-fei-jiang-2", name: "银河飞将2", nameEn: "Wing Commander II"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qu-yu-lve-duo", name: "区域掠夺"},
+    {id: "shi-ji-mo-shang-ye-ge-ming", name: "世纪末商业革命", nameEn: "The Superme Corporation"},
+    {id: "shi-jie-xun-hui-gong-lu-sai", name: "世界巡回公路赛"},
+    {id: "si-ren-che-sai", name: "四人车赛"},
+    {id: "yin-he-fei-jiang-2", name: "银河飞将2", nameEn: "Wing Commander II"},
+    {id: "zhen-shi-zu-qiu", name: "真实足球", nameEn: "VR Soccer '96"},
+    {id: "zhi-ming-che-sai", name: "致命车赛", nameEn: "Fatal Racing"},
+    {id: "zu-qiu-di-guo", name: "足球帝国", nameEn: "Empire Soccer"},
+  ],
 };
 
 export default entry;

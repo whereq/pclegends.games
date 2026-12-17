@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-su-tiao-zhan", name: "急速挑战", nameEn: "Speed Racer"},
+    {id: "luo-ma-zhi-qiang-bian-ji-qi", name: "罗马之墙+编辑器", nameEn: "Walls of Rome"},
+    {id: "mo-ni-guo-shan-che", name: "模拟过山车", nameEn: "SimCoaster"},
+    {id: "mo-ni-qian-ting", name: "模拟潜艇", nameEn: "Wolfpack"},
+    {id: "shi-jie-xun-hui-sai-che", name: "世界巡回赛车", nameEn: "World Circuit"},
+    {id: "shi-shi-xing-zhan", name: "史诗星战", nameEn: "Epic"},
+    {id: "si-te-la-qi-hao", name: "斯特拉七号", nameEn: "Stellar 7"},
+    {id: "tang-lang-zhan-ji", name: "螳螂战机", nameEn: "Mantis"},
+  ],
 };
 
 export default entry;

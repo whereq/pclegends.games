@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "e-mo-zhi-men", name: "恶魔之门", nameEn: "Daemonsgate"},
+    {id: "sheng-yu-chuan-shuo", name: "圣域传说", nameEn: "The Legend of Mystic Zone"},
+    {id: "xian-jian-qi-xia-chuan-jia-qiang-ban", name: "仙剑奇侠传加强版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "xian-jian-qi-xia-chuan-meng-huan-ban", name: "仙剑奇侠传梦幻版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "xie-shen-da-di", name: "邪神大地", nameEn: "Eviland"},
+    {id: "da-di-chuan-shuo-hei-an-wang-zuo", name: "大地传说黑暗王座", nameEn: "Lands of Lore: Throne of Chaos"},
+    {id: "da-ye-feng-yun", name: "大野风云"},
+    {id: "yi-xing-luo-ji", name: "异星逻辑", nameEn: "Alien Logic: SkyRealms of Jorune"},
+  ],
 };
 
 export default entry;

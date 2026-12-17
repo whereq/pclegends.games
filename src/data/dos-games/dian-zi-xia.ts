@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-4-ri-yi-ka-luo-si", name: "第4日伊卡洛斯", nameEn: "Icarus 4"},
+    {id: "di-si-dan-pao-pao-mao-xian", name: "蒂斯蛋泡泡冒险", nameEn: "Bubble Dizzy"},
+    {id: "di-yu-fu-fei-zhi-lv", name: "地狱付费之旅", nameEn: "Hell to Pay"},
+    {id: "di-yu-huo", name: "地狱火", nameEn: "Hellfire Zone"},
+    {id: "ding-ding-zai-xi-zang", name: "丁丁在西藏", nameEn: "Tintin in Tibet"},
+    {id: "dou-shen-chuan", name: "斗神传", nameEn: "Battle Arena Toshinden"},
+    {id: "du-pin-zhan-zheng", name: "毒品战争", nameEn: "Drug Wars"},
+    {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
+  ],
 };
 
 export default entry;

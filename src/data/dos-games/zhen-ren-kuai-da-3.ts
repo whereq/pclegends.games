@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yun-shi-she-ji", name: "陨石射击", nameEn: "AstroFire"},
+    {id: "yun-xing-ren-wu", name: "陨星任务", nameEn: "Meteor Mission"},
+    {id: "zhan-fu", name: "战斧", nameEn: "Golden Axe"},
+    {id: "zhan-xian", name: "战线", nameEn: "LineWars II"},
+    {id: "zhi-guan-bei-guan-lan-da-sai", name: "智冠杯灌篮大赛"},
+    {id: "zhong-ji-kuai-da", name: "终极快打", nameEn: "Ultimate Body Blows"},
+    {id: "zuo-luo", name: "佐罗", nameEn: "Zorro"},
+    {id: "3d-yun-shi", name: "3D陨石", nameEn: "Astro3D"},
+  ],
 };
 
 export default entry;

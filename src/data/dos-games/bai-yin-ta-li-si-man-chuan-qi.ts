@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "a-er-bi-en", name: "阿尔比恩", nameEn: "Albion"},
+    {id: "a-ka-ni-ya-zhi-di-xing-hen", name: "阿卡尼亚之地星痕", nameEn: "Realms of Arkania: Star Trail"},
+    {id: "a-lei-sha-bing-feng-shi-jie", name: "阿蕾莎冰封世界", nameEn: "Aleshar: The World of Ice"},
+    {id: "a-wa-long", name: "阿瓦隆", nameEn: "Avalon"},
+    {id: "bing-cheng-chuan-qi-3", name: "冰城传奇3", nameEn: "The Bard's Tale III: Thief of Fate"},
+    {id: "bo-shi-dun-shou-wei-zhe", name: "波士顿守卫者"},
+    {id: "chuan-shuo-ji-yuan-hei-an-zhi-wu", name: "传说纪元黑暗之屋"},
+    {id: "chuan-shuo-yong-shi", name: "传说勇士", nameEn: "Warriors of Legend"},
+  ],
 };
 
 export default entry;

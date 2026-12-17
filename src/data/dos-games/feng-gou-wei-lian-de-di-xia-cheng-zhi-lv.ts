@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ren-mian-e", name: "人面蛾", nameEn: "Moth"},
+    {id: "wu-jin-de-hei-an", name: "无尽的黑暗", nameEn: "The Last Half of Darkness"},
+    {id: "xiao-chou-he-mi", name: "小丑荷米", nameEn: "Homey"},
+    {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
+    {id: "gui-wu-mo-ying-3", name: "鬼屋魔影3", nameEn: "Alone in the Dark 3"},
+    {id: "huan-shi-jie", name: "环世界", nameEn: "Ringworld"},
+    {id: "ji-yin-duan-zao", name: "基因锻造", nameEn: "Bioforge"},
+    {id: "lang-huo", name: "狼祸", nameEn: "Wolfsbane"},
+  ],
 };
 
 export default entry;

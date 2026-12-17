@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wu-jiang-zheng-ba-2", name: "武将争霸2", nameEn: "Sango Fighter 2"},
+    {id: "x-ji-hua", name: "X计划", nameEn: "Project X"},
+    {id: "xing-chen", name: "星尘", nameEn: "Stardust"},
+    {id: "xing-shi-ji-zhan-jiang", name: "星世纪战将"},
+    {id: "yi-jiao-wu-shi-hei-an-jiao-tang-de-si-shen", name: "异教巫师黑暗教堂的死神", nameEn: "Hexen: Deathkings"},
+    {id: "yu-zhou-fang-zhou-tai-kong-ju-ren", name: "宇宙方舟/太空巨人"},
+    {id: "yun-shi-she-ji", name: "陨石射击", nameEn: "AstroFire"},
+    {id: "yun-xing-ren-wu", name: "陨星任务", nameEn: "Meteor Mission"},
+  ],
 };
 
 export default entry;

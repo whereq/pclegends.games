@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wai-tai-kong", name: "外太空", nameEn: "Outer Ridge"},
+    {id: "wai-xing-ao-lin-pi-ke", name: "外星奥林匹克", nameEn: "Alien Olympics"},
+    {id: "wei-ruan-fei-xing-mo-ni-3-ge-zi-liao-pian", name: "微软飞行模拟+3个资料片", nameEn: "Microsoft Flight Simulator 5.0"},
+    {id: "wei-ruan-tai-kong-mo-ni", name: "微软太空模拟", nameEn: "Microsoft Space Simulator"},
+    {id: "xin-xing-9-long-ji-gui-lai", name: "新星9龙机归来", nameEn: "Nova 9"},
+    {id: "xing-he-jian-zhang-li-xian-ji", name: "星河舰长历险记", nameEn: "Command Adventures: Starship"},
+    {id: "xing-ji-you-qi-bing", name: "星际游骑兵", nameEn: "Star Rangers"},
+    {id: "xing-qiu-da-zhan-x-zhan-ji", name: "星球大战X战机", nameEn: "X-Wing"},
+  ],
 };
 
 export default entry;

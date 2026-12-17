@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ka-men-mei-guo-zhi-lv", name: "卡门美国之旅", nameEn: "Where in the USA Is Carmen Sandiego?"},
+    {id: "ma-li-ao-jiao-ni-da-zi", name: "马里奥教你打字", nameEn: "Mario Teaches Typing"},
+    {id: "qiang-shou-qi", name: "强手棋", nameEn: "Monopoly Deluxe"},
+    {id: "ren-lei-jin-hua-1-2", name: "人类进化1+2", nameEn: "The Humans"},
+    {id: "wai-xing-da-fu-weng", name: "外星大富翁", nameEn: "Traders"},
+    {id: "xiang-qi-da-shi-3-jiang-zu", name: "象棋大师3将族", nameEn: "Chinese Chess Master3"},
+    {id: "xing-fu-ren-sheng", name: "幸福人生"},
+    {id: "yi-zhi-gui-dao", name: "益智轨道", nameEn: "Locomotion"},
+  ],
 };
 
 export default entry;

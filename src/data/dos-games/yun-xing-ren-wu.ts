@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-jiao-wu-shi", name: "异教巫师", nameEn: "Hexen"},
+    {id: "yi-jiao-wu-shi-hei-an-jiao-tang-de-si-shen", name: "异教巫师黑暗教堂的死神", nameEn: "Hexen: Deathkings"},
+    {id: "yu-zhou-fang-zhou-tai-kong-ju-ren", name: "宇宙方舟/太空巨人"},
+    {id: "yun-shi-she-ji", name: "陨石射击", nameEn: "AstroFire"},
+    {id: "zhan-fu", name: "战斧", nameEn: "Golden Axe"},
+    {id: "zhan-xian", name: "战线", nameEn: "LineWars II"},
+    {id: "zhen-ren-kuai-da-3", name: "真人快打3", nameEn: "Mortal Kombat 3"},
+    {id: "zhi-guan-bei-guan-lan-da-sai", name: "智冠杯灌篮大赛"},
+  ],
 };
 
 export default entry;

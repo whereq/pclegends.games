@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qi-lin-chuan-shuo", name: "麒麟传说", nameEn: "Kirin"},
+    {id: "sen-ta-yong-shi", name: "森塔勇士", nameEn: "Knights of Xentar"},
+    {id: "shang-gu-juan-zhou-1-jing-ji-chang", name: "上古卷轴1竞技场", nameEn: "The Elder Scrolls: Arena"},
+    {id: "wan-li-chang-cheng-bian-cheng-qi-xia", name: "万里长城边城奇侠"},
+    {id: "yao-mo-dao", name: "妖魔道"},
+    {id: "yi-jiao-wu-shi-rpg", name: "异教巫师RPG", nameEn: "Hexx"},
+    {id: "yi-sa-3-yong-heng-zhi-men", name: "以撒3永恒之门", nameEn: "Ishar 3: The Seven Gates of Infinity"},
+    {id: "yi-tian-tu-long-ji", name: "倚天屠龙记", nameEn: "Heaven Sword and Dragon Saber"},
+  ],
 };
 
 export default entry;

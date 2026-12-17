@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tai-kong-lu-bin-xun", name: "太空鲁宾逊", nameEn: "Robinson's Requiem"},
+    {id: "wang-zi-chuan-qi", name: "王子传奇", nameEn: "Romancing Prince"},
+    {id: "xia-ke-you-2", name: "侠客游2", nameEn: "Lunatic Dawn II"},
+    {id: "xin-shi-ji-xing-wang-shi", name: "新世纪兴亡史", nameEn: "Dead Force"},
+    {id: "a-er-bi-en", name: "阿尔比恩", nameEn: "Albion"},
+    {id: "a-ka-ni-ya-zhi-di-xing-hen", name: "阿卡尼亚之地星痕", nameEn: "Realms of Arkania: Star Trail"},
+    {id: "a-lei-sha-bing-feng-shi-jie", name: "阿蕾莎冰封世界", nameEn: "Aleshar: The World of Ice"},
+    {id: "a-wa-long", name: "阿瓦隆", nameEn: "Avalon"},
+  ],
 };
 
 export default entry;

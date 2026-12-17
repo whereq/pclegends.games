@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "e-mo-cheng", name: "恶魔城", nameEn: "Castlevania"},
+    {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
+    {id: "hu-ren-dui-kai-er-te-ren", name: "湖人对凯尔特人", nameEn: "Lakers versus Celtics and the NBA Playoffs"},
+    {id: "meng-gui-jie", name: "猛鬼街", nameEn: "A Nightmare on Elm Street"},
+    {id: "re-xue-ying-pai", name: "热血硬派", nameEn: "Renegade"},
+    {id: "shui-xian-hai-le-tu-zi-luo-jie", name: "谁陷害了兔子罗杰", nameEn: "Who Framed Roger Rabbit"},
+    {id: "wei-xian-de-li-ke-1", name: "危险的里克1", nameEn: "Rick Dangerous"},
+    {id: "wu-dao-guan", name: "武道馆", nameEn: "Budokan"},
+  ],
 };
 
 export default entry;

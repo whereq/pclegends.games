@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hong-se-di-yu-na-cui-bei-lun", name: "红色地狱纳粹悖论", nameEn: "Red Hell"},
+    {id: "hou-dao-xiao-ying-xiong", name: "猴岛小英雄", nameEn: "Monkey Island"},
+    {id: "ji-yin-ji-qi", name: "基因机器", nameEn: "The Gene Machine"},
+    {id: "jie-jiu-hua-sheng-dun", name: "解救华盛顿", nameEn: "Free D.C.!"},
+    {id: "ju-ku-wen-zi-mao-xian", name: "巨窟文字冒险", nameEn: "Adventure in Humongous Cave"},
+    {id: "ka-la-han-shi-kong-sha-long", name: "卡拉汉时空沙龙", nameEn: "Callahan's Crosstime Saloon"},
+    {id: "lan-bing", name: "蓝冰", nameEn: "Blue Ice"},
+    {id: "liang-zi-bo-shi-zhi-dao", name: "量子博士之岛", nameEn: "Quandry"},
+  ],
 };
 
 export default entry;

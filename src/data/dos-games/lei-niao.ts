@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "feng-chi-dian-che", name: "风驰电掣", nameEn: "Indianapolis 500: The Simulation"},
+    {id: "feng-kuang-sai-che-2", name: "疯狂赛车2", nameEn: "Crazy Cars II"},
+    {id: "he-lan-ren-de-shi-luo-zhi-kuang", name: "荷兰人的失落之矿", nameEn: "The Lost Dutchman Mine"},
+    {id: "hong-se-feng-bao", name: "红色风暴", nameEn: "Red Storm Rising"},
+    {id: "mo-ni-cheng-shi-1989", name: "模拟城市(1989)", nameEn: "SimCity"},
+    {id: "shi-kong-jia-shi-2", name: "失控驾驶2", nameEn: "Fire & Forget II"},
+    {id: "wei-te-zi-you-sai-che", name: "维特自由赛车", nameEn: "Test Drive II: The Duel"},
+    {id: "xue-zhong-chu-ji", name: "雪中出击", nameEn: "Snow Strike"},
+  ],
 };
 
 export default entry;

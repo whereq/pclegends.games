@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bian-jing-bao-zang", name: "边境宝藏", nameEn: "Gateway to the Savage Frontier"},
+    {id: "chao-wei-lai-shao-nv", name: "超未来少女", nameEn: "Dolly"},
+    {id: "de-lu-yi-e-mo-zhi-xin", name: "德鲁伊恶魔之心", nameEn: "Druid: Daemons of the Mind"},
+    {id: "fei-wang-chuan-2", name: "绯王传2", nameEn: "Hiouden - Maou Tachi tono Chikai II"},
+    {id: "hei-an-de-gong-zheng", name: "黑暗的公证", nameEn: "Blind Justice"},
+    {id: "hei-an-tian-shi", name: "黑暗天使", nameEn: "Dark Seraphim"},
+    {id: "lei-jing-ai-deng-shi-jie", name: "雷景:艾登世界"},
+    {id: "lei-nuo-ni-dou-ji-shi-mi-cheng-de-guo-du", name: "雷诺尼都纪事(迷城的国度)", nameEn: "Revival Xanadu"},
+  ],
 };
 
 export default entry;

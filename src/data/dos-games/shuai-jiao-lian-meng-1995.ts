@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-luo-de-wei-jing-ren-2", name: "失落的维京人2", nameEn: "The Lost Vikings 2"},
+    {id: "shi-ti", name: "实体", nameEn: "Entity"},
+    {id: "shi-zi-an-bi-si", name: "狮子安必斯", nameEn: "Abmis the Lion"},
+    {id: "shou-zhao-kuai-da", name: "兽爪快打", nameEn: "Brutal: Paws of Fury"},
+    {id: "shui-guan-ma-li-ao", name: "水管马里奥", nameEn: "Mario Bros."},
+    {id: "si-xing-zhan-jiang", name: "死星战将", nameEn: "Dark Forces"},
+    {id: "tai-ke-zhan-zheng", name: "泰克战争", nameEn: "William Shatner's TekWar"},
+    {id: "tai-kong-bian-fu-da-zhan", name: "太空蝙蝠大战", nameEn: "Invasion of the Mutant Space Bats of Doom"},
+  ],
 };
 
 export default entry;

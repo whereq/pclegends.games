@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "nuo-man-ji-hua-93", name: "诺曼计划93", nameEn: "Nomad"},
+    {id: "ou-zhou-zu-qiu-96", name: "欧洲足球96", nameEn: "Eurochamp 96"},
+    {id: "sen-lin-jiu-huo-yuan", name: "森林救火员", nameEn: "Firestorm"},
+    {id: "sha-mo-yong-shi", name: "沙漠勇士"},
+    {id: "shi-jie-quan-ji-jing-li", name: "世界拳击经理", nameEn: "World Championship Boxing Manager"},
+    {id: "shi-zhong-jian-de-fu-chou", name: "石中剑的复仇", nameEn: "Vengeance of Excalibur"},
+    {id: "shou-xi-zhi-xing-guan", name: "首席执行官", nameEn: "A4 Networks"},
+    {id: "su27-ce-yi-bu-dui", name: "SU27侧翼部队", nameEn: "Su-27 Flanker"},
+  ],
 };
 
 export default entry;

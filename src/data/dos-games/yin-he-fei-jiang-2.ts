@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-ji-mo-shang-ye-ge-ming", name: "世纪末商业革命", nameEn: "The Superme Corporation"},
+    {id: "shi-jie-xun-hui-gong-lu-sai", name: "世界巡回公路赛"},
+    {id: "si-ren-che-sai", name: "四人车赛"},
+    {id: "si-ren-che-sai-sheng-dan-ban", name: "四人车赛圣诞版"},
+    {id: "zhen-shi-zu-qiu", name: "真实足球", nameEn: "VR Soccer '96"},
+    {id: "zhi-ming-che-sai", name: "致命车赛", nameEn: "Fatal Racing"},
+    {id: "zu-qiu-di-guo", name: "足球帝国", nameEn: "Empire Soccer"},
+    {id: "80-nian-kong-zhong-ji-dou", name: "80年空中激斗", nameEn: "Dogfight: 80 Years of Aerial Warfare"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gu-wen-ming-ba-wang-chuan", name: "古文明霸王传", nameEn: "Lord Of Ancient Kingdom"},
+    {id: "sheng-shao-nv-zhan-dui", name: "圣少女战队", nameEn: "Lakers"},
+    {id: "tai-kong-nv-yao", name: "太空女妖"},
+    {id: "mei-nv-quan", name: "美女拳", nameEn: "Handsome"},
+    {id: "yi-ji", name: "艺妓", nameEn: "Geisha"},
+    {id: "feng-xiang-du-fang", name: "蜂箱赌坊", nameEn: "La Colmena"},
+    {id: "hong-se-you-huo", name: "红色诱惑", nameEn: "RED"},
+    {id: "lei-ke-si", name: "雷克斯", nameEn: "Rex Nebular and the Cosmic Gender Bender"},
+  ],
 };
 
 export default entry;

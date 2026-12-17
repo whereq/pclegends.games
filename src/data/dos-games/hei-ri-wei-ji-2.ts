@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-yu-shen-bing-zhu-shen-zu-zhou", name: "异域神兵诸神诅咒"},
+    {id: "yong-shi-chuan-qi", name: "勇士传奇", nameEn: "Legends of Valour"},
+    {id: "yong-zhe-dou-e-long-3", name: "勇者斗恶龙3", nameEn: "Dragon Quest III"},
+    {id: "da-hang-hai-2", name: "大航海2", nameEn: "Uncharted Waters II"},
+    {id: "lu-ding-ji", name: "鹿鼎记", nameEn: "The Deer and the Cauldron"},
+    {id: "mi-gong-luo-ge", name: "迷宫罗格", nameEn: "Forgotten Realms: Dungeon Hack"},
+    {id: "ming-jie-huan-ji", name: "冥界幻姬", nameEn: "GHOST"},
+    {id: "mo-ri-bao-dian", name: "末日宝典"},
+  ],
 };
 
 export default entry;

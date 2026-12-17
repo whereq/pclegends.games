@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhuan-ye-wang-qiu-xun-hui-sai", name: "专业网球巡回赛", nameEn: "Pro Tennis Tour 2"},
+    {id: "1-0-zu-qiu-jing-li", name: "1-0足球经理", nameEn: "One Nil"},
+    {id: "na-si-ka-sai-che-2", name: "纳斯卡赛车2", nameEn: "NASCAR Racing 2"},
+    {id: "3d-zhuo-shang-ti-yu", name: "3D桌上体育", nameEn: "Table Sports"},
+    {id: "tai-wan-mo-ni-xuan-zhan", name: "台湾模拟选战"},
+    {id: "ye-ren-sheng-cun-2", name: "野人生存2", nameEn: "Clonk A.P.E."},
+    {id: "zhong-guo", name: "中国", nameEn: "Everlasting Empire"},
+    {id: "zhong-guo-min-hang", name: "中国民航"},
+  ],
 };
 
 export default entry;

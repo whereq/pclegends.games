@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tong-dao", name: "通道"},
+    {id: "wang-pai-qian-ting-zi-liao-pian", name: "王牌潜艇+资料片", nameEn: "Aces of the Deep"},
+    {id: "xing-qiu-da-zhan-tai-zhan-ji", name: "星球大战钛战机", nameEn: "TIE Fighter"},
+    {id: "xu-ni-gao-er-fu", name: "虚拟高尔夫", nameEn: "Carnoustie Scottish Open Golf Tournament"},
+    {id: "yin-he-fei-jiang-a-man-da", name: "银河飞将阿曼达", nameEn: "Wing Commander Armada"},
+    {id: "yun-shu-da-heng", name: "运输大亨", nameEn: "Transport Tycoon"},
+    {id: "zhan-shu-fei-xing-shi-yan", name: "战术飞行试验", nameEn: "TFX"},
+    {id: "zhi-sheng-xian-shi", name: "智圣鲜师"},
+  ],
 };
 
 export default entry;

@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bao-nu-zhong-jie-zhe", name: "暴怒终结者", nameEn: "The Terminator: Rampage"},
+    {id: "bao-xiao-duo-bi-qiu", name: "爆笑躲避球", nameEn: "Panda Dodgeball"},
+    {id: "bo-si-wang-zi-min-jian-gai-ban", name: "波斯王子民间改版", nameEn: "Prince of Persia"},
+    {id: "bu-lai-ke-zhi-shi-yi-xing-tu-ji", name: "布莱克之石异星突击", nameEn: "Blake Stone: Planet Strike"},
+    {id: "da-li-shui-shou-2", name: "大力水手2", nameEn: "Popeye 2"},
+    {id: "e-meng-3d", name: "噩梦3D"},
+    {id: "feng-shen-bang-ge-dou", name: "封神榜格斗"},
+    {id: "gao-su-lie-ren", name: "高速猎人", nameEn: "Highway Hunter"},
+  ],
 };
 
 export default entry;

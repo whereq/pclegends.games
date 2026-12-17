@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bao-xiao-shui-hu-zhuan", name: "爆笑水浒传", nameEn: "Rhapsody of Bandits"},
+    {id: "zha-dan-chao-ren", name: "炸弹超人", nameEn: "Super Bomberman"},
+    {id: "feng-kuang-da-lu", name: "疯狂大陆", nameEn: "Mega lo Mania"},
+    {id: "kong-zhan-yi-shu", name: "空战艺术", nameEn: "The Ancient Art of War in the Skies"},
+    {id: "te-zhong-bu-dui", name: "特种部队", nameEn: "Special Forces"},
+    {id: "wei-cheng-zheng-ba", name: "微城争霸", nameEn: "Siege"},
+    {id: "wei-cheng-zheng-ba-ying-ban-zi-liao-pian", name: "微城争霸英版+资料片", nameEn: "Siege"},
+    {id: "wei-cheng-zheng-ba-zhan-gou-zhong-wen", name: "微城争霸战狗(中文)", nameEn: "Siege"},
+  ],
 };
 
 export default entry;

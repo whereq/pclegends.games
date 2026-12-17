@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "pi-sa-da-heng", name: "披萨大亨", nameEn: "Pizza Tycoon"},
+    {id: "sai-ma", name: "赛马", nameEn: "Good to Firm"},
+    {id: "shi-jie-da-zhan", name: "世界大战", nameEn: "Evasive Action"},
+    {id: "si-ke-qi-sai", name: "斯科奇赛", nameEn: "Scorcher"},
+    {id: "tai-ping-yang-tu-ji", name: "太平洋突击", nameEn: "Pacific General"},
+    {id: "tong-dao", name: "通道"},
+    {id: "wang-pai-qian-ting-zi-liao-pian", name: "王牌潜艇+资料片", nameEn: "Aces of the Deep"},
+    {id: "xing-qiu-da-zhan-tai-zhan-ji", name: "星球大战钛战机", nameEn: "TIE Fighter"},
+  ],
 };
 
 export default entry;

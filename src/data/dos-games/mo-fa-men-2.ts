@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bing-cheng-chuan-qi-2", name: "冰城传奇2", nameEn: "The Bard's Tale II: The Destiny Knight"},
+    {id: "chuang-shi-ji-5", name: "创世纪5", nameEn: "Ultima V: Worlds of Ultima"},
+    {id: "fei-lun-yong-shi", name: "飞轮勇士", nameEn: "Autoduel"},
+    {id: "feng-xing-zhe", name: "风行者", nameEn: "Windwalker"},
+    {id: "xian-jing-chuan-qi-1", name: "仙境传奇1", nameEn: "Faery Tale Adventure"},
+    {id: "yi-su", name: "伊苏", nameEn: "Ys I"},
+    {id: "you-cheng-bao-zang", name: "幽城宝藏", nameEn: "Hillsfar"},
+    {id: "you-ling-guan", name: "幽灵馆"},
+  ],
 };
 
 export default entry;

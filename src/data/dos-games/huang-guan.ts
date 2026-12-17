@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fei-long-chuan-qi", name: "飞龙传奇"},
+    {id: "fu-xiao-gong-ji", name: "拂晓攻击", nameEn: "Down Raider"},
+    {id: "hao-meng-lian-chuang", name: "好梦连床"},
+    {id: "hei-wu-shi", name: "黑武士", nameEn: "Blade Warrior"},
+    {id: "hui-dao-da-mo-yu", name: "回到大魔域"},
+    {id: "huo-yan-zhi-wang", name: "火焰之王", nameEn: "Fire King"},
+    {id: "mao-he-lao-shu", name: "猫和老鼠", nameEn: "Tom and Jerry"},
+    {id: "mo-deng-yuan-shi-ren", name: "摩登原始人", nameEn: "The Flintstones"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shen-diao-xia-lv", name: "神雕侠侣", nameEn: "The Return of the Condor Heroes"},
+    {id: "ying-xiong-zhan-ji", name: "英雄战记"},
+    {id: "ying-xiong-zhuan-shuo-1", name: "英雄传说1", nameEn: "The Legend of Heroes"},
+    {id: "tian-qing-chuan", name: "天晴传"},
+    {id: "xi-chu-ba-wang", name: "西楚霸王", nameEn: "West King"},
+    {id: "ji-yin-fen-lie", name: "基因分裂", nameEn: "Gene Splicing"},
+    {id: "mo-ri-chuan-shuo", name: "魔日传说"},
+    {id: "pi-li-you-ling-jian", name: "霹雳幽灵剑"},
+  ],
 };
 
 export default entry;

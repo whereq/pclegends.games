@@ -155,6 +155,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-xia-chuang-shi-ji-2", name: "地下创世纪2", nameEn: "Ultima Underworld II: Labyrinth of Worlds"},
+    {id: "feng-chen-san-xia-zhi-jin-jian-shi-zhe", name: "风尘三侠之金剑使者"},
+    {id: "gu-shi-ji-wai-zhuan-ri-wen", name: "古事记外传(日文)", nameEn: "Kamigami no Daichi"},
+    {id: "hei-ri-wei-ji", name: "黑日危机", nameEn: "Dark Sun: Shattered Lands"},
+    {id: "ju-jing-yu-zhou-hao", name: "巨鲸宇宙号", nameEn: "Whale's Voyage"},
+    {id: "luan-shi-fu-mo-lu", name: "乱世伏魔录"},
+    {id: "mo-fa-men-4-xing-yun-zhi-mi", name: "魔法门4星云之谜", nameEn: "Might and Magic IV: Clouds of Xeen"},
+    {id: "mo-jie-zhao-huan", name: "魔界召唤", nameEn: "The Summoning"},
+  ],
 };
 
 export default entry;

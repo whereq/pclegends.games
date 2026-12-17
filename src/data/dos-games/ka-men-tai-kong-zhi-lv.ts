@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "geek-you-xi-ji", name: "GEEK游戏集", nameEn: "The Geekwad: Games of the Galaxy"},
+    {id: "hei-dong-mi-ti", name: "黑洞谜题"},
+    {id: "hei-jie-ke", name: "黑杰克", nameEn: "Blackjack Tutor"},
+    {id: "jin-hua-yu", name: "进化鱼", nameEn: "Elfish"},
+    {id: "kong-long-yi-zhi-wen-da", name: "恐龙益智问答", nameEn: "Dinosaur Adventure 3D"},
+    {id: "mei-nv-zong-yi", name: "美女综艺"},
+    {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
+    {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
+  ],
 };
 
 export default entry;

@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shen-jian-chuan-shuo", name: "神剑传说", nameEn: "Legend of the SWORD II - LIAR"},
+    {id: "shen-mi-zhi-ge", name: "神秘之歌", nameEn: "Mysterious Song"},
+    {id: "shen-yu", name: "神谕", nameEn: "Oracle"},
+    {id: "shou-shi-he-kui-jia", name: "首饰和盔甲", nameEn: "Amulets & Armor"},
+    {id: "shuang-zi-cheng-ming-yun", name: "双子城命运"},
+    {id: "si-hai-mao-xian-jia", name: "四海冒险家"},
+    {id: "si-wang-qi-shi", name: "死亡骑士", nameEn: "Death Knights of Krynn"},
+    {id: "tao-li-di-yu", name: "逃离地狱", nameEn: "Richard & Alan's Escape from Hell"},
+  ],
 };
 
 export default entry;

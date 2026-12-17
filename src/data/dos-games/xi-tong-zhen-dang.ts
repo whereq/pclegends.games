@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sheng-hua-han-jiang", name: "生化悍将", nameEn: "Cyberia"},
+    {id: "tai-la-zhi-huo", name: "泰拉之火"},
+    {id: "wu-hui-de-shi-zi-jun", name: "无悔的十字军", nameEn: "Crusader: No Remorse"},
+    {id: "wu-hui-de-shi-zi-jun-2", name: "无悔的十字军2", nameEn: "Crusader: No Remorse"},
+    {id: "xiao-jing-ling-li-xian", name: "小精灵历险"},
+    {id: "zhi-hui-guan-ji-en-10-min-jian-ban", name: "指挥官基恩10民间版", nameEn: "Commander Keen in Secret of the Oracle"},
+    {id: "chao-ji-xing-chen", name: "超级星尘", nameEn: "Super Stardust 96"},
+    {id: "ji-chao-hao-quan", name: "极超豪拳"},
+  ],
 };
 
 export default entry;

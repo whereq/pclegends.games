@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhe-zhi-mi-gong", name: "折纸迷宫", nameEn: "Origamo"},
+    {id: "zheng-zong-tai-wan-16-zhang-ma-jiang", name: "正宗台湾16张麻将", nameEn: "Taiwan 16brands Mahjong"},
+    {id: "bao-xiao-bao-ling-qiu", name: "爆笑保龄球", nameEn: "Panda Bowling"},
+    {id: "bu-ke-si-yi-de-ji-qi-2", name: "不可思议的机器2", nameEn: "The Incredible Machine 2"},
+    {id: "da-hai-zhan-13", name: "大海战13", nameEn: "Operation Just Because"},
+    {id: "dan-zhu-tai-shi-jie", name: "弹珠台世界", nameEn: "Pinball World"},
+    {id: "fei-zhou-tan-xian", name: "非洲探险", nameEn: "Crazy Adventure in Africa"},
+    {id: "feng-kuang-ke-xue-ji-qi", name: "疯狂科学机器", nameEn: "Wild Science Arcade"},
+  ],
 };
 
 export default entry;

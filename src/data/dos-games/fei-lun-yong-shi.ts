@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuang-shi-ji-4", name: "创世纪4", nameEn: "Ultima IV: Quest of the Avatar"},
+    {id: "mo-fa-men", name: "魔法门", nameEn: "Might and Magic Book One: The Secret of the Inner Sanctum"},
+    {id: "bing-cheng-chuan-qi-2", name: "冰城传奇2", nameEn: "The Bard's Tale II: The Destiny Knight"},
+    {id: "chuang-shi-ji-5", name: "创世纪5", nameEn: "Ultima V: Worlds of Ultima"},
+    {id: "feng-xing-zhe", name: "风行者", nameEn: "Windwalker"},
+    {id: "mo-fa-men-2", name: "魔法门2", nameEn: "Might and Magic II: The Ancient Throne"},
+    {id: "xian-jing-chuan-qi-1", name: "仙境传奇1", nameEn: "Faery Tale Adventure"},
+    {id: "yi-su", name: "伊苏", nameEn: "Ys I"},
+  ],
 };
 
 export default entry;

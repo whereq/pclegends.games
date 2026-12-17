@@ -155,6 +155,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bu-luo", name: "部落", nameEn: "The Horde"},
+    {id: "da-bing-ri-ji", name: "大兵日记"},
+    {id: "di-qiu-wei-gong", name: "地球围攻", nameEn: "Metaltech: Earthsiege"},
+    {id: "di-te-lv-qi-che-da-heng", name: "底特律汽车大亨", nameEn: "Detroit"},
+    {id: "f1-sai-che-1994", name: "F1赛车1994", nameEn: "Formula One"},
+    {id: "f14-zhan-ji", name: "F14战机", nameEn: "Fleet Defender: F-14 Tomcat"},
+    {id: "fei-kong-ting", name: "飞空艇", nameEn: "Zeppelin: Giants of the Sky"},
+    {id: "fu-te-mo-ni-jia-shi", name: "福特模拟驾驶", nameEn: "The Ford Simulator"},
+  ],
 };
 
 export default entry;

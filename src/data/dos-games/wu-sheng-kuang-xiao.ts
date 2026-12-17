@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zan-si-de-tong-ban", name: "赞斯的同伴", nameEn: "The Companions of Xanth"},
+    {id: "jue-di-zhong-shen-de-zu-zhou", name: "绝地-众神的诅咒", nameEn: "Heaven's Dawn"},
+    {id: "ke-xue-xiao-fei-xia", name: "科学小飞侠", nameEn: "Gatchaman"},
+    {id: "shui-hu-ying-xiong-zhuan-zhi-huo-zhi-hun", name: "水浒英雄传之火之魂"},
+    {id: "yi-xing-sou-qi", name: "异星搜奇", nameEn: "The Dig"},
+    {id: "ai-shang-luo-man-shi", name: "哀伤罗曼史"},
+    {id: "lie-hu-zuo-yin-mou", name: "猎户座阴谋", nameEn: "The Orion Conspiracy"},
+    {id: "shuang-zi-xing-chuan-qi-2", name: "双子星传奇2", nameEn: "Twinsen's Odyssey"},
+  ],
 };
 
 export default entry;

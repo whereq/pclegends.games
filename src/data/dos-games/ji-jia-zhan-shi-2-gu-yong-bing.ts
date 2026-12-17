@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hai-jun-chu-ji", name: "海军出击", nameEn: "Navy Strike"},
+    {id: "hai-xia-luo-ge", name: "海下罗格", nameEn: "Sea Rogue"},
+    {id: "hu-xiao-sai-che-2", name: "呼啸赛车2"},
+    {id: "ji-jia-bu-dui", name: "机甲部队", nameEn: "Earthsiege"},
+    {id: "ji-pin-fei-che", name: "极品飞车", nameEn: "Need for Speed"},
+    {id: "ji-zhan-m-xing-yun-2", name: "激战M星云2", nameEn: "Star Control II"},
+    {id: "jian-dao-bu-dui", name: "尖刀部队"},
+    {id: "jiu-jin-shan-jing-che-da-sai", name: "旧金山警车大赛", nameEn: "Cisco Heat"},
+  ],
 };
 
 export default entry;

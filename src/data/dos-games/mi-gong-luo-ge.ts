@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yong-zhe-dou-e-long-3", name: "勇者斗恶龙3", nameEn: "Dragon Quest III"},
+    {id: "da-hang-hai-2", name: "大航海2", nameEn: "Uncharted Waters II"},
+    {id: "hei-ri-wei-ji-2", name: "黑日危机2", nameEn: "Dark Sun: Wake of the Ravager"},
+    {id: "lu-ding-ji", name: "鹿鼎记", nameEn: "The Deer and the Cauldron"},
+    {id: "ming-jie-huan-ji", name: "冥界幻姬", nameEn: "GHOST"},
+    {id: "mo-ri-bao-dian", name: "末日宝典"},
+    {id: "mo-wu-wang", name: "魔武王", nameEn: "Dark Knight Saga"},
+    {id: "mo-yan-feng-yin", name: "魔眼封印", nameEn: "Seal"},
+  ],
 };
 
 export default entry;

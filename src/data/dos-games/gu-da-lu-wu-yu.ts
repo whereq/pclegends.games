@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yan-long-qi-shi-tuan-wai-zhuan", name: "炎龙骑士团外传", nameEn: "Flame Dragon Plus"},
+    {id: "chao-shi-kong-ying-xiong-zhuan-shuo", name: "超时空英雄传说"},
+    {id: "chao-shi-kong-ying-xiong-zhuan-shuo-2", name: "超时空英雄传说2"},
+    {id: "chao-shi-kong-ying-xiong-zhuan-shuo-2sp", name: "超时空英雄传说2SP"},
+    {id: "tian-shi-di-guo-2", name: "天使帝国2", nameEn: "Empire of Angels II"},
+    {id: "san-guo-zhi-xiong-ba-tian-xia", name: "三国志雄霸天下", nameEn: "The Conqueror"},
+    {id: "san-guo-ying-xiong-zhuan", name: "三国英雄传"},
+    {id: "tun-shi-tian-di-3", name: "吞食天地3", nameEn: "Sango 3"},
+  ],
 };
 
 export default entry;

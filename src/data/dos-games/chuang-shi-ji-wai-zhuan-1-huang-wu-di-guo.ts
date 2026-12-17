@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "a-ka-ni-ya-zhi-di-ming-yun-zhi-ren", name: "阿卡尼亚之地命运之刃", nameEn: "Realms of Arkania: Blade of Destiny"},
+    {id: "an-zhi-wen-zhang", name: "暗之纹章", nameEn: "Menzoberranzan"},
+    {id: "mo-fa-gong-zhu", name: "魔法公主", nameEn: "Princess Mononoke Adventure"},
+    {id: "ai-wei-la-2", name: "艾薇拉2", nameEn: "Elvira II: The Jaws of Cerberus"},
+    {id: "yi-zhao-lv-xing-zhe-1", name: "亿兆旅行者1", nameEn: "MegaTraveller 1: The Zhodani Conspiracy"},
+    {id: "ying-xiong-zhuan-shuo-2", name: "英雄传说2", nameEn: "The Legend Of Heroes 2"},
+    {id: "ying-xiong-zhuan-shuo-4", name: "英雄传说4", nameEn: "The Legend Of Heroes 4"},
+    {id: "san-jie-yu-bang-pei-zhi-mi", name: "三界谕：邦沛之迷"},
+  ],
 };
 
 export default entry;

@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "du-li-sai-che-2", name: "独立赛车2", nameEn: "Indianapolis 500: The Simulation"},
+    {id: "feng-kuang-yi-yuan-2", name: "疯狂医院2", nameEn: "Crazy Doctor 2"},
+    {id: "fifa1996", name: "FIFA1996", nameEn: "FIFA International Soccer 96"},
+    {id: "ge-li-qu-2-ma-lu-ying-xiong", name: "隔离区2马路英雄", nameEn: "Road Warrior"},
+    {id: "hong-se-yue-ye-la-li-sai", name: "红色越野拉力赛", nameEn: "Big Red Racing"},
+    {id: "hua-liu-5000", name: "滑流5000", nameEn: "Slipstream 5000"},
+    {id: "hua-xue-chang", name: "滑雪场"},
+    {id: "hui-mie-jing-ji-chang", name: "毁灭竞技场", nameEn: "Destruction Derby"},
+  ],
 };
 
 export default entry;

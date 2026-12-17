@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-dou-zhi-nu", name: "战斗之怒", nameEn: "Battle Wrath"},
+    {id: "zhan-xian-1981", name: "战线1981", nameEn: "Border Zone"},
+    {id: "zhi-ming-tiao-zhan", name: "致命挑战", nameEn: "Fatal Challenge"},
+    {id: "zhi-sheng-ji-jiu-yuan-dui", name: "直升机救援队", nameEn: "Airlift Rescue"},
+    {id: "zhong-jia-ji-shen", name: "重甲机神", nameEn: "Baryon"},
+    {id: "zhong-jie-zhe-2-she-ji-ban", name: "终结者2射击版", nameEn: "Terminator 2: Judgment Day"},
+    {id: "zi-fu-shi-jie-li-xian-ji", name: "字符世界历险记", nameEn: "ZZT"},
+    {id: "zu-qiu-xiao-zi", name: "足球小子", nameEn: "Soccer Kid"},
+  ],
 };
 
 export default entry;

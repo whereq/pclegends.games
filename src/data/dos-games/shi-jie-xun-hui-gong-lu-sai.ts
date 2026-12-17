@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "pc-la-li-sai", name: "PC拉力赛", nameEn: "PC Rally"},
+    {id: "qi-che-da-heng", name: "汽车大亨"},
+    {id: "qu-yu-lve-duo", name: "区域掠夺"},
+    {id: "shi-ji-mo-shang-ye-ge-ming", name: "世纪末商业革命", nameEn: "The Superme Corporation"},
+    {id: "si-ren-che-sai", name: "四人车赛"},
+    {id: "si-ren-che-sai-sheng-dan-ban", name: "四人车赛圣诞版"},
+    {id: "yin-he-fei-jiang-2", name: "银河飞将2", nameEn: "Wing Commander II"},
+    {id: "zhen-shi-zu-qiu", name: "真实足球", nameEn: "VR Soccer '96"},
+  ],
 };
 
 export default entry;

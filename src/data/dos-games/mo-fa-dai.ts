@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-er-zai-cong-lin-3-zheng-jiu-wang-zi", name: "吉尔在丛林3拯救王子", nameEn: "Jill of the Jungle: Jill Saves the Prince"},
+    {id: "ji-xie-xiao-mi-feng", name: "机械小蜜蜂", nameEn: "Galactix"},
+    {id: "kong-zhong-tu-ji-18", name: "空中突击18", nameEn: "18th Airborne"},
+    {id: "luo-ke-ren-3", name: "洛克人3", nameEn: "Mega Man 3"},
+    {id: "ou-zhou-xun-hui-shuai-jiao", name: "欧洲巡回摔角", nameEn: "WWF"},
+    {id: "shuang-jie-long-3", name: "双截龙3", nameEn: "Double Dragon III: The Rosetta Stone"},
+    {id: "song-bao-tong", name: "送报童", nameEn: "Paperboy 2"},
+    {id: "song-shu-ao-si-ka", name: "松鼠奥斯卡", nameEn: "Oscar"},
+  ],
 };
 
 export default entry;

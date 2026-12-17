@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chun-qiu-zheng-ba-chuan-2", name: "春秋争霸传2", nameEn: "Chunqiuzhengbachuan2"},
+    {id: "da-zhan-lve-sp", name: "大战略SP", nameEn: "The World War Commander in Chief"},
+    {id: "duo-qi-da-zhan", name: "夺旗大战", nameEn: "Capture the Flag"},
+    {id: "gang-tie-zhi-lu-1", name: "钢铁之路1", nameEn: "Steel Panthers"},
+    {id: "guo-wang-de-en-ci", name: "国王的恩赐", nameEn: "King's Bounty"},
+    {id: "hai-shang-chuan-qi", name: "海上传奇", nameEn: "Sea Legends"},
+    {id: "kai-sa-da-di-2", name: "凯撒大帝2", nameEn: "Caesar 2"},
+    {id: "mo-fa-men-ying-xiong-wu-di-zhong-wen", name: "魔法门英雄无敌中文", nameEn: "Heroes of Might and Magic"},
+  ],
 };
 
 export default entry;

@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yu-chuan-qi-shi-zhi-yu-yan-zhe-1-1", name: "魔域传奇:石之预言者1.1"},
+    {id: "shen-shi-lu-bei-pan-yu-hui-mie", name: "神示录背叛与毁灭", nameEn: "God Said- Betrayal and Destruction"},
+    {id: "shi-bao", name: "石堡", nameEn: "Stonekeep"},
+    {id: "shou-xiang-shou-wei-zhe", name: "兽乡守卫者", nameEn: "Last Guardian"},
+    {id: "wang-zi-chuan-qi", name: "王子传奇", nameEn: "Romancing Prince"},
+    {id: "xia-ke-you-2", name: "侠客游2", nameEn: "Lunatic Dawn II"},
+    {id: "xin-shi-ji-xing-wang-shi", name: "新世纪兴亡史", nameEn: "Dead Force"},
+    {id: "xuan-yuan-jian-wai-zhuan-feng-zhi-wu", name: "轩辕剑外传枫之舞", nameEn: "Sword of Xuan Yuan II"},
+  ],
 };
 
 export default entry;

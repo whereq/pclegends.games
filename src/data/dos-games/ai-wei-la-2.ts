@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-xia-chuang-shi-ji", name: "地下创世纪", nameEn: "Ultima Underworld: The Stygian Abyss"},
+    {id: "a-ka-ni-ya-zhi-di-ming-yun-zhi-ren", name: "阿卡尼亚之地命运之刃", nameEn: "Realms of Arkania: Blade of Destiny"},
+    {id: "an-zhi-wen-zhang", name: "暗之纹章", nameEn: "Menzoberranzan"},
+    {id: "mo-fa-gong-zhu", name: "魔法公主", nameEn: "Princess Mononoke Adventure"},
+    {id: "chuang-shi-ji-wai-zhuan-1-huang-wu-di-guo", name: "创世纪外传1荒芜帝国", nameEn: "The Savage Empire"},
+    {id: "yi-zhao-lv-xing-zhe-1", name: "亿兆旅行者1", nameEn: "MegaTraveller 1: The Zhodani Conspiracy"},
+    {id: "ying-xiong-zhuan-shuo-2", name: "英雄传说2", nameEn: "The Legend Of Heroes 2"},
+    {id: "ying-xiong-zhuan-shuo-4", name: "英雄传说4", nameEn: "The Legend Of Heroes 4"},
+  ],
 };
 
 export default entry;

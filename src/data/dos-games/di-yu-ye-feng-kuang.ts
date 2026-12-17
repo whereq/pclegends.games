@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "3d-e-luo-si", name: "3D俄罗斯", nameEn: "Welltris"},
+    {id: "bao-shi-mi-zhen", name: "宝石迷阵", nameEn: "Xixit"},
+    {id: "chao-ji-guo-ji-xiang-qi-2", name: "超级国际象棋2", nameEn: "The Complete Chess System II"},
+    {id: "da-hai-zhan", name: "大海战", nameEn: "Battleship"},
+    {id: "du-shen-zhi-zun-zhi-zhan", name: "赌神至尊之战"},
+    {id: "heng-ban-e-luo-si-fang-kuai", name: "横版俄罗斯方块", nameEn: "SideTris"},
+    {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
+    {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
+  ],
 };
 
 export default entry;

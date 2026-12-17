@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jue-jin-zhe-2", name: "掘金者2", nameEn: "Extractors"},
+    {id: "ka-men-shi-kong-zhi-lv", name: "卡门时空之旅", nameEn: "Where in Time Is Carmen Sandiego?"},
+    {id: "ma-ji-zhi-huan", name: "玛吉之环", nameEn: "Rings of the Magi"},
+    {id: "ma-jiang-da-shi", name: "麻将大师", nameEn: "Mahjong Master"},
+    {id: "mang-zhan", name: "盲战", nameEn: "Blind Wars"},
+    {id: "mei-shao-nv-zhan-ji", name: "美少女战记", nameEn: "Beauty Girl"},
+    {id: "mo-dao-da-fu-weng", name: "魔岛大富翁", nameEn: "Evil Island's Richman"},
+    {id: "nv-huang-du-chang", name: "女皇赌场", nameEn: "4 Queens Computer Casino"},
+  ],
 };
 
 export default entry;

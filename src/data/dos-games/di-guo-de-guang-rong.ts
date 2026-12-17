@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ji-da-zhan-lve", name: "超级大战略", nameEn: "Super Great Strategy"},
+    {id: "chu-han-zhi-zheng-2", name: "楚汉之争2", nameEn: "King of Dragonland II"},
+    {id: "chun-qiu-zheng-ba-chuan", name: "春秋争霸传"},
+    {id: "da-zhan-lve", name: "大战略", nameEn: "Battle Commander II - The World War"},
+    {id: "ge-lun-bu-fa-xian-zhi-lv", name: "哥伦布发现之旅"},
+    {id: "guo-tu-zheng-ba", name: "国土争霸"},
+    {id: "hai-dao-da-zhan", name: "海盗大战"},
+    {id: "han-ni-ba", name: "汉尼拔", nameEn: "Hannibal"},
+  ],
 };
 
 export default entry;

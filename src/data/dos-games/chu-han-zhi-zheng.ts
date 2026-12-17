@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "cheng-ji-si-han", name: "成吉思汗", nameEn: "Genghis Khan"},
+    {id: "xin-zhang-zhi-ye-wang", name: "信长之野望", nameEn: "Nobunaga's Ambition"},
+    {id: "tian-xia-yi-tong", name: "天下一统"},
+    {id: "bai-fu-zhang-luo-ma-fang-yu", name: "百夫长罗马防御", nameEn: "Centurion: Defender of Rome"},
+    {id: "gai-shi-long-wang", name: "盖世龙王", nameEn: "Dragon Lord"},
+    {id: "he-zhan-kuang-ren-meng", name: "核战狂人梦", nameEn: "Nuclear War"},
+    {id: "kai-sa-da-di", name: "凯撒大帝", nameEn: "Centurion: Defender of Rome"},
+    {id: "tu-po-2", name: "突破2", nameEn: "Breach 2"},
+  ],
 };
 
 export default entry;

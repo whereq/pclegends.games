@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-zheng-zhi-ren", name: "战争之人", nameEn: "Man of War"},
+    {id: "you-fu-2-shen-hai-zhi-mi-ti", name: "幽浮2深海之谜题", nameEn: "X-COM: Terror from the Deep"},
+    {id: "zhen-bao-te-qian-dui", name: "镇暴特遣队"},
+    {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-4ex", name: "银河英雄传说4EX", nameEn: "Space War Simulation 4 EX"},
+    {id: "zheng-fu-ad1086", name: "征服：AD1086", nameEn: "Conqueror 1086AD"},
+    {id: "shui-hu-zhuan", name: "水浒传", nameEn: "Bandit Kings of Ancient China"},
+    {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
+  ],
 };
 
 export default entry;

@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fei-zhou-tan-xian", name: "非洲探险", nameEn: "Crazy Adventure in Africa"},
+    {id: "feng-kuang-ke-xue-ji-qi", name: "疯狂科学机器", nameEn: "Wild Science Arcade"},
+    {id: "huan-le-xing-fu-ren", name: "欢乐幸福人", nameEn: "Happy Go Lucky"},
+    {id: "ji-yi-ce-yan", name: "记忆测验", nameEn: "Flasher II"},
+    {id: "li-ti-e-luo-si", name: "立体俄罗斯", nameEn: "3-D Pitfall"},
+    {id: "ma-jiang-zheng-ba", name: "麻将争霸"},
+    {id: "mo-gui-tui-xiao-yuan", name: "魔鬼推销员", nameEn: "King of Sales"},
+    {id: "peng-mei-long-zhan-shi", name: "碰美龙战士", nameEn: "Legend of Pong Long Fighter Sunnyna"},
+  ],
 };
 
 export default entry;

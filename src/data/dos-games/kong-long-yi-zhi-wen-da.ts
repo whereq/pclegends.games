@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-dong-mi-ti", name: "黑洞谜题"},
+    {id: "hei-jie-ke", name: "黑杰克", nameEn: "Blackjack Tutor"},
+    {id: "jin-hua-yu", name: "进化鱼", nameEn: "Elfish"},
+    {id: "ka-men-tai-kong-zhi-lv", name: "卡门太空之旅", nameEn: "Carmen Sandiego's Space Chase"},
+    {id: "mei-nv-zong-yi", name: "美女综艺"},
+    {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
+    {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
+    {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
+  ],
 };
 
 export default entry;

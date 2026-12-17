@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "san-guo-zhi-1", name: "三国志1", nameEn: "Romance of the Three Kingdoms"},
+    {id: "san-guo-zhi-5-jia-qiang-ban", name: "三国志5加强版", nameEn: "Romance of the Three Kingdoms V"},
+    {id: "san-guo-zhi-v", name: "三国志V"},
+    {id: "san-guo-zhi-v-wei-li-jia-qiang-ban", name: "三国志V 威力加强版"},
+    {id: "shi-zi-jun-quan-li-zhi-zhan", name: "十字军权利之战", nameEn: "Crusade"},
+    {id: "si-da-lin-ge-lei", name: "斯大林格勒", nameEn: "Stalingrad"},
+    {id: "tie-jia-zhan-jian", name: "铁甲战舰", nameEn: "ATRA"},
+    {id: "tie-xue-lian-meng-si-wang-you-xi", name: "铁血联盟死亡游戏", nameEn: "Jagged Alliance: Deadly Games"},
+  ],
 };
 
 export default entry;

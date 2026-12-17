@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "si-wang-zhi-men", name: "死亡之门", nameEn: "Daemon's Gate"},
+    {id: "tian-di-wu-yong", name: "天地无用", nameEn: "TENCHIMUYO!RYO-OHKI"},
+    {id: "xian-suo", name: "线索", nameEn: "The Clue!"},
+    {id: "xiao-fei-xia", name: "小飞侠", nameEn: "Peter Pan"},
+    {id: "chu-liu-xiang-chuan-qi", name: "楚留香传奇"},
+    {id: "di-13-zhi-ju", name: "第13支局", nameEn: "Bureau 13"},
+    {id: "di-wu-ge-huo-qiang-shou", name: "第五个火枪手", nameEn: "The Fifth Musketeer"},
+    {id: "guan-jian-ren-wu", name: "关键任务", nameEn: "Mission Critical"},
+  ],
 };
 
 export default entry;

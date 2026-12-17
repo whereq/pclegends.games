@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
+    {id: "feng-kuang-shuang-xiang-pao", name: "疯狂双响炮", nameEn: "Crazy Bomber"},
+    {id: "luo-si-ma-li-de-zhan-bu-wu", name: "罗斯玛丽的占卜屋", nameEn: "Rosemary West's House of Fortunes"},
+    {id: "shen-mi-bo-wu-guan", name: "神秘博物馆", nameEn: "Mystery at the Museums"},
+    {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
+    {id: "e-luo-si-pin-pan", name: "俄罗斯拼盘", nameEn: "Russian 6 Pak"},
+    {id: "guo-ji-xiang-qi-mo-ri-shen-pan-ban", name: "国际象棋末日审判版"},
+    {id: "ke-lai-de-fu-chou", name: "克莱德复仇", nameEn: "Clyde's Revenge"},
+  ],
 };
 
 export default entry;

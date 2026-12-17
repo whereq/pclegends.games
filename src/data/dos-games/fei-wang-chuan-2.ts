@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "a-man-ni-si-chuan-shuo-3", name: "阿曼尼斯传说3", nameEn: "Amaranth III"},
+    {id: "bian-jing-bao-zang", name: "边境宝藏", nameEn: "Gateway to the Savage Frontier"},
+    {id: "chao-wei-lai-shao-nv", name: "超未来少女", nameEn: "Dolly"},
+    {id: "de-lu-yi-e-mo-zhi-xin", name: "德鲁伊恶魔之心", nameEn: "Druid: Daemons of the Mind"},
+    {id: "feng-zi", name: "疯子", nameEn: "Madman"},
+    {id: "hei-an-de-gong-zheng", name: "黑暗的公证", nameEn: "Blind Justice"},
+    {id: "hei-an-tian-shi", name: "黑暗天使", nameEn: "Dark Seraphim"},
+    {id: "lei-jing-ai-deng-shi-jie", name: "雷景:艾登世界"},
+  ],
 };
 
 export default entry;

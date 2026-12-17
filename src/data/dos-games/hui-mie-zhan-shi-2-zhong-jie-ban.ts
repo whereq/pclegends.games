@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "huang-man-yong-shi-ge-dou", name: "荒蛮勇士格斗", nameEn: "Savage Warriors"},
+    {id: "hui-mie-gong-jue-1", name: "毁灭公爵1", nameEn: "Duke Nukem"},
+    {id: "hui-mie-gong-jue-3d", name: "毁灭公爵3D", nameEn: "Duke Nukem 3D"},
+    {id: "hui-mie-zhan-ji", name: "毁灭战机", nameEn: "Ravage"},
+    {id: "hun-dun-ji-jia-1", name: "混沌机甲1", nameEn: "Bedlam"},
+    {id: "hun-dun-zhi-di", name: "混沌之地", nameEn: "Realms of Chaos"},
+    {id: "huo-jian-shou", name: "火箭手", nameEn: "The Rocketeer"},
+    {id: "huo-xian-jiao-cha", name: "火线交叉", nameEn: "Strife"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yin-di-an-na-qiong-si-ya-te-lan-di-si", name: "印第安那琼斯亚特兰蒂斯", nameEn: "Indiana Jones and the Fate of Atlantis"},
+    {id: "zhong-guo-zhi-xin", name: "中国之心", nameEn: "Heart of China"},
+    {id: "e-mo-jin-di", name: "恶魔禁地", nameEn: "Veil of Darkness"},
+    {id: "hou-dao-xiao-ying-xiong-2", name: "猴岛小英雄2", nameEn: "Monkey Island 2"},
+    {id: "yi-gong-de-jia-qi", name: "伊贡的假期", nameEn: "Igor: Objective Uikokahonia"},
+    {id: "yu-zhou-chuan-qi-7", name: "宇宙传奇7", nameEn: "Space Quest V"},
+    {id: "zhi-huan-wang-2", name: "指环王2", nameEn: "The Lord of the Rings, Volume Two: The Two Towers"},
+    {id: "ai-di-si-mo-fa-da-mao-xian", name: "艾蒂丝魔法大冒险", nameEn: "Adith the forgotten alchemy"},
+  ],
 };
 
 export default entry;

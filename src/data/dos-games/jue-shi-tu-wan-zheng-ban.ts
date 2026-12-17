@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "jue-shi-tu", name: "爵士兔", nameEn: "Jazz Jackrabbit"},
+    {id: "jue-shi-tu-guang-die-zeng-qiang-ban", name: "爵士兔:光碟增强版"},
+    {id: "jue-shi-tu-jia-ri-tu-94", name: "爵士兔:假日兔94"},
+    {id: "jue-shi-tu-jia-ri-tu-95", name: "爵士兔:假日兔95"},
+    {id: "ke-xue-guai-ren", name: "科学怪人", nameEn: "Frankenstein"},
+    {id: "lan-chong-da-zhan", name: "懒虫大战", nameEn: "H.U.R.L."},
+    {id: "lei-dian", name: "雷电", nameEn: "Raiden"},
+    {id: "meng-long-zhan-ji", name: "猛龙战机", nameEn: "Raptor"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yi-xing-ba-gong", name: "异形巴贡", nameEn: "Bargon Attack"},
+    {id: "tu-ying-yi-an", name: "秃鹰疑案", nameEn: "The Case of the Cautious Condor"},
+    {id: "yi-xing-shi-jian", name: "异形事件", nameEn: "Alien Incident"},
+    {id: "zan-si-de-tong-ban", name: "赞斯的同伴", nameEn: "The Companions of Xanth"},
+    {id: "ke-xue-xiao-fei-xia", name: "科学小飞侠", nameEn: "Gatchaman"},
+    {id: "shui-hu-ying-xiong-zhuan-zhi-huo-zhi-hun", name: "水浒英雄传之火之魂"},
+    {id: "wu-sheng-kuang-xiao", name: "无声狂啸", nameEn: "I Have No Mouth, and I Must Scream"},
+    {id: "yi-xing-sou-qi", name: "异星搜奇", nameEn: "The Dig"},
+  ],
 };
 
 export default entry;

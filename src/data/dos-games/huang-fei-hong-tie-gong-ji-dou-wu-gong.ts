@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hua-lun-xiao-zi", name: "滑轮小子", nameEn: "Rolling Ronny"},
+    {id: "hua-lun-xiao-zi-2", name: "滑轮小子2", nameEn: "Rolling Ronny 2"},
+    {id: "huan-xiang-huo-yan", name: "幻想火焰", nameEn: "Illusion Blaze"},
+    {id: "huan-xiang-lei-dian", name: "幻象雷电", nameEn: "Mirage Thunder"},
+    {id: "huang-man-yong-shi-ge-dou", name: "荒蛮勇士格斗", nameEn: "Savage Warriors"},
+    {id: "hui-mie-gong-jue-1", name: "毁灭公爵1", nameEn: "Duke Nukem"},
+    {id: "hui-mie-gong-jue-3d", name: "毁灭公爵3D", nameEn: "Duke Nukem 3D"},
+    {id: "hui-mie-zhan-ji", name: "毁灭战机", nameEn: "Ravage"},
+  ],
 };
 
 export default entry;

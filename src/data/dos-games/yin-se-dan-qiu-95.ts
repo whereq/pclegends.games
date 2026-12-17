@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shui-jing-mi-gong", name: "水晶迷宫", nameEn: "Crystal Maze"},
+    {id: "xi-yi-chao-ren", name: "蜥蜴超人", nameEn: "L-Man"},
+    {id: "xiao-yuan-da-fu-weng", name: "校园大富翁"},
+    {id: "xiong-mao-da-jin-ji", name: "熊猫大进击", nameEn: "Panda- Go Home!"},
+    {id: "zheng-fen-duo-miao", name: "争分夺秒", nameEn: "Clockwiser"},
+    {id: "zui-e-ke-xing", name: "罪恶克星", nameEn: "Crime Fighter"},
+    {id: "3d-e-luo-si", name: "3D俄罗斯", nameEn: "Welltris"},
+    {id: "bao-shi-mi-zhen", name: "宝石迷阵", nameEn: "Xixit"},
+  ],
 };
 
 export default entry;

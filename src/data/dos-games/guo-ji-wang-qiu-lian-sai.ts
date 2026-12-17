@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fei-kong-ting", name: "飞空艇", nameEn: "Zeppelin: Giants of the Sky"},
+    {id: "fu-te-mo-ni-jia-shi", name: "福特模拟驾驶", nameEn: "The Ford Simulator"},
+    {id: "gang-tie-zhi-quan", name: "钢铁之拳", nameEn: "Armored Fist"},
+    {id: "ge-li-qu-1", name: "隔离区1", nameEn: "Quarantine"},
+    {id: "hong-se-nan-jue", name: "红色男爵", nameEn: "Red Baron"},
+    {id: "ji-qing-zu-qiu", name: "激情足球", nameEn: "GOAL!"},
+    {id: "ji-zhan-wang-luo", name: "机战网络", nameEn: "BattleDrome"},
+    {id: "ka-nai-ji-ren-sheng-zhi-nan", name: "卡耐鸡人生指南", nameEn: "The Designer of Life"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "an-qi-zhu-luo-ji", name: "暗棋侏罗纪", nameEn: "Jurassic Chess"},
+    {id: "bao-xiao-san-guo-zhi", name: "爆笑三国志"},
+    {id: "feng-kuang-xiao-lv-shu", name: "疯狂小旅鼠", nameEn: "Lemmings"},
+    {id: "feng-kuang-xiao-lv-shu-3", name: "疯狂小旅鼠3", nameEn: "Lemmings 3: The Lemmings Chronicles"},
+    {id: "da-fu-weng-cheng-shi-ying-xiong", name: "大富翁城市英雄"},
+    {id: "da-fu-weng-1", name: "大富翁1", nameEn: "Richman"},
+    {id: "bao-xiao-shui-hu-zhuan", name: "爆笑水浒传", nameEn: "Rhapsody of Bandits"},
+    {id: "zha-dan-chao-ren", name: "炸弹超人", nameEn: "Super Bomberman"},
+  ],
 };
 
 export default entry;

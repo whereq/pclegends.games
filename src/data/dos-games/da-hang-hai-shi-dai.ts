@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yin-he-di-guo-chuan", name: "银河帝国传", nameEn: "The History of the Empires of the Milky Way"},
+    {id: "yin-he-feng-bao", name: "银河风暴", nameEn: "Renegade Legion: Interceptor"},
+    {id: "zhan-jia-yue-ying-fu-chou", name: "战甲:月鹰复仇"},
+    {id: "zhan-shen", name: "战神", nameEn: "Warlords"},
+    {id: "gang-tie-ling-zhu", name: "钢铁领主", nameEn: "Iron Lord"},
+    {id: "ke-li-mu-lin-gong-wei-ji", name: "克里姆林宫危机", nameEn: "Crisis in the Kremlin"},
+    {id: "luo-en-qi-shi", name: "罗恩骑士", nameEn: "Rohan"},
+    {id: "san-guo-yan-yi", name: "三国演义", nameEn: "The Rising Dynasty"},
+  ],
 };
 
 export default entry;

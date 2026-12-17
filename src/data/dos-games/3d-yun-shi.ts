@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhen-ren-kuai-da-3", name: "真人快打3", nameEn: "Mortal Kombat 3"},
+    {id: "zhi-guan-bei-guan-lan-da-sai", name: "智冠杯灌篮大赛"},
+    {id: "zhong-ji-kuai-da", name: "终极快打", nameEn: "Ultimate Body Blows"},
+    {id: "zuo-luo", name: "佐罗", nameEn: "Zorro"},
+    {id: "3d-zha-dan-ren", name: "3D炸弹人", nameEn: "3D Bomber"},
+    {id: "66-qu", name: "66区", nameEn: "Zone 66"},
+    {id: "an-ya-zhan-ji", name: "安雅战机", nameEn: "Arya Vaiv"},
+    {id: "ao-ni-da-zuo-zhan-2", name: "奥尼大作战2", nameEn: "Arnie 2"},
+  ],
 };
 
 export default entry;

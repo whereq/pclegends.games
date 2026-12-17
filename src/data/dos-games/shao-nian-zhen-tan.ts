@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-wu-ge-huo-qiang-shou", name: "第五个火枪手", nameEn: "The Fifth Musketeer"},
+    {id: "guan-jian-ren-wu", name: "关键任务", nameEn: "Mission Critical"},
+    {id: "kai-tang-shou-jie-ke", name: "开膛手杰克", nameEn: "Ripper"},
+    {id: "nan-ji-bing-guai", name: "南极冰怪", nameEn: "Call of Cthulhu- Prisoner of Ice"},
+    {id: "shi-kong-bei-lun", name: "时空悖论", nameEn: "Time Paradox"},
+    {id: "bian-tai-sha-shou", name: "变态杀手", nameEn: "Psycho Killer"},
+    {id: "bu-gei-tang-jiu-dao-dan", name: "不给糖就捣蛋", nameEn: "Trick or Treat"},
+    {id: "chao-ji-ying-xiong-lian-meng", name: "超级英雄联盟", nameEn: "Superhero League of Hoboken"},
+  ],
 };
 
 export default entry;

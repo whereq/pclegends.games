@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yu-zhou-wang-pai-2", name: "宇宙王牌2", nameEn: "Space Ace II"},
+    {id: "yuan-shi-yun-shu-ji", name: "原始运输机", nameEn: "Ugh!"},
+    {id: "zhan-cao-chu-gen", name: "斩草除根", nameEn: "Eradicator"},
+    {id: "zhan-dou-zhi-nu", name: "战斗之怒", nameEn: "Battle Wrath"},
+    {id: "zhi-ming-tiao-zhan", name: "致命挑战", nameEn: "Fatal Challenge"},
+    {id: "zhi-sheng-ji-jiu-yuan-dui", name: "直升机救援队", nameEn: "Airlift Rescue"},
+    {id: "zhi-sheng-ji-sou-di-ji", name: "直升机搜敌记", nameEn: "Seek and Destroy"},
+    {id: "zhong-jia-ji-shen", name: "重甲机神", nameEn: "Baryon"},
+  ],
 };
 
 export default entry;

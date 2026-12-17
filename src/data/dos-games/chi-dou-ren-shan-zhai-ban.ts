@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shang-hai-ma-jiang-jie-long", name: "上海麻将接龙", nameEn: "Shanghai II: Dragon's Eye"},
+    {id: "yuan-zi-tui-xiang-zi", name: "原子推箱子", nameEn: "Atomix"},
+    {id: "zhan-qi-2-zhong-guo-xiang-qi", name: "战棋2-中国象棋", nameEn: "Battle Chess 2"},
+    {id: "chao-ji-e-luo-si-fang-kuai", name: "超级俄罗斯方块", nameEn: "Super Tetris"},
+    {id: "dvorak-da-zi", name: "Dvorak打字", nameEn: "Dvorak on Typing"},
+    {id: "ka-men-mei-guo-shi-kong-zhi-lv", name: "卡门美国时空之旅", nameEn: "Where in Time and America Is Carmen Sandiego?"},
+    {id: "qi-pu-si-de-tiao-zhan", name: "其普斯的挑战", nameEn: "Chip's Challenge"},
+    {id: "si-chuan-sheng-2", name: "四川省2", nameEn: "Sichuan Province"},
+  ],
 };
 
 export default entry;

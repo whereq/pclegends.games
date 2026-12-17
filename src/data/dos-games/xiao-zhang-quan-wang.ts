@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
+    {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
+    {id: "xi-yang-feng-shen-bang", name: "西洋封神榜", nameEn: "Gods"},
+    {id: "xiao-gui-dang-jia", name: "小鬼当家", nameEn: "Home Alone"},
+    {id: "xin-pu-sen-yi-jia", name: "辛普森一家", nameEn: "The Simpsons: The Arcade Game"},
+    {id: "yu-yan-wei-jin-zhi-zi", name: "预言维金之子", nameEn: "Prophecy I: The Viking Child"},
+    {id: "zhi-hui-guan-ji-en-6", name: "指挥官基恩6", nameEn: "Commander Keen 6"},
+    {id: "a-ka-te-zi", name: "阿卡特兹", nameEn: "Alcatraz"},
+  ],
 };
 
 export default entry;

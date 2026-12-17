@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "biao-che-xiao-zi", name: "飚车小子"},
+    {id: "bo-bi-jiao-ni-guo-ji-xiang-qi", name: "博比教你国际象棋", nameEn: "Bobby Fischer Teaches Chess"},
+    {id: "chi-dou-ren-shi-kong-zhi-lv", name: "吃豆人时空之旅", nameEn: "Pac-in-Time"},
+    {id: "fu-jia-tian-xia", name: "富甲天下", nameEn: "The Millionaire of Three Kingdoms"},
+    {id: "jue-jin-zhe", name: "掘金者", nameEn: "Diggers"},
+    {id: "lei-shen", name: "雷神", nameEn: "God of Thunder"},
+    {id: "mei-nv-zhong-jie-zhe", name: "美女终结者", nameEn: "LOVE"},
+    {id: "pu-ke-ju-le-bu", name: "扑克俱乐部"},
+  ],
 };
 
 export default entry;

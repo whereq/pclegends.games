@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wan-pi-xiao-jing-ling-2", name: "顽皮小精灵2", nameEn: "Gobliins 2"},
+    {id: "bei-lian-hu-sha-ren-shi-jian", name: "悲恋湖杀人事件", nameEn: "Sad Lake"},
+    {id: "wan-pi-xiao-jing-ling-3", name: "顽皮小精灵3", nameEn: "Goblins 3"},
+    {id: "sha-qiu-mo-bao-guang-die-ban", name: "沙丘魔堡光碟版", nameEn: "Dune"},
+    {id: "rong-yao-zhi-lu-1", name: "荣耀之路1", nameEn: "Quest for Glory I: So You Want To Be A Hero"},
+    {id: "rong-yao-zhi-lu-3", name: "荣耀之路3", nameEn: "Quest for Glory III: Wages of War"},
+    {id: "she-diao-ying-xiong-zhuan", name: "射雕英雄传", nameEn: "The Legend of the Condor Heroes"},
+    {id: "rong-yao-zhi-lu-4", name: "荣耀之路4", nameEn: "Quest for Glory IV: Shadows of Darkness"},
+  ],
 };
 
 export default entry;

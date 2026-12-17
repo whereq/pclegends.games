@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "gao-lu-ying-xiong-zhuan", name: "高卢英雄传", nameEn: "Asterix at the Olympic Games"},
+    {id: "ge-dou-guo-du-sha-lu", name: "格斗:过度杀戮"},
+    {id: "gu-dan-qiang-shou", name: "孤胆枪手"},
+    {id: "hui-mie-tan-ke", name: "毁灭坦克", nameEn: "Mass Destruction"},
+    {id: "hun-zhan-zhi-yi", name: "混战之翼", nameEn: "Wings"},
+    {id: "ka-tong-kuai-da-sp", name: "卡通快打SP"},
+    {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
+    {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
+  ],
 };
 
 export default entry;

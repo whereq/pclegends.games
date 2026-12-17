@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-zheng-zhi-dao-1993", name: "战争之岛1993", nameEn: "Battle Isle 2"},
+    {id: "fei-ying-qi-shi", name: "飞鹰骑士", nameEn: "Eagle Knight"},
+    {id: "guang-ming-zhan-shi", name: "光明战史", nameEn: "Dragon Force"},
+    {id: "jing-ling-huan-jie", name: "精灵幻界"},
+    {id: "sheng-shao-nv-zhan-dui-2", name: "圣少女战队2", nameEn: "Lakers 2"},
+    {id: "chuang-shi-ji-shen", name: "创世机神", nameEn: "Cyber Guardian"},
+    {id: "kong-long-shi-ji", name: "恐龙世纪"},
+    {id: "lie-yan-gang-lang-chuan", name: "烈焰钢狼传", nameEn: "Metal Wolf"},
+  ],
 };
 
 export default entry;

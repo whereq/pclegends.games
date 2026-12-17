@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "huo-yan-zhi-wang", name: "火焰之王", nameEn: "Fire King"},
+    {id: "mao-he-lao-shu", name: "猫和老鼠", nameEn: "Tom and Jerry"},
+    {id: "mo-deng-yuan-shi-ren", name: "摩登原始人", nameEn: "The Flintstones"},
+    {id: "mo-jing-chuan-shuo", name: "魔境传说", nameEn: "Rastan"},
+    {id: "nu-zhi-ji-yi", name: "怒之机翼", nameEn: "Wings of Fury"},
+    {id: "qi-xing-mo-fa-shi", name: "七星魔法使", nameEn: "Sorcerian"},
+    {id: "ren", name: "忍", nameEn: "Shinobi"},
+    {id: "ren-zhe-shen-gui", name: "忍者神龟", nameEn: "Teenage Mutant Ninja Turtles"},
+  ],
 };
 
 export default entry;

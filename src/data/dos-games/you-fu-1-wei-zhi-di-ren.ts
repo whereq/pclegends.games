@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xuan-ju-feng-yun", name: "选举风云"},
+    {id: "ya-se-wang-hao-hua-ban", name: "亚瑟王豪华版", nameEn: "King Arthur's K.O.R.T."},
+    {id: "yi-xing-yi-ji", name: "异星遗迹", nameEn: "Alien Legacy"},
+    {id: "ying-lun-ba-zhu", name: "英伦霸主", nameEn: "Lords of the Realm"},
+    {id: "zhan-shen-2", name: "战神2", nameEn: "Warlords II"},
+    {id: "zhan-zheng-wang-guo", name: "战争王国", nameEn: "Kingdom at War"},
+    {id: "zhi-min-di-guo", name: "殖民帝国", nameEn: "Sid Meier's Colonization"},
+    {id: "zhong-yang-qing-bao-ju", name: "中央情报局", nameEn: "Central Intelligence"},
+  ],
 };
 
 export default entry;

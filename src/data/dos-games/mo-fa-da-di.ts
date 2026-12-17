@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "kua-yue-xing-xing", name: "跨越行星", nameEn: "Star Reach"},
+    {id: "lan-mo-ji-ni-xun-hui-sai", name: "蓝莫吉尼巡回赛"},
+    {id: "lei-tai-mei-shao-nv-3-tian-shi-shuai-jiao-3", name: "擂台美少女3/天使摔角3"},
+    {id: "li-ming-te-jing", name: "黎明特警", nameEn: "Dawn Patrol"},
+    {id: "mo-ni-dong-wu-yuan", name: "模拟动物园", nameEn: "Zoo Simulation"},
+    {id: "mo-ni-nong-chang", name: "模拟农场", nameEn: "Sim Farm"},
+    {id: "mo-ni-wei-sheng", name: "模拟卫生", nameEn: "Health"},
+    {id: "nong-nu-cheng-shi", name: "农奴城市", nameEn: "Serf City: Life is Feudal"},
+  ],
 };
 
 export default entry;

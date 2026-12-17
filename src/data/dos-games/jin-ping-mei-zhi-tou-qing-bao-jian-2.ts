@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhuan-xiao-sheng", name: "转校生", nameEn: "Tenkou"},
+    {id: "zhuan-xiao-sheng-tian-shi-men-de-wu-hou", name: "转校生-天使们的午后"},
+    {id: "yes-hg", name: "YES！HG", nameEn: "YES!HG"},
+    {id: "ying-hua-de-ji-jie", name: "樱花的季节"},
+    {id: "zu-ye-lv-xing", name: "卒业旅行"},
+    {id: "guan-neng-xi-jiao", name: "官能习教"},
+    {id: "tian-can-bian", name: "天蚕变", nameEn: "Silk"},
+    {id: "ai-zhi-wu-yu", name: "爱之物语", nameEn: "Invitation from Fantastic Stories"},
+  ],
 };
 
 export default entry;

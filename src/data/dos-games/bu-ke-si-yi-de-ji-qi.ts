@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "dvorak-da-zi", name: "Dvorak打字", nameEn: "Dvorak on Typing"},
+    {id: "ka-men-mei-guo-shi-kong-zhi-lv", name: "卡门美国时空之旅", nameEn: "Where in Time and America Is Carmen Sandiego?"},
+    {id: "qi-pu-si-de-tiao-zhan", name: "其普斯的挑战", nameEn: "Chip's Challenge"},
+    {id: "si-chuan-sheng-2", name: "四川省2", nameEn: "Sichuan Province"},
+    {id: "chi-lun-you-xi", name: "齿轮游戏", nameEn: "Gear"},
+    {id: "chu-da-di-2", name: "锄大地2", nameEn: "Spade 2"},
+    {id: "fei-die-ren-wu", name: "飞碟任务", nameEn: "Mission: UFO"},
+    {id: "hai-yang-duo-mi-nuo", name: "海洋多米诺"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuan-shuo-yong-shi", name: "传说勇士", nameEn: "Warriors of Legend"},
+    {id: "gang-tie-xin-tiao", name: "钢铁信条", nameEn: "Disciples of Steel"},
+    {id: "gu-yong-zhi-qiang", name: "雇佣之枪", nameEn: "Hired Guns"},
+    {id: "gui-ma-xiao-ying-xiong", name: "鬼马小英雄", nameEn: "Monk"},
+    {id: "jue-dai-shuang-jiao", name: "绝代双骄", nameEn: "The Proud Twins"},
+    {id: "kuang-long-chuan", name: "狂龙传", nameEn: "Mad Dragon Story"},
+    {id: "li-ming-tie-zhen", name: "黎明铁砧", nameEn: "Anvil of Dawn"},
+    {id: "liu-bo-wen-chuan-qi", name: "刘伯温传奇"},
+  ],
 };
 
 export default entry;

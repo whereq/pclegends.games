@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shuai-jiao-lian-meng-1995", name: "摔角联盟1995", nameEn: "WWF WrestleMania: The Arcade Game"},
+    {id: "shui-guan-ma-li-ao", name: "水管马里奥", nameEn: "Mario Bros."},
+    {id: "si-xing-zhan-jiang", name: "死星战将", nameEn: "Dark Forces"},
+    {id: "tai-ke-zhan-zheng", name: "泰克战争", nameEn: "William Shatner's TekWar"},
+    {id: "tai-kong-yong-shi-shu", name: "太空勇士鼠", nameEn: "Galactic Warrior Rats"},
+    {id: "tan-yu-su-qiu", name: "贪欲诉求", nameEn: "In Pursuit of Greed"},
+    {id: "te-gong-gai-zhi-hui-mie-shui-jing", name: "特工盖之毁灭水晶", nameEn: "Guy Spy"},
+    {id: "ti-er-zhan-ji", name: "提尔战机", nameEn: "Tyrian"},
+  ],
 };
 
 export default entry;

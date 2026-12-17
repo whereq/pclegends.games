@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shang-di-ye-feng-kuang", name: "上帝也疯狂", nameEn: "Populous"},
+    {id: "te-zhong-bu-dui", name: "特种部队", nameEn: "Special Forces"},
+    {id: "wei-cheng-zheng-ba", name: "微城争霸", nameEn: "Siege"},
+    {id: "wei-cheng-zheng-ba-ying-ban-zi-liao-pian", name: "微城争霸英版+资料片", nameEn: "Siege"},
+    {id: "shi-mian-mai-fu", name: "十面埋伏", nameEn: "Ambush at Sorinor"},
+    {id: "gong-ren-wu-yu", name: "工人物语", nameEn: "The Settlers"},
+    {id: "si-wang-ju-chang", name: "死亡剧场", nameEn: "Theatre of Death"},
+    {id: "zhan-chong", name: "战虫", nameEn: "Battle Bugs"},
+  ],
 };
 
 export default entry;

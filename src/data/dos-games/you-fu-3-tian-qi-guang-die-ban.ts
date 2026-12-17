@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xing-ji-lian-meng", name: "星际联盟", nameEn: "Fragile Allegiance"},
+    {id: "xing-ji-tong-zhi-zhe", name: "星际统治者", nameEn: "Imperium Galactica"},
+    {id: "yin-he-ba-zhu-2", name: "银河霸主2", nameEn: "Master of Orion II"},
+    {id: "ying-lun-ba-zhu-2-zi-liao-pian", name: "英伦霸主2+资料片", nameEn: "Lords of the Realm 2"},
+    {id: "zhan-dou-qi-si", name: "战斗起司", nameEn: "Battle Cheese"},
+    {id: "zhan-guo-shi-dai", name: "战国时代"},
+    {id: "zhan-li-pin", name: "战利品", nameEn: "Conquestador"},
+    {id: "zhan-shen-2-hao-hua-ban", name: "战神2豪华版", nameEn: "Warlords II"},
+  ],
 };
 
 export default entry;

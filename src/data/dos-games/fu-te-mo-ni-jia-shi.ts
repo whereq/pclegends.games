@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "dong-zuo-zu-qiu", name: "动作足球"},
+    {id: "f1-sai-che-1994", name: "F1赛车1994", nameEn: "Formula One"},
+    {id: "f14-zhan-ji", name: "F14战机", nameEn: "Fleet Defender: F-14 Tomcat"},
+    {id: "fei-kong-ting", name: "飞空艇", nameEn: "Zeppelin: Giants of the Sky"},
+    {id: "gang-tie-zhi-quan", name: "钢铁之拳", nameEn: "Armored Fist"},
+    {id: "ge-li-qu-1", name: "隔离区1", nameEn: "Quarantine"},
+    {id: "guo-ji-wang-qiu-lian-sai", name: "国际网球联赛"},
+    {id: "hong-se-nan-jue", name: "红色男爵", nameEn: "Red Baron"},
+  ],
 };
 
 export default entry;

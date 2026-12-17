@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sheng-shao-nv-zhan-dui-3", name: "圣少女战队3", nameEn: "Lakers 3"},
+    {id: "te-qin-ji-jia-dui-2-zeng-qiang-ban", name: "特勤机甲队2增强版", nameEn: "Power Dolls 2"},
+    {id: "tie-jia-shen-bing", name: "铁甲神兵", nameEn: "Full Metal Jacket"},
+    {id: "yi-xing-tu-ji", name: "异星突击", nameEn: "Galaxy Commando"},
+    {id: "yong-bing-2-tu-ji-bu-dui", name: "佣兵2突击部队", nameEn: "Strike Squad"},
+    {id: "yu-zhou-shi-zi-jun", name: "宇宙十字军", nameEn: "Space Crusade"},
+    {id: "zhong-ji-ren-wu", name: "终极任务", nameEn: "Ultimate mission"},
+    {id: "chi-tian-zhi-yi", name: "炽天之翼", nameEn: "Fire Wing- The Endless Legend"},
+  ],
 };
 
 export default entry;

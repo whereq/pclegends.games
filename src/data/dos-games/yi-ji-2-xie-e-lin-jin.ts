@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xuan-yuan-jian-wai-zhuan-feng-zhi-wu-2", name: "轩辕剑外传：枫之舞", nameEn: "Sword of Xuan Yuan II"},
+    {id: "xue-shi-ai-ren-chuan-qi", name: "血石矮人传奇", nameEn: "Bloodstone: An Epic Dwarven Tale"},
+    {id: "yi-ci-yuan-zhi-lv", name: "异次元之旅"},
+    {id: "yi-ji-1-si-wang-shou-wang", name: "遗迹1死亡守望", nameEn: "Ancients I: The Deathwatch"},
+    {id: "yi-sa-1-ying-xiong-bao-lei", name: "以撒1英雄堡垒", nameEn: "Ishar: Legend of the Fortress"},
+    {id: "yi-sa-2-mo-ri-shi-zhe", name: "以撒2末日使者", nameEn: "Ishar 2: Messengers of Doom"},
+    {id: "yi-se-bi-si-de-yin-ying", name: "伊瑟比斯的阴影", nameEn: "Shadow of Yserbius"},
+    {id: "yi-zhao-lv-xing-zhe-2", name: "亿兆旅行者2", nameEn: "MegaTraveller 2: Quest for the Ancients"},
+  ],
 };
 
 export default entry;

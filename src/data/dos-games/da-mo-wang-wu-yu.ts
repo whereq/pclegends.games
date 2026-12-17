@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hua-mu-lan", name: "花木兰"},
+    {id: "tou-hao-tong-ji-fan", name: "头号通缉犯", nameEn: "The Most Wanted Man"},
+    {id: "zhou-yu-jiao-cha", name: "咒语交叉", nameEn: "Spellcross"},
+    {id: "jing-ling-wu-yu", name: "精灵物语", nameEn: "Elf Story"},
+    {id: "zhan-zheng-zhi-dao-2020", name: "战争之岛2020", nameEn: "Battle Isle 2"},
+    {id: "yin-he-ying-xiong", name: "银河英雄", nameEn: "Bounty Troop"},
+    {id: "de-chuan-jia-kang", name: "德川家康", nameEn: "Ieyasu"},
+    {id: "mo-fa-jun-tuan", name: "魔法军团", nameEn: "Warlocks"},
+  ],
 };
 
 export default entry;

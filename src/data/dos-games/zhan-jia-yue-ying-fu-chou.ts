@@ -150,6 +150,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "kai-sa-da-di", name: "凯撒大帝", nameEn: "Centurion: Defender of Rome"},
+    {id: "tu-po-2", name: "突破2", nameEn: "Breach 2"},
+    {id: "yin-he-di-guo-chuan", name: "银河帝国传", nameEn: "The History of the Empires of the Milky Way"},
+    {id: "yin-he-feng-bao", name: "银河风暴", nameEn: "Renegade Legion: Interceptor"},
+    {id: "zhan-shen", name: "战神", nameEn: "Warlords"},
+    {id: "da-hang-hai-shi-dai", name: "大航海时代", nameEn: "Uncharted Waters"},
+    {id: "gang-tie-ling-zhu", name: "钢铁领主", nameEn: "Iron Lord"},
+    {id: "ke-li-mu-lin-gong-wei-ji", name: "克里姆林宫危机", nameEn: "Crisis in the Kremlin"},
+  ],
 };
 
 export default entry;

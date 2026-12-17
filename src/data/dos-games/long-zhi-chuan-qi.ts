@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hun-zhan-zhi-yi", name: "混战之翼", nameEn: "Wings"},
+    {id: "ka-tong-kuai-da-sp", name: "卡通快打SP"},
+    {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
+    {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
+    {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
+    {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
+    {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
+    {id: "xia-dao-lie-che-shou", name: "侠盗猎车手", nameEn: "Grand Theft Auto"},
+  ],
 };
 
 export default entry;

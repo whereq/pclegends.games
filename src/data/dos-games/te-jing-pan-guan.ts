@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "huo-jian-che", name: "火箭车"},
+    {id: "lei-dian-tu", name: "雷电兔"},
+    {id: "li-zhi-nu-pu", name: "力之奴仆", nameEn: "Power Slave"},
+    {id: "ren-zhe-shan-dong-ren", name: "忍者山洞人", nameEn: "Joe & Mac"},
+    {id: "tie-xue-nong-fu-zai-du-chu-ji", name: "铁血农夫再度出击", nameEn: "Redneck Rampage 2"},
+    {id: "yong-yuan-de-lei-man", name: "永远的雷曼", nameEn: "Rayman Forever"},
+    {id: "yong-yuan-de-lei-man-zi-zhi-guan", name: "永远的雷曼自制关", nameEn: "Rayman Forever"},
+    {id: "zhi-hui-guan-ji-en-7-min-jian-ban", name: "指挥官基恩7民间版", nameEn: "Commander Keen 7"},
+  ],
 };
 
 export default entry;

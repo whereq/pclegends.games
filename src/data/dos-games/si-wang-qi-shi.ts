@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shou-shi-he-kui-jia", name: "首饰和盔甲", nameEn: "Amulets & Armor"},
+    {id: "shu-shan-jian-xia-chuan-zhi-zi-jing-shuang-jian-lu", name: "蜀山剑侠传之紫菁双剑录"},
+    {id: "shuang-zi-cheng-ming-yun", name: "双子城命运"},
+    {id: "si-hai-mao-xian-jia", name: "四海冒险家"},
+    {id: "tao-li-di-yu", name: "逃离地狱", nameEn: "Richard & Alan's Escape from Hell"},
+    {id: "tian-shi-ren-wu", name: "天使任务"},
+    {id: "wu-shu-1", name: "巫术1", nameEn: "Wizardry: Proving Grounds of the Mad Overlord"},
+    {id: "wu-shu-3", name: "巫术3", nameEn: "Wizardry III: Legacy of Llylgamyn"},
+  ],
 };
 
 export default entry;

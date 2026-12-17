@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
+    {id: "dui-shou", name: "对手", nameEn: "Antagony"},
+    {id: "fang-she-bo-shi-de-cheng-bao", name: "放射博士的城堡", nameEn: "The Fortress of Dr. Radiaki"},
+    {id: "fx-zhan-shi", name: "FX战士", nameEn: "FX Fighter"},
+    {id: "ge-ming-li-liang", name: "革命力量", nameEn: "Revolution Force"},
+    {id: "gu-guai-xiao-da-dang", name: "古怪小搭档", nameEn: "Doofus"},
+    {id: "gu-mu-li-ying", name: "古墓丽影", nameEn: "Tomb Raider"},
+    {id: "guan-lan-jin-gang", name: "灌篮金刚", nameEn: "King Kong 10"},
+  ],
 };
 
 export default entry;

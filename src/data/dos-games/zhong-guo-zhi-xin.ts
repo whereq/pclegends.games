@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-kong-mi-hang", name: "时空迷航", nameEn: "Lost"},
+    {id: "tong-meng-shi-hun-ye-mi-er-cheng", name: "童梦失魂夜/迷儿城"},
+    {id: "wu-shi-xue-xiao-3-chun-jia", name: "巫师学校3春假", nameEn: "Spellcasting 301: Spring Break"},
+    {id: "yin-di-an-na-qiong-si-ya-te-lan-di-si", name: "印第安那琼斯亚特兰蒂斯", nameEn: "Indiana Jones and the Fate of Atlantis"},
+    {id: "e-mo-jin-di", name: "恶魔禁地", nameEn: "Veil of Darkness"},
+    {id: "hou-dao-xiao-ying-xiong-2", name: "猴岛小英雄2", nameEn: "Monkey Island 2"},
+    {id: "wei-en-de-yu-yan", name: "韦恩的预言", nameEn: "Ween: The Prophecy"},
+    {id: "yi-gong-de-jia-qi", name: "伊贡的假期", nameEn: "Igor: Objective Uikokahonia"},
+  ],
 };
 
 export default entry;

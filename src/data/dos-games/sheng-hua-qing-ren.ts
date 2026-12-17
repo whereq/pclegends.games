@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-gong-jiu-mei-bao-shi", name: "魔宫救美宝石", nameEn: "PAB"},
+    {id: "mo-long-ji-shi", name: "魔龙纪事", nameEn: "Quintia Road 2"},
+    {id: "mo-shi-ying-xiong-chuan-shuo-2", name: "魔石英雄传说2", nameEn: "Mirage 2"},
+    {id: "pin-tu-ping-pang-tai", name: "拼图乒乓台", nameEn: "Uncover It!"},
+    {id: "te-lei-sha", name: "特蕾莎"},
+    {id: "xing-gan-zhan-shi", name: "性感战士"},
+    {id: "guang-ming-sheng-shi-tuan", name: "光明圣使团", nameEn: "Mission"},
+    {id: "jin-ji", name: "禁忌", nameEn: "Taboo"},
+  ],
 };
 
 export default entry;

@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fei-lang-tu-ji-dui", name: "飞狼突击队", nameEn: "Armor Alley"},
+    {id: "fen-qi-lie-hen", name: "分歧:裂痕"},
+    {id: "gao-lu-ying-xiong-zhuan", name: "高卢英雄传", nameEn: "Asterix at the Olympic Games"},
+    {id: "ge-dou-guo-du-sha-lu", name: "格斗:过度杀戮"},
+    {id: "hui-mie-tan-ke", name: "毁灭坦克", nameEn: "Mass Destruction"},
+    {id: "hun-dun-ji-jia-2", name: "混沌机甲2", nameEn: "Bedlam"},
+    {id: "hun-zhan-zhi-yi", name: "混战之翼", nameEn: "Wings"},
+    {id: "ka-tong-kuai-da-sp", name: "卡通快打SP"},
+  ],
 };
 
 export default entry;

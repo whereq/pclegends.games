@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xing-qiu-zhi-huo", name: "星球之火", nameEn: "Starfire"},
+    {id: "yi-lei-cha-li-xian-ji", name: "伊雷查历险记", nameEn: "Eracha"},
+    {id: "yi-xing-fan-zhi", name: "异形繁殖", nameEn: "Alien Breed"},
+    {id: "yi-xing-fan-zhi-2", name: "异形繁殖2", nameEn: "Alien Breed 2"},
+    {id: "yi-xing-san-bu-qu", name: "异形三部曲", nameEn: "Alien Trilogy"},
+    {id: "yi-xing-yin-mou", name: "异形阴谋", nameEn: "Alien Cabal"},
+    {id: "yin-di-an-gong-zhu", name: "印第安公主"},
+    {id: "yin-he-zhan-shi", name: "银河战士"},
+  ],
 };
 
 export default entry;

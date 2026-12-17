@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-an-tian-shi", name: "黑暗天使", nameEn: "Dark Seraphim"},
+    {id: "lei-jing-ai-deng-shi-jie", name: "雷景:艾登世界"},
+    {id: "lei-nuo-ni-dou-ji-shi-mi-cheng-de-guo-du", name: "雷诺尼都纪事(迷城的国度)", nameEn: "Revival Xanadu"},
+    {id: "mi-lan-si-ji-shi-sheng-yu-chuan-qi", name: "米兰斯纪事-圣域传奇"},
+    {id: "mo-yu-chuan-qi-shi-zhi-yu-yan-zhe-1-1", name: "魔域传奇:石之预言者1.1"},
+    {id: "shen-shi-lu-bei-pan-yu-hui-mie", name: "神示录背叛与毁灭", nameEn: "God Said- Betrayal and Destruction"},
+    {id: "shi-bao", name: "石堡", nameEn: "Stonekeep"},
+    {id: "shou-xiang-shou-wei-zhe", name: "兽乡守卫者", nameEn: "Last Guardian"},
+  ],
 };
 
 export default entry;

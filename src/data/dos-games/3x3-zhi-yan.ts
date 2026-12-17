@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hei-zhi-duan-zhang", name: "黑之断章", nameEn: "The Literary Fragment"},
+    {id: "hong-lou-meng-zhi-shi-er-jin-chai", name: "红楼梦之十二金钗", nameEn: "Dream of the Red Chamber"},
+    {id: "mei-li-you-xi", name: "魅力游戏", nameEn: "Fascination"},
+    {id: "shi-liu-zhang-ji-ma-jiang", name: "十六张姬麻将"},
+    {id: "he-yuan-qi-jia-yi-zu-ri", name: "河源崎家一族(日)"},
+    {id: "li-shou", name: "丽兽", nameEn: "Twin Road"},
+    {id: "meng-jian-po", name: "梦见坡"},
+    {id: "tong-ji-sheng-2", name: "同级生 2"},
+  ],
 };
 
 export default entry;

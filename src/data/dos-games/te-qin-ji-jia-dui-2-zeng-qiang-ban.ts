@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "long-teng-san-guo", name: "龙腾三国", nameEn: "Dragon Sango"},
+    {id: "mo-jie-zhi-quan-dong-luan-mo-dou", name: "魔界之泉动乱魔都", nameEn: "Graystone Saga The Dark Storm Of Morza"},
+    {id: "nectaris", name: "Nectaris", nameEn: "Nectaris"},
+    {id: "sheng-shao-nv-zhan-dui-3", name: "圣少女战队3", nameEn: "Lakers 3"},
+    {id: "tie-jia-shen-bing", name: "铁甲神兵", nameEn: "Full Metal Jacket"},
+    {id: "yi-xing-tu-ji", name: "异星突击", nameEn: "Galaxy Commando"},
+    {id: "ying-xiong-sheng-zhan", name: "英雄圣战", nameEn: "Heroic Saga"},
+    {id: "yong-bing-2-tu-ji-bu-dui", name: "佣兵2突击部队", nameEn: "Strike Squad"},
+  ],
 };
 
 export default entry;

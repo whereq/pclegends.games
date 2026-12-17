@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hang-kong-ba-ye-2", name: "航空霸业2", nameEn: "Aerobiz 2"},
+    {id: "yun-biao-tian-xia", name: "运镖天下"},
+    {id: "zhu-ti-yi-yuan", name: "主题医院", nameEn: "Theme Hospital"},
+    {id: "zui-hou-qi-xian", name: "最后期限", nameEn: "Deadline"},
+    {id: "ji-guang-bu-dui", name: "激光部队", nameEn: "Laser Squad"},
+    {id: "mo-fa-shi-ji", name: "魔法世纪", nameEn: "Magic Century"},
+    {id: "te-qin-ji-jia-dui-2", name: "特勤机甲队2", nameEn: "Power Dolls 2"},
+    {id: "dang-kou-xiong-shi", name: "荡寇雄狮", nameEn: "Front Lines"},
+  ],
 };
 
 export default entry;

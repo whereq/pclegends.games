@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xue-zhong-chu-ji", name: "雪中出击", nameEn: "Snow Strike"},
+    {id: "zhuang-jia-xiong-shi", name: "装甲雄狮", nameEn: "Tank"},
+    {id: "chao-ji-chao-yue-jing-su", name: "超级超越竞速", nameEn: "Trout Run"},
+    {id: "fei-long-qi-shi", name: "飞龙骑士", nameEn: "DragonStrike"},
+    {id: "lan-qiu-jing-li", name: "篮球经理", nameEn: "The Basket Manager"},
+    {id: "lei-ji-zhan-ji", name: "雷击战机", nameEn: "Thunderstrike"},
+    {id: "lie-sha-hong-se-shi-yue", name: "猎杀红色十月", nameEn: "The Hunt for Red October"},
+    {id: "te-ji-jia-shi-yuan", name: "特技驾驶员"},
+  ],
 };
 
 export default entry;

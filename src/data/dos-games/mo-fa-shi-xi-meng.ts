@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "huan-xiang-kong-jian-6", name: "幻想空间6", nameEn: "Leisure Suit Larry 6: Shape Up or Slip Out!"},
+    {id: "jue-zhan-huang-ling", name: "决战皇陵"},
+    {id: "ke-su-lu-chuan-shuo-mo-ying-ha-lei", name: "克苏鲁传说魔影哈雷", nameEn: "Shadow of the Comet: Call of the Cthulhu"},
+    {id: "long-zhi-wang-guo", name: "龙之王国", nameEn: "Dragonsphere"},
+    {id: "mo-mei-da-lu-de-zu-zhou", name: "魔魅大陆的诅咒", nameEn: "Curse of Enchantia"},
+    {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
+    {id: "qi-miao-de-zha-ke", name: "奇妙的扎克", nameEn: "Zack"},
+    {id: "qian-xian-yao-ji-shi", name: "前线药剂师", nameEn: "Freddy Pharkas, Frontier Pharmacist"},
+  ],
 };
 
 export default entry;

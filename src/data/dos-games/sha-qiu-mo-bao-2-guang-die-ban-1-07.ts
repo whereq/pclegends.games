@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tuan-ju", name: "团聚", nameEn: "Reunion"},
+    {id: "jun-bei-jing-sai", name: "军备竞赛", nameEn: "A.R.S.E.N.A.L - Taste the Power"},
+    {id: "mo-kong-ba-chuan", name: "魔空霸传", nameEn: "The End of the World"},
+    {id: "sha-qiu-mo-bao-2", name: "沙丘魔堡2", nameEn: "Dune II: The Building of a Dynasty"},
+    {id: "sha-qiu-mo-bao-2-jia-qiang-ban", name: "沙丘魔堡2加强版", nameEn: "Dune II: The Building of a Dynasty"},
+    {id: "mo-shou-zheng-ba-2", name: "魔兽争霸2", nameEn: "Warcraft II: Tides of Darkness"},
+    {id: "hong-se-jing-jie", name: "红色警戒", nameEn: "Command & Conquer: Red Alert"},
+    {id: "mo-shou-zheng-ba-2-zi-liao-pian", name: "魔兽争霸2资料篇", nameEn: "Warcraft II: Tides of Darkness"},
+  ],
 };
 
 export default entry;

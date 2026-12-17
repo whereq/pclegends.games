@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "you-fu-3-tian-qi", name: "幽浮3天启", nameEn: "X-COM: Apocalypse"},
+    {id: "di-guo-hao-hua-ban", name: "帝国豪华版", nameEn: "Empire Deluxe"},
+    {id: "gang-tie-qi-shi-tuan", name: "钢铁骑士团", nameEn: "Glodia"},
+    {id: "liu-bei-chuan", name: "刘备传"},
+    {id: "da-zhan-yi", name: "大战役", nameEn: "Campaign"},
+    {id: "da-zhan-yi-2", name: "大战役2", nameEn: "Campaign II"},
+    {id: "di-guo-2", name: "帝国2", nameEn: "Empire II"},
+    {id: "zhan-zheng-zhi-ren", name: "战争之人", nameEn: "Man of War"},
+  ],
 };
 
 export default entry;

@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-guang-bu-dui", name: "激光部队", nameEn: "Laser Squad"},
+    {id: "mo-fa-shi-ji", name: "魔法世纪", nameEn: "Magic Century"},
+    {id: "te-qin-ji-jia-dui-2", name: "特勤机甲队2", nameEn: "Power Dolls 2"},
+    {id: "dang-kou-xiong-shi", name: "荡寇雄狮", nameEn: "Front Lines"},
+    {id: "gao-xiao-mo-ying", name: "高校魔影", nameEn: "High School Devil's Shadow"},
+    {id: "meng-huan-tian-shi", name: "梦幻天使", nameEn: "Fancy Angels"},
+    {id: "mo-fa-shi-ji-2", name: "魔法世纪2", nameEn: "Magic Century 2"},
+    {id: "te-qin-ji-jia-dui", name: "特勤机甲队", nameEn: "Power Dolls"},
+  ],
 };
 
 export default entry;

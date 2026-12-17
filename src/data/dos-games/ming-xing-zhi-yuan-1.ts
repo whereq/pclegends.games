@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "kong-zhan-hei-qi-shi", name: "空战黑骑士", nameEn: "Black Knight"},
+    {id: "ma-chang-da-heng", name: "马场大亨"},
+    {id: "ming-ri-zhi-xing", name: "明日之星", nameEn: "Star Maker"},
+    {id: "ming-xing-zhi-yuan", name: "明星志愿", nameEn: "Stardom"},
+    {id: "mo-ni-cheng-shi-2000", name: "模拟城市 2000"},
+    {id: "mo-tuo-cheng-shi", name: "摩托城市", nameEn: "Motor City"},
+    {id: "pc-la-li-sai", name: "PC拉力赛", nameEn: "PC Rally"},
+    {id: "qi-che-da-heng", name: "汽车大亨"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-shou-zheng-ba-1", name: "魔兽争霸1", nameEn: "Warcraft: Orcs & Humans"},
+    {id: "san-guo-feng-yun", name: "三国风云"},
+    {id: "zhi-min-ji-hua", name: "殖民计划", nameEn: "Colonial plan"},
+    {id: "chuang-shi-ji-2", name: "创世纪2", nameEn: "Ultima II: The Revenge of the Enchantress"},
+    {id: "liao-zhai-zhi-yi-you-gu-chuan-qi", name: "聊斋志异幽谷传奇"},
+    {id: "chuang-shi-ji-3", name: "创世纪3", nameEn: "Ultima III: Exodus"},
+    {id: "chuan-shuo-da-lu-di-wang-zhi-zi", name: "传说大陆帝王之子", nameEn: "Worlds of Legend: Son of the Empire"},
+    {id: "xing-ji-hang-jian", name: "星际航舰", nameEn: "Starflight"},
+  ],
 };
 
 export default entry;

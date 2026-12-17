@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-dong-shan-yao", name: "地动山摇", nameEn: "Quiver"},
+    {id: "dian-zi-bo-dong", name: "电子波动", nameEn: "Electronic Popple"},
+    {id: "fa-lan-ke-feng-kuang-fu-chou", name: "法兰克疯狂复仇", nameEn: "Franko: The Crazy Revenge"},
+    {id: "fei-lang-tu-ji-dui", name: "飞狼突击队", nameEn: "Armor Alley"},
+    {id: "gao-lu-ying-xiong-zhuan", name: "高卢英雄传", nameEn: "Asterix at the Olympic Games"},
+    {id: "ge-dou-guo-du-sha-lu", name: "格斗:过度杀戮"},
+    {id: "gu-dan-qiang-shou", name: "孤胆枪手"},
+    {id: "hui-mie-tan-ke", name: "毁灭坦克", nameEn: "Mass Destruction"},
+  ],
 };
 
 export default entry;

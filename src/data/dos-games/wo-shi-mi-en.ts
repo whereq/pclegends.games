@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tie-xue-zhan-shi-2", name: "铁血战士2", nameEn: "Predator 2"},
+    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
+    {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
+    {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
+    {id: "wu-mo-tian-jing-2", name: "巫魔天境2", nameEn: "Witchaven II"},
+    {id: "wu-zhuang-huan-ji", name: "武装还击"},
+    {id: "x-ren-wu", name: "X任务", nameEn: "XQuest"},
+    {id: "xian-xing-yi-xing", name: "氙星异形", nameEn: "Xenon"},
+  ],
 };
 
 export default entry;

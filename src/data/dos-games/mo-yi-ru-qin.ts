@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "huo-xing-ren-bei-wang-lu", name: "火星人备忘录", nameEn: "Martian Memorandum"},
+    {id: "kai-lan-di-ya-chuan-qi", name: "凯兰蒂亚传奇", nameEn: "The Legend of Kyrandia"},
+    {id: "la-xiang-guan-zhi-mi", name: "蜡像馆之谜", nameEn: "Waxworks"},
+    {id: "ling-yi-ge-shi-jie", name: "另一个世界", nameEn: "Another World"},
+    {id: "nao-bo-shi-zhi-dao", name: "脑博士之岛", nameEn: "The Island of Dr. Brain"},
+    {id: "nv-shen-zhi-yi", name: "女神之翼"},
+    {id: "qi-tan-jia-jie-te-quan-qiu-kong-huang", name: "奇探加杰特全球恐慌", nameEn: "Inspector Gadget"},
+    {id: "she-nv", name: "蛇女", nameEn: "Daughter of Serpents"},
+  ],
 };
 
 export default entry;

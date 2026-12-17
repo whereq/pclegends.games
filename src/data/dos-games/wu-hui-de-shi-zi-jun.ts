@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ka-tong-kuai-da", name: "卡通快打", nameEn: "Pee & Gity"},
+    {id: "ma-li-jie-mei", name: "玛丽姐妹", nameEn: "Sister Mary"},
+    {id: "sheng-hua-han-jiang", name: "生化悍将", nameEn: "Cyberia"},
+    {id: "tai-la-zhi-huo", name: "泰拉之火"},
+    {id: "wu-hui-de-shi-zi-jun-2", name: "无悔的十字军2", nameEn: "Crusader: No Remorse"},
+    {id: "xi-tong-zhen-dang", name: "系统震荡", nameEn: "System Shock"},
+    {id: "xiao-jing-ling-li-xian", name: "小精灵历险"},
+    {id: "zhi-hui-guan-ji-en-10-min-jian-ban", name: "指挥官基恩10民间版", nameEn: "Commander Keen in Secret of the Oracle"},
+  ],
 };
 
 export default entry;

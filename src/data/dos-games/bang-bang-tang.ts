@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhen-bao-zhu-xiao-zi", name: "珍宝珠小子", nameEn: "Zool"},
+    {id: "zhu-luo-ji-gong-yuan", name: "侏罗纪公园", nameEn: "Jurassic Park"},
+    {id: "a-la-ding-2-deng-shen-zu-zhou", name: "阿拉丁2灯神诅咒", nameEn: "Al-Qadim: The Genie's Curse"},
+    {id: "a-la-ding-chuan-qi", name: "阿拉丁传奇", nameEn: "Aladdin"},
+    {id: "bao-nu-zhong-jie-zhe", name: "暴怒终结者", nameEn: "The Terminator: Rampage"},
+    {id: "bao-xiao-duo-bi-qiu", name: "爆笑躲避球", nameEn: "Panda Dodgeball"},
+    {id: "bo-si-wang-zi-min-jian-gai-ban", name: "波斯王子民间改版", nameEn: "Prince of Persia"},
+    {id: "bu-lai-ke-zhi-shi-yi-xing-tu-ji", name: "布莱克之石异星突击", nameEn: "Blake Stone: Planet Strike"},
+  ],
 };
 
 export default entry;

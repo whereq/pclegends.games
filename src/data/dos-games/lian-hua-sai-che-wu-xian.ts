@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ji-hua-xue-3", name: "超级滑雪3", nameEn: "Super Ski 3"},
+    {id: "zhu-cheng-da-shi-2", name: "筑城大师2", nameEn: "Castles II"},
+    {id: "shi-jie-xun-hui-che-sai-2", name: "世界巡回车赛2", nameEn: "Grand Prix 2"},
+    {id: "jian-dui-shou-hu-shen", name: "舰队守护神", nameEn: "Aegis"},
+    {id: "fifa97", name: "FIFA97", nameEn: "FIFA International Soccer 97"},
+    {id: "yi-sheng-ye-feng-kuang-2", name: "医生也疯狂2", nameEn: "Life & Death 2: The Brain"},
+    {id: "she-men-95", name: "射门95"},
+    {id: "lan-se-xing-dong", name: "蓝色行动", nameEn: "Blue Force"},
+  ],
 };
 
 export default entry;

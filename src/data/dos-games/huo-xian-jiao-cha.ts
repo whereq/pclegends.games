@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hui-mie-zhan-shi-2-zhong-jie-ban", name: "毁灭战士2终结版", nameEn: "Doom II"},
+    {id: "hun-dun-ji-jia-1", name: "混沌机甲1", nameEn: "Bedlam"},
+    {id: "hun-dun-zhi-di", name: "混沌之地", nameEn: "Realms of Chaos"},
+    {id: "huo-jian-shou", name: "火箭手", nameEn: "The Rocketeer"},
+    {id: "ji-er-zai-cong-lin-3-he-1", name: "吉尔在丛林3合1", nameEn: "Jill of the Jungle: The Complete Trilogy"},
+    {id: "jin-ji-guan-tou", name: "紧急关头", nameEn: "Extrémis"},
+    {id: "jue-dou-shi", name: "角斗士", nameEn: "Gladiator"},
+    {id: "ken-de-mi-gong", name: "肯的迷宫", nameEn: "Ken's Labyrinth"},
+  ],
 };
 
 export default entry;

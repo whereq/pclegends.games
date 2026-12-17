@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ji-xian-dan-zhu-tai", name: "极限弹珠台", nameEn: "Extreme Pinball"},
+    {id: "jie-ji-zhuo-qiu", name: "街机桌球", nameEn: "Arcade Pool"},
+    {id: "jue-jin-zhe-2", name: "掘金者2", nameEn: "Extractors"},
+    {id: "ka-men-shi-kong-zhi-lv", name: "卡门时空之旅", nameEn: "Where in Time Is Carmen Sandiego?"},
+    {id: "ma-jiang-da-shi", name: "麻将大师", nameEn: "Mahjong Master"},
+    {id: "ma-li-ao-you-xi-zhan", name: "马里奥游戏展", nameEn: "Mario's Game Gallery"},
+    {id: "mang-zhan", name: "盲战", nameEn: "Blind Wars"},
+    {id: "mei-shao-nv-zhan-ji", name: "美少女战记", nameEn: "Beauty Girl"},
+  ],
 };
 
 export default entry;

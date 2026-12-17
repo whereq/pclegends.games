@@ -135,6 +135,12 @@ export type AtlasEntry = {
   taglineZh?: string;
   summaryZh?: string;
   sectionsZh?: AtlasSection[];
+  /**
+   * A generated game page's "more like this" links: its neighbours in its
+   * own category, chosen by `scripts/generate-dos-games.py`. The names ride
+   * along so the page can print them without loading the catalogue.
+   */
+  similar?: {id: string; name: string; nameEn?: string}[];
   factsZh?: AtlasFact[];
   noticeZh?: {
     title: string;

@@ -157,6 +157,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xiao-sha-mi", name: "小沙弥"},
+    {id: "xing-xing-bian-ji", name: "行星边际", nameEn: "Planet Edge"},
+    {id: "xu-huan-zhi-di", name: "虚幻之地", nameEn: "The UnReal World"},
+    {id: "xuan-yuan-jian-wai-zhuan-feng-zhi-wu-2", name: "轩辕剑外传：枫之舞", nameEn: "Sword of Xuan Yuan II"},
+    {id: "yi-ci-yuan-zhi-lv", name: "异次元之旅"},
+    {id: "yi-ji-1-si-wang-shou-wang", name: "遗迹1死亡守望", nameEn: "Ancients I: The Deathwatch"},
+    {id: "yi-ji-2-xie-e-lin-jin", name: "遗迹2邪恶临近", nameEn: "Ancients II: Approaching Evil"},
+    {id: "yi-sa-1-ying-xiong-bao-lei", name: "以撒1英雄堡垒", nameEn: "Ishar: Legend of the Fortress"},
+  ],
 };
 
 export default entry;

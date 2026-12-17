@@ -154,6 +154,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhong-yang-qing-bao-ju", name: "中央情报局", nameEn: "Central Intelligence"},
+    {id: "zhuang-jia-yuan-shuai", name: "装甲元帅", nameEn: "Panzer General"},
+    {id: "chun-qiu-zheng-ba-chuan-2", name: "春秋争霸传2", nameEn: "Chunqiuzhengbachuan2"},
+    {id: "da-zhan-lve-sp", name: "大战略SP", nameEn: "The World War Commander in Chief"},
+    {id: "gang-tie-zhi-lu-1", name: "钢铁之路1", nameEn: "Steel Panthers"},
+    {id: "gao-ji-wen-ming", name: "高级文明", nameEn: "Advanced Civilization"},
+    {id: "guo-wang-de-en-ci", name: "国王的恩赐", nameEn: "King's Bounty"},
+    {id: "hai-shang-chuan-qi", name: "海上传奇", nameEn: "Sea Legends"},
+  ],
 };
 
 export default entry;

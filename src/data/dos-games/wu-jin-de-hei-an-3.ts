@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "an-ying-wu-shi", name: "暗影武士", nameEn: "Shadow Warrior"},
+    {id: "shuang-jie-long", name: "双截龙", nameEn: "Double Dragon"},
+    {id: "die-xing-shi-jie", name: "碟形世界", nameEn: "Discworld"},
+    {id: "wu-jin-de-hei-an-2", name: "无尽的黑暗2", nameEn: "The Last Half of Darkness II"},
+    {id: "guo-wang-mi-shi-3-mo-fa-sheng-si-men", name: "国王密使3魔法生死门", nameEn: "King's Quest III: To Heir is Human"},
+    {id: "guo-wang-mi-shi-1-huang-guan-tan-qiu", name: "国王密使1皇冠探求", nameEn: "King's Quest: Quest for the Crown"},
+    {id: "guo-wang-mi-shi-2-huang-jia-luo-man-shi", name: "国王密使2皇家罗曼史", nameEn: "King's Quest II: Romancing the Throne"},
+    {id: "shen-qi-wang-guo", name: "神奇王国", nameEn: "King's Quest"},
+  ],
 };
 
 export default entry;

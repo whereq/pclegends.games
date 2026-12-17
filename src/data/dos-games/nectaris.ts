@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "kong-long-shi-ji", name: "恐龙世纪"},
+    {id: "lie-yan-gang-lang-chuan", name: "烈焰钢狼传", nameEn: "Metal Wolf"},
+    {id: "long-teng-san-guo", name: "龙腾三国", nameEn: "Dragon Sango"},
+    {id: "mo-jie-zhi-quan-dong-luan-mo-dou", name: "魔界之泉动乱魔都", nameEn: "Graystone Saga The Dark Storm Of Morza"},
+    {id: "sheng-shao-nv-zhan-dui-3", name: "圣少女战队3", nameEn: "Lakers 3"},
+    {id: "te-qin-ji-jia-dui-2-zeng-qiang-ban", name: "特勤机甲队2增强版", nameEn: "Power Dolls 2"},
+    {id: "tie-jia-shen-bing", name: "铁甲神兵", nameEn: "Full Metal Jacket"},
+    {id: "yi-xing-tu-ji", name: "异星突击", nameEn: "Galaxy Commando"},
+  ],
 };
 
 export default entry;

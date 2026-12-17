@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-piao-qiang-qiang-gun", name: "钞票强强滚", nameEn: "Rags to Riches"},
+    {id: "du-li-che-sai", name: "独立车赛", nameEn: "Indianapolis 500: The Simulation"},
+    {id: "feng-kuang-gan-lan-qiu", name: "疯狂橄榄球", nameEn: "Brutal Sports Football"},
+    {id: "feng-kuang-sai-che-3", name: "疯狂赛车3", nameEn: "Crazy Cars 3"},
+    {id: "gao-er-fu-xun-lian", name: "高尔夫训练", nameEn: "Links"},
+    {id: "gao-er-fu-xun-lian-386", name: "高尔夫训练386", nameEn: "Links 386"},
+    {id: "gong-lu-kuang-biao", name: "公路狂飙", nameEn: "Carnage"},
+    {id: "hai-lang", name: "海狼", nameEn: "Sea Wolf"},
+  ],
 };
 
 export default entry;

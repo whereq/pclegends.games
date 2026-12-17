@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bu-ke-si-yi-de-ji-qi", name: "不可思议的机器", nameEn: "The Incredible Machine"},
+    {id: "chi-lun-you-xi", name: "齿轮游戏", nameEn: "Gear"},
+    {id: "chu-da-di-2", name: "锄大地2", nameEn: "Spade 2"},
+    {id: "fei-die-ren-wu", name: "飞碟任务", nameEn: "Mission: UFO"},
+    {id: "huan-le-cheng-shi", name: "欢乐城市", nameEn: "Happy City"},
+    {id: "ka-men-mei-guo-zhi-lv", name: "卡门美国之旅", nameEn: "Where in the USA Is Carmen Sandiego?"},
+    {id: "ma-li-ao-jiao-ni-da-zi", name: "马里奥教你打字", nameEn: "Mario Teaches Typing"},
+    {id: "qiang-shou-qi", name: "强手棋", nameEn: "Monopoly Deluxe"},
+  ],
 };
 
 export default entry;

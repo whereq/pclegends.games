@@ -162,6 +162,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yan-feng-yin", name: "魔眼封印", nameEn: "Seal"},
+    {id: "mo-yu-chuan-qi-shi-te-ka-de-cai-bao-1-2", name: "魔域传奇:史特卡的财宝1.2"},
+    {id: "qi-lin-chuan-shuo", name: "麒麟传说", nameEn: "Kirin"},
+    {id: "sen-ta-yong-shi", name: "森塔勇士", nameEn: "Knights of Xentar"},
+    {id: "wan-li-chang-cheng-bian-cheng-qi-xia", name: "万里长城边城奇侠"},
+    {id: "xuan-yuan-jian-2", name: "轩辕剑2", nameEn: "Xuan-Yuan Sword 2"},
+    {id: "yao-mo-dao", name: "妖魔道"},
+    {id: "yi-jiao-wu-shi-rpg", name: "异教巫师RPG", nameEn: "Hexx"},
+  ],
 };
 
 export default entry;

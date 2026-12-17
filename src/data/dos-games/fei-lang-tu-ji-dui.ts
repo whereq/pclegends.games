@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chi-dou-ren", name: "吃豆人", nameEn: "CHAMP Pac-em"},
+    {id: "di-dong-shan-yao", name: "地动山摇", nameEn: "Quiver"},
+    {id: "dian-zi-bo-dong", name: "电子波动", nameEn: "Electronic Popple"},
+    {id: "fa-lan-ke-feng-kuang-fu-chou", name: "法兰克疯狂复仇", nameEn: "Franko: The Crazy Revenge"},
+    {id: "fen-qi-lie-hen", name: "分歧:裂痕"},
+    {id: "gao-lu-ying-xiong-zhuan", name: "高卢英雄传", nameEn: "Asterix at the Olympic Games"},
+    {id: "ge-dou-guo-du-sha-lu", name: "格斗:过度杀戮"},
+    {id: "gu-dan-qiang-shou", name: "孤胆枪手"},
+  ],
 };
 
 export default entry;

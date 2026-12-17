@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ren-zhan-ji", name: "超人战记", nameEn: "Heroic Poetry - Super Mars"},
+    {id: "han-tian-shen-ta", name: "撼天神塔", nameEn: "Brandish"},
+    {id: "han-tian-shen-ta-vt", name: "撼天神塔VT", nameEn: "Brandish VT"},
+    {id: "jue-yin-mo-qin", name: "绝音魔琴", nameEn: "Hope"},
+    {id: "ying-xiong-zhan-ji", name: "英雄战记"},
+    {id: "ying-xiong-zhuan-shuo-1", name: "英雄传说1", nameEn: "The Legend of Heroes"},
+    {id: "tian-qing-chuan", name: "天晴传"},
+    {id: "wei-guang-2000", name: "微光2000", nameEn: "Twilight 2000"},
+  ],
 };
 
 export default entry;

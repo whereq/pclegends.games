@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xiao-lv-shu-e-luo-si", name: "小旅鼠俄罗斯", nameEn: "Lemmings"},
+    {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
+    {id: "e-luo-si-pin-pan", name: "俄罗斯拼盘", nameEn: "Russian 6 Pak"},
+    {id: "guo-ji-xiang-qi-mo-ri-shen-pan-ban", name: "国际象棋末日审判版"},
+    {id: "kuang-re-dan-zhu-tai", name: "狂热弹珠台"},
+    {id: "qiao-pai-mvp", name: "桥牌MVP", nameEn: "MVP Bridge"},
+    {id: "qing-se-de-guo-shi", name: "青涩的果实"},
+    {id: "shi-shi-dan-zhu-tai", name: "史诗弹珠台", nameEn: "Epic Pinball"},
+  ],
 };
 
 export default entry;

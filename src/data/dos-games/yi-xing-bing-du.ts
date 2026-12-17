@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xiao-e-mo", name: "小恶魔", nameEn: "Little Devil"},
+    {id: "xing-ji-mi-hang-cai-jue-yi-shi", name: "星际迷航裁决仪式", nameEn: "Star Trek: Judgment Rites"},
+    {id: "xue-chao", name: "血巢", nameEn: "BloodNet"},
+    {id: "ya-ma-xun-nv-huang-zhi-lv", name: "亚马逊女皇之旅", nameEn: "Flight of the Amazon Queen"},
+    {id: "yu-yan", name: "寓言", nameEn: "Fable"},
+    {id: "yu-yan-2", name: "预言", nameEn: "Ween: The Prophecy"},
+    {id: "yu-zhou-da-mao-xian", name: "宇宙大冒险"},
+    {id: "zui-e-du-shi", name: "罪恶都市", nameEn: "Crime City"},
+  ],
 };
 
 export default entry;

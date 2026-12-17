@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "bu-lai-ke-zhi-shi-yi-xing-tu-ji", name: "布莱克之石异星突击", nameEn: "Blake Stone: Planet Strike"},
+    {id: "cong-lin-zhi-shu", name: "丛林之书", nameEn: "The Jungle Book"},
+    {id: "da-li-shui-shou-2", name: "大力水手2", nameEn: "Popeye 2"},
+    {id: "e-meng-3d", name: "噩梦3D"},
+    {id: "gao-su-lie-ren", name: "高速猎人", nameEn: "Highway Hunter"},
+    {id: "ge-dou-quan-wang", name: "格斗拳王", nameEn: "Act of Fighter"},
+    {id: "guan-zhuang-shi-jie", name: "管状世界", nameEn: "Tubeworld"},
+    {id: "huan-ying-ying-xiong", name: "幻影英雄"},
+  ],
 };
 
 export default entry;

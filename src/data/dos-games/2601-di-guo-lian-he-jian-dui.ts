@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xing-bie-zhan-zheng", name: "性别战争", nameEn: "Gender Wars"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-3", name: "银河英雄传说3", nameEn: "Legend of the Galactic Heroes III"},
+    {id: "yin-he-ying-xiong-zhuan-shuo-iii-sp", name: "银河英雄传说III SP"},
+    {id: "zhi-pei-li-liang", name: "支配力量", nameEn: "Ascendancy"},
+    {id: "chen-mo-de-jian-dui", name: "沉默的舰队", nameEn: "The Silence Service"},
+    {id: "chuan-yue-zhi-zhan", name: "穿越之战", nameEn: "Battles in Time"},
+    {id: "da-zhan-lve-sp2", name: "大战略SP2"},
+    {id: "di-5-jian-dui", name: "第5舰队", nameEn: "5th Fleet"},
+  ],
 };
 
 export default entry;

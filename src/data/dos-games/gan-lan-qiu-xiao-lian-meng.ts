@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chao-ji-ke-man-qi", name: "超级科曼奇", nameEn: "Comanche: Maximum Overkill"},
+    {id: "chen-mo-qian-hang-2", name: "沉默潜航2", nameEn: "Silent Service II"},
+    {id: "e-lei-gang-xiao-dao", name: "俄勒冈小道", nameEn: "The Oregon Trail"},
+    {id: "f15-zhan-dou-ji", name: "F15战斗机", nameEn: "F-15 Strike Eagle III"},
+    {id: "gao-ji-yin-he-di-guo", name: "高级银河帝国", nameEn: "Master of Orion"},
+    {id: "guo-ji-ti-yu-lian-sai", name: "国际体育联赛"},
+    {id: "hai-bao-tu-ji-dui", name: "海豹突击队", nameEn: "SEAL Team"},
+    {id: "kuang-ye-xi-bu", name: "狂野西部", nameEn: "Wild West"},
+  ],
 };
 
 export default entry;

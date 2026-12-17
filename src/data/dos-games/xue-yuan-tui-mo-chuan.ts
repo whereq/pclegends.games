@@ -151,6 +151,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "men-jue-xing-ji-wang-chuan-shuo", name: "闷绝性技王传说"},
+    {id: "san-jie-mei", name: "三姐妹", nameEn: "Three Sisters' Story"},
+    {id: "wu-ming-zhi-de-jiao-ke-shu", name: "无名指的教科书", nameEn: "A Textbook of Ring Finger"},
+    {id: "xing-gan-e-luo-si", name: "性感俄罗斯", nameEn: "Sex Tetris"},
+    {id: "yao-ta-2189", name: "妖塔2189"},
+    {id: "yi-jiao-cheng-shi", name: "一角城市", nameEn: "Dime City"},
+    {id: "pi-li-jiao-wa", name: "霹雳娇娃", nameEn: "Dies Irae"},
+    {id: "xiang-jiao-ju-le-bu", name: "香蕉俱乐部", nameEn: "Kouryaku Banana"},
+  ],
 };
 
 export default entry;

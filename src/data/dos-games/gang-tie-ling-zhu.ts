@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yin-he-feng-bao", name: "银河风暴", nameEn: "Renegade Legion: Interceptor"},
+    {id: "zhan-jia-yue-ying-fu-chou", name: "战甲:月鹰复仇"},
+    {id: "zhan-shen", name: "战神", nameEn: "Warlords"},
+    {id: "da-hang-hai-shi-dai", name: "大航海时代", nameEn: "Uncharted Waters"},
+    {id: "ke-li-mu-lin-gong-wei-ji", name: "克里姆林宫危机", nameEn: "Crisis in the Kremlin"},
+    {id: "luo-en-qi-shi", name: "罗恩骑士", nameEn: "Rohan"},
+    {id: "san-guo-yan-yi", name: "三国演义", nameEn: "The Rising Dynasty"},
+    {id: "zhan-dou-xing-dong", name: "战斗行动", nameEn: "Operation Combat"},
+  ],
 };
 
 export default entry;

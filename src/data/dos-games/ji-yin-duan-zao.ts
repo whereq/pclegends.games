@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
+    {id: "feng-gou-wei-lian-de-di-xia-cheng-zhi-lv", name: "疯狗威廉的地下城之旅", nameEn: "The Adventures of Maddog Williams in the Dungeons of Duridian"},
+    {id: "gui-wu-mo-ying-3", name: "鬼屋魔影3", nameEn: "Alone in the Dark 3"},
+    {id: "huan-shi-jie", name: "环世界", nameEn: "Ringworld"},
+    {id: "lang-huo", name: "狼祸", nameEn: "Wolfsbane"},
+    {id: "mo-yu-mi-zong-2", name: "魔域迷踪2", nameEn: "Ecstatica 2"},
+    {id: "zhi-huan-wang", name: "指环王", nameEn: "The Lord of the Rings, Volume One"},
+    {id: "long-xue-li-xian-ji-2", name: "龙穴历险记2", nameEn: "Dragon's Lair II: Time Warp"},
+  ],
 };
 
 export default entry;

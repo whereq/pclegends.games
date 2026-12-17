@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mei-guo-hai-jun-zhan-ji", name: "美国海军战机", nameEn: "US Navy Fighters"},
+    {id: "mo-ni-cheng-shi-2000-zeng-qiang-ban", name: "模拟城市2000增强版", nameEn: "SimCity 2000"},
+    {id: "nuo-man-ji-hua-93", name: "诺曼计划93", nameEn: "Nomad"},
+    {id: "ou-zhou-zu-qiu-96", name: "欧洲足球96", nameEn: "Eurochamp 96"},
+    {id: "sha-mo-yong-shi", name: "沙漠勇士"},
+    {id: "shang-di", name: "上帝", nameEn: "God"},
+    {id: "shi-jie-quan-ji-jing-li", name: "世界拳击经理", nameEn: "World Championship Boxing Manager"},
+    {id: "shi-zhong-jian-de-fu-chou", name: "石中剑的复仇", nameEn: "Vengeance of Excalibur"},
+  ],
 };
 
 export default entry;

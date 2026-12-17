@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "si-chuan-sheng-3", name: "四川省3", nameEn: "Sichuan Province3"},
+    {id: "yi-bu-zhi-yao", name: "一步之遥", nameEn: "One Step Beyond"},
+    {id: "bai-zhan-shui-guan-gong", name: "百战水管工", nameEn: "Pipe Fight"},
+    {id: "biao-che-xiao-zi", name: "飚车小子"},
+    {id: "chi-dou-ren-shi-kong-zhi-lv", name: "吃豆人时空之旅", nameEn: "Pac-in-Time"},
+    {id: "fu-jia-tian-xia", name: "富甲天下", nameEn: "The Millionaire of Three Kingdoms"},
+    {id: "guo-ji-xiang-qi-wu-shu-dui-jue", name: "国际象棋巫术对决", nameEn: "Archon Ultra"},
+    {id: "jue-jin-zhe", name: "掘金者", nameEn: "Diggers"},
+  ],
 };
 
 export default entry;

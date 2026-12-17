@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "tie-xue-nong-fu-zai-du-chu-ji", name: "铁血农夫再度出击", nameEn: "Redneck Rampage 2"},
+    {id: "yong-yuan-de-lei-man", name: "永远的雷曼", nameEn: "Rayman Forever"},
+    {id: "yong-yuan-de-lei-man-zi-zhi-guan", name: "永远的雷曼自制关", nameEn: "Rayman Forever"},
+    {id: "zhi-hui-guan-ji-en-7-min-jian-ban", name: "指挥官基恩7民间版", nameEn: "Commander Keen 7"},
+    {id: "chao-ji-jie-ba-2", name: "超级街霸2", nameEn: "Super Street Fighter II Turbo"},
+    {id: "da-jin-gang", name: "大金刚", nameEn: "Donkey Kong"},
+    {id: "de-jun-zong-bu-ming-yun-zhi-mao", name: "德军总部命运之矛", nameEn: "Spear of Destiny"},
+    {id: "di-si-dan-kuai-can-shi-jie", name: "蒂斯蛋快餐世界", nameEn: "Fast Food Dizzy"},
+  ],
 };
 
 export default entry;

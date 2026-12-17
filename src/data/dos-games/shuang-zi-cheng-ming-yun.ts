@@ -145,6 +145,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shen-mi-zhi-ge", name: "神秘之歌", nameEn: "Mysterious Song"},
+    {id: "shen-yu", name: "神谕", nameEn: "Oracle"},
+    {id: "shou-shi-he-kui-jia", name: "首饰和盔甲", nameEn: "Amulets & Armor"},
+    {id: "shu-shan-jian-xia-chuan-zhi-zi-jing-shuang-jian-lu", name: "蜀山剑侠传之紫菁双剑录"},
+    {id: "si-hai-mao-xian-jia", name: "四海冒险家"},
+    {id: "si-wang-qi-shi", name: "死亡骑士", nameEn: "Death Knights of Krynn"},
+    {id: "tao-li-di-yu", name: "逃离地狱", nameEn: "Richard & Alan's Escape from Hell"},
+    {id: "tian-shi-ren-wu", name: "天使任务"},
+  ],
 };
 
 export default entry;

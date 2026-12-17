@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "hu-xiao-la-li-sai", name: "呼啸拉力赛"},
+    {id: "wu-di-fei-lang", name: "无敌飞狼", nameEn: "Gunship 2000"},
+    {id: "yao-sai", name: "要塞", nameEn: "Stronghold"},
+    {id: "chao-su-jia-shi", name: "超速驾驶", nameEn: "Overdrive"},
+    {id: "chao-ji-hua-xue-3", name: "超级滑雪3", nameEn: "Super Ski 3"},
+    {id: "zhu-cheng-da-shi-2", name: "筑城大师2", nameEn: "Castles II"},
+    {id: "shi-jie-xun-hui-che-sai-2", name: "世界巡回车赛2", nameEn: "Grand Prix 2"},
+    {id: "jian-dui-shou-hu-shen", name: "舰队守护神", nameEn: "Aegis"},
+  ],
 };
 
 export default entry;

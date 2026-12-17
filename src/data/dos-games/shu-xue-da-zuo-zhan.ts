@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mei-nv-zong-yi", name: "美女综艺"},
+    {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
+    {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
+    {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
+    {id: "si-chuan-sheng-3", name: "四川省3", nameEn: "Sichuan Province3"},
+    {id: "yi-bu-zhi-yao", name: "一步之遥", nameEn: "One Step Beyond"},
+    {id: "bai-zhan-shui-guan-gong", name: "百战水管工", nameEn: "Pipe Fight"},
+    {id: "biao-che-xiao-zi", name: "飚车小子"},
+  ],
 };
 
 export default entry;

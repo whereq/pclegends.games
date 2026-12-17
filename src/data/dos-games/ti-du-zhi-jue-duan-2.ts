@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "li-shi-da-zhan-yi", name: "历史大战役"},
+    {id: "meng-huan-guo-du", name: "梦幻国度"},
+    {id: "mo-fa-huang-guan", name: "魔法皇冠", nameEn: "Royal Blood"},
+    {id: "qi-da-huang-jin-zhi-cheng", name: "七大黄金之城", nameEn: "Seven Cities of Gold"},
+    {id: "xiang-liu-ji", name: "项刘记", nameEn: "Rise of the Phoenix"},
+    {id: "xin-zhang-zhi-ye-wang-2", name: "信长之野望2", nameEn: "Nobunaga's Ambition 2"},
+    {id: "yin-he-ba-zhu-lie-hu-zuo-zhi-wang", name: "银河霸主(猎户座之王)", nameEn: "Master of Orion"},
+    {id: "zhan-3-ri-wen", name: "斩3(日文)", nameEn: "Zan"},
+  ],
 };
 
 export default entry;

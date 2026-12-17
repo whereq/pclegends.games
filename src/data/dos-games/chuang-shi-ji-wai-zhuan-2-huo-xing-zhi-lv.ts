@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-yu-chuan-shuo-bo-si-zhan-ji", name: "魔域传说Ⅳ：波斯战记"},
+    {id: "sanguo-yingjie-zhuan", name: "三国志英杰传", nameEn: "Romance of the Three Kingdoms Heroic Legend"},
+    {id: "tai-ge-li-zhi-chuan", name: "太阁立志传", nameEn: "Taikō Risshiden"},
+    {id: "yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi", name: "炎龙骑士团II‧黄金城之谜", nameEn: "Flame Dragon 2: Legend of Golden Castle"},
+    {id: "huang-di", name: "皇帝", nameEn: "Emperor"},
+    {id: "jin-yong-qun-xia-chuan", name: "金庸群侠传", nameEn: "All Heros of Kam Gung Storys"},
+    {id: "psy-you-ji", name: "PSY幽记", nameEn: "Manji"},
+    {id: "wu-shu-2", name: "巫术2", nameEn: "Wizardry II: The Knight of Diamonds"},
+  ],
 };
 
 export default entry;

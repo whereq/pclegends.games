@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shui-hu-zhuan-zhi-liang-shan-ying-xiong", name: "水浒传之梁山英雄"},
+    {id: "an-ying-shu-shi", name: "暗影术士", nameEn: "Shadowcaster"},
+    {id: "shuang-jie-long-2", name: "双截龙2", nameEn: "Double Dragon II: The Revenge"},
+    {id: "zuo-zhan-ji-tuan", name: "作战集团", nameEn: "Corporation"},
+    {id: "an-ying-wu-shi", name: "暗影武士", nameEn: "Shadow Warrior"},
+    {id: "shuang-jie-long", name: "双截龙", nameEn: "Double Dragon"},
+    {id: "die-xing-shi-jie", name: "碟形世界", nameEn: "Discworld"},
+    {id: "wu-jin-de-hei-an-2", name: "无尽的黑暗2", nameEn: "The Last Half of Darkness II"},
+  ],
 };
 
 export default entry;

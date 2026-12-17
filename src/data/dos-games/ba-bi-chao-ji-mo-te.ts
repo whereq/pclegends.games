@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhi-hui-guan-ji-en-3", name: "指挥官基恩3", nameEn: "Commander Keen 3"},
+    {id: "zhi-hui-guan-ji-en-5", name: "指挥官基恩5", nameEn: "Commander Keen 5"},
+    {id: "zhong-jie-zhe-2029", name: "终结者2029", nameEn: "The Terminator"},
+    {id: "zhua-zhu-ta-men", name: "抓住他们", nameEn: "Catch 'Em"},
+    {id: "feng-gou", name: "疯狗", nameEn: "Mad Dog McCree"},
+    {id: "fu-lu-shuang-ba-tian-2", name: "福禄双霸天2", nameEn: "The Blues Brothers II"},
+    {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
+    {id: "hui-mie-gong-jue-2", name: "毁灭公爵2", nameEn: "Duke Nukem II"},
+  ],
 };
 
 export default entry;

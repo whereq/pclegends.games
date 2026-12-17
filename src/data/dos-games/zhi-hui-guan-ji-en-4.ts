@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yue-qiu-xun-luo", name: "月球巡逻", nameEn: "Moon Patrol"},
+    {id: "zhan-ji-tu-xi", name: "战机突袭", nameEn: "JetStrike"},
+    {id: "zhi-gao-tai-quan-dao-guan-jun-sai", name: "至高跆拳道冠军赛", nameEn: "Best of the Best"},
+    {id: "zhi-hui-guan-ji-en-3-5", name: "指挥官基恩3.5", nameEn: "Commander Keen in Keen Dreams"},
+    {id: "nve-sha-yi-xing", name: "虐杀异形", nameEn: "Abuse"},
+    {id: "xian-hai-zhi-ren", name: "陷害之人", nameEn: "Framed"},
+    {id: "zhi-hui-guan-ji-en-2", name: "指挥官基恩2", nameEn: "Commander Keen 2"},
+    {id: "chao-ji-ma-li", name: "超级玛丽", nameEn: "Mario & Luigi"},
+  ],
 };
 
 export default entry;

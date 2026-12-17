@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "man-lian-chuan-qi", name: "曼联传奇", nameEn: "Manchester United: The Double"},
+    {id: "mei-gui-qi-shi", name: "玫瑰骑士", nameEn: "Rose Knight"},
+    {id: "mei-guo-hai-jun-zhan-ji", name: "美国海军战机", nameEn: "US Navy Fighters"},
+    {id: "mo-ni-cheng-shi-2000-zeng-qiang-ban", name: "模拟城市2000增强版", nameEn: "SimCity 2000"},
+    {id: "ou-zhou-zu-qiu-96", name: "欧洲足球96", nameEn: "Eurochamp 96"},
+    {id: "sen-lin-jiu-huo-yuan", name: "森林救火员", nameEn: "Firestorm"},
+    {id: "sha-mo-yong-shi", name: "沙漠勇士"},
+    {id: "shang-di", name: "上帝", nameEn: "God"},
+  ],
 };
 
 export default entry;

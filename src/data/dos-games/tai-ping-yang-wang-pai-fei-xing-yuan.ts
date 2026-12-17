@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shi-zhong-jian-de-fu-chou", name: "石中剑的复仇", nameEn: "Vengeance of Excalibur"},
+    {id: "shou-xi-zhi-xing-guan", name: "首席执行官", nameEn: "A4 Networks"},
+    {id: "su27-ce-yi-bu-dui", name: "SU27侧翼部队", nameEn: "Su-27 Flanker"},
+    {id: "tai-ping-yang-gong-jue", name: "太平洋公爵"},
+    {id: "tai-ping-yang-wang-pai-fei-xing-yuan-zi-liao-pian", name: "太平洋王牌飞行员+资料片", nameEn: "Ace of the Pacific"},
+    {id: "tian-lu-sai-che", name: "天路赛车"},
+    {id: "tian-tang-he-ren-jian", name: "天堂和人间", nameEn: "Heaven & Earth"},
+    {id: "tie-lu-da-heng-hao-hua-ban", name: "铁路大亨豪华版", nameEn: "Railroad Tycoon"},
+  ],
 };
 
 export default entry;

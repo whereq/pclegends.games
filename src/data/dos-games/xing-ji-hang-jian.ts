@@ -162,6 +162,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "liao-zhai-zhi-yi", name: "聊斋志异"},
+    {id: "liao-zhai-zhi-yi-you-gu-chuan-qi", name: "聊斋志异幽谷传奇"},
+    {id: "chuang-shi-ji-3", name: "创世纪3", nameEn: "Ultima III: Exodus"},
+    {id: "chuan-shuo-da-lu-di-wang-zhi-zi", name: "传说大陆帝王之子", nameEn: "Worlds of Legend: Son of the Empire"},
+    {id: "bing-cheng-chuan-qi", name: "冰城传奇", nameEn: "The Bard's Tale"},
+    {id: "chuang-shi-ji-1-1987rm-ban", name: "创世纪1(1987RM版)", nameEn: "Ultima I: The First Age of Darkness"},
+    {id: "chuang-shi-ji-4", name: "创世纪4", nameEn: "Ultima IV: Quest of the Avatar"},
+    {id: "mo-fa-men", name: "魔法门", nameEn: "Might and Magic Book One: The Secret of the Inner Sanctum"},
+  ],
 };
 
 export default entry;

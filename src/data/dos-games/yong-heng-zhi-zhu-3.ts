@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yin-he-tai-yang-feng", name: "银河太阳风", nameEn: "Solar Winds"},
+    {id: "ying-xiong-zhuan-shuo-3", name: "英雄传说3", nameEn: "The Legend Of Heroes 3"},
+    {id: "yong-heng-zhi-zhu-1", name: "永恒之烛1"},
+    {id: "yong-heng-zhi-zhu-2", name: "永恒之烛2"},
+    {id: "chuan-shuo-shi-dai", name: "传说时代", nameEn: "Times of Lore"},
+    {id: "da-tang-ying-xiong-zhuan", name: "大唐英雄传"},
+    {id: "han-tian-shen-ta-2", name: "撼天神塔2", nameEn: "Brandish 2: The Planet Buster"},
+    {id: "huan-shi-xi-tan", name: "幻世喜谭", nameEn: "Gensei Kitan"},
+  ],
 };
 
 export default entry;

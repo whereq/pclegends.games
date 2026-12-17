@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "ka-men-shi-jie-zhi-lv", name: "卡门世界之旅", nameEn: "Where in the World Is Carmen Sandiego?"},
+    {id: "ma-li-ao-bu-jian-le", name: "马里奥不见了", nameEn: "Mario Is Missing"},
+    {id: "mo-fa-zhi-jing", name: "魔法之镜", nameEn: "Mirror Magic"},
+    {id: "ke-lai-de-mao-xian", name: "克莱德冒险", nameEn: "Clyde's Adventure"},
+    {id: "bu-ke-si-yi-de-ji-qi-tuo-zhan-bao", name: "不可思议的机器拓展包", nameEn: "The Incredible Machine: Even More Contraptions"},
+    {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
+    {id: "feng-kuang-shuang-xiang-pao", name: "疯狂双响炮", nameEn: "Crazy Bomber"},
+    {id: "luo-si-ma-li-de-zhan-bu-wu", name: "罗斯玛丽的占卜屋", nameEn: "Rosemary West's House of Fortunes"},
+  ],
 };
 
 export default entry;

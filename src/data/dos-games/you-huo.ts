@@ -158,6 +158,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xia-ri-wu-yu", name: "夏日物语", nameEn: "Summer Story"},
+    {id: "xing-ji-diao-cha-ju-2", name: "星际调查局2", nameEn: "The Koshan Conspiracy"},
+    {id: "ya-ma-xun-yi-dian-yuan-shou-wei-zhe", name: "亚马逊伊甸园守卫者", nameEn: "Amazon: Guardians of Eden"},
+    {id: "yin-mou-lun", name: "阴谋论", nameEn: "KGB"},
+    {id: "you-lun-xiong-an", name: "游轮凶案", nameEn: "Cruise for a Corpse"},
+    {id: "yu-guo-de-kong-bu-zhi-wu-3", name: "雨果的恐怖之屋3", nameEn: "Hugo III, Jungle of Doom!"},
+    {id: "zhen-tan-lao-la-2", name: "侦探劳拉2", nameEn: "Laura Bow II: The Dagger of Amon Ra"},
+    {id: "bei-fu-li-shan-ren", name: "贝弗利山人", nameEn: "The Beverly Hillbillies"},
+  ],
 };
 
 export default entry;

@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xing-fu-ren-sheng", name: "幸福人生"},
+    {id: "yi-zhi-gui-dao", name: "益智轨道", nameEn: "Locomotion"},
+    {id: "zhan-qi-4000", name: "战棋4000", nameEn: "Battle Chess 4000"},
+    {id: "zhuang-qiu-bu-xi-ban", name: "撞球补习班"},
+    {id: "geek-you-xi-ji", name: "GEEK游戏集", nameEn: "The Geekwad: Games of the Galaxy"},
+    {id: "hei-dong-mi-ti", name: "黑洞谜题"},
+    {id: "hei-jie-ke", name: "黑杰克", nameEn: "Blackjack Tutor"},
+    {id: "jin-hua-yu", name: "进化鱼", nameEn: "Elfish"},
+  ],
 };
 
 export default entry;

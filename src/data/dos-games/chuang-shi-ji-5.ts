@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "chuang-shi-ji-1-1987rm-ban", name: "创世纪1(1987RM版)", nameEn: "Ultima I: The First Age of Darkness"},
+    {id: "chuang-shi-ji-4", name: "创世纪4", nameEn: "Ultima IV: Quest of the Avatar"},
+    {id: "mo-fa-men", name: "魔法门", nameEn: "Might and Magic Book One: The Secret of the Inner Sanctum"},
+    {id: "bing-cheng-chuan-qi-2", name: "冰城传奇2", nameEn: "The Bard's Tale II: The Destiny Knight"},
+    {id: "fei-lun-yong-shi", name: "飞轮勇士", nameEn: "Autoduel"},
+    {id: "feng-xing-zhe", name: "风行者", nameEn: "Windwalker"},
+    {id: "mo-fa-men-2", name: "魔法门2", nameEn: "Might and Magic II: The Ancient Throne"},
+    {id: "xian-jing-chuan-qi-1", name: "仙境传奇1", nameEn: "Faery Tale Adventure"},
+  ],
 };
 
 export default entry;

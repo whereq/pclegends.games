@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "kai-qiu-96", name: "开球96", nameEn: "Kick Off 96"},
+    {id: "kong-long-gong-yuan-da-heng", name: "恐龙公园大亨", nameEn: "DinoPark Tycoon"},
+    {id: "kong-zhong-jue-dou", name: "空中决斗", nameEn: "Fighter Duel"},
+    {id: "kuang-re-che-sai", name: "狂热车赛", nameEn: "Race Mania"},
+    {id: "li-ti-kuang-biao", name: "立体狂飚", nameEn: "Hi-Octane"},
+    {id: "lian-yu-fei-xing", name: "炼狱飞行", nameEn: "Inferno"},
+    {id: "lu-fu-de-mi-mi-wu-qi", name: "卢夫的秘密武器", nameEn: "Secret Weapons of the Luftwaffe"},
+    {id: "man-lian-chuan-qi", name: "曼联传奇", nameEn: "Manchester United: The Double"},
+  ],
 };
 
 export default entry;

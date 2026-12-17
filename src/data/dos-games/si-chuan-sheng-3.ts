@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
+    {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
+    {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
+    {id: "shu-xue-da-zuo-zhan", name: "数学大作战", nameEn: "Mega Math"},
+    {id: "yi-bu-zhi-yao", name: "一步之遥", nameEn: "One Step Beyond"},
+    {id: "bai-zhan-shui-guan-gong", name: "百战水管工", nameEn: "Pipe Fight"},
+    {id: "biao-che-xiao-zi", name: "飚车小子"},
+    {id: "bo-bi-jiao-ni-guo-ji-xiang-qi", name: "博比教你国际象棋", nameEn: "Bobby Fischer Teaches Chess"},
+  ],
 };
 
 export default entry;

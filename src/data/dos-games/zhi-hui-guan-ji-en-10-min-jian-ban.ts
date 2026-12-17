@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "wu-hui-de-shi-zi-jun", name: "无悔的十字军", nameEn: "Crusader: No Remorse"},
+    {id: "wu-hui-de-shi-zi-jun-2", name: "无悔的十字军2", nameEn: "Crusader: No Remorse"},
+    {id: "xi-tong-zhen-dang", name: "系统震荡", nameEn: "System Shock"},
+    {id: "xiao-jing-ling-li-xian", name: "小精灵历险"},
+    {id: "chao-ji-xing-chen", name: "超级星尘", nameEn: "Super Stardust 96"},
+    {id: "ji-chao-hao-quan", name: "极超豪拳"},
+    {id: "hui-mie-zhan-shi-heng-ban", name: "毁灭战士横版", nameEn: "Doom 2D"},
+    {id: "huo-jian-che", name: "火箭车"},
+  ],
 };
 
 export default entry;

@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mo-fa-huang-guan", name: "魔法皇冠", nameEn: "Royal Blood"},
+    {id: "qi-da-huang-jin-zhi-cheng", name: "七大黄金之城", nameEn: "Seven Cities of Gold"},
+    {id: "ti-du-zhi-jue-duan-2", name: "提督之决断2"},
+    {id: "xiang-liu-ji", name: "项刘记", nameEn: "Rise of the Phoenix"},
+    {id: "yin-he-ba-zhu-lie-hu-zuo-zhi-wang", name: "银河霸主(猎户座之王)", nameEn: "Master of Orion"},
+    {id: "zhan-3-ri-wen", name: "斩3(日文)", nameEn: "Zan"},
+    {id: "zhan-dou-xing-dong-2", name: "战斗行动2", nameEn: "Operation Combat 2"},
+    {id: "bao-li-xin-di-jia", name: "暴力辛迪加", nameEn: "Syndicate"},
+  ],
 };
 
 export default entry;

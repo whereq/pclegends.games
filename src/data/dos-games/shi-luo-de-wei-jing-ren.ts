@@ -156,6 +156,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "pao-hui-you-ming-xiao-bing-li-da-gong", name: "炮灰(又名小兵立大功)", nameEn: "Cannon Fodder"},
+    {id: "pc-yuan-ren-2", name: "PC原人2", nameEn: "Prehistorik 2"},
+    {id: "san-bing-da-zhan", name: "伞兵大战", nameEn: "Night Raid"},
+    {id: "shan-hui-zhui-xun-ji-yi-zhi-lv", name: "闪回-追寻记忆之旅", nameEn: "Flashback"},
+    {id: "tan-ke-da-jue-zhan", name: "坦克大决战", nameEn: "Battle Europe"},
+    {id: "wu-jiang-zheng-ba", name: "武将争霸", nameEn: "Sango Fighter"},
+    {id: "yi-xing-can-sha-wan-sheng-jie-ha-li", name: "异形残杀:万圣节哈利"},
+    {id: "yue-liang-shi-qi-shi", name: "月亮石骑士", nameEn: "Moonstone"},
+  ],
 };
 
 export default entry;

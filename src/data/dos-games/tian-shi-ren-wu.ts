@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "shuang-zi-cheng-ming-yun", name: "双子城命运"},
+    {id: "si-hai-mao-xian-jia", name: "四海冒险家"},
+    {id: "si-wang-qi-shi", name: "死亡骑士", nameEn: "Death Knights of Krynn"},
+    {id: "tao-li-di-yu", name: "逃离地狱", nameEn: "Richard & Alan's Escape from Hell"},
+    {id: "wu-shu-1", name: "巫术1", nameEn: "Wizardry: Proving Grounds of the Mad Overlord"},
+    {id: "wu-shu-3", name: "巫术3", nameEn: "Wizardry III: Legacy of Llylgamyn"},
+    {id: "wu-shu-4", name: "巫术4", nameEn: "Wizardry IV: The Return of Werdna"},
+    {id: "wu-shu-5", name: "巫术5", nameEn: "Wizardry V: Heart of the Maelstrom"},
+  ],
 };
 
 export default entry;

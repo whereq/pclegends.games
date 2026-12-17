@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "mi-gong-luo-ge", name: "迷宫罗格", nameEn: "Forgotten Realms: Dungeon Hack"},
+    {id: "ming-jie-huan-ji", name: "冥界幻姬", nameEn: "GHOST"},
+    {id: "mo-ri-bao-dian", name: "末日宝典"},
+    {id: "mo-wu-wang", name: "魔武王", nameEn: "Dark Knight Saga"},
+    {id: "mo-yu-chuan-qi-shi-te-ka-de-cai-bao-1-2", name: "魔域传奇:史特卡的财宝1.2"},
+    {id: "qi-lin-chuan-shuo", name: "麒麟传说", nameEn: "Kirin"},
+    {id: "sen-ta-yong-shi", name: "森塔勇士", nameEn: "Knights of Xentar"},
+    {id: "shang-gu-juan-zhou-1-jing-ji-chang", name: "上古卷轴1竞技场", nameEn: "The Elder Scrolls: Arena"},
+  ],
 };
 
 export default entry;

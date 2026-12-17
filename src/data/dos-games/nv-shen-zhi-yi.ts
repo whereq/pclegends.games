@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "la-xiang-guan-zhi-mi", name: "蜡像馆之谜", nameEn: "Waxworks"},
+    {id: "ling-yi-ge-shi-jie", name: "另一个世界", nameEn: "Another World"},
+    {id: "mo-yi-ru-qin", name: "魔异入侵"},
+    {id: "nao-bo-shi-zhi-dao", name: "脑博士之岛", nameEn: "The Island of Dr. Brain"},
+    {id: "qi-tan-jia-jie-te-quan-qiu-kong-huang", name: "奇探加杰特全球恐慌", nameEn: "Inspector Gadget"},
+    {id: "she-nv", name: "蛇女", nameEn: "Daughter of Serpents"},
+    {id: "shi-luo-de-shi-zu", name: "失落的氏族", nameEn: "Lost Tribe"},
+    {id: "tai-kong-di-9-ji-hua", name: "太空第9计划", nameEn: "Plan 9"},
+  ],
 };
 
 export default entry;

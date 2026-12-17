@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "yong-zhe-dou-e-long", name: "勇者斗恶龙", nameEn: "Dragon Fighter"},
+    {id: "zhou-yu-duan-zao", name: "咒语锻造"},
+    {id: "zong-heng-qi-hai", name: "纵横七海"},
+    {id: "bei-yi-wang-zhi-di", name: "被遗忘之地", nameEn: "AD&D Unlimited Adventures"},
+    {id: "chuang-shi-ji-7-xia-ju-she-zhi-dao", name: "创世纪7下巨蛇之岛", nameEn: "Ultima VII Part Two: The Serpent's Isle"},
+    {id: "di-xia-chuang-shi-ji-2", name: "地下创世纪2", nameEn: "Ultima Underworld II: Labyrinth of Worlds"},
+    {id: "feng-chen-san-xia-zhi-jin-jian-shi-zhe", name: "风尘三侠之金剑使者"},
+    {id: "gu-shi-ji-wai-zhuan-ri-wen", name: "古事记外传(日文)", nameEn: "Kamigami no Daichi"},
+  ],
 };
 
 export default entry;

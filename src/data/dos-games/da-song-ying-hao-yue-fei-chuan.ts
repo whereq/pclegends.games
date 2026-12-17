@@ -147,6 +147,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhan-zheng-zhi-qi", name: "战争之旗"},
+    {id: "zui-hou-wu-li", name: "最后武力", nameEn: "Final Force"},
+    {id: "chao-shi-kong-yao-sai", name: "超时空要塞", nameEn: "The Super Dimension Fortress Macross"},
+    {id: "xuan-yuan-sheng-zhan-lu", name: "轩辕圣战录"},
+    {id: "zhong-yuan-biao-ju", name: "中原镖局"},
+    {id: "gu-da-lu-wu-yu-2", name: "古大陆物语2", nameEn: "Farland Story 2"},
+    {id: "yan-long-qi-shi-tuan", name: "炎龙骑士团", nameEn: "Flame Dragon Knights"},
+    {id: "san-guo-ying-jie-chuan", name: "三国英杰传", nameEn: "Romance of the Three Kingdoms Heroic Legend"},
+  ],
 };
 
 export default entry;

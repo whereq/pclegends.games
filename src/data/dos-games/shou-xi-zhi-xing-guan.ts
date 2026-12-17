@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "sha-mo-yong-shi", name: "沙漠勇士"},
+    {id: "shang-di", name: "上帝", nameEn: "God"},
+    {id: "shi-jie-quan-ji-jing-li", name: "世界拳击经理", nameEn: "World Championship Boxing Manager"},
+    {id: "shi-zhong-jian-de-fu-chou", name: "石中剑的复仇", nameEn: "Vengeance of Excalibur"},
+    {id: "su27-ce-yi-bu-dui", name: "SU27侧翼部队", nameEn: "Su-27 Flanker"},
+    {id: "tai-ping-yang-gong-jue", name: "太平洋公爵"},
+    {id: "tai-ping-yang-wang-pai-fei-xing-yuan", name: "太平洋王牌飞行员", nameEn: "Ace of the Pacific"},
+    {id: "tai-ping-yang-wang-pai-fei-xing-yuan-zi-liao-pian", name: "太平洋王牌飞行员+资料片", nameEn: "Ace of the Pacific"},
+  ],
 };
 
 export default entry;

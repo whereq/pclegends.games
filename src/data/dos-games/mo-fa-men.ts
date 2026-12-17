@@ -152,6 +152,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "xing-ji-hang-jian", name: "星际航舰", nameEn: "Starflight"},
+    {id: "bing-cheng-chuan-qi", name: "冰城传奇", nameEn: "The Bard's Tale"},
+    {id: "chuang-shi-ji-1-1987rm-ban", name: "创世纪1(1987RM版)", nameEn: "Ultima I: The First Age of Darkness"},
+    {id: "chuang-shi-ji-4", name: "创世纪4", nameEn: "Ultima IV: Quest of the Avatar"},
+    {id: "bing-cheng-chuan-qi-2", name: "冰城传奇2", nameEn: "The Bard's Tale II: The Destiny Knight"},
+    {id: "chuang-shi-ji-5", name: "创世纪5", nameEn: "Ultima V: Worlds of Ultima"},
+    {id: "fei-lun-yong-shi", name: "飞轮勇士", nameEn: "Autoduel"},
+    {id: "feng-xing-zhe", name: "风行者", nameEn: "Windwalker"},
+  ],
 };
 
 export default entry;

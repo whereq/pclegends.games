@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "zhong-hua-zhi-bang", name: "中华职棒", nameEn: "Chinese Professional Baseball"},
+    {id: "zhuang-jia-shou-hu", name: "装甲守护", nameEn: "Armour"},
+    {id: "zu-qiu-jing-li-ren", name: "足球经理人", nameEn: "European Champions"},
+    {id: "94-mei-guo-shi-jie-bei", name: "94美国世界杯", nameEn: "World Cup USA 1994"},
+    {id: "ba-shi-di-guo", name: "巴士帝国"},
+    {id: "bang-qiu-da-lian-meng-4", name: "棒球大联盟4", nameEn: "HardBall 4"},
+    {id: "bu-luo", name: "部落", nameEn: "The Horde"},
+    {id: "da-bing-ri-ji", name: "大兵日记"},
+  ],
 };
 
 export default entry;

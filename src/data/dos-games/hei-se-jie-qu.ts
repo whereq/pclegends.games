@@ -153,6 +153,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "fu-gui-lie-che", name: "富贵列车"},
+    {id: "gu-guai-xing-qiu-yi-te-lan", name: "古怪星球伊特兰"},
+    {id: "gui-wu-wen-zi-mao-xian", name: "鬼屋文字冒险", nameEn: "Bones"},
+    {id: "hao-lai-wu-mou-sha-an", name: "好莱坞谋杀案", nameEn: "The Hollywood Murders"},
+    {id: "hei-xing-zheng-yi-shi-zhe", name: "黑星正义使者", nameEn: "Blackstar: Agent of Justice"},
+    {id: "hong-se-di-yu-na-cui-bei-lun", name: "红色地狱纳粹悖论", nameEn: "Red Hell"},
+    {id: "hou-dao-xiao-ying-xiong", name: "猴岛小英雄", nameEn: "Monkey Island"},
+    {id: "ji-yin-ji-qi", name: "基因机器", nameEn: "The Gene Machine"},
+  ],
 };
 
 export default entry;

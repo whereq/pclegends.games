@@ -149,6 +149,16 @@ const entry: AtlasEntry = {
         ]},
       ]},
   ],
+  similar: [
+    {id: "qiang-shou-qi", name: "强手棋", nameEn: "Monopoly Deluxe"},
+    {id: "ren-lei-jin-hua-1-2", name: "人类进化1+2", nameEn: "The Humans"},
+    {id: "she-bo", name: "射波"},
+    {id: "wai-xing-da-fu-weng", name: "外星大富翁", nameEn: "Traders"},
+    {id: "xing-fu-ren-sheng", name: "幸福人生"},
+    {id: "yi-zhi-gui-dao", name: "益智轨道", nameEn: "Locomotion"},
+    {id: "zhan-qi-4000", name: "战棋4000", nameEn: "Battle Chess 4000"},
+    {id: "zhuang-qiu-bu-xi-ban", name: "撞球补习班"},
+  ],
 };
 
 export default entry;
