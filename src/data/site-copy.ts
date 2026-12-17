@@ -392,6 +392,12 @@ const en: SiteCopy = {
         ],
       },
       {
+        title: 'Keeping it running',
+        paragraphs: [
+          'PC Legends has no paywall, no account and, for now, no ads. The domain, the hosting and the hours that go into playing a game through and writing down what worked are paid for out of pocket. If the archive has been useful to you, you can [buy WhereQ a coffee](https://buymeacoffee.com/whereq) — it keeps the pages coming. The same link is in the footer of every page. Nothing on the site changes for anyone who does or does not.',
+        ],
+      },
+      {
         title: 'Resources',
         paragraphs: [
           'PC Legends is one shelf among many. These are the collections, stores and emulators the DOS community has built — good places to find a game that is not here, buy a polished re-release, or just play something in the browser.',
@@ -668,6 +674,14 @@ const en: SiteCopy = {
     lead:
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
+      {
+        date: '2026-12-17',
+        dateLabel: '17 Dec 2026',
+        title: 'A way to support the archive',
+        body:
+          'The footer of every page now carries a ☕ Support the archive link, to WhereQ’s page on Buy Me a Coffee, and the About page has a short section on what keeps the site running. The site stays free, with no account and nothing held back; the link is there for anyone who has found it useful and wants to say so. It opens Buy Me a Coffee in a new tab — nothing from that site loads on these pages.',
+        link: {label: 'Read the About page', href: '/about/'},
+      },
       {
         date: '2026-12-17',
         dateLabel: '17 Dec 2026',
@@ -1071,6 +1085,12 @@ const zhCN: SiteCopy = {
         ],
       },
       {
+        title: '让它继续运转',
+        paragraphs: [
+          'PC Legends 不收费、不需要账号，目前也没有广告。域名、托管，以及把一款游戏玩通并把可行的办法写下来所花的时间，都是自掏腰包。如果这个归档对你有用，可以[请 WhereQ 喝杯咖啡](https://buymeacoffee.com/whereq)——它让新页面继续写下去。每个页面的页脚都有同一个链接。无论支持与否，网站对谁都一样。',
+        ],
+      },
+      {
         title: '资源',
         paragraphs: [
           'PC Legends 只是众多书架中的一架。下面这些，是 DOS 社区多年来建起的合集、商店与模拟器——想找一款这里没有的游戏、买一个打磨过的复刻版，或者只是在浏览器里玩一玩，都是好去处。',
@@ -1347,6 +1367,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-17',
+        dateLabel: '2026年12月17日',
+        title: '可以支持这个归档了',
+        body:
+          '现在每个页面的页脚都有一个「☕ 支持本站」链接，指向 WhereQ 在 Buy Me a Coffee 上的页面；关于页也多了一小节，说明是什么在维持这个网站。网站照旧免费，不需要账号，也没有任何内容被扣着；这个链接只是留给觉得它有用、想表示一下的人。它会在新标签页打开 Buy Me a Coffee——这些页面本身不加载那个网站的任何东西。',
+        link: {label: '看关于页', href: '/about/'},
+      },
       {
         date: '2026-12-17',
         dateLabel: '2026年12月17日',
