@@ -8,6 +8,24 @@ const DOSBOX_APK = 'https://github.com/whereq/whereq-dosbox/releases';
 const DOSBOX_ATLAS = 'https://whereq.github.io/atlas/universe/whereq-dosbox/';
 
 /**
+ * The walk notes carry a little emphasis in their copy: `**bold**` for a key
+ * or a control the reader presses, `*italic*` for a banner's own words.
+ * Render those two marks and nothing else — the notes are plain strings in
+ * site-copy.ts, and a full Markdown pass would be more than they need.
+ */
+function emphasis(text: string): React.ReactNode[] {
+  return text.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g).map((part, i) => {
+    if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
+      return <strong key={i}>{part.slice(2, -2)}</strong>;
+    }
+    if (part.startsWith('*') && part.endsWith('*') && part.length > 2) {
+      return <em key={i}>{part.slice(1, -1)}</em>;
+    }
+    return part;
+  });
+}
+
+/**
  * The playground page: the two players that run the games (A-DOS and
  * WhereQ-DOSBox, A-DOS favoured) side by side, a full walkthrough of
  * WhereQ-DOSBox, and the Chinese DOS collections the bundles themselves are
@@ -124,7 +142,7 @@ export default function Playground(): React.JSX.Element {
             {play.walkNotes.map((note) => (
               <div key={note.title}>
                 <h3 className={styles.walkNoteTitle}>{note.title}</h3>
-                <p className={styles.walkNoteBody}>{note.body}</p>
+                <p className={styles.walkNoteBody}>{emphasis(note.body)}</p>
               </div>
             ))}
           </div>

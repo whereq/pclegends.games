@@ -525,7 +525,7 @@ const en: SiteCopy = {
       {
         title: 'The keyboard can swap its two thumb pads',
         body:
-          'Karateka (決戦富士山) moves with the arrows and punches with a s d x, so one thumb was asked to steer and to fight at the same time. Since 1.0.0.24 the top row of the left pad carries a ⇄ key next to RMB: tap it and the arrow D-pad moves under the right thumb, while the action keys — Alt, Ctrl, Shift, Space, Enter — come to the left. The letters do not move: the left half of the alphabet stays on the left, which is the whole point of a split keyboard. The key lights up while the swap is on, and the choice is remembered per game, so one game stays swapped and the others stay as they are. It is a pads-layout feature — the columns layout carries no letters on either side, and the portrait bar layout has no left and right to swap — so the key shows itself only where there is something to swap.',
+          'Karateka (决战富士山) walks with the arrows and fights with six letters — Q, A and Z in one column, W, S and X in the next — so one thumb was asked to steer and to fight at the same time. Since 1.0.0.24 the top row of the left pad carries a ⇄ key next to RMB: tap it and the arrow D-pad moves under the right thumb, while the action keys — Alt, Ctrl, Shift, Space, Enter — come to the left. The letters do not move: the left half of the alphabet stays on the left, which is the whole point of a split keyboard. The key lights up while the swap is on, and the choice is remembered per game, so one game stays swapped and the others stay as they are. It is a pads-layout feature — the columns layout carries no letters on either side, and the portrait bar layout has no left and right to swap — so the key shows itself only where there is something to swap.',
       },
       {
         title: 'The buttons can be taught the keys this game reads',
@@ -602,6 +602,14 @@ const en: SiteCopy = {
     lead:
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
+      {
+        date: '2026-12-16',
+        dateLabel: '16 Dec 2026',
+        title: 'The Playground notes read cleanly, and Karateka’s keys are right there too',
+        body:
+          'The notes on the Playground page printed their own formatting marks: a key the reader should press showed up as **CUSTOM** or **C-1**, asterisks and all, and a banner’s wording sat between single stars. They are bold and italic now, in both languages. And the note about the ⇄ key still said Karateka (决战富士山) punches with a s d x — the mistake its own page lost on 12 December. It now says what the game reads: the arrows to walk, and Q, A, Z, W, S and X to fight.',
+        link: {label: 'Read the Playground page', href: '/playground/'},
+      },
       {
         date: '2026-12-15',
         dateLabel: '15 Dec 2026',
@@ -1131,7 +1139,7 @@ const zhCN: SiteCopy = {
       {
         title: '键盘能让两只拇指对调位置',
         body:
-          '决战富士山用方向键移动、用 a s d x 出拳，于是同一根拇指得同时管走位和打架。从 1.0.0.24 起，左侧键盘顶栏多了一个 ⇄ 键，就在 RMB 旁边：点一下，方向键就挪到右手拇指下面，而 Alt、Ctrl、Shift、Space、Enter 这些功能键换到左边。字母是不动的——左半边的字母仍旧在左边，这正是分体键盘的意义所在。对调之后这个键会亮着，而这次选择是按游戏记住的：这个游戏保持对调，换一个游戏又照原样。它只是双键盘布局的功能——分栏布局两边都没有字母，竖屏的单条布局也没有左右可换——所以只有在真的有的可换的时候，它才出现。',
+          '决战富士山用方向键走路，用六个字母打斗——Q、A、Z 一列，W、S、X 一列——于是同一根拇指得同时管走位和打架。从 1.0.0.24 起，左侧键盘顶栏多了一个 ⇄ 键，就在 RMB 旁边：点一下，方向键就挪到右手拇指下面，而 Alt、Ctrl、Shift、Space、Enter 这些功能键换到左边。字母是不动的——左半边的字母仍旧在左边，这正是分体键盘的意义所在。对调之后这个键会亮着，而这次选择是按游戏记住的：这个游戏保持对调，换一个游戏又照原样。它只是双键盘布局的功能——分栏布局两边都没有字母，竖屏的单条布局也没有左右可换——所以只有在真的有的可换的时候，它才出现。',
       },
       {
         title: '按键可以改成这个游戏在读的键',
@@ -1208,6 +1216,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-16',
+        dateLabel: '2026年12月16日',
+        title: '游乐场的说明不再露出格式符号，决战富士山的按键也改对了',
+        body:
+          '游乐场页面上的说明把自己的格式符号也印了出来：该按的键显示成 **CUSTOM**、**C-1**，连星号一起；横幅上的原话夹在单个星号中间。现在它们是粗体和斜体，中英文都是。另外，讲 ⇄ 键的那一段还写着决战富士山用 a s d x 出拳——这个错误在游戏自己的页面上 12 月 12 日就已经改掉了。现在它写的是游戏真正读的键：方向键走路，Q、A、Z、W、S、X 打斗。',
+        link: {label: '读游乐场那一页', href: '/playground/'},
+      },
       {
         date: '2026-12-15',
         dateLabel: '2026年12月15日',
