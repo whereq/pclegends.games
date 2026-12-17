@@ -7,6 +7,7 @@ import {
   DOS_GAME_CATEGORY_BY_ID,
 } from '../../data/dos-games-categories';
 import AdSlot from '../AdSlot';
+import GiscusComments from '../GiscusComments';
 import GameMark from './GameMark';
 import {useCopy, useIsChinese} from '../../hooks/useCopy';
 import {gameNames} from './game-names';
@@ -241,6 +242,10 @@ export default function DosGamesCatalogue(): React.JSX.Element {
           <a className={styles.contactLink} href={`mailto:${copy.common.contactEmail}`}>
             {copy.common.contactEmail}
           </a>
+
+          <h2 className={`${styles.contactTitle} ${styles.commentsTitle}`} id="comments">{copy.common.comments}</h2>
+          <p className={styles.contactText}>{copy.common.commentsText}</p>
+          <GiscusComments />
         </section>
       </main>
     </Layout>

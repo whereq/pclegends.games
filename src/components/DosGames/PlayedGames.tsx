@@ -10,6 +10,7 @@ import {
 import {DOS_GAMES_COUNT} from '../../data/dos-games-stats';
 import {useCopy, useIsChinese} from '../../hooks/useCopy';
 import AtlasBlocks from '../Atlas/AtlasBlocks';
+import GiscusComments from '../GiscusComments';
 import {gameNames} from './game-names';
 import GameMark from './GameMark';
 import styles from './played.module.css';
@@ -124,6 +125,12 @@ export default function PlayedGames(): React.JSX.Element {
           <a className={styles.contactLink} href={`mailto:${copy.common.contactEmail}`}>
             {copy.common.contactEmail}
           </a>
+        </section>
+
+        <section className={styles.contact} id="comments">
+          <h2 className={styles.sectionTitle}>{copy.common.comments}</h2>
+          <p className={styles.para}>{copy.played.commentsText}</p>
+          <GiscusComments />
         </section>
       </main>
     </Layout>

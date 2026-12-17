@@ -36,6 +36,8 @@ export type SiteCopy = {
     contactTitle: string;
     contactText: string;
     contactEmail: string;
+    comments: string;
+    commentsText: string;
     englishTitle: string;
     englishTitleKnown: string;
     englishTitleBundle: string;
@@ -88,6 +90,15 @@ export type SiteCopy = {
     entryPoint: string;
     bundle: string;
     crtCaption: string;
+    commentsPrompt: string;
+    /** The A-DOS panel and the header button on every game page. */
+    ados: {
+      headerButton: string;
+      kicker: string;
+      title: (name: string) => string;
+      text: string;
+      button: string;
+    };
   };
   played: {
     title: string;
@@ -97,6 +108,7 @@ export type SiteCopy = {
     lead: string;
     intro: (count: number) => string;
     group: string;
+    commentsText: string;
   };
   about: {
     title: string;
@@ -230,6 +242,9 @@ const en: SiteCopy = {
     contactText:
       'A download that 404s, a name that is wrong, a game that starts and then falls over — say so, and it will be looked at.',
     contactEmail: 'whereq@gmail.com',
+    comments: 'Comments',
+    commentsText:
+      'A download that 404s, a name that is wrong, a game that starts and then falls over — say so here. The comments on a game’s own page are where the route in belongs.',
     englishTitle: 'Original title',
     englishTitleKnown:
       'The original title of this game. The bundle itself carries only the Chinese name.',
@@ -308,6 +323,15 @@ const en: SiteCopy = {
     entryPoint: 'Entry point',
     bundle: 'Bundle',
     crtCaption: 'FIG. 1 — The route in, as the bundle’s shape implies it.',
+    commentsPrompt:
+      'Got this one running where the page could not? Say what you did — the next reader will thank you. The comments sign in with GitHub, and what you write is public.',
+    ados: {
+      headerButton: 'Play it on Android',
+      kicker: 'Play it on a phone',
+      title: (name) => `${name} on Android`,
+      text: 'A-DOS runs DOS bundles like this one on an Android phone or tablet: download the zip, import it, press Play. Game Mode lays a gamepad over the screen, every button can be taught the keys a game reads, and a save state freezes the whole machine. One purchase on Google Play, and every later update is included.',
+      button: 'Get A-DOS on Google Play',
+    },
   },
   played: {
     title: 'Played through',
@@ -320,6 +344,8 @@ const en: SiteCopy = {
     intro: () =>
       'The pages on this shelf write the way in out in full, for the games worth a longer look. You rarely need that much — but if a game will not start, raise it on its page and WhereQ Universe will always be here to help.',
     group: 'Played through',
+    commentsText:
+      'Found a cleaner way into one of these, or got a stubborn one running? Say what you did — the next reader will thank you.',
   },
   about: {
     title: 'About',
@@ -475,7 +501,7 @@ const en: SiteCopy = {
   contact: {
     title: 'Contact',
     description:
-      'How to reach a person about PC Legends — email, the site’s repository, and where to send a takedown.',
+      'How to reach a person about PC Legends — email, the site’s repository, the comment thread on every game page, and where to send a takedown.',
     eyebrow: 'Contact',
     heading: 'Reach a person about the archive',
     lead: 'PC Legends is a small project with a real person behind it. A broken download, a wrong name, a game that will not start, a takedown — here is how to say so, fastest first.',
@@ -484,7 +510,13 @@ const en: SiteCopy = {
         label: 'Email',
         value: 'whereq@gmail.com',
         href: 'mailto:whereq@gmail.com',
-        note: 'The direct line. Good for anything that does not belong in public — a takedown, a licence question, or a note meant for the maintainer rather than a public issue.',
+        note: 'The direct line. Good for anything that does not belong in public — a takedown, a licence question, or a note meant for the maintainer rather than the thread.',
+      },
+      {
+        label: 'The comment thread',
+        value: 'On every game page',
+        href: '/dos-games/',
+        note: 'Each game carries its own thread. A download that 404s, a name that is off, the setup that finally worked — it belongs on that game’s page, where the next reader will find it.',
       },
       {
         label: 'The repository',
@@ -636,6 +668,14 @@ const en: SiteCopy = {
     lead:
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
+      {
+        date: '2026-12-17',
+        dateLabel: '17 Dec 2026',
+        title: 'Every game page says where to play it, and the comments are back',
+        body:
+          'A game page now says how to play the game on a phone. Beside the Download button there is a Play it on Android button, and at the foot of the page a short note on A-DOS — the finished player on Google Play: download the zip, import it, press Play, with a gamepad over the screen and keys that can be taught. And the comment threads are back: on every game page, the catalogue and the played-through shelf, a thread opens at the foot of the page, stored as a public GitHub Discussion. The address whereq@gmail.com stays where it was, for anything that does not belong in public. The privacy policy says what the comments are, where they live and how to delete one, in both languages.',
+        link: {label: 'Read the privacy policy', href: '/privacy/'},
+      },
       {
         date: '2026-12-16',
         dateLabel: '16 Dec 2026',
@@ -885,6 +925,9 @@ const zhCN: SiteCopy = {
     contactText:
       '下载链接失效、名称有误、游戏启动后崩溃——写下来，我们就会去看。',
     contactEmail: 'whereq@gmail.com',
+    comments: '评论',
+    commentsText:
+      '下载链接失效、名称有误、游戏启动后崩溃——都可以在这里说。每个游戏页面下的评论区，才是记录「怎么玩进去」的地方。',
     englishTitle: '原名',
     englishTitleKnown: '这款游戏的原名。游戏包本身只带有中文名称。',
     englishTitleBundle: '这款游戏的原名，读自游戏包自身的字符串。',
@@ -959,6 +1002,15 @@ const zhCN: SiteCopy = {
     entryPoint: '启动文件',
     bundle: '游戏包',
     crtCaption: '图 1 —— 进入游戏的路径，由游戏包自身的结构推断而来。',
+    commentsPrompt:
+      '在这个页面没能跑通的地方，你把它跑起来了？说说你是怎么做的——下一位读者会感谢你。评论用 GitHub 账号登录，写下的内容是公开的。',
+    ados: {
+      headerButton: '在 Android 上玩',
+      kicker: '在手机上玩',
+      title: (name) => `在 Android 上玩${name}`,
+      text: 'A-DOS 能在 Android 手机或平板上运行像这样的 DOS 游戏包：下载 zip，导入，按 Play。游戏模式会在屏幕上铺一个手柄，每个按键都能改成游戏真正读的键，存档状态能把整台机器冻结下来。在 Google Play 上一次购买，以后的每次更新都包含在内。',
+      button: '在 Google Play 获取 A-DOS',
+    },
   },
   played: {
     title: '已通关',
@@ -971,6 +1023,8 @@ const zhCN: SiteCopy = {
     intro: () =>
       '这一架上的页面，把进入游戏的路线写得最详尽，留给值得细看的那些游戏。大多数时候你并不需要这么多——但如果哪个游戏启动不了，就在它的页面上提出来，WhereQ Universe 会一直在这里帮你。',
     group: '已通关',
+    commentsText:
+      '找到了进入其中某一款更顺的方法，或者把某个难搞的跑起来了？把你做了什么写下来——下一位读者会感谢你。',
   },
   about: {
     title: '关于',
@@ -1126,7 +1180,7 @@ const zhCN: SiteCopy = {
   contact: {
     title: '联系',
     description:
-      '如何就 PC Legends 联系到人——电子邮件、站点仓库，以及把下架请求发往何处。',
+      '如何就 PC Legends 联系到人——电子邮件、站点仓库、每个游戏页面上的评论区，以及把下架请求发往何处。',
     eyebrow: '联系',
     heading: '就这个归档联系到人',
     lead: 'PC Legends 是一个小项目，背后有一个真实的人。下载失效、名称有误、游戏打不开、需要下架——以下是反馈的途径，最快的排在前面。',
@@ -1135,7 +1189,13 @@ const zhCN: SiteCopy = {
         label: '电子邮件',
         value: 'whereq@gmail.com',
         href: 'mailto:whereq@gmail.com',
-        note: '直达的联系方式。凡是不适合公开的事项都走这里——下架请求、授权问题，或是想发给维护者本人、而非公开 issue 的留言。',
+        note: '直达的联系方式。凡是不适合公开的事项都走这里——下架请求、授权问题，或是想发给维护者本人、而非评论区的留言。',
+      },
+      {
+        label: '评论区',
+        value: '在每个游戏页面',
+        href: '/dos-games/',
+        note: '每款游戏都有自己的评论区。下载 404、名称不对、终于跑通的设置办法——都应留在那款游戏的页面上，下一位读者会在那里看到。',
       },
       {
         label: '代码仓库',
@@ -1287,6 +1347,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-17',
+        dateLabel: '2026年12月17日',
+        title: '每个游戏页面都写明了在哪儿玩，评论区也回来了',
+        body:
+          '游戏页面现在会告诉你怎样在手机上玩这款游戏。下载按钮旁边多了一个「在 Android 上玩」按钮，页面底部还有一段关于 A-DOS 的简短说明——它是 Google Play 上的成品播放器：下载 zip、导入、按 Play，屏幕上铺一个手柄，按键可以改。评论区也回来了：每个游戏页面、游戏目录和已通关书架的底部都有一个评论区，存为一条公开的 GitHub Discussion。whereq@gmail.com 这个地址照旧留着，给不适合公开的事情。隐私政策用中英文写明了评论是什么、存在哪里、怎样删除。',
+        link: {label: '读隐私政策', href: '/privacy/'},
+      },
       {
         date: '2026-12-16',
         dateLabel: '2026年12月16日',

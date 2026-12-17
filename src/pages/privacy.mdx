@@ -6,7 +6,7 @@ slug: /privacy
 
 # Privacy Policy — PC Legends
 
-**Effective date:** 12 December 2026
+**Effective date:** 17 December 2026
 **Applies to:** the PC Legends site — `pclegends.games` — and every page on it.
 **Contact:** WhereQ — [whereq@gmail.com](mailto:whereq@gmail.com)
 
@@ -22,7 +22,7 @@ database of users. We count visits with **Google Analytics** — how many
 people read which pages, and from which countries — but we do not know who
 you are.
 
-Three things can set a cookie or otherwise recognise your browser:
+Four things can set a cookie or otherwise recognise your browser:
 
 - **Google ads.** This site is served by Google AdSense. If you are in the
   EEA, the UK or Switzerland, Google shows you its own consent message before
@@ -34,6 +34,9 @@ Three things can set a cookie or otherwise recognise your browser:
 - **Search.** The search box is [Algolia DocSearch](https://docsearch.algolia.com/).
   Your query is sent to Algolia's servers, which match it against an index of
   this site's pages and send the results back.
+- **Comments.** A game page, the catalogue and the played-through shelf carry
+  a comment thread. It comes from [Giscus](https://giscus.app), which stores
+  each thread as a public GitHub Discussion.
 
 We do not see your search queries: the search box talks to Algolia, not us.
 
@@ -52,7 +55,9 @@ are served unchanged, and nothing about you is sent with the request.
 
 If you want to tell us something — a download that 404s, a name that is wrong,
 a game that will not start, a takedown — write to
-[whereq@gmail.com](mailto:whereq@gmail.com). A person reads that inbox.
+[whereq@gmail.com](mailto:whereq@gmail.com). A person reads that inbox. For
+anything that belongs in public, the comment thread on the game's page works
+too; see *Comments* below.
 
 ## Advertising — Google AdSense
 
@@ -137,6 +142,31 @@ Google processes the data on our behalf; how it does so is described in
 [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites)
 and [Google's privacy policy](https://policies.google.com/privacy).
 
+## Comments
+
+The comment thread is [Giscus](https://giscus.app), a thin client for
+[GitHub Discussions](https://github.com/whereq/pclegends.games/discussions).
+It sits at the foot of every game page, the catalogue and the played-through
+shelf.
+
+- **It loads with the page's foot.** The widget is an embedded frame from
+  `giscus.app`, loaded lazily — when you scroll near it — so Giscus sees the
+  request in the way any web host does: your IP address, your browser, and
+  the page it was loaded on.
+- **The thread lives on GitHub.** Each page's thread is a public Discussion
+  in the `whereq/pclegends.games` repository, titled with the page's path.
+- **Commenting needs a GitHub account.** You sign in to GitHub through Giscus
+  (or comment on the Discussion on GitHub itself). Your GitHub account name
+  and avatar are shown with your comment, and Giscus keeps your sign-in in
+  your browser's local storage. It sets no advertising cookies and it is not
+  part of AdSense or Google Analytics.
+- **You can edit or delete what you wrote** on GitHub, at any time. We can
+  hide or remove a comment that breaks the law or GitHub's terms.
+
+Please do not put personal information into a comment. A public Discussion is
+a public document. GitHub's [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+covers what it does with your account and your comments.
+
 ## Search
 
 The search box is **Algolia DocSearch**. Your query is sent to Algolia, which
@@ -171,6 +201,8 @@ request reaches the site's own infrastructure.
 | [Google Analytics](https://marketingplatform.google.com/about/analytics/) | Visit counts and analytics cookies | On every page |
 | [Cloudflare](https://www.cloudflare.com/) | Hosting, and the server logs | On every page |
 | [Algolia](https://www.algolia.com/) | The search box — your query | When you search |
+| [Giscus](https://giscus.app) | The comment widget | On pages with a comment thread |
+| [GitHub](https://github.com/) | The Discussions behind the comments | When you sign in or comment |
 | The archive host | The external archive the download buttons point at — this site hosts no files of its own | When you download a bundle |
 
 </div>
@@ -189,7 +221,8 @@ to know what personal information is collected and disclosed, to request
 deletion, to correct it, to opt out of its sale or sharing, and to limit the
 use of sensitive personal information. Where we do not collect your personal
 information in the first place — which is the case for everything except
-Google's advertising and analytics data — there is nothing to request or
+Google's advertising and analytics data, and the comments you post, which
+GitHub holds and you can delete yourself — there is nothing to request or
 delete. Analytics data is kept for fourteen months and then deleted by
 Google.
 
@@ -207,7 +240,8 @@ anything that concerns this site itself.
 
 The site is served by Cloudflare, a United States company, from a worldwide
 network of data centres, so the log data described above may be processed in
-the United States or in another country. Where you are shown ads, Google may
+the United States or in another country. A comment is stored by GitHub, in
+the United States. Where you are shown ads, Google may
 process your data in whichever country it operates from — Google's
 [privacy policy](https://policies.google.com/privacy) explains the
 safeguards it relies on, including Standard Contractual Clauses and adequacy
@@ -223,7 +257,8 @@ it is aimed at them.
 
 There is no account to steal and no database to breach: the site is static
 files. What can be exposed is limited to the advertising and analytics data
-Google holds.
+Google holds, and to what you write in a public comment — so treat a comment
+as public.
 
 ## Changes to this policy
 

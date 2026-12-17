@@ -139,6 +139,16 @@
   color: var(--pcl-amber);
   text-decoration: none;
 }
+/* The A-DOS button: amber outline, so Download stays the first thing. */
+.btnAdos {
+  border-color: var(--pcl-amber);
+  color: var(--pcl-amber);
+}
+.btnAdos:hover {
+  background: var(--pcl-amber);
+  color: var(--pcl-btn-ink);
+  text-decoration: none;
+}
 
 /* ── CRT ──────────────────────────────────────────────────── */
 .crtFigure {
@@ -346,6 +356,44 @@
 }
 .contactLink:hover { color: var(--pcl-amber); }
 
+/* ── A-DOS panel ──────────────────────────────────────────── */
+.ados {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin: 48px 0 40px;
+  padding: 24px;
+  border: 1px solid var(--pcl-border);
+  border-left: 3px solid var(--pcl-amber);
+  background: var(--pcl-bg-2);
+}
+.adosMark {
+  flex: 0 0 auto;
+  border-radius: 12px;
+}
+.adosBody { flex: 1 1 auto; min-width: 0; }
+.adosKicker {
+  margin: 0 0 4px;
+  font-family: var(--pcl-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--pcl-cyan);
+}
+.adosTitle {
+  margin: 0 0 8px;
+  font-family: var(--pcl-font-cond);
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--pcl-ink);
+}
+.adosText {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--pcl-body);
+}
+
 /* ── Responsive ───────────────────────────────────────────── */
 @media (max-width: 768px) {
   .page { padding: 20px 20px 64px; }
@@ -353,4 +401,6 @@
   .specGrid { grid-template-columns: 1fr; }
   .specRow { border-right: 0; }
   .btn { flex: 1 1 auto; justify-content: center; }
+  .ados { flex-direction: column; gap: 12px; padding: 18px; }
+  .adosMark { width: 44px; height: 44px; }
 }

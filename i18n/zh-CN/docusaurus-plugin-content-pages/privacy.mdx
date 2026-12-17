@@ -6,7 +6,7 @@ slug: /privacy
 
 # 隐私政策 —— PC Legends
 
-**生效日期：** 2026 年 12 月 12 日
+**生效日期：** 2026 年 12 月 17 日
 **适用范围：** PC Legends 站点 —— `pclegends.games` —— 以及其上的每一个页面。
 **联系方式：** WhereQ —— [whereq@gmail.com](mailto:whereq@gmail.com)
 
@@ -18,11 +18,12 @@ slug: /privacy
 
 本站是一组静态页面。没有账号、没有登录、没有用户数据库。我们用 **Google Analytics** 统计访问——有多少人读了哪些页面、来自哪些国家——但我们不知道你是谁。
 
-三件事可能设置 cookie 或以其他方式识别你的浏览器：
+四件事可能设置 cookie 或以其他方式识别你的浏览器：
 
 - **Google 广告。** 本站由 Google AdSense 投放广告。如果你身处欧洲经济区、英国或瑞士，Google 会在投放任何东西之前先向你显示它自己的同意信息，只有你同意才会向你展示广告。在其他地区，你可能会在没有询问的情况下看到广告。
 - **Google Analytics。** 它统计页面浏览。在欧洲经济区、英国和瑞士，在你于 Google 的同意信息中同意之前，它不设置任何 cookie；在其他地区则会设置。
 - **搜索。** 搜索框是 [Algolia DocSearch](https://docsearch.algolia.com/)。你的查询会发送到 Algolia 的服务器，由它在本站页面的索引中匹配并把结果送回。
+- **评论。** 游戏页面、游戏目录和已通关书架都带有评论区。评论组件来自 [Giscus](https://giscus.app)，它把每一个评论区存成一条公开的 GitHub Discussion。
 
 我们看不到你的搜索查询：搜索框与 Algolia 通信，而不是与我们通信。
 
@@ -32,7 +33,7 @@ slug: /privacy
 
 **本站不托管任何自己的下载文件。** 游戏页面上的 *下载* 按钮直接指向生成该页的那个外部归档，因此游戏包是从那个归档直接传到你这里，从不经过本站。那个主机看到你的请求的方式，和任何网络主机一样；文件原样提供，请求中不会附带任何关于你的信息。
 
-如果你想告诉我们一些事情——某个下载 404、某个名称有误、某个游戏启动不了、或者一条下架请求——请写信至 [whereq@gmail.com](mailto:whereq@gmail.com)。那个信箱里有人读。
+如果你想告诉我们一些事情——某个下载 404、某个名称有误、某个游戏启动不了、或者一条下架请求——请写信至 [whereq@gmail.com](mailto:whereq@gmail.com)。那个信箱里有人读。适合公开说的事，留在那款游戏页面的评论区里也可以；详见下文 *评论*。
 
 ## 广告 —— Google AdSense
 
@@ -70,6 +71,17 @@ Google 的广告脚本在每一个页面上，因此 Google 能看到你的 IP �
 
 Google 代表我们处理这些数据；其处理方式见[Google 如何使用来自使用其服务的网站的信息](https://policies.google.com/technologies/partner-sites)和 [Google 隐私政策](https://policies.google.com/privacy)。
 
+## 评论
+
+评论区是 [Giscus](https://giscus.app)，它是 [GitHub Discussions](https://github.com/whereq/pclegends.games/discussions) 的一个轻量客户端，位于每个游戏页面、游戏目录和已通关书架的底部。
+
+- **它随页面底部加载。** 评论组件是一个来自 `giscus.app` 的嵌入框架，延迟加载——你滚动到它附近时才加载——因此 Giscus 会像任何网络主机一样看到这次请求：你的 IP 地址、你的浏览器，以及加载它的那个页面。
+- **评论存放在 GitHub 上。** 每个页面的评论区是 `whereq/pclegends.games` 仓库里的一条公开 Discussion，标题是该页面的路径。
+- **留言需要 GitHub 账号。** 你通过 Giscus 登录 GitHub（或者直接在 GitHub 上的那条 Discussion 里留言）。评论旁会显示你的 GitHub 账号名和头像，Giscus 会把你的登录状态保存在浏览器的本地存储里。它不设置广告 cookie，也不属于 AdSense 或 Google Analytics。
+- **你随时可以在 GitHub 上编辑或删除自己写的内容。** 违反法律或 GitHub 条款的评论，我们可以隐藏或删除。
+
+请不要在评论里填写个人信息。公开的 Discussion 就是一份公开的文件。GitHub 的[隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)涵盖它对你的账号和评论的处理。
+
 ## 搜索
 
 搜索框是 **Algolia DocSearch**。你的查询会发送到 Algolia，由它在本站页面的索引中匹配并把结果送回。该索引由抓取公开站点建立，因此里面是页面内容，而不是访客。
@@ -92,6 +104,8 @@ Algolia 是一家 Google 公司；它的[隐私政策](https://www.algolia.com/p
 | [Google Analytics](https://marketingplatform.google.com/about/analytics/) | 访问统计与分析 cookie | 在每一个页面上 |
 | [Cloudflare](https://www.cloudflare.com/) | 托管，以及服务器日志 | 在每一个页面上 |
 | [Algolia](https://www.algolia.com/) | 搜索框——你的查询 | 当你搜索时 |
+| [Giscus](https://giscus.app) | 评论组件 | 在带有评论区的页面上 |
+| [GitHub](https://github.com/) | 评论背后的 Discussions | 当你登录或留言时 |
 | 归档主机 | 下载按钮所指向的那个外部归档——本站不托管任何文件 | 当你下载游戏包时 |
 
 </div>
@@ -100,7 +114,7 @@ Algolia 是一家 Google 公司；它的[隐私政策](https://www.algolia.com/p
 
 如果你身处欧洲经济区、英国或瑞士，你有权要求我们告知我们持有哪些关于你的信息、要求更正或删除、基于正当利益提出反对、要求限制处理、要求数据可携，并可随时撤回同意。撤回同意就像使用 Google 在其同意信息旁显示的隐私控件一样简单，也可以在 [Google 广告设置](https://adssettings.google.com)里更改你的选择。
 
-如果你身处加州或其他有类似法律的地方，你有权知道收集和披露了哪些个人信息、要求删除、要求更正、选择退出其出售或共享，并限制敏感个人信息的使用。凡是我们根本没有收集你的个人信息的情形——除 Google 的广告与分析数据之外的一切都属于这种情况——就没有什么可要求或可删除的。分析数据保留十四个月，之后由 Google 删除。
+如果你身处加州或其他有类似法律的地方，你有权知道收集和披露了哪些个人信息、要求删除、要求更正、选择退出其出售或共享，并限制敏感个人信息的使用。凡是我们根本没有收集你的个人信息的情形——除 Google 的广告与分析数据，以及你发表的评论（由 GitHub 保存，你可以自己删除）之外的一切都属于这种情况——就没有什么可要求或可删除的。分析数据保留十四个月，之后由 Google 删除。
 
 要行使上述任何权利，请写信至 [whereq@gmail.com](mailto:whereq@gmail.com)。你也有权向你所在地的数据保护机构投诉，例如英国的 [ICO](https://ico.org.uk/)。
 
@@ -108,7 +122,7 @@ Algolia 是一家 Google 公司；它的[隐私政策](https://www.algolia.com/p
 
 ## 跨境传输
 
-本站由 Cloudflare 提供服务——它是一家美国公司，数据中心遍布全球，因此上文所述的日志数据可能在美国或其他国家处理。如果你接受广告，Google 可能会在其运营所在的任何国家处理你的数据——Google 的[隐私政策](https://policies.google.com/privacy)解释了其依赖的保障措施，包括标准合同条款和充分性认定。
+本站由 Cloudflare 提供服务——它是一家美国公司，数据中心遍布全球，因此上文所述的日志数据可能在美国或其他国家处理。评论由 GitHub 保存在美国。如果你接受广告，Google 可能会在其运营所在的任何国家处理你的数据——Google 的[隐私政策](https://policies.google.com/privacy)解释了其依赖的保障措施，包括标准合同条款和充分性认定。
 
 ## 未成年人
 
@@ -116,7 +130,7 @@ Algolia 是一家 Google 公司；它的[隐私政策](https://www.algolia.com/p
 
 ## 安全
 
-没有账号可被窃取，也没有数据库可被攻破：站点就是静态文件。可能暴露的东西仅限于 Google 掌握的广告与分析数据。
+没有账号可被窃取，也没有数据库可被攻破：站点就是静态文件。可能暴露的东西仅限于 Google 掌握的广告与分析数据，以及你在公开评论里写下的话——所以请把评论当作公开内容来对待。
 
 ## 本政策的变更
 

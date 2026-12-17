@@ -6,6 +6,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import {AtlasEntry} from '../../data/atlas-types';
 import AtlasBlocks from '../Atlas/AtlasBlocks';
 import AdSlot from '../AdSlot';
+import GiscusComments from '../GiscusComments';
+import {adosPlayLink} from '../../data/ados';
 import {useCopy, useIsChinese, useLocale} from '../../hooks/useCopy';
 import {gameNames} from './game-names';
 import styles from './game.module.css';
@@ -32,7 +34,8 @@ function entryPoint(facts: {label: string; value: string}[]): string | null {
  *
  * A breadcrumb, a header with the role and category as machine badges, a CRT
  * figure that spells out the route in, a spec sheet read from the bundle, the
- * numbered sections, and a way to write in. The same shape whether the page
+ * numbered sections, the A-DOS panel, a way to write in and the comment
+ * thread. The same shape whether the page
  * was generated or written by hand, and in either language.
  */
 export default function DosGamePage({
@@ -172,6 +175,13 @@ export default function DosGamePage({
                 rel="noopener noreferrer">
                 ↓ {copy.game.download}
               </a>
+              <a
+                className={`${styles.btn} ${styles.btnAdos}`}
+                href={adosPlayLink(page.id, 'game-header')}
+                target="_blank"
+                rel="noopener noreferrer">
+                ▶ {copy.game.ados.headerButton}
+              </a>
               <Link className={`${styles.btn} ${styles.btnGhost}`} to="/dos-games/">
                 {copy.game.wholeCatalogue}
               </Link>
@@ -263,6 +273,23 @@ export default function DosGamePage({
             </section>
           )}
 
+          {/* ── A-DOS — the player this page's bundle goes into ── */}
+          <aside className={styles.ados}>
+            <img className={styles.adosMark} src="/img/a-dos-mark.png" alt="A-DOS" width={56} height={56} />
+            <div className={styles.adosBody}>
+              <p className={styles.adosKicker}>{copy.game.ados.kicker}</p>
+              <h2 className={styles.adosTitle}>{copy.game.ados.title(name)}</h2>
+              <p className={styles.adosText}>{copy.game.ados.text}</p>
+              <a
+                className={`${styles.btn} ${styles.btnPrimary}`}
+                href={adosPlayLink(page.id, 'game-panel')}
+                target="_blank"
+                rel="noopener noreferrer">
+                ▶ {copy.game.ados.button}
+              </a>
+            </div>
+          </aside>
+
           <AdSlot name="gameInArticle" format="in-article" />
 
           <section className={styles.section}>
@@ -274,6 +301,15 @@ export default function DosGamePage({
             <a className={styles.contactLink} href={`mailto:${copy.common.contactEmail}`}>
               {copy.common.contactEmail}
             </a>
+          </section>
+
+          <section className={styles.section} id="comments">
+            <h2 className={styles.sectionTitle}>
+              <span className={styles.sectionNum}>★</span>
+              {copy.common.comments}
+            </h2>
+            <p className={styles.contactText}>{copy.game.commentsPrompt}</p>
+            <GiscusComments />
           </section>
         </div>
       </main>
