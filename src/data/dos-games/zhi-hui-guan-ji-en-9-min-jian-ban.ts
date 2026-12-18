@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "qi-bao-qi-mou", name: "七宝奇谋", nameEn: "The Goonies"},
     {id: "shen-hai-tai-tan-ni-ke", name: "深海泰坦尼克"},
     {id: "zhong-ji-zhan-shi", name: "终极战士", nameEn: "Mars 3D"},
-    {id: "ai-wei-la-dong-zuo-ban", name: "艾薇拉动作版", nameEn: "Elvira: Mistress of the Dark"},
-    {id: "de-jun-zong-bu-mod-carven", name: "德军总部MOD-CARVEN", nameEn: "Romanstein Caverns"},
-    {id: "de-jun-zong-bu-mod-doom-ban", name: "德军总部MOD-DOOM版", nameEn: "Gloomstein"},
+    {id: "commander-keen-xmas-2010", name: "Commander Keen Xmas 2010"},
+    {id: "the-3d-kit-game", name: "The 3D Kit Game"},
+    {id: "3d-cyberblaster", name: "3D CyberBlaster"},
   ],
 };
 

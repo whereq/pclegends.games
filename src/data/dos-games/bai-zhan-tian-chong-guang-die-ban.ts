@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "66-qu", name: "66区", nameEn: "Zone 66"},
-    {id: "an-ya-zhan-ji", name: "安雅战机", nameEn: "Arya Vaiv"},
     {id: "ao-ni-da-zuo-zhan-2", name: "奥尼大作战2", nameEn: "Arnie 2"},
+    {id: "armed-worms", name: "Armed Worms"},
+    {id: "back-to-the-moon", name: "Back to the Moon"},
     {id: "bai-zhan-tian-chong", name: "百战天虫", nameEn: "Worms"},
     {id: "bao-bo-tao-li-di-yu", name: "鲍勃逃离地狱", nameEn: "Construction Bob Escapes from Hell"},
     {id: "bao-bo-tiao-yue-yin-zi", name: "鲍勃跳跃因子", nameEn: "Construction Bob in the Bouncing Factory"},

@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
     {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
     {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
-    {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
+    {id: "mikrotietokone-visa", name: "Mikrotietokone Visa"},
   ],
 };
 

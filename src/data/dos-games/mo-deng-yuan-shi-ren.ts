@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "huang-guan", name: "皇冠", nameEn: "Crown"},
-    {id: "hui-dao-da-mo-yu", name: "回到大魔域"},
-    {id: "huo-yan-zhi-wang", name: "火焰之王", nameEn: "Fire King"},
+    {id: "jungle", name: "Jungle"},
+    {id: "kalaha", name: "Kalaha"},
     {id: "mao-he-lao-shu", name: "猫和老鼠", nameEn: "Tom and Jerry"},
+    {id: "mario-vga", name: "Mario VGA"},
     {id: "mo-jing-chuan-shuo", name: "魔境传说", nameEn: "Rastan"},
-    {id: "nan-yu-bei", name: "南与北"},
-    {id: "nu-zhi-ji-yi", name: "怒之机翼", nameEn: "Wings of Fury"},
-    {id: "qi-xing-mo-fa-shi", name: "七星魔法使", nameEn: "Sorcerian"},
+    {id: "monkey-island-demo", name: "Monkey Island Demo"},
+    {id: "monuments-of-mars-arcade-game", name: "Monuments Of Mars Arcade Game"},
+    {id: "moraff-s-breakout", name: "Moraff's Breakout"},
   ],
 };
 

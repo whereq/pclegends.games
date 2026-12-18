@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
+    {id: "x-0", name: "X-0"},
     {id: "xia-dao-lie-che-shou", name: "侠盗猎车手", nameEn: "Grand Theft Auto"},
     {id: "xiao-mi-feng", name: "小蜜蜂", nameEn: "Galaxia"},
     {id: "xiao-peng-you-qi-da-jiao", name: "小朋友齐打交"},
     {id: "yin-di-an-na-qiong-si-atlantisact", name: "印第安那琼斯AtlantisAct", nameEn: "Indiana Jones and the Fate of Atlantis: The Action Game"},
+    {id: "zenero", name: "Zenero"},
     {id: "zui-hou-de-wu-shi", name: "最后的武士"},
-    {id: "ji-an-na-jie-mei", name: "吉安娜姐妹", nameEn: "Giana Sisters 32K"},
-    {id: "pen-qi-bei-bao", name: "喷气背包", nameEn: "Jetpack"},
+    {id: "bert-higgins-the-man-from-hell", name: "Bert Higgins: The Man From Hell"},
   ],
 };
 

@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "zhan-zheng-zhi-ren", name: "战争之人", nameEn: "Man of War"},
     {id: "you-fu-2-shen-hai-zhi-mi-ti", name: "幽浮2深海之谜题", nameEn: "X-COM: Terror from the Deep"},
     {id: "zhen-bao-te-qian-dui", name: "镇暴特遣队"},
-    {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
+    {id: "empire-deluxe-demo", name: "Empire Deluxe (demo)"},
   ],
 };
 

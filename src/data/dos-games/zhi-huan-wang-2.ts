@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "yu-zhou-chuan-qi-7", name: "宇宙传奇7", nameEn: "Space Quest V"},
     {id: "ai-di-si-mo-fa-da-mao-xian", name: "艾蒂丝魔法大冒险", nameEn: "Adith the forgotten alchemy"},
     {id: "yi-xing-ba-gong", name: "异形巴贡", nameEn: "Bargon Attack"},
+    {id: "noctis-ii", name: "Noctis II"},
     {id: "tu-ying-yi-an", name: "秃鹰疑案", nameEn: "The Case of the Cautious Condor"},
-    {id: "yi-xing-shi-jian", name: "异形事件", nameEn: "Alien Incident"},
   ],
 };
 

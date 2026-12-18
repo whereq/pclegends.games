@@ -38,5 +38,9 @@
   "item.label.☕ Support": {
     "message": "☕ 支持",
     "description": "Navbar item with label ☕ Support"
+  },
+  "item.label.Software": {
+    "message": "软件",
+    "description": "Navbar item with label Software"
   }
 }

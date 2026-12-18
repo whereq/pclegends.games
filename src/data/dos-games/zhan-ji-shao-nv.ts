@@ -169,8 +169,8 @@ const entry: AtlasEntry = {
     {id: "zha-dan-dui-zhang", name: "炸弹队长"},
     {id: "zhen-bao-zhu-xiao-zi", name: "珍宝珠小子", nameEn: "Zool"},
     {id: "zhu-luo-ji-gong-yuan", name: "侏罗纪公园", nameEn: "Jurassic Park"},
+    {id: "3-d-mania", name: "3-D Mania"},
     {id: "a-la-ding-2-deng-shen-zu-zhou", name: "阿拉丁2灯神诅咒", nameEn: "Al-Qadim: The Genie's Curse"},
-    {id: "a-la-ding-chuan-qi", name: "阿拉丁传奇", nameEn: "Aladdin"},
   ],
 };
 

@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "yin-he-ba-zhu-lie-hu-zuo-zhi-wang", name: "银河霸主(猎户座之王)", nameEn: "Master of Orion"},
     {id: "zhan-3-ri-wen", name: "斩3(日文)", nameEn: "Zan"},
     {id: "zhan-dou-xing-dong-2", name: "战斗行动2", nameEn: "Operation Combat 2"},
-    {id: "bao-li-xin-di-jia", name: "暴力辛迪加", nameEn: "Syndicate"},
+    {id: "admirals-command", name: "Admirals Command"},
   ],
 };
 

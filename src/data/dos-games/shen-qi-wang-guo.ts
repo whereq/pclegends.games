@@ -161,10 +161,10 @@ const entry: AtlasEntry = {
     {id: "guo-wang-mi-shi-3-mo-fa-sheng-si-men", name: "国王密使3魔法生死门", nameEn: "King's Quest III: To Heir is Human"},
     {id: "guo-wang-mi-shi-1-huang-guan-tan-qiu", name: "国王密使1皇冠探求", nameEn: "King's Quest: Quest for the Crown"},
     {id: "guo-wang-mi-shi-2-huang-jia-luo-man-shi", name: "国王密使2皇家罗曼史", nameEn: "King's Quest II: Romancing the Throne"},
+    {id: "the-adventurers-museum", name: "The Adventurers' Museum"},
+    {id: "cliff-diver", name: "Cliff Diver"},
     {id: "feng-kuang-shi-dai", name: "疯狂时代", nameEn: "Day of the Tentacle"},
     {id: "gu-bao-zhi-yan", name: "古堡之宴", nameEn: "Uninvited"},
-    {id: "guo-wang-mi-shi-4-luo-sai-la-mao-xian", name: "国王密使4罗塞拉冒险", nameEn: "King's Quest IV: The Perils of Rosella"},
-    {id: "huan-xiang-kong-jian-2", name: "幻想空间2", nameEn: "Leisure Suit Larry II"},
   ],
 };
 

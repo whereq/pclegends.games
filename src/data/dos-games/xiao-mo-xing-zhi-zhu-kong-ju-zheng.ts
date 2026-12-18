@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "di-3-ri-long-zhi-li-liang", name: "第3日龙之力量", nameEn: "Dragon Force"},
-    {id: "hei-an-shi-dai-san-bu-qu", name: "黑暗时代三部曲", nameEn: "Dark Ages"},
+    {id: "noctis-iii", name: "Noctis III"},
     {id: "sheng-hua-wei-xie", name: "生化威胁", nameEn: "Bio Menace"},
     {id: "zhong-cai-zhe", name: "仲裁者", nameEn: "Interpose"},
+    {id: "mampfi-man-1", name: "Mampfi Man 1"},
     {id: "ge-dou-han-jiang", name: "格斗悍将", nameEn: "Tough Guy"},
     {id: "si-wang-dao", name: "死亡岛", nameEn: "Discworld II: The Missing Dungeons"},
     {id: "si-wang-dao-gao", name: "死亡祷告", nameEn: "Anubis"},

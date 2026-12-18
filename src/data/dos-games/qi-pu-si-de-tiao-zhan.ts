@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "chao-ji-e-luo-si-fang-kuai", name: "超级俄罗斯方块", nameEn: "Super Tetris"},
-    {id: "chi-dou-ren-shan-zhai-ban", name: "吃豆人山寨版", nameEn: "CD-Man"},
-    {id: "dvorak-da-zi", name: "Dvorak打字", nameEn: "Dvorak on Typing"},
-    {id: "ka-men-mei-guo-shi-kong-zhi-lv", name: "卡门美国时空之旅", nameEn: "Where in Time and America Is Carmen Sandiego?"},
-    {id: "si-chuan-sheng-2", name: "四川省2", nameEn: "Sichuan Province"},
-    {id: "bu-ke-si-yi-de-ji-qi", name: "不可思议的机器", nameEn: "The Incredible Machine"},
-    {id: "chi-lun-you-xi", name: "齿轮游戏", nameEn: "Gear"},
-    {id: "chu-da-di-2", name: "锄大地2", nameEn: "Spade 2"},
+    {id: "picture-puzzle", name: "Picture Puzzle"},
+    {id: "poker-sqare", name: "Poker Sqare"},
+    {id: "poker-squares", name: "Poker Squares"},
+    {id: "puzzlers", name: "Puzzlers"},
+    {id: "quattris-ii", name: "Quattris II"},
+    {id: "quips", name: "Quips"},
+    {id: "ramp-cube", name: "Ramp Cube"},
+    {id: "rodio-poker", name: "Rodio Poker"},
   ],
 };
 

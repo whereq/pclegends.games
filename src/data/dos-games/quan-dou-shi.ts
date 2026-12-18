@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "she-dou", name: "射豆"},
     {id: "shi-kong-te-qin-zu", name: "时空特勤组", nameEn: "Time Circle"},
     {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
-    {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
+    {id: "super-sales-acer", name: "Super Sales Acer"},
   ],
 };
 

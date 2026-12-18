@@ -156,14 +156,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
-    {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
+    {id: "wormup", name: "WORMup"},
+    {id: "x-0", name: "X-0"},
     {id: "xia-dao-lie-che-shou", name: "侠盗猎车手", nameEn: "Grand Theft Auto"},
     {id: "xiao-mi-feng", name: "小蜜蜂", nameEn: "Galaxia"},
     {id: "xin-pu-sen-da-zhan-wai-xing-ren", name: "辛普森大战外星人", nameEn: "The Simpsons: Bart vs. the Space Mutants"},
     {id: "yin-di-an-na-qiong-si-atlantisact", name: "印第安那琼斯AtlantisAct", nameEn: "Indiana Jones and the Fate of Atlantis: The Action Game"},
+    {id: "zenero", name: "Zenero"},
     {id: "zui-hou-de-wu-shi", name: "最后的武士"},
-    {id: "ji-an-na-jie-mei", name: "吉安娜姐妹", nameEn: "Giana Sisters 32K"},
   ],
 };
 

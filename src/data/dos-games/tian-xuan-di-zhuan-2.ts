@@ -160,9 +160,9 @@ const entry: AtlasEntry = {
     {id: "te-gong-gai-zhi-hui-mie-shui-jing", name: "特工盖之毁灭水晶", nameEn: "Guy Spy"},
     {id: "ti-er-zhan-ji", name: "提尔战机", nameEn: "Tyrian"},
     {id: "tie-xue-zhan-shi-2", name: "铁血战士2", nameEn: "Predator 2"},
-    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
-    {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
-    {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
+    {id: "tietop", name: "Tietopää"},
+    {id: "tietoviisas-1996", name: "Tietoviisas 1996"},
+    {id: "triplane-turmoil", name: "Triplane Turmoil"},
   ],
 };
 

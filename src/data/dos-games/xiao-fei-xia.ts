@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shuang-zi-xing-chuan-qi-da-xiao-bu-liang", name: "双子星传奇/大小不良"},
-    {id: "si-wang-zhi-men", name: "死亡之门", nameEn: "Daemon's Gate"},
+    {id: "sword-quest-2", name: "Sword Quest 2"},
+    {id: "the-catacomb-abyss-in-3-d", name: "THE CATACOMB ABYSS in 3-D"},
     {id: "tian-di-wu-yong", name: "天地无用", nameEn: "TENCHIMUYO!RYO-OHKI"},
     {id: "xian-suo", name: "线索", nameEn: "The Clue!"},
     {id: "ying-yan-chuan-shuo-lun-dun", name: "鹰眼传说:伦敦"},

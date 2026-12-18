@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "qi-pu-si-de-tiao-zhan", name: "其普斯的挑战", nameEn: "Chip's Challenge"},
-    {id: "si-chuan-sheng-2", name: "四川省2", nameEn: "Sichuan Province"},
+    {id: "wilf", name: "Wilf"},
+    {id: "xword", name: "Xword"},
     {id: "bu-ke-si-yi-de-ji-qi", name: "不可思议的机器", nameEn: "The Incredible Machine"},
     {id: "chi-lun-you-xi", name: "齿轮游戏", nameEn: "Gear"},
     {id: "fei-die-ren-wu", name: "飞碟任务", nameEn: "Mission: UFO"},
+    {id: "fictionary", name: "Fictionary"},
+    {id: "fun-learning-usa", name: "Fun Learning USA"},
     {id: "hai-yang-duo-mi-nuo", name: "海洋多米诺"},
-    {id: "huan-le-cheng-shi", name: "欢乐城市", nameEn: "Happy City"},
-    {id: "ka-men-mei-guo-zhi-lv", name: "卡门美国之旅", nameEn: "Where in the USA Is Carmen Sandiego?"},
   ],
 };
 

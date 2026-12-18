@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "san-bing-da-zhan", name: "伞兵大战", nameEn: "Night Raid"},
-    {id: "shan-hui-zhui-xun-ji-yi-zhi-lv", name: "闪回-追寻记忆之旅", nameEn: "Flashback"},
     {id: "shi-luo-de-wei-jing-ren", name: "失落的维京人", nameEn: "The Lost Vikings"},
+    {id: "starmines-ii-the-planet-of-mines", name: "StarMines II - The Planet of Mines"},
     {id: "tan-ke-da-jue-zhan", name: "坦克大决战", nameEn: "Battle Europe"},
+    {id: "tommy-s-hollywords", name: "Tommy's Hollywords"},
     {id: "yi-xing-can-sha-wan-sheng-jie-ha-li", name: "异形残杀:万圣节哈利"},
     {id: "yue-liang-shi-qi-shi", name: "月亮石骑士", nameEn: "Moonstone"},
     {id: "zha-dan-dui-zhang", name: "炸弹队长"},

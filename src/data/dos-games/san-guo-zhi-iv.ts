@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mei-guo-e-meng", name: "美国噩梦"},
     {id: "mo-fa-tian-shi", name: "魔法天师", nameEn: "Master of Magic"},
     {id: "mo-huan-ba-zhu", name: "魔幻霸主"},
+    {id: "ontarget", name: "OnTarget"},
     {id: "ou-lu-zhan-xian", name: "欧陆战线", nameEn: "Operation Europe: Path to Victory"},
     {id: "shang-di-zhi-chui", name: "上帝之锤", nameEn: "Hammer of the Gods"},
+    {id: "stratego", name: "Stratego"},
+    {id: "strategy", name: "Strategy"},
     {id: "tie-suo-de-xing-qun", name: "铁锁的星群"},
-    {id: "wang-wei-ji-cheng-zhe", name: "王位继承者", nameEn: "Heirs to the Throne"},
-    {id: "xin-zhang-zhi-ye-wang-4", name: "信长之野望4", nameEn: "Nobunaga's Ambition IV: Lord of Darkness"},
   ],
 };
 

@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "lei-dian", name: "雷电", nameEn: "Raiden"},
-    {id: "meng-long-zhan-ji", name: "猛龙战机", nameEn: "Raptor"},
-    {id: "ming-yun-zhan-shi-hun-dun-yin-qing", name: "命运战士/混沌引擎"},
-    {id: "mo-dong-wang-zi-hei-se-jing-ji", name: "魔动王子/黑色荆棘"},
-    {id: "qi-tian-da-sheng", name: "齐天大圣", nameEn: "Monkey King"},
-    {id: "qi-xi-xiao-zi", name: "七喜小子", nameEn: "Cool Spot"},
-    {id: "qu-guai-xiao-wu-shi", name: "趣怪小巫师", nameEn: "Hocus Pocus"},
-    {id: "sa-ba-ba-zhi-hui-guan", name: "萨巴巴指挥官", nameEn: "Suburban Commando"},
+    {id: "omega", name: "Omega"},
+    {id: "osmosis-2", name: "Osmosis"},
+    {id: "out-of-this-world-demo", name: "Out Of This World (demo)"},
+    {id: "overkill", name: "Overkill"},
+    {id: "pc-poly", name: "PC Poly"},
+    {id: "pd-night", name: "PD Night"},
+    {id: "peg", name: "PEG"},
+    {id: "pentom", name: "Pentom"},
   ],
 };
 

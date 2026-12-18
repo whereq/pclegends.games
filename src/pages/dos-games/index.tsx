@@ -1,5 +1,7 @@
 import React from 'react';
 import DosGamesCatalogue from '../../components/DosGames/DosGamesCatalogue';
+import {DOS_GAMES_INDEX} from '../../data/dos-games-index';
+import {DOS_GAME_CATEGORIES} from '../../data/dos-games-categories';
 
 /**
  * The DOS games catalogue — every game in the archive, with a search box and
@@ -11,5 +13,5 @@ import DosGamesCatalogue from '../../components/DosGames/DosGamesCatalogue';
  * sidebar at all.
  */
 export default function DosGamesIndex(): React.JSX.Element {
-  return <DosGamesCatalogue />;
+  return <DosGamesCatalogue index={DOS_GAMES_INDEX} categories={DOS_GAME_CATEGORIES} />;
 }

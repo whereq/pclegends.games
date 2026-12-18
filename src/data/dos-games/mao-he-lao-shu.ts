@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hei-wu-shi", name: "黑武士", nameEn: "Blade Warrior"},
-    {id: "huang-guan", name: "皇冠", nameEn: "Crown"},
-    {id: "hui-dao-da-mo-yu", name: "回到大魔域"},
-    {id: "huo-yan-zhi-wang", name: "火焰之王", nameEn: "Fire King"},
+    {id: "jigsaw-mania", name: "Jigsaw Mania"},
+    {id: "joust-arcade-game", name: "\"Joust\" Arcade Game"},
+    {id: "jungle", name: "Jungle"},
+    {id: "kalaha", name: "Kalaha"},
+    {id: "mario-vga", name: "Mario VGA"},
     {id: "mo-deng-yuan-shi-ren", name: "摩登原始人", nameEn: "The Flintstones"},
     {id: "mo-jing-chuan-shuo", name: "魔境传说", nameEn: "Rastan"},
-    {id: "nan-yu-bei", name: "南与北"},
-    {id: "nu-zhi-ji-yi", name: "怒之机翼", nameEn: "Wings of Fury"},
+    {id: "monkey-island-demo", name: "Monkey Island Demo"},
   ],
 };
 

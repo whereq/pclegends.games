@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "zhi-huan-wang-2", name: "指环王2", nameEn: "The Lord of the Rings, Volume Two: The Two Towers"},
     {id: "ai-di-si-mo-fa-da-mao-xian", name: "艾蒂丝魔法大冒险", nameEn: "Adith the forgotten alchemy"},
     {id: "yi-xing-ba-gong", name: "异形巴贡", nameEn: "Bargon Attack"},
-    {id: "tu-ying-yi-an", name: "秃鹰疑案", nameEn: "The Case of the Cautious Condor"},
+    {id: "noctis-ii", name: "Noctis II"},
   ],
 };
 

@@ -161,10 +161,10 @@ const entry: AtlasEntry = {
     {id: "xun-zhao-jing-yu-zuo", name: "寻找鲸鱼座", nameEn: "EcoQuest: The Search for Cetus"},
     {id: "yu-guo-de-kong-bu-zhi-wu-2", name: "雨果的恐怖之屋2", nameEn: "Hugo II, Whodunit?"},
     {id: "zhang-gong-chuan-shuo-luo-bin-han", name: "长弓传说－罗宾汉", nameEn: "Conquests of the Longbow: The Legend of Robin Hood"},
+    {id: "crystal-quest", name: "Crystal Quest"},
     {id: "fu-er-mo-sha", name: "福尔摩莎", nameEn: "Formosa in China"},
     {id: "gui-wu-mo-ying", name: "鬼屋魔影", nameEn: "Alone in the Dark"},
     {id: "guo-wang-mi-shi-6-xi-wang-zhi-lv", name: "国王密使6希望之旅", nameEn: "King's Quest VI: Heir Today, Gone Tomorrow"},
-    {id: "huo-xing-ren-bei-wang-lu", name: "火星人备忘录", nameEn: "Martian Memorandum"},
   ],
 };
 

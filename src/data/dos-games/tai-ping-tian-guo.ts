@@ -166,7 +166,7 @@ const entry: AtlasEntry = {
     {id: "gu-wen-ming-ba-wang-chuan", name: "古文明霸王传", nameEn: "Lord Of Ancient Kingdom"},
     {id: "sheng-shao-nv-zhan-dui", name: "圣少女战队", nameEn: "Lakers"},
     {id: "tai-kong-nv-yao", name: "太空女妖"},
-    {id: "mei-nv-quan", name: "美女拳", nameEn: "Handsome"},
+    {id: "extended-551-point-original-colossal-cave-game", name: "Extended 551 Point Original Colossal Cave Game"},
   ],
 };
 

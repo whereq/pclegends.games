@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "a-la-ding-chuan-qi", name: "阿拉丁传奇", nameEn: "Aladdin"},
-    {id: "bang-bang-tang", name: "棒棒糖", nameEn: "Lollypop"},
-    {id: "bao-nu-zhong-jie-zhe", name: "暴怒终结者", nameEn: "The Terminator: Rampage"},
-    {id: "bao-xiao-duo-bi-qiu", name: "爆笑躲避球", nameEn: "Panda Dodgeball"},
+    {id: "bipbop-ii", name: "BipBop II"},
+    {id: "black-gold", name: "Black Gold"},
+    {id: "block-19", name: "Block 19"},
+    {id: "blue-ball", name: "Blue Ball"},
+    {id: "bombers", name: "Bombers"},
+    {id: "boxcars", name: "Boxcars"},
+    {id: "brix", name: "Brix"},
     {id: "bu-lai-ke-zhi-shi-yi-xing-tu-ji", name: "布莱克之石异星突击", nameEn: "Blake Stone: Planet Strike"},
-    {id: "cong-lin-zhi-shu", name: "丛林之书", nameEn: "The Jungle Book"},
-    {id: "da-li-shui-shou-2", name: "大力水手2", nameEn: "Popeye 2"},
-    {id: "e-meng-3d", name: "噩梦3D"},
   ],
 };
 

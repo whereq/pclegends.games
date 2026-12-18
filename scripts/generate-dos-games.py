@@ -32,6 +32,7 @@ browser fetches one game's page at a time.
 import argparse
 import csv
 import datetime
+import glob
 import hashlib
 import io
 import json
@@ -211,10 +212,10 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
         if zh:
             tagline = (f'MS-DOS{(" · " + str(year)) if year else ""} — '
                        f'{human_files(files)} 个文件，{megabytes(size)}。')
-            summary = (f'{name} 是 WhereQ 归档中的一款 DOS 游戏——'
+            summary = (f'{name} 是 WhereQ 归档中的一款 {game.get("nounZh") or "DOS 游戏"}——'
                        f'{str(year) if year else "年代未标注"}，{human_files(files)} 个文件，'
                        f'{megabytes(size)}，启动文件是 {entry_point}。')
-            sentences = [f'{name} 是 WhereQ 归档中的一款 DOS 游戏。']
+            sentences = [f'{name} 是 WhereQ 归档中的一款 {game.get("nounZh") or "DOS 游戏"}。']
             publisher = publisher_sentence(meta, lang)
             if publisher:
                 sentences.append(publisher)
@@ -236,11 +237,11 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
         else:
             tagline = f'MS-DOS{(" · " + str(year)) if year else ""} — {human_files(files)} files, {megabytes(size)}.'
             summary = (
-                f'{name} is a DOS game in the WhereQ archive — '
+                f'{name} is {game.get("nounEn") or "a DOS game"} in the WhereQ archive — '
                 f'{str(year) if year else "an undated copy"}, {human_files(files)} files, '
                 f'{megabytes(size)}, and an entry point of {entry_point}.'
             )
-            sentences = [f'{name} is a DOS game in the WhereQ archive.']
+            sentences = [f'{name} is {game.get("nounEn") or "a DOS game"} in the WhereQ archive.']
             publisher = publisher_sentence(meta, lang)
             if publisher:
                 sentences.append(publisher)
@@ -371,6 +372,11 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
                     'title': '这是一款什么游戏',
                     'blocks': [
                         {'kind': 'paragraph', 'text': overview},
+                    ] + ([{'kind': 'paragraph', 'text': (
+                        game['shelfZh']
+                        + (f'档案馆对它的介绍（英文原文）是：“{game["blurb"]}”' if game.get('blurb') else '')
+                        + (f'档案馆注明的作者是 {game["credit"]}。' if game.get('credit') else ''))}]
+                         if game.get('shelfZh') else []) + [
                         {'kind': 'paragraph', 'text': (
                             '本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆'
                             '写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器'
@@ -382,17 +388,19 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
                     'blocks': [
                         {'kind': 'paragraph', 'text': '游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。'},
                         {'kind': 'table', 'head': ['字段', '值'], 'rows': [
-                            ['文件', f'{slug}.zip'],
+                            ['文件', game.get('file') or f'{slug}.zip'],
                             ['大小', f'{human_files(size)} 字节（{megabytes(size)}）'],
-                            ['SHA-256', game['sha256']],
+                            [game.get('checksumLabel') or 'SHA-256', game['sha256']],
                             ['文件数', human_files(files)],
-                            ['归档', 'dos-bin.zczc.cz——生成该页的那个归档'],
+                            ['归档', game.get('archiveZh') or 'dos-bin.zczc.cz——生成该页的那个归档'],
                         ]},
                         {'kind': 'links', 'items': [
                             {'label': f'下载 {name}（{megabytes(size)}）',
                              'href': game['source_url'],
                              'external': True},
-                        ]},
+                        ] + ([{'label': '在互联网档案馆的浏览器里直接玩',
+                               'href': game['playUrl'], 'external': True}]
+                             if game.get('playUrl') else [])},
                     ],
                 },
                 {
@@ -400,8 +408,8 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
                     'blocks': setup,
                 },
                 {
-                    'title': '怎么玩',
-                    'blocks': [
+                    'title': game.get('howTitleZh') or '怎么玩',
+                    'blocks': [{'kind': 'paragraph', 'text': t} for t in game['howZh']] if game.get('howZh') else [
                         {'kind': 'paragraph', 'text': (
                             '还没有人写下这一款怎么开始。导入它，按下播放，然后告诉我们发生了什么——'
                             '如果它要密码、序列号或者手册里的某个词，那正是值得写下来的东西。')},
@@ -421,7 +429,7 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
                     'blocks': [
                         {'kind': 'list', 'items': [
                             '游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。',
-                            '归档索引，给出上面的大小与 SHA-256。',
+                            game.get('indexNoteZh') or '归档索引，给出上面的大小与 SHA-256。',
                             f'原件，在 {game["source_url"]}。',
                         ]},
                     ],
@@ -433,6 +441,11 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
                     'title': 'What it is',
                     'blocks': [
                         {'kind': 'paragraph', 'text': overview},
+                    ] + ([{'kind': 'paragraph', 'text': (
+                        game['shelfEn']
+                        + (f' The archive describes it this way: “{game["blurb"]}”' if game.get('blurb') else '')
+                        + (f' The archive credits it to {game["credit"]}.' if game.get('credit') else ''))}]
+                         if game.get('shelfEn') else []) + [
                         {'kind': 'paragraph', 'text': (
                             'This page is generated from the bundle itself: the file list, the dates and the '
                             'checksum below are read out of the archive, not written from memory. The '
@@ -445,17 +458,19 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
                     'blocks': [
                         {'kind': 'paragraph', 'text': 'The bundle is the original copy from the archive this page was generated from — the same file, byte for byte.'},
                         {'kind': 'table', 'head': ['Field', 'Value'], 'rows': [
-                            ['File', f'{slug}.zip'],
+                            ['File', game.get('file') or f'{slug}.zip'],
                             ['Size', f'{human_files(size)} bytes ({megabytes(size)})'],
-                            ['SHA-256', game['sha256']],
+                            [game.get('checksumLabel') or 'SHA-256', game['sha256']],
                             ['Files', human_files(files)],
-                            ['Archive', 'dos-bin.zczc.cz — the archive this page was generated from'],
+                            ['Archive', game.get('archiveEn') or 'dos-bin.zczc.cz — the archive this page was generated from'],
                         ]},
                         {'kind': 'links', 'items': [
                             {'label': f'Download {name} ({megabytes(size)})',
                              'href': game['source_url'],
                              'external': True},
-                        ]},
+                        ] + ([{'label': 'Play it in the browser at the Internet Archive',
+                               'href': game['playUrl'], 'external': True}]
+                             if game.get('playUrl') else [])},
                     ],
                 },
                 {
@@ -463,8 +478,8 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
                     'blocks': setup,
                 },
                 {
-                    'title': 'How to play',
-                    'blocks': [
+                    'title': game.get('howTitleEn') or 'How to play',
+                    'blocks': [{'kind': 'paragraph', 'text': t} for t in game['howEn']] if game.get('howEn') else [
                         {'kind': 'paragraph', 'text': (
                             'Nobody has written down how this one starts yet. Import it, press Play, and tell '
                             'us what happens — if it asks for a password, a serial number or a word from a '
@@ -486,7 +501,7 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
                     'blocks': [
                         {'kind': 'list', 'items': [
                             'The bundle itself — its file list, its file dates and the strings inside its entry point.',
-                            'The archive index, for the size and the SHA-256 above.',
+                            game.get('indexNoteEn') or 'The archive index, for the size and the SHA-256 above.',
                             f'The original copy, at {game["source_url"]}.',
                         ]},
                     ],
@@ -521,15 +536,15 @@ def build_entry(game, meta, slug, tag, accent, types, name_en=None, name_en_sour
 
     return {
         'id': slug,
-        'collection': 'dos-games',
+        'collection': game.get('collection') or 'dos-games',
         'name': name,
         'nameEn': name_en,
         'nameEnSource': name_en_source,
         'logo': wiki.get('image'),
         'wiki': english_article,
         'wikiZh': chinese_article,
-        'role': 'DOS Game',
-        'roleZh': 'DOS 游戏',
+        'role': game.get('role') or 'DOS Game',
+        'roleZh': game.get('roleZh') or 'DOS 游戏',
         'tagline': english['tagline'],
         'taglineZh': chinese['tagline'],
         'accent': accent,
@@ -678,6 +693,241 @@ def similar_games(index_rows):
     return result
 
 
+# ── the Internet Archive shelves ─────────────────────────────────────────
+
+# The software section's categories, in the order its catalogue lists them.
+SOFTWARE_CATEGORIES = [
+    ('utilities', 'Utilities', '实用工具', 'Small tools that do one job — the everyday kit of a DOS machine.',
+     '只做一件事的小工具——一台 DOS 机器的日常家当。', '#C0392B'),
+    ('system', 'System & disk', '系统与磁盘', 'Disk repair, diagnostics, benchmarks and memory tools.',
+     '磁盘修复、诊断、性能测试与内存工具。', '#1F618D'),
+    ('editors', 'Editors & writing', '编辑与写作', 'Text editors, word processors and outliners.',
+     '文本编辑器、文字处理与大纲工具。', '#117864'),
+    ('graphics', 'Graphics', '图形', 'Paint programs, image viewers, fractals and screen savers.',
+     '绘图程序、图片查看器、分形与屏幕保护。', '#7D3C98'),
+    ('education', 'Education', '教育', 'Tutors, flash cards, typing and language drills.',
+     '辅导、闪卡、打字与语言练习。', '#B9770E'),
+    ('finance', 'Finance', '理财', 'Checkbooks, budgets, loans and the household accounts.',
+     '支票簿、预算、贷款与家庭账目。', '#148F77'),
+    ('productivity', 'Organisers', '整理与管理', 'Databases, address books, calendars and collection catalogues.',
+     '数据库、通讯录、日历与收藏目录。', '#626567'),
+    ('music', 'Music & sound', '音乐与声音', 'Trackers, MIDI players and sound tools.',
+     '音乐编辑器、MIDI 播放器与声音工具。', '#D98880'),
+    ('programming', 'Programming', '编程', 'Compilers, languages, debuggers and disassemblers.',
+     '编译器、编程语言、调试器与反汇编器。', '#2874A6'),
+    ('demoscene', 'Demoscene', '演示场景', 'Demos and intros — real-time art from the demoscene.',
+     '演示与片头——演示场景的实时艺术。', '#AF7AC5'),
+]
+
+
+# The software categories print by name in a page's "Type" fact, like the games' do.
+CATEGORY_LABELS = {**CATEGORY_LABELS, **{c[0]: c[1] for c in SOFTWARE_CATEGORIES}}
+
+def ia_entry(item, slug, kind):
+    """A page and an index row for one Internet Archive item, from its facts alone."""
+    files = item['files']
+    exes = [f for f in files if f.lower().endswith('.exe')]
+    bats = [f for f in files if f.lower().endswith(('.bat', '.cmd'))]
+    coms = [f for f in files if f.lower().endswith('.com')]
+    images = [f for f in files if f.lower().endswith(('.img', '.ima', '.iso'))]
+    meta = {
+        'yearFiles': item.get('yearFiles'),
+        'yearCopyright': None,
+        'entryExecutable': item.get('entry'),
+        'language': None,
+    }
+    software = kind == 'software'
+    game = {
+        'name': item['name'],
+        'files': len(files),
+        'bytes': item['bytes'],
+        'sha256': item.get('md5') or '—',
+        'checksumLabel': 'MD5 (archive.org)',
+        'source_url': item['url'],
+        'indexExecutable': item.get('start'),
+        'exes': exes,
+        'bats': bats,
+        'coms': coms,
+        'diskimages': images,
+        'datafiles': max(0, len(files) - len(exes) - len(bats) - len(coms) - len(images)),
+        'file': item['file'],
+        'archiveEn': 'archive.org — the Internet Archive item this page was generated from',
+        'archiveZh': 'archive.org——生成该页的互联网档案馆条目',
+        'indexNoteEn': ("The Internet Archive's record of the item and its listing of the zip — the "
+                        'title, the description, the files with their dates, and the checksum above.'),
+        'indexNoteZh': '互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。',
+        'shelfEn': ('The Internet Archive keeps it in its MS-DOS Shareware library — software that '
+                    'was made to be copied and passed on.'),
+        'shelfZh': '互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。',
+        'blurb': item.get('description') or '',
+        'credit': item.get('creator') or '',
+        'playUrl': item['page'],
+        'collection': 'dos-software' if software else 'dos-games',
+    }
+    if software:
+        game.update({
+            'nounEn': 'a DOS program',
+            'nounZh': 'DOS 软件',
+            'role': 'DOS Software',
+            'roleZh': 'DOS 软件',
+            'howTitleEn': 'How to use it',
+            'howTitleZh': '怎么用',
+            'howEn': [
+                'Nobody has written down how this one is used yet. Import it, press Play, and tell us '
+                'what happens — the keys it wants, the files it expects, and what it is good for are '
+                'exactly the things worth writing down.',
+                'The zip usually carries the program’s own documentation — a READ.ME, a .DOC or a '
+                '.TXT. It is the manual the author shipped, and the first thing to read.',
+            ],
+            'howZh': [
+                '还没有人写下这一款怎么用。导入它，按下播放，然后告诉我们发生了什么——它要哪些按键、'
+                '需要什么文件、适合拿来做什么，正是值得写下来的东西。',
+                'zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，'
+                '也是最先该读的东西。',
+            ],
+        })
+    tag = initial_for(slug)
+    accent = ACCENTS.get(tag, '#5D6D7E')
+    entry = build_entry(game, meta, slug, tag, accent, item['types'], None, None, None)
+    year = item.get('yearFiles')
+    row = {
+        'id': slug,
+        'name': item['name'],
+        'nameEn': None,
+        'image': None,
+        'wiki': None,
+        'year': str(year) if year else '',
+        'size': item['bytes'],
+        'files': len(files),
+        'entry': item.get('entry') or '—',
+        'tag': tag,
+        'types': item['types'],
+        'url': item['url'],
+        'page': f'/{game["collection"]}/{slug}/',
+    }
+    return entry, row
+
+
+def write_route(directory, slug, name, collection):
+    os.makedirs(directory, exist_ok=True)
+    noun = 'software' if collection == 'dos-software' else 'games'
+    with open(os.path.join(directory, f'{slug}.tsx'), 'w', encoding='utf-8') as handle:
+        handle.write(
+            'import React from \'react\';\n'
+            'import DosGamePage from \'../../components/DosGames/DosGamePage\';\n'
+            f'import entry from \'../../data/{collection}/{slug}\';\n\n'
+            f'/** {name} — the DOS {noun} catalogue. */\n'
+            'export default function DosGame(): React.JSX.Element {\n'
+            '  return <DosGamePage entry={entry} />;\n'
+            '}\n'
+        )
+
+
+def write_module(path, entry, today, previous, updated, slug):
+    """Write a page module if its bytes changed; keep or move its date accordingly."""
+    module = io.StringIO()
+    write_full_entry(module, entry)
+    content = module.getvalue()
+    existing = ''
+    if os.path.exists(path):
+        with open(path, encoding='utf-8') as handle:
+            existing = handle.read()
+    if content != existing:
+        with open(path, 'w', encoding='utf-8') as handle:
+            handle.write(content)
+        updated[slug] = today
+    else:
+        updated[slug] = previous.get(slug, today)
+
+
+def write_software_shelf(args, items, today):
+    """The software section: its pages, routes, index, categories and dates."""
+    previous, _ = read_updated_file(args.software_updated)
+    updated = {}
+    taken = set()
+    rows, pending, written = [], [], set()
+    os.makedirs(args.software_pages, exist_ok=True)
+    os.makedirs(args.software_routes, exist_ok=True)
+    for item in items:
+        slug = unique_slug(item['name'], taken)
+        entry, row = ia_entry(item, slug, 'software')
+        rows.append(row)
+        pending.append((slug, entry))
+        write_route(args.software_routes, slug, item['name'], 'dos-software')
+        written.add(slug)
+    similar = similar_games(rows)
+    for slug, entry in pending:
+        entry['similar'] = similar.get(slug, [])
+        write_module(os.path.join(args.software_pages, f'{slug}.ts'), entry, today, previous,
+                     updated, slug)
+
+    with open(args.software_index, 'w', encoding='utf-8') as handle:
+        handle.write("""/**
+ * The DOS software catalogue — the index, generated rather than written.
+ *
+ * One line per program in the software section: the tools, editors and
+ * other DOS programs that are not games, from the Internet Archive's MS-DOS
+ * library. Each program's full page lives in `src/data/dos-software/<slug>.ts`.
+ * The line has the same shape as a game's, so one catalogue serves both.
+ *
+ * Regenerate with the venv python: `scripts/generate-dos-games.py`. Do not
+ * edit it by hand — the generator overwrites it.
+ */
+
+import type {DosGameIndexEntry} from './dos-games-index';
+import type {DosGameCategory} from './dos-games-categories';
+
+/** The categories of the software section, in the order the catalogue lists them. */
+export const DOS_SOFTWARE_CATEGORIES: DosGameCategory[] = [
+""")
+        for cid, label, label_zh, blurb, blurb_zh, accent in SOFTWARE_CATEGORIES:
+            handle.write('  {\n')
+            handle.write(f'    id: {ts(cid)},\n    label: {ts(label)},\n    blurb: {ts(blurb)},\n')
+            handle.write(f'    labelZh: {ts(label_zh)},\n    blurbZh: {ts(blurb_zh)},\n')
+            handle.write(f'    code: {ts(cid.upper()[:3])},\n    accent: {ts(accent)},\n')
+            handle.write('  },\n')
+        handle.write('];\n\n/** Every program in the software section. */\n')
+        handle.write('export const DOS_SOFTWARE_INDEX: DosGameIndexEntry[] = [\n')
+        for row in rows:
+            handle.write('  {\n')
+            handle.write(f'    id: {ts(row["id"])},\n')
+            handle.write(f'    name: {ts(row["name"])},\n')
+            handle.write(f'    year: {ts(row["year"])},\n')
+            handle.write(f'    size: {row["size"]},\n')
+            handle.write(f'    files: {row["files"]},\n')
+            handle.write(f'    entry: {ts(row["entry"])},\n')
+            handle.write(f'    tag: {ts(row["tag"])},\n')
+            handle.write(f'    types: [{", ".join(ts(t) for t in row["types"])}],\n')
+            handle.write(f'    url: {ts(row["url"])},\n')
+            handle.write(f'    page: {ts(row["page"])},\n')
+            handle.write('  },\n')
+        handle.write('];\n')
+
+    with open(args.software_updated, 'w', encoding='utf-8') as handle:
+        handle.write("""/**
+ * When each software page last changed — generated rather than written.
+ *
+ * The same rule as `dos-games-updated.ts`: the day the program's own module
+ * last changed on disk. The sitemap plugin reads it; nothing ships to the
+ * browser. Do not edit it by hand — the generator overwrites it.
+ */
+
+/** The slug of a program, and the day its page last changed. */
+export const DOS_SOFTWARE_UPDATED: Record<string, string> = {
+""")
+        for slug in sorted(updated):
+            handle.write(f"  '{slug}': '{updated[slug]}',\n")
+        handle.write('};\n')
+
+    for directory, suffix in ((args.software_routes, '.tsx'), (args.software_pages, '.ts')):
+        for name in sorted(os.listdir(directory)):
+            stem, ext = os.path.splitext(name)
+            if ext == suffix and stem != 'index' and stem not in written:
+                os.remove(os.path.join(directory, name))
+                print(f'removed stale {os.path.relpath(os.path.join(directory, name), ROOT)}')
+    print(f'software: {len(rows)} programs')
+
+
 def read_updated_file(path):
     """The dates the last run recorded, and the hash of the played pages.
 
@@ -732,6 +982,14 @@ def main():
     parser.add_argument('--out', default=os.path.join(ROOT, 'src/data/dos-games-index.ts'))
     parser.add_argument('--stats', default=os.path.join(ROOT, 'src/data/dos-games-stats.ts'))
     parser.add_argument('--updated', default=os.path.join(ROOT, 'src/data/dos-games-updated.ts'))
+    parser.add_argument('--ia', default=os.path.expanduser('~/git/dos/ia'),
+                        help='the Internet Archive shelves: <collection>/facts.json, '
+                             'from scripts/collect-ia-dos.py')
+    parser.add_argument('--software-routes', default=os.path.join(ROOT, 'src/pages/dos-software'))
+    parser.add_argument('--software-pages', default=os.path.join(ROOT, 'src/data/dos-software'))
+    parser.add_argument('--software-index', default=os.path.join(ROOT, 'src/data/dos-software-index.ts'))
+    parser.add_argument('--software-updated',
+                        default=os.path.join(ROOT, 'src/data/dos-software-updated.ts'))
     args = parser.parse_args()
 
     # ── when each page last changed ────────────────────────────
@@ -916,6 +1174,29 @@ def main():
         # the initial — the same plate this used to emit, minus ~3,800 files a
         # static host would otherwise have to carry. `plate_svg` is kept for
         # reference. (The accent still rides into the index as `tag`.)
+
+    # ── the Internet Archive shelves ────────────────────────────
+    #
+    # DOS programs from the Internet Archive's MS-DOS library, described by
+    # `scripts/collect-ia-dos.py` from the archive's own metadata and its
+    # listing of each zip — nothing is downloaded. Games join this catalogue;
+    # everything else that runs on DOS goes to the software section, written
+    # by `write_software_shelf` below. Neither joins the DOSBox project's
+    # manifest: that list is the Chinese collection's.
+    ia_items = []
+    for path in sorted(glob.glob(os.path.join(args.ia, '*', 'facts.json'))):
+        ia_items.extend(json.load(open(path, encoding='utf-8')))
+    ia_items.sort(key=lambda i: i['identifier'])
+    software_items = [i for i in ia_items if i['kind'] == 'software']
+    for item in (i for i in ia_items if i['kind'] == 'game'):
+        slug = unique_slug(item['name'], taken)
+        entry, row = ia_entry(item, slug, 'game')
+        entries.append(entry)
+        index_rows.append(row)
+        groups.setdefault(row['tag'], []).append(slug)
+        write_route(args.routes, slug, item['name'], 'dos-games')
+        written.add(slug)
+        pending_modules.append((slug, entry))
 
     # ── the groups ───────────────────────────────────────────────
     group_entries = []
@@ -1212,6 +1493,8 @@ export const DOS_PLAYED_SOURCE_HASH = ''')
     # stops being generated, and its old route and page would sit in
     # the tree pointing at nothing. The generator owns these two
     # directories, so it can take them back.
+    write_software_shelf(args, software_items, today)
+
     stale = []
     for directory, suffix in ((args.routes, '.tsx'), (args.pages, '.ts')):
         if not os.path.isdir(directory):

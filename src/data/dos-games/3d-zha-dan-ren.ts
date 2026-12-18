@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "66-qu", name: "66区", nameEn: "Zone 66"},
     {id: "an-ya-zhan-ji", name: "安雅战机", nameEn: "Arya Vaiv"},
     {id: "ao-ni-da-zuo-zhan-2", name: "奥尼大作战2", nameEn: "Arnie 2"},
-    {id: "bai-zhan-tian-chong", name: "百战天虫", nameEn: "Worms"},
+    {id: "armed-worms", name: "Armed Worms"},
   ],
 };
 

@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "chen-mo-de-jian-dui", name: "沉默的舰队", nameEn: "The Silence Service"},
     {id: "chuan-yue-zhi-zhan", name: "穿越之战", nameEn: "Battles in Time"},
     {id: "di-5-jian-dui", name: "第5舰队", nameEn: "5th Fleet"},
+    {id: "duff", name: "Duff"},
     {id: "dui-kang-zhan-zheng", name: "对抗战争", nameEn: "Earthsiege"},
     {id: "fei-zhou-tan-xian-2", name: "非洲探险2", nameEn: "Crazy Adventure in Africa2"},
-    {id: "feng-bao-ling-zhu", name: "风暴领主", nameEn: "Storm Master"},
   ],
 };
 

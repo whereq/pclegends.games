@@ -161,8 +161,8 @@ const entry: AtlasEntry = {
     {id: "bu-gei-tang-jiu-dao-dan", name: "不给糖就捣蛋", nameEn: "Trick or Treat"},
     {id: "cong-qian-you-pian-lin", name: "从前有片林", nameEn: "Once Upon a Forest"},
     {id: "die-xing-shi-jie-2", name: "碟形世界2", nameEn: "Discworld II"},
+    {id: "escape-from-delirium", name: "Escape From Delirium"},
     {id: "feng-yu-he-an-liu", name: "风语河岸柳", nameEn: "Winds in the Willows"},
-    {id: "fu-er-mo-si-2-mei-gui-wen-shen", name: "福尔摩斯2玫瑰纹身", nameEn: "The Lost Files of Sherlock Holmes: Case of the Rose Tattoo"},
   ],
 };
 

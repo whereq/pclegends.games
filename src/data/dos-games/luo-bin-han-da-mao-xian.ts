@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "huan-xiang-kong-jian-5", name: "幻想空间5", nameEn: "Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work"},
     {id: "jiao-fu", name: "教父", nameEn: "The Godfather"},
     {id: "jing-cha-gu-shi", name: "警察故事", nameEn: "Police Quest"},
     {id: "jing-cha-gu-shi-3", name: "警察故事3", nameEn: "Police Quest 3: The Revenge"},
+    {id: "jumpman-lives", name: "Jumpman Lives"},
     {id: "mi-shi-luo-shan-ji", name: "迷失洛杉矶", nameEn: "Les Manley 2: Lost in L.A."},
+    {id: "morabis-i-quest-for-the-amulet-of-sae-gore", name: "Morabis I: Quest for the Amulet of Sae'gore"},
+    {id: "robo-3-ega", name: "Robo 3 EGA"},
     {id: "tao-li-nao-bo-shi-de-cheng-bao", name: "逃离脑博士的城堡", nameEn: "Castle of Dr. Brain"},
-    {id: "tong-hua-xin-bian", name: "童话新编", nameEn: "Mixed-Up Fairy Tales"},
-    {id: "wei-li-de-shu-jia", name: "威利的暑假"},
   ],
 };
 

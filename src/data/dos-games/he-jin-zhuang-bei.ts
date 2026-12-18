@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bao-xiao-chu-ji", name: "爆笑出击"},
     {id: "chao-ji-san-jian-ke", name: "超级三剑客", nameEn: "Super Trio"},
     {id: "da-zhuan-kuai-2", name: "打砖块2", nameEn: "Arkanoid II: Revenge of DoH"},
+    {id: "dunjax", name: "Dunjax"},
+    {id: "guzzle", name: "Guzzle"},
     {id: "jie-tou-ba-wang-1", name: "街头霸王1", nameEn: "Street Fighter"},
     {id: "luo-te-si-ji-xie-ren", name: "罗特斯机械人", nameEn: "RotoscapE"},
     {id: "rs2", name: "RS2", nameEn: "RS2"},
     {id: "wu-zi-xu", name: "伍子胥"},
-    {id: "xiao-mo-guai-2", name: "小魔怪2", nameEn: "Gremlins 2"},
   ],
 };
 

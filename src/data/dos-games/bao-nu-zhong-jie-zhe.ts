@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhu-luo-ji-gong-yuan", name: "侏罗纪公园", nameEn: "Jurassic Park"},
-    {id: "a-la-ding-2-deng-shen-zu-zhou", name: "阿拉丁2灯神诅咒", nameEn: "Al-Qadim: The Genie's Curse"},
-    {id: "a-la-ding-chuan-qi", name: "阿拉丁传奇", nameEn: "Aladdin"},
+    {id: "b-menace", name: "B Menace"},
+    {id: "baldric", name: "Baldric"},
+    {id: "balgame-2", name: "Balgame 2"},
     {id: "bang-bang-tang", name: "棒棒糖", nameEn: "Lollypop"},
     {id: "bao-xiao-duo-bi-qiu", name: "爆笑躲避球", nameEn: "Panda Dodgeball"},
-    {id: "bo-si-wang-zi-min-jian-gai-ban", name: "波斯王子民间改版", nameEn: "Prince of Persia"},
-    {id: "bu-lai-ke-zhi-shi-yi-xing-tu-ji", name: "布莱克之石异星突击", nameEn: "Blake Stone: Planet Strike"},
-    {id: "cong-lin-zhi-shu", name: "丛林之书", nameEn: "The Jungle Book"},
+    {id: "bert-s-dinosaurs-2", name: "Bert's Dinosaurs"},
+    {id: "bert-s-whales-and-dolphins", name: "Bert's Whales and Dolphins"},
+    {id: "bipbop-ii", name: "BipBop II"},
   ],
 };
 

@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xing-ji-zhi-chui", name: "星际之锤", nameEn: "Star Hammer"},
     {id: "xing-qiu-lie-hen", name: "星球裂痕", nameEn: "The Rift"},
     {id: "xing-qiu-tu-ji", name: "星球突击", nameEn: "Planet Strike"},
+    {id: "xox", name: "XOX"},
     {id: "xun-zhao-ji-liu-bo-shi", name: "寻找激流博士", nameEn: "Riptide"},
     {id: "yi-jiao-tu", name: "异教徒", nameEn: "Heretic"},
     {id: "yu-zhou-ying-xiong", name: "宇宙英雄", nameEn: "The Universe Hero"},

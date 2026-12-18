@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jiang-nan-cai-zi-tang-bo-hu", name: "江南才子唐伯虎", nameEn: "JiangNan talent TANG BOHU"},
     {id: "guan-jun-la-li-sai", name: "冠军拉力赛", nameEn: "Rally Championships"},
     {id: "ji-su-kuang-biao", name: "急速狂飙", nameEn: "Speed Haste"},
+    {id: "trucker", name: "Trucker"},
     {id: "chao-ji-ji-che-sai", name: "超级机车赛", nameEn: "Superbike Challenge"},
     {id: "chao-yue-jing-su", name: "超越竞速", nameEn: "Out Run"},
     {id: "fang-cheng-shi-sai-che", name: "方程式赛车", nameEn: "Grand Prix Circuit"},

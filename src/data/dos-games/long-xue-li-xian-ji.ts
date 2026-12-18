@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "guo-wang-mi-shi-5-shi-cheng-ji", name: "国王密使5失城记", nameEn: "King's Quest V: Absence Makes the Heart Go Yonder"},
     {id: "jiao-cuo-de-ming-yun", name: "交错的命运", nameEn: "Altered Destiny"},
     {id: "long-zhi-jue-qi", name: "龙之崛起", nameEn: "Rise of the Dragon"},
+    {id: "the-lost-adventures-of-kroz", name: "The Lost Adventures of Kroz"},
     {id: "wei-lai-zhan-zheng-shi-jian-lv-zhe", name: "未来战争时间旅者", nameEn: "Future Wars - Time Travellers"},
     {id: "xiao-ren-wu-kuang-xiang-qu", name: "小人物狂想曲"},
-    {id: "xing-ji-diao-cha-ju", name: "星际调查局", nameEn: "B.A.T."},
   ],
 };
 

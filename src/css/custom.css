@@ -376,9 +376,19 @@ footer.footer {
   }
 }
 
+/* With the Software link in the bar, the narrowest desktop widths are 47px
+   short of room for the whole wordmark; three pixels off each link's padding
+   buys it back. */
+@media (min-width: 997px) and (max-width: 1059px) {
+  /* Written stronger than the tablet rule's own padding further down. */
+  .navbar .navbar__items .navbar__link {
+    padding: 0 5px;
+  }
+}
+
 /* Just past the phone layout every bar item is back, and the word costs the
    wordmark its last letters — the button is the ☕ square here too. */
-@media (min-width: 997px) and (max-width: 1099px) {
+@media (min-width: 997px) and (max-width: 1119px) {
   .navbar__items .navbar__link.navbar-support {
     width: 34px;
     margin: 0 6px;

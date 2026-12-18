@@ -164,8 +164,8 @@ const entry: AtlasEntry = {
     {id: "ying-xiong-zhuan-shuo-2", name: "英雄传说2", nameEn: "The Legend Of Heroes 2"},
     {id: "san-jie-yu-bang-pei-zhi-mi", name: "三界谕：邦沛之迷"},
     {id: "mei-shao-nv-meng-gong-chang-2", name: "美少女梦工厂 2"},
+    {id: "noctis-i", name: "Noctis I"},
     {id: "tun-shi-tian-di-1", name: "吞食天地1", nameEn: "Sango Fighter"},
-    {id: "tun-shi-tian-di-qing-shan-ban", name: "吞食天地青衫版", nameEn: "Sango Fighter"},
   ],
 };
 

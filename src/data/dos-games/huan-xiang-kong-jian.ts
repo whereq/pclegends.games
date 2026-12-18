@@ -163,8 +163,8 @@ const entry: AtlasEntry = {
     {id: "sha-qiu-mo-bao", name: "沙丘魔堡", nameEn: "Dune"},
     {id: "wu-shi-xue-xiao-1-zhui-nv-ji", name: "巫师学校1追女记", nameEn: "Spellcasting 101: Sorcerers Get All the Girls"},
     {id: "an-ying-zhi-li", name: "暗影之力", nameEn: "ShadowForce"},
+    {id: "chinese-chess", name: "Chinese Chess"},
     {id: "mo-shu-cai-qiu", name: "魔术彩球", nameEn: "X-ROCK"},
-    {id: "mo-shu-fang-kuai", name: "魔术方块", nameEn: "Beyond"},
   ],
 };
 

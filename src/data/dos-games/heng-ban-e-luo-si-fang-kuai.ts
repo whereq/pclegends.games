@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "du-shen-zhi-zun-zhi-zhan", name: "赌神至尊之战"},
     {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
     {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
-    {id: "wei-qi-da-zhan", name: "围棋大战"},
-    {id: "wei-qi-jing-hua", name: "围棋精华", nameEn: "Nemesis"},
+    {id: "taso-130", name: "Taso 130"},
+    {id: "the-ultimate-virtuakeno", name: "The Ultimate VirtuaKENO"},
   ],
 };
 

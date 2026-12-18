@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ji-xie-xiao-mi-feng", name: "机械小蜜蜂", nameEn: "Galactix"},
-    {id: "kong-zhong-tu-ji-18", name: "空中突击18", nameEn: "18th Airborne"},
-    {id: "luo-ke-ren-3", name: "洛克人3", nameEn: "Mega Man 3"},
+    {id: "micro-s-dilemma-ii", name: "Micro's Dilemma II"},
+    {id: "mists-of-time", name: "Mists of Time"},
     {id: "mo-fa-dai", name: "魔法袋", nameEn: "Magic Pockets"},
+    {id: "night-of-the-walking-dead", name: "Night of the Walking Dead"},
+    {id: "pirada-i", name: "Pirada I"},
     {id: "shuang-jie-long-3", name: "双截龙3", nameEn: "Double Dragon III: The Rosetta Stone"},
     {id: "song-bao-tong", name: "送报童", nameEn: "Paperboy 2"},
     {id: "song-shu-ao-si-ka", name: "松鼠奥斯卡", nameEn: "Oscar"},
-    {id: "tiao-tiao-tiao", name: "跳跳跳", nameEn: "Jump"},
   ],
 };
 

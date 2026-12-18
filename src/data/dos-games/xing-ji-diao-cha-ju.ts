@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "long-xue-li-xian-ji", name: "龙穴历险记", nameEn: "Dragon's Lair"},
     {id: "long-zhi-jue-qi", name: "龙之崛起", nameEn: "Rise of the Dragon"},
+    {id: "the-lost-adventures-of-kroz", name: "The Lost Adventures of Kroz"},
     {id: "wei-lai-zhan-zheng-shi-jian-lv-zhe", name: "未来战争时间旅者", nameEn: "Future Wars - Time Travellers"},
     {id: "xiao-ren-wu-kuang-xiang-qu", name: "小人物狂想曲"},
+    {id: "arctic-adventure", name: "Arctic Adventure"},
+    {id: "crystal-caves", name: "Crystal Caves"},
+    {id: "game-2", name: "Приключения пионерки Ксении"},
     {id: "huan-xiang-kong-jian-5", name: "幻想空间5", nameEn: "Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work"},
-    {id: "jiao-fu", name: "教父", nameEn: "The Godfather"},
-    {id: "jing-cha-gu-shi", name: "警察故事", nameEn: "Police Quest"},
-    {id: "jing-cha-gu-shi-3", name: "警察故事3", nameEn: "Police Quest 3: The Revenge"},
   ],
 };
 

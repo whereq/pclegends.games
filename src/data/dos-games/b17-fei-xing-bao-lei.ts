@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
+    {id: "plague", name: "Plague"},
     {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
     {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
     {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},

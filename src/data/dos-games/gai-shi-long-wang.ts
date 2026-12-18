@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xin-zhang-zhi-ye-wang", name: "信长之野望", nameEn: "Nobunaga's Ambition"},
-    {id: "tian-xia-yi-tong", name: "天下一统"},
     {id: "bai-fu-zhang-luo-ma-fang-yu", name: "百夫长罗马防御", nameEn: "Centurion: Defender of Rome"},
+    {id: "bomb", name: "Bomb"},
     {id: "chu-han-zhi-zheng", name: "楚汉之争", nameEn: "King of Dragonland"},
+    {id: "drop-zone", name: "Drop Zone"},
     {id: "he-zhan-kuang-ren-meng", name: "核战狂人梦", nameEn: "Nuclear War"},
     {id: "kai-sa-da-di", name: "凯撒大帝", nameEn: "Centurion: Defender of Rome"},
-    {id: "tu-po-2", name: "突破2", nameEn: "Breach 2"},
-    {id: "yin-he-di-guo-chuan", name: "银河帝国传", nameEn: "The History of the Empires of the Milky Way"},
+    {id: "moraff-s-stones", name: "Moraff's Stones"},
+    {id: "t-life", name: "T-Life"},
   ],
 };
 

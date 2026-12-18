@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "tun-shi-tian-di-4", name: "吞食天地4", nameEn: "Devour World 4"},
     {id: "jiang-nan-cai-zi-tang-bo-hu", name: "江南才子唐伯虎", nameEn: "JiangNan talent TANG BOHU"},
     {id: "ji-su-kuang-biao", name: "急速狂飙", nameEn: "Speed Haste"},
+    {id: "trucker", name: "Trucker"},
     {id: "chao-ji-ji-che-sai", name: "超级机车赛", nameEn: "Superbike Challenge"},
     {id: "688-gong-ji-qian-ting", name: "688攻击潜艇", nameEn: "688 Attack Sub"},
-    {id: "chao-yue-jing-su", name: "超越竞速", nameEn: "Out Run"},
   ],
 };
 

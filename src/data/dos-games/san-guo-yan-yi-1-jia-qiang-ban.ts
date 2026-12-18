@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
+    {id: "mice-men", name: "Mice Men"},
     {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
     {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
     {id: "mo-shou-da-zhan-lve", name: "魔兽大战略"},

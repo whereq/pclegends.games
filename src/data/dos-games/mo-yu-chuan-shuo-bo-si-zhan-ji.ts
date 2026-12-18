@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "chi-bi-zhi-zhan", name: "赤壁之战", nameEn: "Battle of Red Cliffs"},
+    {id: "jetpack-christmas-special", name: "Jetpack Christmas Special"},
     {id: "tun-shi-tian-di-2", name: "吞食天地2", nameEn: "Sangoku 2"},
     {id: "wo-long-chuan", name: "卧龙传", nameEn: "Biography of wolong"},
     {id: "yong-zhe-chuan-shuo", name: "勇者传说"},

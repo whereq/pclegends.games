@@ -155,8 +155,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhang-gong-chuan-shuo-luo-bin-han", name: "长弓传说－罗宾汉", nameEn: "Conquests of the Longbow: The Legend of Robin Hood"},
     {id: "bao-li-bao-qi-qi-shi", name: "宝里宝气骑士", nameEn: "Eric the Unready"},
+    {id: "crystal-quest", name: "Crystal Quest"},
     {id: "fu-er-mo-sha", name: "福尔摩莎", nameEn: "Formosa in China"},
     {id: "gui-wu-mo-ying", name: "鬼屋魔影", nameEn: "Alone in the Dark"},
     {id: "huo-xing-ren-bei-wang-lu", name: "火星人备忘录", nameEn: "Martian Memorandum"},

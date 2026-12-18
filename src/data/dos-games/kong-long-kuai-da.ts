@@ -160,9 +160,9 @@ const entry: AtlasEntry = {
     {id: "jue-dou-shi", name: "角斗士", nameEn: "Gladiator"},
     {id: "ken-de-mi-gong", name: "肯的迷宫", nameEn: "Ken's Labyrinth"},
     {id: "lei-shen-zhi-chui", name: "雷神之锤", nameEn: "Quake"},
+    {id: "men-in-war", name: "Men In War"},
     {id: "men-wai-shi-jie-san-bu-qu", name: "门外世界三部曲", nameEn: "GateWorld"},
     {id: "meng-you-xiao-zi", name: "梦游小子", nameEn: "Sleepwalker"},
-    {id: "ming-yun-zhi-mao-zhong-zhi-ban", name: "命运之矛重制版", nameEn: "Spear Resurrection"},
   ],
 };
 

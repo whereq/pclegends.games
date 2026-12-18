@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "pi-li-you-ling-jian", name: "霹雳幽灵剑"},
-    {id: "xian-jing-chuan-qi-2-wang-zhe-zhi-ting", name: "仙境传奇2亡者之庁", nameEn: "Faery Tale Adventure II: Halls of the Dead"},
     {id: "jian-xia-qing-yuan", name: "剑侠情缘", nameEn: "The Legend of Swordman"},
+    {id: "dungeon", name: "Dungeon"},
+    {id: "dungeon-explorer", name: "Dungeon Explorer"},
     {id: "ai-wei-la", name: "艾薇拉", nameEn: "Elvira: Mistress of the Dark"},
     {id: "di-xia-chuang-shi-ji", name: "地下创世纪", nameEn: "Ultima Underworld: The Stygian Abyss"},
     {id: "a-ka-ni-ya-zhi-di-ming-yun-zhi-ren", name: "阿卡尼亚之地命运之刃", nameEn: "Realms of Arkania: Blade of Destiny"},

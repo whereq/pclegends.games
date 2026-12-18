@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bai-fu-zhang-luo-ma-fang-yu", name: "百夫长罗马防御", nameEn: "Centurion: Defender of Rome"},
     {id: "chu-han-zhi-zheng", name: "楚汉之争", nameEn: "King of Dragonland"},
+    {id: "drop-zone", name: "Drop Zone"},
     {id: "gai-shi-long-wang", name: "盖世龙王", nameEn: "Dragon Lord"},
     {id: "he-zhan-kuang-ren-meng", name: "核战狂人梦", nameEn: "Nuclear War"},
-    {id: "tu-po-2", name: "突破2", nameEn: "Breach 2"},
-    {id: "yin-he-di-guo-chuan", name: "银河帝国传", nameEn: "The History of the Empires of the Milky Way"},
-    {id: "yin-he-feng-bao", name: "银河风暴", nameEn: "Renegade Legion: Interceptor"},
-    {id: "zhan-jia-yue-ying-fu-chou", name: "战甲:月鹰复仇"},
+    {id: "moraff-s-stones", name: "Moraff's Stones"},
+    {id: "t-life", name: "T-Life"},
+    {id: "the-wall", name: "The Wall"},
+    {id: "tornak-s-strategy-game", name: "Tornak's Strategy Game"},
   ],
 };
 

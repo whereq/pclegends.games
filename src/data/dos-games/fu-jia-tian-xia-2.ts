@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wei-qi-da-zhan", name: "围棋大战"},
     {id: "wei-qi-jing-hua", name: "围棋精华", nameEn: "Nemesis"},
+    {id: "yiff", name: "Yiff"},
     {id: "zheng-zong-tai-wan-16-zhang-ma-jiang-2", name: "正宗台湾16张麻将2", nameEn: "Taiwan Mahjong 2"},
     {id: "zhi-hui-dan-zhu", name: "智慧弹珠", nameEn: "Oxyd"},
     {id: "jiang-hu-ren-wo-xing", name: "江湖任我行", nameEn: "Jiang Hu Stalker"},
     {id: "lei-mi-tu-chuan-qi", name: "雷米兔传奇", nameEn: "Legend of Myra"},
     {id: "guo-wang-de-zhuo-you", name: "国王的桌游"},
-    {id: "3d-mo-fang", name: "3D魔方", nameEn: "3DCUBE"},
+    {id: "takatron-2098", name: "Takatron: 2098"},
   ],
 };
 

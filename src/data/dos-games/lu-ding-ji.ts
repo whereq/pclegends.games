@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yong-shi-chuan-qi", name: "勇士传奇", nameEn: "Legends of Valour"},
-    {id: "yong-zhe-dou-e-long-3", name: "勇者斗恶龙3", nameEn: "Dragon Quest III"},
     {id: "da-hang-hai-2", name: "大航海2", nameEn: "Uncharted Waters II"},
+    {id: "dungeon-of-death", name: "Dungeon of Death"},
     {id: "hei-ri-wei-ji-2", name: "黑日危机2", nameEn: "Dark Sun: Wake of the Ravager"},
+    {id: "larn", name: "Larn"},
     {id: "mi-gong-luo-ge", name: "迷宫罗格", nameEn: "Forgotten Realms: Dungeon Hack"},
     {id: "ming-jie-huan-ji", name: "冥界幻姬", nameEn: "GHOST"},
     {id: "mo-ri-bao-dian", name: "末日宝典"},

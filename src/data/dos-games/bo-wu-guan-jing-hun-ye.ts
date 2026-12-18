@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wu-shi-xue-xiao-2-ru-xue-ji", name: "巫师学校2入学记", nameEn: "Spellcasting 201: The Sorcerer's Appliance"},
     {id: "xiao-la-jiao-shi-kong-zhi-lv", name: "小辣椒时空之旅"},
     {id: "ye-zhi-wang-ling", name: "夜之亡灵", nameEn: "Dylan Dog"},
     {id: "zhen-hong-de-sha-yi", name: "真红的杀意"},
+    {id: "billy-the-kid", name: "Billy The Kid"},
     {id: "da-hong-da-mao-xian", name: "大红大冒险", nameEn: "Big Red Adventure"},
     {id: "gui-wu-mo-ying-2", name: "鬼屋魔影2", nameEn: "Alone in the Dark 2"},
     {id: "kai-lan-di-ya-chuan-qi-2", name: "凯兰蒂亚传奇2", nameEn: "The Legend of Kyrandia 2: Hand of Fate"},

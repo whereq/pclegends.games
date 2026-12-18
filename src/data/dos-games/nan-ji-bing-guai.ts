@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "di-13-zhi-ju", name: "第13支局", nameEn: "Bureau 13"},
     {id: "di-wu-ge-huo-qiang-shou", name: "第五个火枪手", nameEn: "The Fifth Musketeer"},
     {id: "guan-jian-ren-wu", name: "关键任务", nameEn: "Mission Critical"},
+    {id: "igor-objective-uikokahonia", name: "Igor: Objective Uikokahonia"},
     {id: "kai-tang-shou-jie-ke", name: "开膛手杰克", nameEn: "Ripper"},
     {id: "shao-nian-zhen-tan", name: "少年侦探", nameEn: "Teen Agent"},
     {id: "shi-kong-bei-lun", name: "时空悖论", nameEn: "Time Paradox"},

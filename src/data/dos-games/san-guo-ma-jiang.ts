@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "lei-shen", name: "雷神", nameEn: "God of Thunder"},
-    {id: "mei-nv-zhong-jie-zhe", name: "美女终结者", nameEn: "LOVE"},
-    {id: "pu-ke-ju-le-bu", name: "扑克俱乐部"},
     {id: "qiu-hun-365-ri", name: "求婚365日", nameEn: "Wooing 365 Days"},
+    {id: "quadroid-tetris-clone", name: "Quadroid (Tetris Clone)"},
+    {id: "quizzle-2", name: "Quizzle"},
+    {id: "raku-master", name: "Raku Master"},
     {id: "shu-ke-da-de-mo-fa-cheng-bao", name: "舒克达的魔法城堡"},
     {id: "shuang-lu-qi", name: "双陆棋", nameEn: "eXtreme Gammon"},
     {id: "shun-shi-zhen-mi-ti", name: "顺时针谜题", nameEn: "Clockwiser"},
-    {id: "xi-yang-lu-jun-qi", name: "西洋陆军棋", nameEn: "Stratego"},
+    {id: "snarf-2-61-action-arcade-maze-game", name: "Snarf 2.61 (action Arcade Maze Game)"},
   ],
 };
 

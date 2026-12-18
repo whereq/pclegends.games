@@ -85,8 +85,11 @@ export default function DosGamePage({
   // Structured data (schema.org), so a search engine reads the page as a game
   // with a place in the catalogue, not just text. Absolute, locale-aware URLs;
   // the year is lifted out of the tagline ("MS-DOS · 1996 — …") when present.
-  const canonical = useBaseUrl(`/dos-games/${page.id}/`, {absolute: true});
-  const catalogueUrl = useBaseUrl('/dos-games/', {absolute: true});
+  // A page lives in the catalogue of its own collection: the games, or the
+  // software section.
+  const section = page.collection === 'dos-software' ? '/dos-software/' : '/dos-games/';
+  const canonical = useBaseUrl(`${section}${page.id}/`, {absolute: true});
+  const catalogueUrl = useBaseUrl(section, {absolute: true});
   const homeUrl = useBaseUrl('/', {absolute: true});
   const imageUrl = useBaseUrl('/img/pc-legends-card.png', {absolute: true});
   const year = page.tagline.match(/\b(19|20)\d{2}\b/)?.[0];
@@ -103,16 +106,23 @@ export default function DosGamePage({
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'VideoGame',
+        ...(section === '/dos-software/'
+          ? {
+              '@type': 'SoftwareApplication',
+              applicationCategory: genres.length > 0 ? genres.join(', ') : 'Utilities',
+            }
+          : {
+              '@type': 'VideoGame',
+              applicationCategory: 'Game',
+              gamePlatform: 'DOS',
+              genre: genres.length > 0 ? genres : page.role,
+            }),
         name,
         ...(altName ? {alternateName: altName} : {}),
         description: page.summary,
         url: canonical,
         image: imageUrl,
-        applicationCategory: 'Game',
-        gamePlatform: 'DOS',
         operatingSystem: 'MS-DOS',
-        genre: genres.length > 0 ? genres : page.role,
         inLanguage: locale,
         ...(year ? {datePublished: year} : {}),
       },
@@ -139,7 +149,7 @@ export default function DosGamePage({
         <nav className={styles.crumb} aria-label="Breadcrumb">
           <span className={styles.crumbPrompt}>C:\PCLEGENDS</span>
           <span className={styles.crumbSep}>\</span>
-          <Link to="/dos-games/">CATALOGUE</Link>
+          <Link to={section}>CATALOGUE</Link>
           <span className={styles.crumbSep}>\</span>
           <span className={styles.crumbHere}>{page.id.toUpperCase()}</span>
         </nav>
@@ -182,7 +192,7 @@ export default function DosGamePage({
                 rel="noopener noreferrer">
                 ▶ {copy.game.ados.headerButton}
               </a>
-              <Link className={`${styles.btn} ${styles.btnGhost}`} to="/dos-games/">
+              <Link className={`${styles.btn} ${styles.btnGhost}`} to={section}>
                 {copy.game.wholeCatalogue}
               </Link>
               <Link className={`${styles.btn} ${styles.btnGhost}`} to="/played/">
@@ -285,7 +295,7 @@ export default function DosGamePage({
                   const names = gameNames(game.name, game.nameEn, chinese);
                   return (
                     <li key={game.id}>
-                      <Link className={styles.relatedLink} to={`/dos-games/${game.id}/`}>
+                      <Link className={styles.relatedLink} to={`${section}${game.id}/`}>
                         <span className={styles.relatedName}>{names.primary}</span>
                         {names.secondary && (
                           <span className={styles.relatedSub}>{names.secondary}</span>

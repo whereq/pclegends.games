@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "pang-zi-zhi-nu", name: "胖子之怒", nameEn: "Tongue of the Fatman"},
-    {id: "re-xue-ying-pai", name: "热血硬派", nameEn: "Renegade"},
     {id: "shui-xian-hai-le-tu-zi-luo-jie", name: "谁陷害了兔子罗杰", nameEn: "Who Framed Roger Rabbit"},
+    {id: "squasher", name: "Squasher"},
     {id: "wei-xian-de-li-ke-1", name: "危险的里克1", nameEn: "Rick Dangerous"},
+    {id: "wesp", name: "Wesp"},
     {id: "xian-xing-yi-xing-2", name: "氙星异形2", nameEn: "Xenon 2: Megablast"},
     {id: "ye-lang-xing-dong", name: "野狼行动", nameEn: "Operation Wolf"},
     {id: "yu-zhou-shen-feng-hao", name: "宇宙神风号"},

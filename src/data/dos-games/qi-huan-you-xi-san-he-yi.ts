@@ -148,10 +148,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-ri-zhan-shen", name: "末日战神"},
     {id: "mo-ri-zhi-niu", name: "末日之牛", nameEn: "Apocalypse Cow"},
     {id: "mo-tuo-che-yue-ye-sai", name: "摩托车越野赛", nameEn: "Action SuperCross"},
     {id: "mu-xue-zu-zhou", name: "墓穴诅咒", nameEn: "Curse of the Catacombs"},
+    {id: "orb-wars", name: "Orb Wars"},
     {id: "qian-zhao-hong-zha", name: "千兆轰炸", nameEn: "Epic"},
     {id: "qie-ke-si-li-xian-ji", name: "切克斯历险记", nameEn: "Chex Quest"},
     {id: "qie-ke-si-li-xian-ji-2", name: "切克斯历险记2", nameEn: "Chex Quest 2"},

@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kuang-ye-xi-bu", name: "狂野西部", nameEn: "Wild West"},
     {id: "tai-kong-ji-hua", name: "太空计划"},
     {id: "te-ji-zhi-dao", name: "特技之岛", nameEn: "Stunt Island"},
+    {id: "tornado-demo", name: "Tornado (demo)"},
     {id: "yu-mi-fei-ji-da-zhan-wai-xing-ren", name: "玉米飞机大战外星人", nameEn: "Corncob 3D"},
     {id: "chao-piao-qiang-qiang-gun", name: "钞票强强滚", nameEn: "Rags to Riches"},
     {id: "du-li-che-sai", name: "独立车赛", nameEn: "Indianapolis 500: The Simulation"},

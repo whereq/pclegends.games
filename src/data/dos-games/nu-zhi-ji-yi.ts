@@ -157,14 +157,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mao-he-lao-shu", name: "猫和老鼠", nameEn: "Tom and Jerry"},
-    {id: "mo-deng-yuan-shi-ren", name: "摩登原始人", nameEn: "The Flintstones"},
-    {id: "mo-jing-chuan-shuo", name: "魔境传说", nameEn: "Rastan"},
+    {id: "monkey-island-demo", name: "Monkey Island Demo"},
+    {id: "monuments-of-mars-arcade-game", name: "Monuments Of Mars Arcade Game"},
+    {id: "moraff-s-breakout", name: "Moraff's Breakout"},
     {id: "nan-yu-bei", name: "南与北"},
+    {id: "perestroika", name: "Perestroika"},
     {id: "qi-xing-mo-fa-shi", name: "七星魔法使", nameEn: "Sorcerian"},
+    {id: "quarters", name: "Quarters"},
     {id: "ren", name: "忍", nameEn: "Shinobi"},
-    {id: "ren-zhe-shen-gui", name: "忍者神龟", nameEn: "Teenage Mutant Ninja Turtles"},
-    {id: "sha-chu-ji-xie-cheng", name: "杀出机械城"},
   ],
 };
 

@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "si-xing-zhi-jian", name: "死刑之剑", nameEn: "Deathbringer: The Sword of Abaddon"},
-    {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
-    {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
+    {id: "vga-muck-men", name: "VGA Muck Men"},
+    {id: "volcano", name: "Volcano"},
+    {id: "waterputer", name: "Waterputer"},
     {id: "xi-yang-feng-shen-bang", name: "西洋封神榜", nameEn: "Gods"},
     {id: "xiao-zhang-quan-wang", name: "嚣张拳王"},
     {id: "xin-pu-sen-yi-jia", name: "辛普森一家", nameEn: "The Simpsons: The Arcade Game"},

@@ -159,8 +159,8 @@ const entry: AtlasEntry = {
     {id: "xin-zhang-zhi-ye-wang-2", name: "信长之野望2", nameEn: "Nobunaga's Ambition 2"},
     {id: "zhan-3-ri-wen", name: "斩3(日文)", nameEn: "Zan"},
     {id: "zhan-dou-xing-dong-2", name: "战斗行动2", nameEn: "Operation Combat 2"},
+    {id: "admirals-command", name: "Admirals Command"},
     {id: "bao-li-xin-di-jia", name: "暴力辛迪加", nameEn: "Syndicate"},
-    {id: "da-hang-hai-shi-dai-2", name: "大航海时代2", nameEn: "Uncharted Waters II"},
   ],
 };
 

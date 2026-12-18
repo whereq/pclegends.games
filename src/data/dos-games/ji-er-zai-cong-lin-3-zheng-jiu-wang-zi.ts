@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "da-zhuan-kuai", name: "打砖块", nameEn: "Aquanoid"},
-    {id: "di-yi-wu-shi", name: "第一武士", nameEn: "The First Samurai"},
+    {id: "firefall", name: "Firefall"},
+    {id: "gateworld", name: "Gateworld"},
     {id: "hu-zhan-ji", name: "狐战机"},
     {id: "ji-dou-zhan-shi", name: "激斗战士", nameEn: "Fighter"},
     {id: "ji-xie-xiao-mi-feng", name: "机械小蜜蜂", nameEn: "Galactix"},
     {id: "kong-zhong-tu-ji-18", name: "空中突击18", nameEn: "18th Airborne"},
-    {id: "luo-ke-ren-3", name: "洛克人3", nameEn: "Mega Man 3"},
-    {id: "mo-fa-dai", name: "魔法袋", nameEn: "Magic Pockets"},
+    {id: "kosynka", name: "Kosynka"},
+    {id: "llamatron-2112", name: "Llamatron 2112"},
   ],
 };
 

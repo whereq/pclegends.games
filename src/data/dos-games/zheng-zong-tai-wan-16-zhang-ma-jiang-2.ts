@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
-    {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
+    {id: "the-ultimate-virtualpoker-iii", name: "The Ultimate VirtualPOKER III"},
     {id: "wei-qi-da-zhan", name: "围棋大战"},
     {id: "wei-qi-jing-hua", name: "围棋精华", nameEn: "Nemesis"},
+    {id: "yiff", name: "Yiff"},
     {id: "zhi-hui-dan-zhu", name: "智慧弹珠", nameEn: "Oxyd"},
     {id: "fu-jia-tian-xia-2", name: "富甲天下2", nameEn: "The Millionaire of 3 Kingdoms2"},
     {id: "jiang-hu-ren-wo-xing", name: "江湖任我行", nameEn: "Jiang Hu Stalker"},

@@ -8,6 +8,7 @@ import {ADSENSE_ENABLED, ADSENSE_HEAD_TAG, ADSENSE_META_TAG} from './src/data/ad
 import {ALGOLIA, ALGOLIA_ENABLED} from './src/data/algolia';
 import {GA_ENABLED, GA_HEAD_TAGS} from './src/data/analytics';
 import {DOS_GAME_UPDATED} from './src/data/dos-games-updated';
+import {DOS_SOFTWARE_UPDATED} from './src/data/dos-software-updated';
 
 /**
  * PC Legends — the DOS games archive, on its own domain.
@@ -198,9 +199,11 @@ async function createConfig(): Promise<Config> {
               });
               return Promise.all(
                 items.map(async (item) => {
-                  const slug = gameSlugFrom(item.url, siteConfig);
-                  if (slug) {
-                    const updated = DOS_GAME_UPDATED[slug];
+                  const page = gameSlugFrom(item.url, siteConfig);
+                  if (page) {
+                    const table =
+                      page.section === 'dos-software' ? DOS_SOFTWARE_UPDATED : DOS_GAME_UPDATED;
+                    const updated = table[page.slug];
                     return updated ? {...item, lastmod: updated} : item;
                   }
                   const lastmod = await lastmodOfRoute(
@@ -268,6 +271,7 @@ async function createConfig(): Promise<Config> {
         items: [
           { to: '/dos-games', label: 'Catalogue', position: 'left' },
           { to: '/played', label: 'Played through', position: 'left' },
+          { to: '/dos-software', label: 'Software', position: 'left' },
           { to: '/playground', label: 'Playground', position: 'left' },
           { to: '/guide/reading-a-page', label: 'Guide', position: 'left' },
           { to: '/about', label: 'About', position: 'left' },
@@ -327,7 +331,7 @@ async function createConfig(): Promise<Config> {
 }
 
 /**
- * The slug of the game a URL is about, when it is a game page.
+ * The section and slug a URL is about, when it is a game or software page.
  *
  * The Chinese tree is served under `/zh-CN/`, so the locale prefix in front
  * of `dos-games` is optional here.
@@ -335,10 +339,10 @@ async function createConfig(): Promise<Config> {
 function gameSlugFrom(
   url: string,
   siteConfig: DocusaurusConfig,
-): string | undefined {
+): {section: string; slug: string} | undefined {
   const path = url.slice(siteConfig.url.length);
-  const match = /^\/(?:[^/]+\/)?dos-games\/([^/]+)\/?$/.exec(path);
-  return match?.[1];
+  const match = /^\/(?:[^/]+\/)?(dos-games|dos-software)\/([^/]+)\/?$/.exec(path);
+  return match ? {section: match[1], slug: match[2]} : undefined;
 }
 
 /**

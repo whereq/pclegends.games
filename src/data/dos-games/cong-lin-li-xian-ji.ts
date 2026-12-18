@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
+    {id: "baryon", name: "Baryon"},
     {id: "bei-ji-xing-dong", name: "北极行动"},
     {id: "chao-ji-jie-ba-xin-tiao-zhan-zhe", name: "超级街霸新挑战者", nameEn: "Super Street Fighter II"},
     {id: "cong-lin-da-zuo-zhan", name: "丛林大作战", nameEn: "Body Harvest"},

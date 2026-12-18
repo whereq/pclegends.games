@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhi-hui-guan-ji-en-5", name: "指挥官基恩5", nameEn: "Commander Keen 5"},
-    {id: "zhong-jie-zhe-2029", name: "终结者2029", nameEn: "The Terminator"},
-    {id: "zhua-zhu-ta-men", name: "抓住他们", nameEn: "Catch 'Em"},
-    {id: "ba-bi-chao-ji-mo-te", name: "芭比超级模特", nameEn: "Barbie Super Model"},
+    {id: "electron-havoc-2", name: "Electron Havoc"},
+    {id: "endless-horror", name: "Endless Horror"},
+    {id: "evil-crypt", name: "Evil Crypt"},
+    {id: "farkle", name: "Farkle"},
     {id: "fu-lu-shuang-ba-tian-2", name: "福禄双霸天2", nameEn: "The Blues Brothers II"},
+    {id: "game", name: "Поле чудес"},
     {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
-    {id: "hui-mie-gong-jue-2", name: "毁灭公爵2", nameEn: "Duke Nukem II"},
-    {id: "ji-du-xing-jing", name: "缉毒刑警", nameEn: "Narco Police"},
+    {id: "howitzer", name: "Howitzer"},
   ],
 };
 

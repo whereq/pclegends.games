@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "heng-ban-e-luo-si-fang-kuai", name: "横版俄罗斯方块", nameEn: "SideTris"},
     {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
     {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
-    {id: "wei-qi-da-zhan", name: "围棋大战"},
+    {id: "taso-130", name: "Taso 130"},
   ],
 };
 

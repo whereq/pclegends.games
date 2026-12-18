@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zi-fu-shi-jie-li-xian-ji", name: "字符世界历险记", nameEn: "ZZT"},
-    {id: "zu-qiu-xiao-zi", name: "足球小子", nameEn: "Soccer Kid"},
+    {id: "5-balls-in-line", name: "5 Balls In Line"},
     {id: "alpha-feng-bao", name: "ALPHA风暴", nameEn: "Alpha Storm"},
+    {id: "assault-trooper", name: "Assault Trooper"},
     {id: "bu-lai-ke-zhi-shi-yi-xing-huang-jin", name: "布莱克之石异星黄金", nameEn: "Blake Stone: Aliens of Gold"},
     {id: "chi-dou-fu-ren", name: "吃豆夫人", nameEn: "CHAMP Ms. Pac-em"},
     {id: "chi-dou-ren", name: "吃豆人", nameEn: "CHAMP Pac-em"},
-    {id: "di-dong-shan-yao", name: "地动山摇", nameEn: "Quiver"},
-    {id: "dian-zi-bo-dong", name: "电子波动", nameEn: "Electronic Popple"},
+    {id: "cyber-antero", name: "Cyber Antero"},
+    {id: "cyber-duel-ii", name: "Cyber Duel II"},
   ],
 };
 

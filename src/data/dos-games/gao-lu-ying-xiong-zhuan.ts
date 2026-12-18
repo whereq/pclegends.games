@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dian-zi-bo-dong", name: "电子波动", nameEn: "Electronic Popple"},
+    {id: "dyna-the-dynamiter-rabbit", name: "DYNA - the dynamiter rabbit"},
     {id: "fa-lan-ke-feng-kuang-fu-chou", name: "法兰克疯狂复仇", nameEn: "Franko: The Crazy Revenge"},
     {id: "fei-lang-tu-ji-dui", name: "飞狼突击队", nameEn: "Armor Alley"},
     {id: "fen-qi-lie-hen", name: "分歧:裂痕"},

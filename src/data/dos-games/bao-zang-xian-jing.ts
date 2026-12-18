@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xian-xing-yi-xing-2", name: "氙星异形2", nameEn: "Xenon 2: Megablast"},
-    {id: "ye-lang-xing-dong", name: "野狼行动", nameEn: "Operation Wolf"},
-    {id: "yu-zhou-shen-feng-hao", name: "宇宙神风号"},
     {id: "zhuo-gui-gan-si-dui-2", name: "捉鬼敢死队2", nameEn: "Ghostbusters II"},
+    {id: "3weighs", name: "3Weighs"},
+    {id: "amazing-mystifying-card-trick", name: "Amazing, Mystifying Card Trick"},
+    {id: "bag-of-marbles", name: "Bag Of Marbles"},
     {id: "bian-fu-xia-dian-ying-ban", name: "蝙蝠侠电影版", nameEn: "Batman: The Movie"},
-    {id: "chao-fan-zhi-zhu-xia", name: "超凡蜘蛛侠", nameEn: "The Amazing Spider-Man"},
-    {id: "cheng-fa-zhe", name: "惩罚者", nameEn: "The Punisher"},
-    {id: "di-si-ni-duo-bao-qi-bing", name: "迪斯尼夺宝奇兵", nameEn: "DuckTales: The Quest for Gold"},
+    {id: "bouncez", name: "Bouncez"},
+    {id: "boxes", name: "Boxes"},
+    {id: "buti-s-jigsaw-mania", name: "Buti's Jigsaw Mania"},
   ],
 };
 

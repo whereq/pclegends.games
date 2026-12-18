@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "feng-shen-bang-ge-dou", name: "封神榜格斗"},
-    {id: "gao-su-lie-ren", name: "高速猎人", nameEn: "Highway Hunter"},
-    {id: "ge-dou-quan-wang", name: "格斗拳王", nameEn: "Act of Fighter"},
+    {id: "grubs", name: "Grubs"},
     {id: "guan-zhuang-shi-jie", name: "管状世界", nameEn: "Tubeworld"},
+    {id: "helious", name: "Helious"},
+    {id: "hexuma", name: "Hexuma"},
     {id: "huang-gua-zhan-zheng-san-bu-qu", name: "黄瓜战争三部曲", nameEn: "Pickle Wars"},
-    {id: "ji-qi-ren-jue-qi", name: "机器人崛起", nameEn: "Robots"},
-    {id: "jian-di-xing-dong", name: "歼敌行动", nameEn: "BodyCount"},
-    {id: "ju-feng-ji-jia", name: "飓风机甲", nameEn: "CyClones"},
+    {id: "igo", name: "IGO"},
+    {id: "indiana-jones-and-the-fate-of-atlantis-demo", name: "Indiana Jones and the Fate of Atlantis (demo)"},
+    {id: "jazz-jackrabbit-christmas-edition", name: "Jazz Jackrabbit Christmas Edition"},
   ],
 };
 

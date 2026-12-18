@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-guo-zhi-xin", name: "中国之心", nameEn: "Heart of China"},
+    {id: "cendric-s-quest", name: "Cendric's Quest"},
     {id: "e-mo-jin-di", name: "恶魔禁地", nameEn: "Veil of Darkness"},
     {id: "hou-dao-xiao-ying-xiong-2", name: "猴岛小英雄2", nameEn: "Monkey Island 2"},
     {id: "wei-en-de-yu-yan", name: "韦恩的预言", nameEn: "Ween: The Prophecy"},

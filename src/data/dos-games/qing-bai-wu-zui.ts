@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kai-lan-di-ya-chuan-qi-2", name: "凯兰蒂亚传奇2", nameEn: "The Legend of Kyrandia 2: Hand of Fate"},
     {id: "kai-lan-di-ya-chuan-qi-3", name: "凯兰蒂亚传奇3", nameEn: "The Legend of Kyrandia 3: Malcolm's Revenge"},
+    {id: "ken-s-labyrinth", name: "Ken's Labyrinth"},
     {id: "lian-ai-shi-lian-chang", name: "恋爱试炼场", nameEn: "Love Laboratory"},
     {id: "miao-hu-shen-tan", name: "妙狐神探", nameEn: "Inherit the Earth-Quest for the Orb"},
     {id: "qing-bai-wu-zui-2", name: "清白无罪2", nameEn: "Guilty"},
+    {id: "scubaman-s-quest", name: "Scubaman's Quest"},
     {id: "shuang-zi-xing-chuan-qi-da-xiao-bu-liang", name: "双子星传奇/大小不良"},
     {id: "si-wang-zhi-men", name: "死亡之门", nameEn: "Daemon's Gate"},
-    {id: "tian-di-wu-yong", name: "天地无用", nameEn: "TENCHIMUYO!RYO-OHKI"},
   ],
 };
 

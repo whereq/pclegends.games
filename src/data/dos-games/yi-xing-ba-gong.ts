@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
     {id: "yu-zhou-chuan-qi-7", name: "宇宙传奇7", nameEn: "Space Quest V"},
     {id: "zhi-huan-wang-2", name: "指环王2", nameEn: "The Lord of the Rings, Volume Two: The Two Towers"},
     {id: "ai-di-si-mo-fa-da-mao-xian", name: "艾蒂丝魔法大冒险", nameEn: "Adith the forgotten alchemy"},
+    {id: "noctis-ii", name: "Noctis II"},
     {id: "tu-ying-yi-an", name: "秃鹰疑案", nameEn: "The Case of the Cautious Condor"},
     {id: "yi-xing-shi-jian", name: "异形事件", nameEn: "Alien Incident"},
     {id: "zan-si-de-tong-ban", name: "赞斯的同伴", nameEn: "The Companions of Xanth"},
-    {id: "jue-di-zhong-shen-de-zu-zhou", name: "绝地-众神的诅咒", nameEn: "Heaven's Dawn"},
   ],
 };
 

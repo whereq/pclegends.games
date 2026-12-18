@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "shi-jie-da-zhan", name: "世界大战", nameEn: "Evasive Action"},
     {id: "si-ke-qi-sai", name: "斯科奇赛", nameEn: "Scorcher"},
     {id: "si-wang-sai-che", name: "死亡赛车", nameEn: "Deadly Racer"},
-    {id: "tai-ping-yang-tu-ji", name: "太平洋突击", nameEn: "Pacific General"},
+    {id: "starship-commander-s-tactical-battle-simulator", name: "Starship Commander's Tactical Battle Simulator"},
   ],
 };
 

@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ma-jiang-zheng-ba", name: "麻将争霸"},
     {id: "mo-gui-tui-xiao-yuan", name: "魔鬼推销员", nameEn: "King of Sales"},
     {id: "peng-mei-long-zhan-shi", name: "碰美龙战士", nameEn: "Legend of Pong Long Fighter Sunnyna"},
+    {id: "rival-chess", name: "Rival Chess"},
     {id: "shui-guo-da-heng", name: "水果大亨", nameEn: "King of Fruit"},
     {id: "tian-cai-bao-bao-da-jin-ji", name: "天才宝宝大进击", nameEn: "Genius"},
     {id: "xi-xiao-chun-qiu", name: "嬉笑春秋"},

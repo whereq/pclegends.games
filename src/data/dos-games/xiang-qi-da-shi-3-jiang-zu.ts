@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "qiang-shou-qi", name: "强手棋", nameEn: "Monopoly Deluxe"},
-    {id: "ren-lei-jin-hua-1-2", name: "人类进化1+2", nameEn: "The Humans"},
-    {id: "she-bo", name: "射波"},
+    {id: "tommy-s-coon-can-betting-rummy", name: "Tommy's Coon Can Betting Rummy"},
+    {id: "tommy-s-cryptoquips", name: "Tommy's Cryptoquips"},
+    {id: "tommy-s-le-truc", name: "Tommy's Le Truc"},
     {id: "wai-xing-da-fu-weng", name: "外星大富翁", nameEn: "Traders"},
     {id: "xing-fu-ren-sheng", name: "幸福人生"},
     {id: "yi-zhi-gui-dao", name: "益智轨道", nameEn: "Locomotion"},

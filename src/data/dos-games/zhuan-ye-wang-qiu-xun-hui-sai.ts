@@ -160,7 +160,7 @@ const entry: AtlasEntry = {
     {id: "1-0-zu-qiu-jing-li", name: "1-0足球经理", nameEn: "One Nil"},
     {id: "na-si-ka-sai-che-2", name: "纳斯卡赛车2", nameEn: "NASCAR Racing 2"},
     {id: "3d-zhuo-shang-ti-yu", name: "3D桌上体育", nameEn: "Table Sports"},
-    {id: "lei-tai-mei-shao-nv-tian-shi-shuai-jiao", name: "擂台美少女/天使摔角"},
+    {id: "video-blackjack-from-federal-software", name: "Video Blackjack From Federal Software"},
   ],
 };
 

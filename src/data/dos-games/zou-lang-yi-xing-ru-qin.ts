@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
     {id: "zhen-bao-zhu-xiao-zi-2", name: "珍宝珠小子2", nameEn: "Zool 2"},
     {id: "zhen-ren-kuai-da-2", name: "真人快打2", nameEn: "Mortal Kombat II"},
     {id: "zhong-duan-kong-ju", name: "终端恐惧"},
+    {id: "abuse", name: "Abuse"},
+    {id: "backlash", name: "Backlash"},
+    {id: "baryon", name: "Baryon"},
     {id: "bei-ji-xing-dong", name: "北极行动"},
-    {id: "chao-ji-jie-ba-xin-tiao-zhan-zhe", name: "超级街霸新挑战者", nameEn: "Super Street Fighter II"},
-    {id: "cong-lin-da-zuo-zhan", name: "丛林大作战", nameEn: "Body Harvest"},
-    {id: "cong-lin-li-xian-ji", name: "丛林历险记", nameEn: "Hugo III: Jungle of Doom!"},
   ],
 };
 

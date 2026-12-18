@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wu-jin-de-hei-an", name: "无尽的黑暗", nameEn: "The Last Half of Darkness"},
-    {id: "xiao-chou-he-mi", name: "小丑荷米", nameEn: "Homey"},
+    {id: "ecoquest-2-lost-secret-of-the-rainforest-demo", name: "EcoQuest 2: Lost Secret of the Rainforest (demo)"},
+    {id: "framed", name: "Framed"},
     {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
     {id: "feng-gou-wei-lian-de-di-xia-cheng-zhi-lv", name: "疯狗威廉的地下城之旅", nameEn: "The Adventures of Maddog Williams in the Dungeons of Duridian"},
     {id: "huan-shi-jie", name: "环世界", nameEn: "Ringworld"},

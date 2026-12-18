@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-yan-xie-shen-ying-ban", name: "魔眼邪神英版", nameEn: "Celtic Tales: Balor of Evil Eye"},
     {id: "ri-shi", name: "日蚀", nameEn: "Eclipse"},
+    {id: "scorched-earth", name: "Scorched Earth"},
     {id: "tie-xue-lian-meng", name: "铁血联盟", nameEn: "Jagged Alliance"},
     {id: "tu-po-3", name: "突破3", nameEn: "Breach 3"},
     {id: "xin-zhang-zhi-ye-wang-tian-xiang-ji", name: "信长之野望·天翔记"},

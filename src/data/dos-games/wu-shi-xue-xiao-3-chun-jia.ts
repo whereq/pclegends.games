@@ -165,8 +165,8 @@ const entry: AtlasEntry = {
     {id: "tong-meng-shi-hun-ye-mi-er-cheng", name: "童梦失魂夜/迷儿城"},
     {id: "yin-di-an-na-qiong-si-ya-te-lan-di-si", name: "印第安那琼斯亚特兰蒂斯", nameEn: "Indiana Jones and the Fate of Atlantis"},
     {id: "zhong-guo-zhi-xin", name: "中国之心", nameEn: "Heart of China"},
+    {id: "cendric-s-quest", name: "Cendric's Quest"},
     {id: "e-mo-jin-di", name: "恶魔禁地", nameEn: "Veil of Darkness"},
-    {id: "hou-dao-xiao-ying-xiong-2", name: "猴岛小英雄2", nameEn: "Monkey Island 2"},
   ],
 };
 

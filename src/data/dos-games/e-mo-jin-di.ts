@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tong-meng-shi-hun-ye-mi-er-cheng", name: "童梦失魂夜/迷儿城"},
     {id: "wu-shi-xue-xiao-3-chun-jia", name: "巫师学校3春假", nameEn: "Spellcasting 301: Spring Break"},
     {id: "yin-di-an-na-qiong-si-ya-te-lan-di-si", name: "印第安那琼斯亚特兰蒂斯", nameEn: "Indiana Jones and the Fate of Atlantis"},
     {id: "zhong-guo-zhi-xin", name: "中国之心", nameEn: "Heart of China"},
+    {id: "cendric-s-quest", name: "Cendric's Quest"},
     {id: "hou-dao-xiao-ying-xiong-2", name: "猴岛小英雄2", nameEn: "Monkey Island 2"},
     {id: "wei-en-de-yu-yan", name: "韦恩的预言", nameEn: "Ween: The Prophecy"},
     {id: "yi-gong-de-jia-qi", name: "伊贡的假期", nameEn: "Igor: Objective Uikokahonia"},

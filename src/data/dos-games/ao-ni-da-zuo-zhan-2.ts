@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
     {id: "3d-zha-dan-ren", name: "3D炸弹人", nameEn: "3D Bomber"},
     {id: "66-qu", name: "66区", nameEn: "Zone 66"},
     {id: "an-ya-zhan-ji", name: "安雅战机", nameEn: "Arya Vaiv"},
+    {id: "armed-worms", name: "Armed Worms"},
+    {id: "back-to-the-moon", name: "Back to the Moon"},
     {id: "bai-zhan-tian-chong", name: "百战天虫", nameEn: "Worms"},
     {id: "bai-zhan-tian-chong-guang-die-ban", name: "百战天虫光碟版", nameEn: "Worms"},
-    {id: "bao-bo-tao-li-di-yu", name: "鲍勃逃离地狱", nameEn: "Construction Bob Escapes from Hell"},
-    {id: "bao-bo-tiao-yue-yin-zi", name: "鲍勃跳跃因子", nameEn: "Construction Bob in the Bouncing Factory"},
   ],
 };
 

@@ -150,8 +150,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhi-hui-guan-ji-en-9-min-jian-ban", name: "指挥官基恩9民间版", nameEn: "Commander Keen 9"},
-    {id: "zhong-ji-zhan-shi", name: "终极战士", nameEn: "Mars 3D"},
+    {id: "bounce", name: "Bounce"},
+    {id: "kiloblaster-episode-1-death-of-a-starship", name: "Kiloblaster Episode 1- Death of a Starship"},
     {id: "ai-wei-la-dong-zuo-ban", name: "艾薇拉动作版", nameEn: "Elvira: Mistress of the Dark"},
     {id: "de-jun-zong-bu-mod-carven", name: "德军总部MOD-CARVEN", nameEn: "Romanstein Caverns"},
     {id: "de-jun-zong-bu-mod-li-ming", name: "德军总部MOD-黎明", nameEn: "Wolfenstein 3D Dawn"},

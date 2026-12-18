@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mu-xue-zu-zhou", name: "墓穴诅咒", nameEn: "Curse of the Catacombs"},
+    {id: "orb-wars", name: "Orb Wars"},
     {id: "qi-huan-you-xi-san-he-yi", name: "奇幻游戏三合一"},
     {id: "qian-zhao-hong-zha", name: "千兆轰炸", nameEn: "Epic"},
     {id: "qie-ke-si-li-xian-ji", name: "切克斯历险记", nameEn: "Chex Quest"},

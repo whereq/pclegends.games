@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shen-mi-zhi-ta", name: "神秘之塔", nameEn: "Mystic Towers"},
-    {id: "sheng-si-jue-dou-2097", name: "生死决斗2097", nameEn: "One Must Fall 2097"},
-    {id: "tu-ji-mei-shao-nv", name: "突击美少女", nameEn: "Totsugeki! Mix"},
-    {id: "tun-dou-ren", name: "吞豆人", nameEn: "Gobman"},
+    {id: "ultris", name: "Ultris"},
+    {id: "unforgiven", name: "Unforgiven"},
+    {id: "vampyr", name: "Vampyr"},
+    {id: "w-kniffel", name: "W. Kniffel"},
     {id: "wei-xing-ji-qi-1", name: "微型机器1", nameEn: "Micro Machines"},
     {id: "wei-zi-tu", name: "威兹兔", nameEn: "Whizz"},
+    {id: "xerix-ii-the-caverns-of-mars", name: "Xerix II: The Caverns of Mars"},
     {id: "xi-you-ji", name: "西游记", nameEn: "The Journey to the West"},
-    {id: "xing-ji-zhi-chui", name: "星际之锤", nameEn: "Star Hammer"},
   ],
 };
 

@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
-    {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
+    {id: "volcano", name: "Volcano"},
+    {id: "waterputer", name: "Waterputer"},
     {id: "xi-yang-feng-shen-bang", name: "西洋封神榜", nameEn: "Gods"},
     {id: "xiao-gui-dang-jia", name: "小鬼当家", nameEn: "Home Alone"},
     {id: "xin-pu-sen-yi-jia", name: "辛普森一家", nameEn: "The Simpsons: The Arcade Game"},

@@ -163,10 +163,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-ni-ma-yi", name: "模拟蚂蚁", nameEn: "SimAnt"},
-    {id: "na-cui-fei-xing-mi-shi-zi-liao-pian", name: "纳粹飞行秘史+资料片", nameEn: "B-17 Flying Fortress"},
+    {id: "sea-battle", name: "Sea Battle"},
     {id: "su-du-qiu", name: "速度球", nameEn: "Speedball"},
     {id: "su-du-qiu-2", name: "速度球2", nameEn: "Speedball 2"},
+    {id: "tank", name: "Tank"},
     {id: "ye-ji-zhan-ji", name: "耶基战机", nameEn: "Chuck Yeager's Air Combat"},
     {id: "zai-du-chu-ji", name: "再度出击", nameEn: "Strike II"},
     {id: "zhu-cheng-da-shi", name: "筑城大师", nameEn: "Castles"},

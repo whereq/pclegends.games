@@ -164,9 +164,9 @@ const entry: AtlasEntry = {
     {id: "can-ku-shi-jie", name: "残酷世界", nameEn: "Cruel World"},
     {id: "can-sha-xing-dong", name: "残杀行动", nameEn: "Carnage"},
     {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
-    {id: "di-4-ri-yi-ka-luo-si", name: "第4日伊卡洛斯", nameEn: "Icarus 4"},
-    {id: "di-si-dan-pao-pao-mao-xian", name: "蒂斯蛋泡泡冒险", nameEn: "Bubble Dizzy"},
-    {id: "di-yu-fu-fei-zhi-lv", name: "地狱付费之旅", nameEn: "Hell to Pay"},
+    {id: "crazy-drake", name: "Crazy Drake"},
+    {id: "cyril-cyberpunk-cyberboard-kid", name: "Cyril Cyberpunk / Cyberboard Kid"},
+    {id: "deep-fortress", name: "Deep Fortress"},
   ],
 };
 

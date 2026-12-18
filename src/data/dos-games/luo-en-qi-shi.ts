@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhan-shen", name: "战神", nameEn: "Warlords"},
-    {id: "da-hang-hai-shi-dai", name: "大航海时代", nameEn: "Uncharted Waters"},
+    {id: "facing-the-empire", name: "Facing The Empire"},
     {id: "gang-tie-ling-zhu", name: "钢铁领主", nameEn: "Iron Lord"},
+    {id: "high-risk", name: "High Risk"},
     {id: "ke-li-mu-lin-gong-wei-ji", name: "克里姆林宫危机", nameEn: "Crisis in the Kremlin"},
     {id: "san-guo-yan-yi", name: "三国演义", nameEn: "The Rising Dynasty"},
-    {id: "zhan-dou-xing-dong", name: "战斗行动", nameEn: "Operation Combat"},
-    {id: "bao-lei-fang-wei-zhan-ling-guo-zhan-yi", name: "堡垒防卫战/领国战役"},
-    {id: "chao-ji-da-zhan-lve", name: "超级大战略", nameEn: "Super Great Strategy"},
+    {id: "ships", name: "Ships"},
+    {id: "slime", name: "Slime"},
+    {id: "taktix", name: "Taktix"},
   ],
 };
 

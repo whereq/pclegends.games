@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "guo-wang-mi-shi-5-shi-cheng-ji", name: "国王密使5失城记", nameEn: "King's Quest V: Absence Makes the Heart Go Yonder"},
     {id: "jiao-cuo-de-ming-yun", name: "交错的命运", nameEn: "Altered Destiny"},
     {id: "long-xue-li-xian-ji", name: "龙穴历险记", nameEn: "Dragon's Lair"},
+    {id: "the-lost-adventures-of-kroz", name: "The Lost Adventures of Kroz"},
     {id: "wei-lai-zhan-zheng-shi-jian-lv-zhe", name: "未来战争时间旅者", nameEn: "Future Wars - Time Travellers"},
     {id: "xiao-ren-wu-kuang-xiang-qu", name: "小人物狂想曲"},
     {id: "xing-ji-diao-cha-ju", name: "星际调查局", nameEn: "B.A.T."},
-    {id: "huan-xiang-kong-jian-5", name: "幻想空间5", nameEn: "Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work"},
   ],
 };
 

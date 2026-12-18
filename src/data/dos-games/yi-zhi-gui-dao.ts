@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "she-bo", name: "射波"},
+    {id: "tommy-s-le-truc", name: "Tommy's Le Truc"},
     {id: "wai-xing-da-fu-weng", name: "外星大富翁", nameEn: "Traders"},
     {id: "xiang-qi-da-shi-3-jiang-zu", name: "象棋大师3将族", nameEn: "Chinese Chess Master3"},
     {id: "xing-fu-ren-sheng", name: "幸福人生"},
     {id: "zhan-qi-4000", name: "战棋4000", nameEn: "Battle Chess 4000"},
     {id: "zhuang-qiu-bu-xi-ban", name: "撞球补习班"},
     {id: "bai-zhan-pa-chong", name: "百战爬虫", nameEn: "Creepers"},
-    {id: "geek-you-xi-ji", name: "GEEK游戏集", nameEn: "The Geekwad: Games of the Galaxy"},
+    {id: "big-math-attack", name: "Big Math Attack"},
   ],
 };
 

@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "hun-dun-zhi-di", name: "混沌之地", nameEn: "Realms of Chaos"},
     {id: "huo-jian-shou", name: "火箭手", nameEn: "The Rocketeer"},
     {id: "huo-xian-jiao-cha", name: "火线交叉", nameEn: "Strife"},
-    {id: "ji-er-zai-cong-lin-3-he-1", name: "吉尔在丛林3合1", nameEn: "Jill of the Jungle: The Complete Trilogy"},
+    {id: "iznogoud", name: "Iznogoud"},
   ],
 };
 

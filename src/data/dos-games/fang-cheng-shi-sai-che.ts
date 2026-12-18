@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ji-su-kuang-biao", name: "急速狂飙", nameEn: "Speed Haste"},
+    {id: "trucker", name: "Trucker"},
     {id: "chao-ji-ji-che-sai", name: "超级机车赛", nameEn: "Superbike Challenge"},
     {id: "688-gong-ji-qian-ting", name: "688攻击潜艇", nameEn: "688 Attack Sub"},
     {id: "chao-yue-jing-su", name: "超越竞速", nameEn: "Out Run"},

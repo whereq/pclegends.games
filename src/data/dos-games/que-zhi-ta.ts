@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
     {id: "kong-long-yi-zhi-wen-da", name: "恐龙益智问答", nameEn: "Dinosaur Adventure 3D"},
     {id: "mei-nv-zong-yi", name: "美女综艺"},
     {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
+    {id: "quote-tris", name: "Quote-Tris"},
+    {id: "school-mom", name: "School Mom"},
     {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
     {id: "shu-xue-da-zuo-zhan", name: "数学大作战", nameEn: "Mega Math"},
-    {id: "si-chuan-sheng-3", name: "四川省3", nameEn: "Sichuan Province3"},
-    {id: "yi-bu-zhi-yao", name: "一步之遥", nameEn: "One Step Beyond"},
   ],
 };
 

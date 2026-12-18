@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-fa-tian-shi", name: "魔法天师", nameEn: "Master of Magic"},
     {id: "mo-huan-ba-zhu", name: "魔幻霸主"},
+    {id: "ontarget", name: "OnTarget"},
     {id: "ou-lu-zhan-xian", name: "欧陆战线", nameEn: "Operation Europe: Path to Victory"},
     {id: "san-guo-zhi-iv", name: "三国志IV"},
+    {id: "stratego", name: "Stratego"},
+    {id: "strategy", name: "Strategy"},
     {id: "tie-suo-de-xing-qun", name: "铁锁的星群"},
     {id: "wang-wei-ji-cheng-zhe", name: "王位继承者", nameEn: "Heirs to the Throne"},
-    {id: "xin-zhang-zhi-ye-wang-4", name: "信长之野望4", nameEn: "Nobunaga's Ambition IV: Lord of Darkness"},
-    {id: "xin-zhang-zhi-ye-wang-5", name: "信长之野望5", nameEn: "Nobunaga no Yabō: Haouden"},
   ],
 };
 

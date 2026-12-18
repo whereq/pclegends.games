@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-guo-min-hang", name: "中国民航"},
-    {id: "zhong-guo-qiu-wang", name: "中国球王", nameEn: "Chinese king of soccer"},
+    {id: "o-r-b-y", name: "O.r.b.y"},
+    {id: "battle-ground", name: "Battle Ground"},
     {id: "tai-hai-fang-wei-zhan", name: "台海防卫战"},
     {id: "da-ming-ying-xiong-zhuan", name: "大明英雄传", nameEn: "Da Ming Ying Xiong Zhuan - Long Teng Tian Xia"},
     {id: "xin-zhang-zhi-ye-wang", name: "信长之野望", nameEn: "Nobunaga's Ambition"},
     {id: "tian-xia-yi-tong", name: "天下一统"},
     {id: "bai-fu-zhang-luo-ma-fang-yu", name: "百夫长罗马防御", nameEn: "Centurion: Defender of Rome"},
-    {id: "chu-han-zhi-zheng", name: "楚汉之争", nameEn: "King of Dragonland"},
+    {id: "bomb", name: "Bomb"},
   ],
 };
 

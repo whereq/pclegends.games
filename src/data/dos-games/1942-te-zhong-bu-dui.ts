@@ -167,10 +167,10 @@ const entry: AtlasEntry = {
     {id: "xing-cheng-lv-zhou-ji-hua", name: "星城绿洲计划", nameEn: "OASIS Project"},
     {id: "yue-qiu-zhi-hui-guan", name: "月球指挥官", nameEn: "Lunar Commander"},
     {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
-    {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
-    {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
-    {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},
-    {id: "b17-fei-xing-bao-lei", name: "B17飞行堡垒", nameEn: "B-17 Flying Fortress"},
+    {id: "noctis-iv", name: "Noctis IV"},
+    {id: "martian-colony-water-simulator", name: "Martian Colony Water Simulator"},
+    {id: "bugs-alive", name: "Bugs Alive"},
+    {id: "one-arm-bandit", name: "One Arm Bandit"},
   ],
 };
 

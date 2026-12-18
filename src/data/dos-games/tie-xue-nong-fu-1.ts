@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
-    {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
-    {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
     {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
+    {id: "six-pac-3d", name: "Six-Pac 3D"},
+    {id: "slicks-n-slide", name: "Slicks 'n' Slide"},
+    {id: "the-ultimate-virtuaventti", name: "The Ultimate VirtuaVENTTI"},
+    {id: "tk-tapan-kaikki", name: "TK - Tapan Kaikki"},
     {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
-    {id: "xia-dao-lie-che-shou", name: "侠盗猎车手", nameEn: "Grand Theft Auto"},
-    {id: "xiao-mi-feng", name: "小蜜蜂", nameEn: "Galaxia"},
-    {id: "xiao-peng-you-qi-da-jiao", name: "小朋友齐打交"},
+    {id: "typingmaster-five-games-pack", name: "TypingMaster Five Games Pack"},
+    {id: "visadisu", name: "Visadisu"},
   ],
 };
 

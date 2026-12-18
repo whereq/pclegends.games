@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tian-xuan-di-zhuan-2", name: "天旋地转2", nameEn: "Descent II"},
-    {id: "tie-xue-zhan-shi-2", name: "铁血战士2", nameEn: "Predator 2"},
+    {id: "triplane-turmoil", name: "Triplane Turmoil"},
     {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
+    {id: "u-visa", name: "U-Visa"},
     {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
     {id: "wo-shi-mi-en", name: "我是米恩", nameEn: "I.M. Meen"},
     {id: "wu-mo-tian-jing-2", name: "巫魔天境2", nameEn: "Witchaven II"},

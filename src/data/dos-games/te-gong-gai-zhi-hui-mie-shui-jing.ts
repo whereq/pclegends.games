@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "ti-er-zhan-ji", name: "提尔战机", nameEn: "Tyrian"},
     {id: "tian-xuan-di-zhuan-2", name: "天旋地转2", nameEn: "Descent II"},
     {id: "tie-xue-zhan-shi-2", name: "铁血战士2", nameEn: "Predator 2"},
-    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
+    {id: "tietop", name: "Tietopää"},
   ],
 };
 

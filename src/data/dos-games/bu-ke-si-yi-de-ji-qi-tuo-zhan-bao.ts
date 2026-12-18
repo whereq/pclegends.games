@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ma-li-ao-bu-jian-le", name: "马里奥不见了", nameEn: "Mario Is Missing"},
-    {id: "mo-fa-zhi-jing", name: "魔法之镜", nameEn: "Mirror Magic"},
-    {id: "ke-lai-de-mao-xian", name: "克莱德冒险", nameEn: "Clyde's Adventure"},
+    {id: "powers-of-ten", name: "Powers of Ten"},
+    {id: "powers-of-ten-dutch", name: "Powers of Ten (Dutch)"},
+    {id: "powers-of-ten-spanish", name: "Powers of Ten (Spanish)"},
     {id: "shi-yu-zuan", name: "石与钻", nameEn: "Rocks'n'Diamonds"},
     {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
     {id: "feng-kuang-shuang-xiang-pao", name: "疯狂双响炮", nameEn: "Crazy Bomber"},

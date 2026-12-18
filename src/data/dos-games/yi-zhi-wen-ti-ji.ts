@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shuang-lu-qi", name: "双陆棋", nameEn: "eXtreme Gammon"},
-    {id: "shun-shi-zhen-mi-ti", name: "顺时针谜题", nameEn: "Clockwiser"},
+    {id: "the-black-box-the-ultimate-game-of-hide-and-seek", name: "The Black Box: The Ultimate Game of Hide and Seek"},
+    {id: "vga-logic", name: "VGA Logic"},
     {id: "xi-yang-lu-jun-qi", name: "西洋陆军棋", nameEn: "Stratego"},
     {id: "xing-yun-du-chang", name: "幸运赌场", nameEn: "Beat the House"},
     {id: "yuan-su-qiu", name: "元素球", nameEn: "Elements"},

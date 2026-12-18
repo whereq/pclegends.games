@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
     {id: "li-ti-e-luo-si", name: "立体俄罗斯", nameEn: "3-D Pitfall"},
     {id: "ma-jiang-zheng-ba", name: "麻将争霸"},
     {id: "peng-mei-long-zhan-shi", name: "碰美龙战士", nameEn: "Legend of Pong Long Fighter Sunnyna"},
+    {id: "rival-chess", name: "Rival Chess"},
     {id: "shui-guo-da-heng", name: "水果大亨", nameEn: "King of Fruit"},
     {id: "tao-jin-zhe", name: "淘金者", nameEn: "Lode Runner: The Legend Returns"},
-    {id: "tian-cai-bao-bao-da-jin-ji", name: "天才宝宝大进击", nameEn: "Genius"},
   ],
 };
 

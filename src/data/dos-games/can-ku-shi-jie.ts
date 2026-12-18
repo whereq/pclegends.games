@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "can-sha-xing-dong", name: "残杀行动", nameEn: "Carnage"},
     {id: "chao-ji-wa", name: "超级蛙", nameEn: "Superfrog"},
     {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
-    {id: "di-4-ri-yi-ka-luo-si", name: "第4日伊卡洛斯", nameEn: "Icarus 4"},
+    {id: "crazy-drake", name: "Crazy Drake"},
   ],
 };
 

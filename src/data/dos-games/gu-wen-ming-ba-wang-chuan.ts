@@ -165,8 +165,8 @@ const entry: AtlasEntry = {
     {id: "tai-ping-tian-guo", name: "太平天国", nameEn: "The Crisis"},
     {id: "sheng-shao-nv-zhan-dui", name: "圣少女战队", nameEn: "Lakers"},
     {id: "tai-kong-nv-yao", name: "太空女妖"},
-    {id: "mei-nv-quan", name: "美女拳", nameEn: "Handsome"},
-    {id: "mo-jie-sheng-nv-chuan", name: "魔界圣女传", nameEn: "Kumi"},
+    {id: "extended-551-point-original-colossal-cave-game", name: "Extended 551 Point Original Colossal Cave Game"},
+    {id: "startrek", name: "Startrek"},
   ],
 };
 

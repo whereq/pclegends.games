@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "fan-zui-lang-chao", name: "犯罪浪潮", nameEn: "Crime Wave"},
-    {id: "fei-long-chuan-qi", name: "飞龙传奇"},
+    {id: "fishing", name: "Fishing"},
     {id: "fu-xiao-gong-ji", name: "拂晓攻击", nameEn: "Down Raider"},
+    {id: "grab-the-riches", name: "Grab The Riches"},
     {id: "hao-meng-lian-chuang", name: "好梦连床"},
+    {id: "hovercraft", name: "Hovercraft"},
     {id: "huang-guan", name: "皇冠", nameEn: "Crown"},
     {id: "hui-dao-da-mo-yu", name: "回到大魔域"},
     {id: "huo-yan-zhi-wang", name: "火焰之王", nameEn: "Fire King"},
-    {id: "mao-he-lao-shu", name: "猫和老鼠", nameEn: "Tom and Jerry"},
   ],
 };
 

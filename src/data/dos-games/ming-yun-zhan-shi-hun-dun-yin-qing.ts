@@ -151,14 +151,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ke-xue-guai-ren", name: "科学怪人", nameEn: "Frankenstein"},
-    {id: "lan-chong-da-zhan", name: "懒虫大战", nameEn: "H.U.R.L."},
-    {id: "lei-dian", name: "雷电", nameEn: "Raiden"},
-    {id: "meng-long-zhan-ji", name: "猛龙战机", nameEn: "Raptor"},
+    {id: "minders", name: "Minders"},
+    {id: "mindwaste", name: "Mindwaste"},
+    {id: "minefld", name: "Minefld"},
+    {id: "minerva", name: "Minerva"},
+    {id: "minhato", name: "Minhato"},
     {id: "mo-dong-wang-zi-hei-se-jing-ji", name: "魔动王子/黑色荆棘"},
-    {id: "pao-hui-2", name: "炮灰2", nameEn: "Cannon Fodder 2"},
-    {id: "qi-tian-da-sheng", name: "齐天大圣", nameEn: "Monkey King"},
-    {id: "qi-xi-xiao-zi", name: "七喜小子", nameEn: "Cool Spot"},
+    {id: "mosaix", name: "Mosaix"},
+    {id: "muehle", name: "Muehle"},
   ],
 };
 

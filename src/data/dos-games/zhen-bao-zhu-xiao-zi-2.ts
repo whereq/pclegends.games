@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "zhen-ren-kuai-da-2", name: "真人快打2", nameEn: "Mortal Kombat II"},
     {id: "zhong-duan-kong-ju", name: "终端恐惧"},
     {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
-    {id: "bei-ji-xing-dong", name: "北极行动"},
+    {id: "abuse", name: "Abuse"},
   ],
 };
 

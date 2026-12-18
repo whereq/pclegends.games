@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "zhong-jie-zhe-2-she-ji-ban", name: "终结者2射击版", nameEn: "Terminator 2: Judgment Day"},
     {id: "zi-fu-shi-jie-li-xian-ji", name: "字符世界历险记", nameEn: "ZZT"},
     {id: "zu-qiu-xiao-zi", name: "足球小子", nameEn: "Soccer Kid"},
-    {id: "alpha-feng-bao", name: "ALPHA风暴", nameEn: "Alpha Storm"},
+    {id: "5-balls-in-line", name: "5 Balls In Line"},
   ],
 };
 

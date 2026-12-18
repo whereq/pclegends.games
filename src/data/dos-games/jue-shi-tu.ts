@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "huang-gua-zhan-zheng-san-bu-qu", name: "黄瓜战争三部曲", nameEn: "Pickle Wars"},
     {id: "ji-qi-ren-jue-qi", name: "机器人崛起", nameEn: "Robots"},
     {id: "jian-di-xing-dong", name: "歼敌行动", nameEn: "BodyCount"},
+    {id: "jig-mania", name: "Jig-Mania"},
     {id: "ju-feng-ji-jia", name: "飓风机甲", nameEn: "CyClones"},
     {id: "jue-shi-tu-guang-die-zeng-qiang-ban", name: "爵士兔:光碟增强版"},
     {id: "jue-shi-tu-jia-ri-tu-94", name: "爵士兔:假日兔94"},

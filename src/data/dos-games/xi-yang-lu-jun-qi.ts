@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "san-guo-ma-jiang", name: "三国麻将", nameEn: "Three Kingdoms Mahjong"},
-    {id: "shu-ke-da-de-mo-fa-cheng-bao", name: "舒克达的魔法城堡"},
-    {id: "shuang-lu-qi", name: "双陆棋", nameEn: "eXtreme Gammon"},
     {id: "shun-shi-zhen-mi-ti", name: "顺时针谜题", nameEn: "Clockwiser"},
+    {id: "snarf-2-61-action-arcade-maze-game", name: "Snarf 2.61 (action Arcade Maze Game)"},
+    {id: "the-black-box-the-ultimate-game-of-hide-and-seek", name: "The Black Box: The Ultimate Game of Hide and Seek"},
+    {id: "vga-logic", name: "VGA Logic"},
     {id: "xing-yun-du-chang", name: "幸运赌场", nameEn: "Beat the House"},
     {id: "yi-zhi-wen-ti-ji", name: "益智问题集", nameEn: "Kids' Trivia"},
     {id: "yuan-su-qiu", name: "元素球", nameEn: "Elements"},

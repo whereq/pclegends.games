@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "feng-yun-ba-zhu", name: "风云霸主", nameEn: "PowerMonger"},
+    {id: "grenades", name: "Grenades"},
     {id: "luo-ma-quan-li-zhi-lu", name: "罗马权利之路", nameEn: "Rome: Pathway to Power"},
     {id: "ran-shao-shi-ke", name: "燃烧时刻"},
     {id: "xin-shi-jie-zheng-fu-zhe", name: "新世界征服者", nameEn: "Conquest of the New World"},

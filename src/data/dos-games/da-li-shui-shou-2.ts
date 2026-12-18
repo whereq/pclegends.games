@@ -157,14 +157,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bao-xiao-duo-bi-qiu", name: "爆笑躲避球", nameEn: "Panda Dodgeball"},
-    {id: "bo-si-wang-zi-min-jian-gai-ban", name: "波斯王子民间改版", nameEn: "Prince of Persia"},
-    {id: "bu-lai-ke-zhi-shi-yi-xing-tu-ji", name: "布莱克之石异星突击", nameEn: "Blake Stone: Planet Strike"},
-    {id: "cong-lin-zhi-shu", name: "丛林之书", nameEn: "The Jungle Book"},
-    {id: "e-meng-3d", name: "噩梦3D"},
-    {id: "feng-shen-bang-ge-dou", name: "封神榜格斗"},
-    {id: "gao-su-lie-ren", name: "高速猎人", nameEn: "Highway Hunter"},
-    {id: "ge-dou-quan-wang", name: "格斗拳王", nameEn: "Act of Fighter"},
+    {id: "corridor-7-alien-invasion", name: "Corridor 7: Alien Invasion"},
+    {id: "craps-2", name: "Craps"},
+    {id: "cruncher", name: "Cruncher"},
+    {id: "cuke", name: "Cuke"},
+    {id: "dame", name: "Dame"},
+    {id: "das-erbe", name: "Das Erbe"},
+    {id: "daymare-2", name: "Daymare 2"},
+    {id: "defcon-1", name: "Defcon 1"},
   ],
 };
 

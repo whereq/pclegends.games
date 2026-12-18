@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shang-gu-ying-xiong-zhuan", name: "上古英雄传", nameEn: "King War"},
     {id: "sheng-zhan-wu-yu", name: "圣战物语", nameEn: "Duel Succession"},
     {id: "feng-yun-ba-zhu", name: "风云霸主", nameEn: "PowerMonger"},
+    {id: "grenades", name: "Grenades"},
     {id: "luo-ma-quan-li-zhi-lu", name: "罗马权利之路", nameEn: "Rome: Pathway to Power"},
     {id: "xin-shi-jie-zheng-fu-zhe", name: "新世界征服者", nameEn: "Conquest of the New World"},
     {id: "you-fu-3-tian-qi", name: "幽浮3天启", nameEn: "X-COM: Apocalypse"},

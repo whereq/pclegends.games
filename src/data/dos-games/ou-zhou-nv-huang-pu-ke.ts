@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wu-shi-xue-xiao-1-zhui-nv-ji", name: "巫师学校1追女记", nameEn: "Spellcasting 101: Sorcerers Get All the Girls"},
     {id: "an-ying-zhi-li", name: "暗影之力", nameEn: "ShadowForce"},
+    {id: "chinese-chess", name: "Chinese Chess"},
     {id: "mo-shu-cai-qiu", name: "魔术彩球", nameEn: "X-ROCK"},
     {id: "mo-shu-fang-kuai", name: "魔术方块", nameEn: "Beyond"},
     {id: "peng-peng-qiu", name: "碰碰球", nameEn: "Hitball"},
     {id: "shu-xue-da-mao-xian", name: "数学大冒险"},
+    {id: "pcchess", name: "Pcchess"},
     {id: "e-luo-si-fang-kuai", name: "俄罗斯方块", nameEn: "Tetris"},
-    {id: "mei-shao-nv-pu-ke", name: "美少女扑克", nameEn: "Girl Pocker"},
   ],
 };
 

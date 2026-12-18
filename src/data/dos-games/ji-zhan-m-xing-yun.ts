@@ -166,7 +166,7 @@ const entry: AtlasEntry = {
     {id: "lan-qiu-jing-li", name: "篮球经理", nameEn: "The Basket Manager"},
     {id: "lei-ji-zhan-ji", name: "雷击战机", nameEn: "Thunderstrike"},
     {id: "lie-sha-hong-se-shi-yue", name: "猎杀红色十月", nameEn: "The Hunt for Red October"},
-    {id: "te-ji-jia-shi-yuan", name: "特技驾驶员"},
+    {id: "lunar-lander", name: "Lunar Lander"},
   ],
 };
 

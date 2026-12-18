@@ -163,7 +163,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-yan-sha-ji-2-yin-yue-chuan-qi", name: "魔眼杀机2隐月传奇", nameEn: "Eye of the Beholder II: The Legend of Darkmoon"},
+    {id: "nethack-2", name: "Nethack"},
     {id: "po-huai-shen-chuan-shuo", name: "破坏神传说", nameEn: "Legend of the Zyca"},
     {id: "shen-zhou-ba-jian", name: "神州八剑", nameEn: "The Other Side of the Predella"},
     {id: "xue-wu", name: "血巫", nameEn: "Bloodwych"},

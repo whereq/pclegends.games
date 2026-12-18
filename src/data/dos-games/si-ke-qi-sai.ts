@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "sai-ma", name: "赛马", nameEn: "Good to Firm"},
     {id: "shi-jie-da-zhan", name: "世界大战", nameEn: "Evasive Action"},
     {id: "si-wang-sai-che", name: "死亡赛车", nameEn: "Deadly Racer"},
+    {id: "starship-commander-s-tactical-battle-simulator", name: "Starship Commander's Tactical Battle Simulator"},
     {id: "tai-ping-yang-tu-ji", name: "太平洋突击", nameEn: "Pacific General"},
     {id: "tong-dao", name: "通道"},
-    {id: "wang-pai-qian-ting-zi-liao-pian", name: "王牌潜艇+资料片", nameEn: "Aces of the Deep"},
   ],
 };
 

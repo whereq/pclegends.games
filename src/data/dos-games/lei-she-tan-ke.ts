@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "d-ji-hua", name: "D计划", nameEn: "D/Generation"},
-    {id: "dang-mo-ping-yao-zhi", name: "荡魔平妖志", nameEn: "Wrath"},
     {id: "huo-hu-mao-xian", name: "火狐冒险"},
+    {id: "invaders", name: "Invaders"},
     {id: "jie-tou-di-xia-ge-dou", name: "街头地下格斗", nameEn: "Pit-Fighter"},
-    {id: "mo-ke-ta-li-xian-ji", name: "莫克塔历险记", nameEn: "Moktar Adventure"},
-    {id: "mu-di-sang-shi", name: "墓地丧尸", nameEn: "Horror Zombies from the Crypt"},
-    {id: "pc-yuan-ren", name: "PC原人", nameEn: "Prehistorik"},
-    {id: "ren-zhe-long-jian-chuan-2", name: "忍者龙剑传2", nameEn: "Ninja Gaiden II: The Dark Sword of Chaos"},
+    {id: "kannons-katapults", name: "Kannons & Katapults"},
+    {id: "light-cycle", name: "Light Cycle"},
+    {id: "mine", name: "Mine"},
+    {id: "minelayer", name: "Minelayer"},
+    {id: "mix-and-match", name: "Mix and Match"},
   ],
 };
 

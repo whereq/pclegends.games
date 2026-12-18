@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bo-si-wang-zi-min-jian-gai-ban", name: "波斯王子民间改版", nameEn: "Prince of Persia"},
-    {id: "bu-lai-ke-zhi-shi-yi-xing-tu-ji", name: "布莱克之石异星突击", nameEn: "Blake Stone: Planet Strike"},
-    {id: "cong-lin-zhi-shu", name: "丛林之书", nameEn: "The Jungle Book"},
-    {id: "da-li-shui-shou-2", name: "大力水手2", nameEn: "Popeye 2"},
-    {id: "feng-shen-bang-ge-dou", name: "封神榜格斗"},
-    {id: "gao-su-lie-ren", name: "高速猎人", nameEn: "Highway Hunter"},
-    {id: "ge-dou-quan-wang", name: "格斗拳王", nameEn: "Act of Fighter"},
-    {id: "guan-zhuang-shi-jie", name: "管状世界", nameEn: "Tubeworld"},
+    {id: "dino-hunt", name: "Dino Hunt"},
+    {id: "discard", name: "Discard"},
+    {id: "dork-s-dreams", name: "Dork's Dreams"},
+    {id: "duke-nukem-2-shareware", name: "Duke Nukem 2 Shareware"},
+    {id: "ebody", name: "Ebody"},
+    {id: "eerie", name: "Eerie"},
+    {id: "egypt", name: "Egypt"},
+    {id: "electranoid", name: "Electranoid"},
   ],
 };
 

@@ -170,7 +170,7 @@ const entry: AtlasEntry = {
     {id: "tian-qing-chuan", name: "天晴传"},
     {id: "wei-guang-2000", name: "微光2000", nameEn: "Twilight 2000"},
     {id: "xi-chu-ba-wang", name: "西楚霸王", nameEn: "West King"},
-    {id: "ji-yin-fen-lie", name: "基因分裂", nameEn: "Gene Splicing"},
+    {id: "vampyr-talisman-of-invocation", name: "Vampyr - Talisman of Invocation ("},
   ],
 };
 

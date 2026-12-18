@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "zuan-di-xiao-jing-ling", name: "钻地小精灵"},
     {id: "an-ying-wu-shi", name: "暗影武士", nameEn: "Shadow Warrior"},
     {id: "shuang-jie-long", name: "双截龙", nameEn: "Double Dragon"},
-    {id: "die-xing-shi-jie", name: "碟形世界", nameEn: "Discworld"},
+    {id: "arctic-adventure-2", name: "Arctic Adventure"},
   ],
 };
 

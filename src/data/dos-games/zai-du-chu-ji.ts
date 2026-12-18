@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "su-du-qiu", name: "速度球", nameEn: "Speedball"},
     {id: "su-du-qiu-2", name: "速度球2", nameEn: "Speedball 2"},
+    {id: "tank", name: "Tank"},
     {id: "wen-ming", name: "文明", nameEn: "Civilization"},
     {id: "ye-ji-zhan-ji", name: "耶基战机", nameEn: "Chuck Yeager's Air Combat"},
     {id: "zhu-cheng-da-shi", name: "筑城大师", nameEn: "Castles"},

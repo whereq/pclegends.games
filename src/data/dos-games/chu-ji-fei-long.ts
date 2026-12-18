@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kong-jiang-you-qi-bing", name: "空降游骑兵", nameEn: "Airborne Ranger"},
-    {id: "shi-kong-zhan-shi", name: "时空战士", nameEn: "Space Harrier"},
+    {id: "super-sled-acer", name: "Super Sled Acer"},
     {id: "ta-luo-si-de-jing-jue", name: "塔罗斯的警觉", nameEn: "Vigilance on Talos V"},
+    {id: "tommy-s-space-panels", name: "Tommy's Space Panels"},
     {id: "zui-hou-de-ren-zhe", name: "最后的忍者", nameEn: "The Last Ninja"},
+    {id: "demo-of-george-lucas-s-pipedream-game", name: "Demo Of George Lucas's Pipedream Game"},
     {id: "e-mo-cheng", name: "恶魔城", nameEn: "Castlevania"},
+    {id: "galaga-clone", name: "Galaga Clone"},
     {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
-    {id: "hu-ren-dui-kai-er-te-ren", name: "湖人对凯尔特人", nameEn: "Lakers versus Celtics and the NBA Playoffs"},
-    {id: "meng-gui-jie", name: "猛鬼街", nameEn: "A Nightmare on Elm Street"},
   ],
 };
 

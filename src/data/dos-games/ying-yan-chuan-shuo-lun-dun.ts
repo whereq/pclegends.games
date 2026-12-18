@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "si-wang-zhi-men", name: "死亡之门", nameEn: "Daemon's Gate"},
+    {id: "the-catacomb-abyss-in-3-d", name: "THE CATACOMB ABYSS in 3-D"},
     {id: "tian-di-wu-yong", name: "天地无用", nameEn: "TENCHIMUYO!RYO-OHKI"},
     {id: "xian-suo", name: "线索", nameEn: "The Clue!"},
     {id: "xiao-fei-xia", name: "小飞侠", nameEn: "Peter Pan"},

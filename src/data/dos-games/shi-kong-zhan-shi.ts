@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
     {id: "ju-shou-qin-xi", name: "巨兽侵袭", nameEn: "Aargh!"},
     {id: "ka-nuo-fu", name: "卡诺夫", nameEn: "Karnov"},
     {id: "kong-jiang-you-qi-bing", name: "空降游骑兵", nameEn: "Airborne Ranger"},
+    {id: "super-shooting-acer", name: "Super Shooting Acer"},
+    {id: "super-sled-acer", name: "Super Sled Acer"},
     {id: "ta-luo-si-de-jing-jue", name: "塔罗斯的警觉", nameEn: "Vigilance on Talos V"},
-    {id: "zui-hou-de-ren-zhe", name: "最后的忍者", nameEn: "The Last Ninja"},
-    {id: "chu-ji-fei-long", name: "出击飞龙", nameEn: "Strider"},
-    {id: "e-mo-cheng", name: "恶魔城", nameEn: "Castlevania"},
+    {id: "tommy-s-space-panels", name: "Tommy's Space Panels"},
   ],
 };
 

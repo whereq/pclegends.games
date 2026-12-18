@@ -154,7 +154,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tai-kong-nv-yao", name: "太空女妖"},
+    {id: "startrek", name: "Startrek"},
     {id: "mei-nv-quan", name: "美女拳", nameEn: "Handsome"},
     {id: "mo-jie-sheng-nv-chuan", name: "魔界圣女传", nameEn: "Kumi"},
     {id: "yi-ji", name: "艺妓", nameEn: "Geisha"},

@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shen-mi-bo-wu-guan", name: "神秘博物馆", nameEn: "Mystery at the Museums"},
-    {id: "xiao-lv-shu-e-luo-si", name: "小旅鼠俄罗斯", nameEn: "Lemmings"},
+    {id: "tubes", name: "Tubes"},
+    {id: "tetris", name: "Tetris"},
     {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
     {id: "e-luo-si-pin-pan", name: "俄罗斯拼盘", nameEn: "Russian 6 Pak"},
     {id: "ke-lai-de-fu-chou", name: "克莱德复仇", nameEn: "Clyde's Revenge"},

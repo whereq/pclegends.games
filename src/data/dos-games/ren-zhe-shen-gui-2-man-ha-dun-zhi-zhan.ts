@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-ke-ta-li-xian-ji", name: "莫克塔历险记", nameEn: "Moktar Adventure"},
-    {id: "mu-di-sang-shi", name: "墓地丧尸", nameEn: "Horror Zombies from the Crypt"},
-    {id: "pc-yuan-ren", name: "PC原人", nameEn: "Prehistorik"},
+    {id: "progressive-word-match-game", name: "Progressive Word Match Game"},
+    {id: "pyromaniac", name: "Pyromaniac"},
+    {id: "rastermind", name: "Rastermind"},
     {id: "ren-zhe-long-jian-chuan-2", name: "忍者龙剑传2", nameEn: "Ninja Gaiden II: The Dark Sword of Chaos"},
     {id: "ren-zhe-shen-gui-3", name: "忍者神龟3", nameEn: "Teenage Mutant Ninja Turtles III: The Tortoise's Lucky Pad"},
+    {id: "shooting-gallery", name: "Shooting Gallery"},
     {id: "si-xing-zhi-jian", name: "死刑之剑", nameEn: "Deathbringer: The Sword of Abaddon"},
-    {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
-    {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
+    {id: "slither", name: "Slither"},
   ],
 };
 

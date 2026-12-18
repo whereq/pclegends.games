@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xiao-gui-dang-jia-2", name: "小鬼当家2", nameEn: "Home Alone 2"},
+    {id: "fleet-sweep-by-morse-associates", name: "Fleet Sweep By Morse Associates"},
     {id: "hui-tian-mie-di", name: "毁天灭地"},
     {id: "jin-shu-bian-yi-ren", name: "金属变异人", nameEn: "Metal Mutant"},
     {id: "jue-zhan-fu-shi-shan", name: "决战富士山", nameEn: "Karateka"},

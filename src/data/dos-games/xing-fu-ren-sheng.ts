@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ren-lei-jin-hua-1-2", name: "人类进化1+2", nameEn: "The Humans"},
-    {id: "she-bo", name: "射波"},
+    {id: "tommy-s-cryptoquips", name: "Tommy's Cryptoquips"},
+    {id: "tommy-s-le-truc", name: "Tommy's Le Truc"},
     {id: "wai-xing-da-fu-weng", name: "外星大富翁", nameEn: "Traders"},
     {id: "xiang-qi-da-shi-3-jiang-zu", name: "象棋大师3将族", nameEn: "Chinese Chess Master3"},
     {id: "yi-zhi-gui-dao", name: "益智轨道", nameEn: "Locomotion"},

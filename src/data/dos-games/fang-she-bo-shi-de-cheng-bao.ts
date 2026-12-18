@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dou-shen-chuan", name: "斗神传", nameEn: "Battle Arena Toshinden"},
+    {id: "drilling-billy", name: "Drilling Billy"},
     {id: "du-pin-zhan-zheng", name: "毒品战争", nameEn: "Drug Wars"},
     {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
     {id: "dui-shou", name: "对手", nameEn: "Antagony"},

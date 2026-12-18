@@ -161,8 +161,8 @@ const entry: AtlasEntry = {
     {id: "zhen-bao-zhu-xiao-zi-2", name: "珍宝珠小子2", nameEn: "Zool 2"},
     {id: "zhong-duan-kong-ju", name: "终端恐惧"},
     {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
-    {id: "bei-ji-xing-dong", name: "北极行动"},
-    {id: "chao-ji-jie-ba-xin-tiao-zhan-zhe", name: "超级街霸新挑战者", nameEn: "Super Street Fighter II"},
+    {id: "abuse", name: "Abuse"},
+    {id: "backlash", name: "Backlash"},
   ],
 };
 

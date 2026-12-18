@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wan-pi-xiao-jing-ling-2", name: "顽皮小精灵2", nameEn: "Gobliins 2"},
+    {id: "adventure-math-epic-s-new-educational-game", name: "ADVENTURE MATH: Epic's New Educational Game"},
     {id: "bei-lian-hu-sha-ren-shi-jian", name: "悲恋湖杀人事件", nameEn: "Sad Lake"},
     {id: "wan-pi-xiao-jing-ling-3", name: "顽皮小精灵3", nameEn: "Goblins 3"},
     {id: "sha-qiu-mo-bao-guang-die-ban", name: "沙丘魔堡光碟版", nameEn: "Dune"},

@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "he-zhan-kuang-ren-meng", name: "核战狂人梦", nameEn: "Nuclear War"},
-    {id: "kai-sa-da-di", name: "凯撒大帝", nameEn: "Centurion: Defender of Rome"},
+    {id: "the-wall", name: "The Wall"},
+    {id: "tornak-s-strategy-game", name: "Tornak's Strategy Game"},
     {id: "tu-po-2", name: "突破2", nameEn: "Breach 2"},
     {id: "yin-he-di-guo-chuan", name: "银河帝国传", nameEn: "The History of the Empires of the Milky Way"},
     {id: "zhan-jia-yue-ying-fu-chou", name: "战甲:月鹰复仇"},
     {id: "zhan-shen", name: "战神", nameEn: "Warlords"},
-    {id: "da-hang-hai-shi-dai", name: "大航海时代", nameEn: "Uncharted Waters"},
-    {id: "gang-tie-ling-zhu", name: "钢铁领主", nameEn: "Iron Lord"},
+    {id: "battleship", name: "Battleship"},
+    {id: "bombaway", name: "Bombaway"},
   ],
 };
 

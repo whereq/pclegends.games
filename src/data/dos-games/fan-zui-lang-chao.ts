@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bian-fu-xia-dian-ying-ban", name: "蝙蝠侠电影版", nameEn: "Batman: The Movie"},
-    {id: "chao-fan-zhi-zhu-xia", name: "超凡蜘蛛侠", nameEn: "The Amazing Spider-Man"},
-    {id: "cheng-fa-zhe", name: "惩罚者", nameEn: "The Punisher"},
+    {id: "craps", name: "Craps"},
+    {id: "dangerous-dave", name: "Dangerous Dave"},
     {id: "di-si-ni-duo-bao-qi-bing", name: "迪斯尼夺宝奇兵", nameEn: "DuckTales: The Quest for Gold"},
+    {id: "dress-me-up", name: "Dress Me Up"},
+    {id: "fbi", name: "FBI"},
     {id: "fei-long-chuan-qi", name: "飞龙传奇"},
+    {id: "fishing", name: "Fishing"},
     {id: "fu-xiao-gong-ji", name: "拂晓攻击", nameEn: "Down Raider"},
-    {id: "hao-meng-lian-chuang", name: "好梦连床"},
-    {id: "hei-wu-shi", name: "黑武士", nameEn: "Blade Warrior"},
   ],
 };
 

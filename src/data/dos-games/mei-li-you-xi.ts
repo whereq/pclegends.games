@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "hei-zhi-duan-zhang", name: "黑之断章", nameEn: "The Literary Fragment"},
     {id: "hong-lou-meng-zhi-shi-er-jin-chai", name: "红楼梦之十二金钗", nameEn: "Dream of the Red Chamber"},
     {id: "shi-liu-zhang-ji-ma-jiang", name: "十六张姬麻将"},
+    {id: "adventure-in-humongous-cave", name: "Adventure In Humongous Cave"},
+    {id: "jacaranda-jim", name: "Jacaranda Jim"},
     {id: "3x3-zhi-yan", name: "3x3只眼", nameEn: "3x3 Eyes"},
-    {id: "he-yuan-qi-jia-yi-zu-ri", name: "河源崎家一族(日)"},
-    {id: "li-shou", name: "丽兽", nameEn: "Twin Road"},
   ],
 };
 

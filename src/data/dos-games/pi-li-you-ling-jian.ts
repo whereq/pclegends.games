@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wei-guang-2000", name: "微光2000", nameEn: "Twilight 2000"},
     {id: "xi-chu-ba-wang", name: "西楚霸王", nameEn: "West King"},
+    {id: "vampyr-talisman-of-invocation", name: "Vampyr - Talisman of Invocation ("},
     {id: "ji-yin-fen-lie", name: "基因分裂", nameEn: "Gene Splicing"},
     {id: "mo-ri-chuan-shuo", name: "魔日传说"},
     {id: "xian-jing-chuan-qi-2-wang-zhe-zhi-ting", name: "仙境传奇2亡者之庁", nameEn: "Faery Tale Adventure II: Halls of the Dead"},
     {id: "jian-xia-qing-yuan", name: "剑侠情缘", nameEn: "The Legend of Swordman"},
-    {id: "ai-wei-la", name: "艾薇拉", nameEn: "Elvira: Mistress of the Dark"},
-    {id: "xia-ke-ying-xiong-zhuan", name: "侠客英雄传", nameEn: "Paladin of the Ancient China"},
+    {id: "dungeon", name: "Dungeon"},
+    {id: "dungeon-explorer", name: "Dungeon Explorer"},
   ],
 };
 

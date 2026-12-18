@@ -148,10 +148,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "long-xue-li-xian-ji-2", name: "龙穴历险记2", nameEn: "Dragon's Lair II: Time Warp"},
-    {id: "long-xue-li-xian-ji-3", name: "龙穴历险记3", nameEn: "Dragon's Lair III: The Curse of Mordread"},
+    {id: "robomaze-ii", name: "RoboMaze II"},
     {id: "wan-pi-xiao-jing-ling", name: "顽皮小精灵", nameEn: "Gobliiins"},
     {id: "wan-pi-xiao-jing-ling-2", name: "顽皮小精灵2", nameEn: "Gobliins 2"},
+    {id: "adventure-math-epic-s-new-educational-game", name: "ADVENTURE MATH: Epic's New Educational Game"},
     {id: "wan-pi-xiao-jing-ling-3", name: "顽皮小精灵3", nameEn: "Goblins 3"},
     {id: "sha-qiu-mo-bao-guang-die-ban", name: "沙丘魔堡光碟版", nameEn: "Dune"},
     {id: "rong-yao-zhi-lu-2", name: "荣耀之路2", nameEn: "Quest for Glory II: Trial by Fire"},

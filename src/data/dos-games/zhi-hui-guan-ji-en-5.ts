@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wei-xian-cong-lin", name: "危险丛林", nameEn: "Risky Woods"},
+    {id: "wildedit", name: "Wildedit"},
     {id: "wu-shi-da-gan-guo", name: "巫师大坩埚", nameEn: "Super Cauldron"},
     {id: "zha-ke-yu-zhou-li-xian-ji", name: "扎克宇宙历险记", nameEn: "Cosmo's Cosmic Adventure"},
     {id: "zhi-hui-guan-ji-en-3", name: "指挥官基恩3", nameEn: "Commander Keen 3"},
     {id: "zhong-jie-zhe-2029", name: "终结者2029", nameEn: "The Terminator"},
     {id: "zhua-zhu-ta-men", name: "抓住他们", nameEn: "Catch 'Em"},
-    {id: "ba-bi-chao-ji-mo-te", name: "芭比超级模特", nameEn: "Barbie Super Model"},
-    {id: "feng-gou", name: "疯狗", nameEn: "Mad Dog McCree"},
+    {id: "3-card-monte", name: "3 Card Monte"},
+    {id: "air-duel-demo", name: "Air Duel (demo)"},
   ],
 };
 

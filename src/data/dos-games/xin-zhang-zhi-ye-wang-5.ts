@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shang-di-zhi-chui", name: "上帝之锤", nameEn: "Hammer of the Gods"},
+    {id: "strategy", name: "Strategy"},
     {id: "tie-suo-de-xing-qun", name: "铁锁的星群"},
     {id: "wang-wei-ji-cheng-zhe", name: "王位继承者", nameEn: "Heirs to the Throne"},
     {id: "xin-zhang-zhi-ye-wang-4", name: "信长之野望4", nameEn: "Nobunaga's Ambition IV: Lord of Darkness"},

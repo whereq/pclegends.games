@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "da-hang-hai-shi-dai-2", name: "大航海时代2", nameEn: "Uncharted Waters II"},
-    {id: "hei-an-jun-tuan-mo-fa-fu-ji-zhan", name: "黑暗军团/魔法伏击战"},
+    {id: "hexxagon-the-animated-strategy-game", name: "Hexxagon - The Animated Strategy Game"},
     {id: "kai-sa-li-zhi-chuan", name: "凯撒立志传", nameEn: "Kaiser"},
+    {id: "king-arthur-s-k-o-r-t", name: "King Arthur's K.O.R.T"},
     {id: "mei-guo-e-meng", name: "美国噩梦"},
     {id: "mo-huan-ba-zhu", name: "魔幻霸主"},
+    {id: "ontarget", name: "OnTarget"},
     {id: "ou-lu-zhan-xian", name: "欧陆战线", nameEn: "Operation Europe: Path to Victory"},
     {id: "san-guo-zhi-iv", name: "三国志IV"},
-    {id: "shang-di-zhi-chui", name: "上帝之锤", nameEn: "Hammer of the Gods"},
   ],
 };
 

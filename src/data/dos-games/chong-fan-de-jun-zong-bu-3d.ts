@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xin-pu-sen-yi-jia", name: "辛普森一家", nameEn: "The Simpsons: The Arcade Game"},
-    {id: "yu-yan-wei-jin-zhi-zi", name: "预言维金之子", nameEn: "Prophecy I: The Viking Child"},
-    {id: "zhi-hui-guan-ji-en-6", name: "指挥官基恩6", nameEn: "Commander Keen 6"},
-    {id: "a-ka-te-zi", name: "阿卡特兹", nameEn: "Alcatraz"},
+    {id: "blind-wars", name: "Blind Wars"},
+    {id: "bloxit", name: "Bloxit"},
+    {id: "boogle-deluxe", name: "Boogle Deluxe"},
+    {id: "chexo", name: "Chexo"},
     {id: "da-lan-ke-chu-ji", name: "达兰科出击", nameEn: "Doctor Who"},
     {id: "da-zhuan-kuai", name: "打砖块", nameEn: "Aquanoid"},
     {id: "di-yi-wu-shi", name: "第一武士", nameEn: "The First Samurai"},
-    {id: "hu-zhan-ji", name: "狐战机"},
+    {id: "earth-nap", name: "Earth Nap"},
   ],
 };
 

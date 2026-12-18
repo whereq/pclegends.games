@@ -153,8 +153,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "da-zhan-lve-sp2", name: "大战略SP2"},
     {id: "di-5-jian-dui", name: "第5舰队", nameEn: "5th Fleet"},
+    {id: "duff", name: "Duff"},
     {id: "dui-kang-zhan-zheng", name: "对抗战争", nameEn: "Earthsiege"},
     {id: "fei-zhou-tan-xian-2", name: "非洲探险2", nameEn: "Crazy Adventure in Africa2"},
     {id: "gang-tie-shi-zi", name: "钢铁十字", nameEn: "Iron Cross"},

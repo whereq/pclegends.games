@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "meng-yan-guai-wu-da-zuo-zhan", name: "梦魇怪物大作战", nameEn: "Monster Bash"},
     {id: "mo-fa-shao-nian", name: "魔法少年", nameEn: "Magic Boy"},
     {id: "mortal-kombat", name: "真人快打", nameEn: "Mortal Kombat"},
+    {id: "mx7", name: "Mx7"},
     {id: "na-su-mao-xian", name: "那苏冒险", nameEn: "Nashua"},
-    {id: "pao-hui-you-ming-xiao-bing-li-da-gong", name: "炮灰(又名小兵立大功)", nameEn: "Cannon Fodder"},
   ],
 };
 

@@ -152,9 +152,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "she-dou", name: "射豆"},
     {id: "shi-kong-te-qin-zu", name: "时空特勤组", nameEn: "Time Circle"},
     {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
+    {id: "super-sales-acer", name: "Super Sales Acer"},
     {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
     {id: "tian-xuan-di-zhuan", name: "天旋地转", nameEn: "Descent"},
     {id: "wan-an-zuo-zhan", name: "湾岸作战", nameEn: "Desert Strike"},

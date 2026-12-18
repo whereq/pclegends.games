@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "luo-si-ma-li-de-zhan-bu-wu", name: "罗斯玛丽的占卜屋", nameEn: "Rosemary West's House of Fortunes"},
-    {id: "shen-mi-bo-wu-guan", name: "神秘博物馆", nameEn: "Mystery at the Museums"},
-    {id: "xiao-lv-shu-e-luo-si", name: "小旅鼠俄罗斯", nameEn: "Lemmings"},
+    {id: "quizzle", name: "Quizzle"},
+    {id: "tubes", name: "Tubes"},
+    {id: "tetris", name: "Tetris"},
     {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
     {id: "guo-ji-xiang-qi-mo-ri-shen-pan-ban", name: "国际象棋末日审判版"},
     {id: "ke-lai-de-fu-chou", name: "克莱德复仇", nameEn: "Clyde's Revenge"},

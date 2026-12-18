@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "meng-yan-guai-wu-da-zuo-zhan", name: "梦魇怪物大作战", nameEn: "Monster Bash"},
     {id: "mo-dao-zi", name: "魔道子", nameEn: "Prince of Evil"},
     {id: "mo-fa-shao-nian", name: "魔法少年", nameEn: "Magic Boy"},
     {id: "mortal-kombat", name: "真人快打", nameEn: "Mortal Kombat"},
+    {id: "mx7", name: "Mx7"},
+    {id: "one-must-fall", name: "One Must Fall"},
     {id: "pao-hui-you-ming-xiao-bing-li-da-gong", name: "炮灰(又名小兵立大功)", nameEn: "Cannon Fodder"},
     {id: "pc-yuan-ren-2", name: "PC原人2", nameEn: "Prehistorik 2"},
-    {id: "san-bing-da-zhan", name: "伞兵大战", nameEn: "Night Raid"},
-    {id: "shan-hui-zhui-xun-ji-yi-zhi-lv", name: "闪回-追寻记忆之旅", nameEn: "Flashback"},
+    {id: "pinocle", name: "Pinocle"},
   ],
 };
 

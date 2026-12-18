@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "chao-ji-ma-li", name: "超级玛丽", nameEn: "Mario & Luigi"},
     {id: "di-3-ri-long-zhi-li-liang", name: "第3日龙之力量", nameEn: "Dragon Force"},
     {id: "hei-an-shi-dai-san-bu-qu", name: "黑暗时代三部曲", nameEn: "Dark Ages"},
-    {id: "sheng-hua-wei-xie", name: "生化威胁", nameEn: "Bio Menace"},
+    {id: "noctis-iii", name: "Noctis III"},
   ],
 };
 

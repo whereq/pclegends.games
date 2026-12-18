@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "luo-te-zhan-ji", name: "罗特战机", nameEn: "Rotor"},
     {id: "shen-ru-hu-xue", name: "深入虎穴"},
     {id: "chang-qiang-ying-xiong", name: "长枪英雄", nameEn: "Goldmoon"},
+    {id: "ega-games-from-las-vegas", name: "Ega Games From Las Vegas"},
     {id: "hei-jie-feng-yun", name: "黑街风云", nameEn: "Bad Street Brawler"},
     {id: "ju-shou-qin-xi", name: "巨兽侵袭", nameEn: "Aargh!"},
     {id: "ka-nuo-fu", name: "卡诺夫", nameEn: "Karnov"},

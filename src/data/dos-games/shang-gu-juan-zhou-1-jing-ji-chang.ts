@@ -163,8 +163,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-yan-feng-yin", name: "魔眼封印", nameEn: "Seal"},
-    {id: "mo-yu-chuan-qi-shi-te-ka-de-cai-bao-1-2", name: "魔域传奇:史特卡的财宝1.2"},
+    {id: "moria", name: "Moria"},
+    {id: "nethack", name: "Nethack"},
     {id: "qi-lin-chuan-shuo", name: "麒麟传说", nameEn: "Kirin"},
     {id: "sen-ta-yong-shi", name: "森塔勇士", nameEn: "Knights of Xentar"},
     {id: "wan-li-chang-cheng-bian-cheng-qi-xia", name: "万里长城边城奇侠"},

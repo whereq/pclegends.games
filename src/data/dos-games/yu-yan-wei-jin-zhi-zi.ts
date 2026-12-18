@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "xin-pu-sen-yi-jia", name: "辛普森一家", nameEn: "The Simpsons: The Arcade Game"},
     {id: "zhi-hui-guan-ji-en-6", name: "指挥官基恩6", nameEn: "Commander Keen 6"},
     {id: "a-ka-te-zi", name: "阿卡特兹", nameEn: "Alcatraz"},
-    {id: "chong-fan-de-jun-zong-bu-3d", name: "重返德军总部3D", nameEn: "Wolfenstein 3D"},
-    {id: "da-lan-ke-chu-ji", name: "达兰科出击", nameEn: "Doctor Who"},
+    {id: "around-the-world-europe", name: "Around The World: Europe"},
+    {id: "blind-wars", name: "Blind Wars"},
   ],
 };
 

@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "long-zhi-jue-qi", name: "龙之崛起", nameEn: "Rise of the Dragon"},
-    {id: "wei-lai-zhan-zheng-shi-jian-lv-zhe", name: "未来战争时间旅者", nameEn: "Future Wars - Time Travellers"},
-    {id: "xiao-ren-wu-kuang-xiang-qu", name: "小人物狂想曲"},
     {id: "xing-ji-diao-cha-ju", name: "星际调查局", nameEn: "B.A.T."},
+    {id: "arctic-adventure", name: "Arctic Adventure"},
+    {id: "crystal-caves", name: "Crystal Caves"},
+    {id: "game-2", name: "Приключения пионерки Ксении"},
+    {id: "hugo-ii", name: "Hugo II"},
     {id: "jiao-fu", name: "教父", nameEn: "The Godfather"},
     {id: "jing-cha-gu-shi", name: "警察故事", nameEn: "Police Quest"},
     {id: "jing-cha-gu-shi-3", name: "警察故事3", nameEn: "Police Quest 3: The Revenge"},
-    {id: "luo-bin-han-da-mao-xian", name: "罗宾汉大冒险", nameEn: "Robin Hood"},
   ],
 };
 

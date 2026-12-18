@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-dong-wang-zi-hei-se-jing-ji", name: "魔动王子/黑色荆棘"},
-    {id: "pao-hui-2", name: "炮灰2", nameEn: "Cannon Fodder 2"},
+    {id: "pong-kombat", name: "Pong Kombat"},
+    {id: "pref-club", name: "Pref Club"},
     {id: "qi-tian-da-sheng", name: "齐天大圣", nameEn: "Monkey King"},
     {id: "qi-xi-xiao-zi", name: "七喜小子", nameEn: "Cool Spot"},
-    {id: "sa-ba-ba-zhi-hui-guan", name: "萨巴巴指挥官", nameEn: "Suburban Commando"},
-    {id: "shen-mi-zhi-ta", name: "神秘之塔", nameEn: "Mystic Towers"},
-    {id: "sheng-si-jue-dou-2097", name: "生死决斗2097", nameEn: "One Must Fall 2097"},
-    {id: "tu-ji-mei-shao-nv", name: "突击美少女", nameEn: "Totsugeki! Mix"},
+    {id: "quadro", name: "Quadro"},
+    {id: "quatris-2", name: "Quatris 2"},
+    {id: "quinta", name: "Quinta"},
+    {id: "ramona", name: "Ramona"},
   ],
 };
 

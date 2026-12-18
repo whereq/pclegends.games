@@ -153,10 +153,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-fa-men-5-hei-an-mo-jun", name: "魔法门5黑暗魔君", nameEn: "Might and Magic V: The Dark Side of Xeen"},
-    {id: "san-guo-zhi-iii", name: "三国志III", nameEn: "Romance of the Three Kingdoms III"},
     {id: "tian-shi-di-guo", name: "天使帝国", nameEn: "Empire of Angels"},
     {id: "chi-bi-zhi-zhan", name: "赤壁之战", nameEn: "Battle of Red Cliffs"},
+    {id: "jetpack", name: "Jetpack"},
+    {id: "jetpack-christmas-special", name: "Jetpack Christmas Special"},
     {id: "wo-long-chuan", name: "卧龙传", nameEn: "Biography of wolong"},
     {id: "yong-zhe-chuan-shuo", name: "勇者传说"},
     {id: "mo-yu-chuan-shuo-bo-si-zhan-ji", name: "魔域传说Ⅳ：波斯战记"},

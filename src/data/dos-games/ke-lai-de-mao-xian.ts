@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "3d-mo-fang", name: "3D魔方", nameEn: "3DCUBE"},
-    {id: "ka-men-shi-jie-zhi-lv", name: "卡门世界之旅", nameEn: "Where in the World Is Carmen Sandiego?"},
-    {id: "ma-li-ao-bu-jian-le", name: "马里奥不见了", nameEn: "Mario Is Missing"},
     {id: "mo-fa-zhi-jing", name: "魔法之镜", nameEn: "Mirror Magic"},
-    {id: "shi-yu-zuan", name: "石与钻", nameEn: "Rocks'n'Diamonds"},
-    {id: "bu-ke-si-yi-de-ji-qi-tuo-zhan-bao", name: "不可思议的机器拓展包", nameEn: "The Incredible Machine: Even More Contraptions"},
-    {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
-    {id: "feng-kuang-shuang-xiang-pao", name: "疯狂双响炮", nameEn: "Crazy Bomber"},
+    {id: "nero-5-blitz-chess", name: "NERO 5 Blitz (Chess)"},
+    {id: "nero-5-chess", name: "NERO 5 (Chess)"},
+    {id: "lunchtime-of-the-damned-reality-on-the-norm-1", name: "Lunchtime of the Damned - Reality On The Norm 1"},
+    {id: "abc-formula-dutch", name: "ABC-Formula (Dutch)"},
+    {id: "first-degree-equations-dutch", name: "First Degree Equations (Dutch)"},
+    {id: "jk-tetris", name: "JK-Tetris"},
+    {id: "linear-equations", name: "Linear Equations"},
   ],
 };
 

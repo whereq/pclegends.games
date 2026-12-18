@@ -158,10 +158,10 @@ const entry: AtlasEntry = {
     {id: "yi-yu-shen-bing-zhu-shen-zu-zhou", name: "异域神兵诸神诅咒"},
     {id: "yong-shi-chuan-qi", name: "勇士传奇", nameEn: "Legends of Valour"},
     {id: "yong-zhe-dou-e-long-3", name: "勇者斗恶龙3", nameEn: "Dragon Quest III"},
+    {id: "dungeon-of-death", name: "Dungeon of Death"},
     {id: "hei-ri-wei-ji-2", name: "黑日危机2", nameEn: "Dark Sun: Wake of the Ravager"},
+    {id: "larn", name: "Larn"},
     {id: "lu-ding-ji", name: "鹿鼎记", nameEn: "The Deer and the Cauldron"},
-    {id: "mi-gong-luo-ge", name: "迷宫罗格", nameEn: "Forgotten Realms: Dungeon Hack"},
-    {id: "ming-jie-huan-ji", name: "冥界幻姬", nameEn: "GHOST"},
   ],
 };
 

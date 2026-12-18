@@ -165,7 +165,7 @@ const entry: AtlasEntry = {
     {id: "jiang-nan-cai-zi-tang-bo-hu", name: "江南才子唐伯虎", nameEn: "JiangNan talent TANG BOHU"},
     {id: "guan-jun-la-li-sai", name: "冠军拉力赛", nameEn: "Rally Championships"},
     {id: "ji-su-kuang-biao", name: "急速狂飙", nameEn: "Speed Haste"},
-    {id: "chao-ji-ji-che-sai", name: "超级机车赛", nameEn: "Superbike Challenge"},
+    {id: "trucker", name: "Trucker"},
   ],
 };
 

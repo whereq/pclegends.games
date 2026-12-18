@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
     {id: "fu-jia-tian-xia-2", name: "富甲天下2", nameEn: "The Millionaire of 3 Kingdoms2"},
     {id: "jiang-hu-ren-wo-xing", name: "江湖任我行", nameEn: "Jiang Hu Stalker"},
     {id: "lei-mi-tu-chuan-qi", name: "雷米兔传奇", nameEn: "Legend of Myra"},
-    {id: "3d-mo-fang", name: "3D魔方", nameEn: "3DCUBE"},
-    {id: "ka-men-shi-jie-zhi-lv", name: "卡门世界之旅", nameEn: "Where in the World Is Carmen Sandiego?"},
-    {id: "ma-li-ao-bu-jian-le", name: "马里奥不见了", nameEn: "Mario Is Missing"},
-    {id: "mo-fa-zhi-jing", name: "魔法之镜", nameEn: "Mirror Magic"},
+    {id: "takatron-2098", name: "Takatron: 2098"},
+    {id: "tetris-4", name: "Tetris"},
+    {id: "valgebra", name: "Valgebra"},
+    {id: "valgetal", name: "Valgetal"},
   ],
 };
 

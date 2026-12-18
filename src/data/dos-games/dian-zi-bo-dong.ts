@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "cang-bai-zhi-di", name: "苍白之地", nameEn: "Lurid Land"},
-    {id: "chi-dou-fu-ren", name: "吃豆夫人", nameEn: "CHAMP Ms. Pac-em"},
     {id: "chi-dou-ren", name: "吃豆人", nameEn: "CHAMP Pac-em"},
+    {id: "cyber-antero", name: "Cyber Antero"},
+    {id: "cyber-duel-ii", name: "Cyber Duel II"},
     {id: "di-dong-shan-yao", name: "地动山摇", nameEn: "Quiver"},
+    {id: "down-by-the-laituri-peli", name: "Down By The Laituri Peli"},
+    {id: "drugworm", name: "Drugworm"},
+    {id: "dyna-the-dynamiter-rabbit", name: "DYNA - the dynamiter rabbit"},
     {id: "fa-lan-ke-feng-kuang-fu-chou", name: "法兰克疯狂复仇", nameEn: "Franko: The Crazy Revenge"},
-    {id: "fei-lang-tu-ji-dui", name: "飞狼突击队", nameEn: "Armor Alley"},
-    {id: "fen-qi-lie-hen", name: "分歧:裂痕"},
-    {id: "gao-lu-ying-xiong-zhuan", name: "高卢英雄传", nameEn: "Asterix at the Olympic Games"},
   ],
 };
 

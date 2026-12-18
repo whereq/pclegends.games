@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wei-zi-tu", name: "威兹兔", nameEn: "Whizz"},
+    {id: "xerix-ii-the-caverns-of-mars", name: "Xerix II: The Caverns of Mars"},
     {id: "xi-you-ji", name: "西游记", nameEn: "The Journey to the West"},
     {id: "xing-ji-zhi-chui", name: "星际之锤", nameEn: "Star Hammer"},
     {id: "xing-qiu-lie-hen", name: "星球裂痕", nameEn: "The Rift"},
+    {id: "xox", name: "XOX"},
     {id: "xun-zhao-ji-liu-bo-shi", name: "寻找激流博士", nameEn: "Riptide"},
     {id: "yao-gun-shao-lin-zhi-qi-xia-wu-yi", name: "摇滚少林之七侠五义", nameEn: "Legend of Seven Paladins 3D"},
     {id: "yi-jiao-tu", name: "异教徒", nameEn: "Heretic"},
-    {id: "yu-zhou-ying-xiong", name: "宇宙英雄", nameEn: "The Universe Hero"},
   ],
 };
 

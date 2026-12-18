@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shen-ru-hu-xue", name: "深入虎穴"},
     {id: "chang-qiang-ying-xiong", name: "长枪英雄", nameEn: "Goldmoon"},
+    {id: "ega-games-from-las-vegas", name: "Ega Games From Las Vegas"},
     {id: "hei-jie-feng-yun", name: "黑街风云", nameEn: "Bad Street Brawler"},
     {id: "huo-yan-zhi-li", name: "火焰之力", nameEn: "Firepower"},
     {id: "ka-nuo-fu", name: "卡诺夫", nameEn: "Karnov"},
     {id: "kong-jiang-you-qi-bing", name: "空降游骑兵", nameEn: "Airborne Ranger"},
     {id: "shi-kong-zhan-shi", name: "时空战士", nameEn: "Space Harrier"},
-    {id: "ta-luo-si-de-jing-jue", name: "塔罗斯的警觉", nameEn: "Vigilance on Talos V"},
+    {id: "super-shooting-acer", name: "Super Shooting Acer"},
   ],
 };
 

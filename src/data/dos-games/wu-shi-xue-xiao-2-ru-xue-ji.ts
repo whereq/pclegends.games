@@ -164,7 +164,7 @@ const entry: AtlasEntry = {
     {id: "xiao-la-jiao-shi-kong-zhi-lv", name: "小辣椒时空之旅"},
     {id: "ye-zhi-wang-ling", name: "夜之亡灵", nameEn: "Dylan Dog"},
     {id: "zhen-hong-de-sha-yi", name: "真红的杀意"},
-    {id: "bo-wu-guan-jing-hun-ye", name: "博物馆惊魂夜", nameEn: "Museum Madness"},
+    {id: "billy-the-kid", name: "Billy The Kid"},
   ],
 };
 

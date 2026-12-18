@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "feng-kuang-shuang-xiang-pao", name: "疯狂双响炮", nameEn: "Crazy Bomber"},
     {id: "shen-mi-bo-wu-guan", name: "神秘博物馆", nameEn: "Mystery at the Museums"},
     {id: "xiao-lv-shu-e-luo-si", name: "小旅鼠俄罗斯", nameEn: "Lemmings"},
-    {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
-    {id: "e-luo-si-pin-pan", name: "俄罗斯拼盘", nameEn: "Russian 6 Pak"},
+    {id: "animated-memory", name: "Animated Memory"},
+    {id: "quizzle", name: "Quizzle"},
   ],
 };
 

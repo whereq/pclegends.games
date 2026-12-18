@@ -146,8 +146,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
-    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
+    {id: "strategy-poker", name: "Strategy Poker"},
+    {id: "mice-men", name: "Mice Men"},
     {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
     {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
     {id: "san-guo-yan-yi-1-jia-qiang-ban", name: "三国演义1加强版", nameEn: "Romance of the Three Kingdoms"},

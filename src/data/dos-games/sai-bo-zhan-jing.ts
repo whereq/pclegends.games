@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ka-tong-kuai-da-sp", name: "卡通快打SP"},
-    {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
     {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
     {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
+    {id: "mikrotietokone-visa", name: "Mikrotietokone Visa"},
+    {id: "risti-molla", name: "Risti Molla"},
+    {id: "six-pac-3d", name: "Six-Pac 3D"},
+    {id: "slicks-n-slide", name: "Slicks 'n' Slide"},
+    {id: "the-ultimate-virtuaventti", name: "The Ultimate VirtuaVENTTI"},
     {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
-    {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
-    {id: "xia-dao-lie-che-shou", name: "侠盗猎车手", nameEn: "Grand Theft Auto"},
-    {id: "xiao-mi-feng", name: "小蜜蜂", nameEn: "Galaxia"},
   ],
 };
 

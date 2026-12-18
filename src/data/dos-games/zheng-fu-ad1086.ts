@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhen-bao-te-qian-dui", name: "镇暴特遣队"},
+    {id: "empire-deluxe-demo", name: "Empire Deluxe (demo)"},
     {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
     {id: "long-ba-tian-xia", name: "龙霸天下"},
     {id: "yin-he-ying-xiong-zhuan-shuo-4ex", name: "银河英雄传说4EX", nameEn: "Space War Simulation 4 EX"},
     {id: "shui-hu-zhuan", name: "水浒传", nameEn: "Bandit Kings of Ancient China"},
-    {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
-    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
-    {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
+    {id: "space-conquest", name: "Space Conquest"},
+    {id: "modern-conquest", name: "Modern Conquest"},
+    {id: "numbers-logic-i", name: "Numbers & Logic I"},
   ],
 };
 

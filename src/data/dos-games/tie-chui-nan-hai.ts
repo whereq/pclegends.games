@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ren-zhe-long-jian-chuan-2", name: "忍者龙剑传2", nameEn: "Ninja Gaiden II: The Dark Sword of Chaos"},
-    {id: "ren-zhe-shen-gui-2-man-ha-dun-zhi-zhan", name: "忍者神龟2曼哈顿之战", nameEn: "Teenage Mutant Ninja Turtles II: The Manhattan Project"},
-    {id: "ren-zhe-shen-gui-3", name: "忍者神龟3", nameEn: "Teenage Mutant Ninja Turtles III: The Tortoise's Lucky Pad"},
-    {id: "si-xing-zhi-jian", name: "死刑之剑", nameEn: "Deathbringer: The Sword of Abaddon"},
+    {id: "tanks-game-program", name: "Tanks Game Program"},
+    {id: "teetris", name: "Teetris"},
+    {id: "textwars", name: "Textwars"},
+    {id: "the-orion-odyssey", name: "The Orion Odyssey"},
+    {id: "tiny-little-rubik-s-cube-game", name: "Tiny Little Rubik's Cube Game"},
     {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
-    {id: "xi-yang-feng-shen-bang", name: "西洋封神榜", nameEn: "Gods"},
-    {id: "xiao-gui-dang-jia", name: "小鬼当家", nameEn: "Home Alone"},
-    {id: "xiao-zhang-quan-wang", name: "嚣张拳王"},
+    {id: "ungaria", name: "Ungaria"},
+    {id: "vga-muck-men", name: "VGA Muck Men"},
   ],
 };
 

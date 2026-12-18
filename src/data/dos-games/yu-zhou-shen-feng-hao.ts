@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wei-xian-de-li-ke-1", name: "危险的里克1", nameEn: "Rick Dangerous"},
+    {id: "wesp", name: "Wesp"},
     {id: "wu-dao-guan", name: "武道馆", nameEn: "Budokan"},
     {id: "xian-xing-yi-xing-2", name: "氙星异形2", nameEn: "Xenon 2: Megablast"},
     {id: "ye-lang-xing-dong", name: "野狼行动", nameEn: "Operation Wolf"},
     {id: "zhuo-gui-gan-si-dui-2", name: "捉鬼敢死队2", nameEn: "Ghostbusters II"},
-    {id: "bao-zang-xian-jing", name: "宝藏陷阱"},
-    {id: "bian-fu-xia-dian-ying-ban", name: "蝙蝠侠电影版", nameEn: "Batman: The Movie"},
-    {id: "chao-fan-zhi-zhu-xia", name: "超凡蜘蛛侠", nameEn: "The Amazing Spider-Man"},
+    {id: "3weighs", name: "3Weighs"},
+    {id: "amazing-mystifying-card-trick", name: "Amazing, Mystifying Card Trick"},
+    {id: "bag-of-marbles", name: "Bag Of Marbles"},
   ],
 };
 

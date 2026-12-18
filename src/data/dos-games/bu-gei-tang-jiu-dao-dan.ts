@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "chao-ji-ying-xiong-lian-meng", name: "超级英雄联盟", nameEn: "Superhero League of Hoboken"},
     {id: "cong-qian-you-pian-lin", name: "从前有片林", nameEn: "Once Upon a Forest"},
     {id: "die-xing-shi-jie-2", name: "碟形世界2", nameEn: "Discworld II"},
-    {id: "feng-yu-he-an-liu", name: "风语河岸柳", nameEn: "Winds in the Willows"},
+    {id: "escape-from-delirium", name: "Escape From Delirium"},
   ],
 };
 

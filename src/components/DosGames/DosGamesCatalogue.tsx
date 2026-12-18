@@ -1,11 +1,8 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
-import {DOS_GAMES_INDEX, DosGameIndexEntry} from '../../data/dos-games-index';
-import {
-  DOS_GAME_CATEGORIES,
-  DOS_GAME_CATEGORY_BY_ID,
-} from '../../data/dos-games-categories';
+import type {DosGameIndexEntry} from '../../data/dos-games-index';
+import type {DosGameCategory} from '../../data/dos-games-categories';
 import AdSlot from '../AdSlot';
 import GiscusComments from '../GiscusComments';
 import GameMark from './GameMark';
@@ -15,6 +12,9 @@ import styles from './catalogue.module.css';
 
 type ViewMode = 'cards' | 'rows';
 
+/** The categories of the catalogue on screen, by id — read by the tags on each line. */
+const CategoryContext = React.createContext<Record<string, DosGameCategory>>({});
+
 /**
  * The catalogue of every DOS game — the terminal redesign.
  *
@@ -22,8 +22,24 @@ type ViewMode = 'cards' | 'rows';
  * **Rows** is a dense table, **Cards** is a grid of mini-CRT cards. The games
  * are grouped by category; a game in two categories appears under both.
  */
-export default function DosGamesCatalogue(): React.JSX.Element {
+export default function DosGamesCatalogue({
+  index,
+  categories,
+  section = 'games',
+}: {
+  /** Every line of the catalogue — passed in, so a page bundles only its own. */
+  index: DosGameIndexEntry[];
+  /** The categories, in the order the catalogue lists them. */
+  categories: DosGameCategory[];
+  /** Which catalogue this is: the games, or the software section. */
+  section?: 'games' | 'software';
+}): React.JSX.Element {
   const copy = useCopy();
+  const sectionCopy = section === 'software' ? copy.softwareCatalogue : copy.catalogue;
+  const categoryById = React.useMemo(
+    () => Object.fromEntries(categories.map((category) => [category.id, category])),
+    [categories],
+  );
   const chinese = useIsChinese();
   const [query, setQuery] = React.useState('');
   const [active, setActive] = React.useState<string[]>([]);
@@ -32,16 +48,16 @@ export default function DosGamesCatalogue(): React.JSX.Element {
   const searched = React.useMemo(() => {
     const needle = query.trim().toLowerCase();
     if (!needle) {
-      return DOS_GAMES_INDEX;
+      return index;
     }
-    return DOS_GAMES_INDEX.filter(
+    return index.filter(
       (game) =>
         game.name.toLowerCase().includes(needle) ||
         (game.nameEn ?? '').toLowerCase().includes(needle) ||
         game.id.toLowerCase().includes(needle) ||
         game.entry.toLowerCase().includes(needle),
     );
-  }, [query]);
+  }, [query, index]);
 
   const visible = React.useMemo(() => {
     if (active.length === 0) {
@@ -51,11 +67,11 @@ export default function DosGamesCatalogue(): React.JSX.Element {
   }, [searched, active]);
 
   const groups = React.useMemo(() => {
-    return DOS_GAME_CATEGORIES.map((category) => ({
+    return categories.map((category) => ({
       category,
       games: visible.filter((game) => game.types.includes(category.id)),
     })).filter((group) => group.games.length > 0);
-  }, [visible]);
+  }, [visible, categories]);
 
   const counts = React.useMemo(() => {
     const tally = new Map<string, number>();
@@ -76,7 +92,8 @@ export default function DosGamesCatalogue(): React.JSX.Element {
   const filtered = active.length > 0 || query.trim() !== '';
 
   return (
-    <Layout title={copy.catalogue.title} description={copy.catalogue.description}>
+    <CategoryContext.Provider value={categoryById}>
+    <Layout title={sectionCopy.title} description={sectionCopy.description}>
       <main className={styles.page}>
         {/* ── HEADER ───────────────────────────────────────── */}
         <section className={styles.hero}>
@@ -84,12 +101,16 @@ export default function DosGamesCatalogue(): React.JSX.Element {
             <div className={styles.heroMain}>
               <p className={styles.docline}>
                 <span className={styles.docTag}>DOC PCL-002</span>
-                <span>{copy.catalogue.eyebrow}</span>
+                <span>{sectionCopy.eyebrow}</span>
               </p>
-              <h1 className={styles.heroTitle}>{copy.catalogue.heading}</h1>
+              <h1 className={styles.heroTitle}>{sectionCopy.heading}</h1>
               <p className={styles.heroLead}>
-                {copy.catalogue.lead(DOS_GAMES_INDEX.length.toLocaleString('en-US'))}{' '}
-                <Link to="/played/">{copy.played.group}</Link>
+                {sectionCopy.lead(index.length.toLocaleString('en-US'))}{' '}
+                {section === 'games' ? (
+                  <Link to="/played/">{copy.played.group}</Link>
+                ) : (
+                  <Link to="/dos-games/">{copy.softwareCatalogue.toGames}</Link>
+                )}
               </p>
             </div>
           </div>
@@ -115,7 +136,7 @@ export default function DosGamesCatalogue(): React.JSX.Element {
               <p className={styles.tally} aria-live="polite">
                 <strong>{visible.length}</strong>
                 <span className={styles.tallyMeta}>
-                  {visible.length === 1 ? copy.catalogue.tallyOne : copy.catalogue.tallyMany}
+                  {visible.length === 1 ? sectionCopy.tallyOne : sectionCopy.tallyMany}
                 </span>
               </p>
 
@@ -146,7 +167,7 @@ export default function DosGamesCatalogue(): React.JSX.Element {
                 {copy.common.all}
                 <span className={styles.chipCount}>{searched.length}</span>
               </button>
-              {DOS_GAME_CATEGORIES.map((category) => {
+              {categories.map((category) => {
                 const count = counts.get(category.id) ?? 0;
                 const on = active.includes(category.id);
                 return (
@@ -190,7 +211,7 @@ export default function DosGamesCatalogue(): React.JSX.Element {
 
         {/* ── LIST ─────────────────────────────────────────── */}
         <section className={styles.listing}>
-          {groups.length === 0 && <p className={styles.empty}>{copy.catalogue.empty}</p>}
+          {groups.length === 0 && <p className={styles.empty}>{sectionCopy.empty}</p>}
 
           {groups.map((group) => (
             <section className={styles.group} key={group.category.id}>
@@ -249,6 +270,7 @@ export default function DosGamesCatalogue(): React.JSX.Element {
         </section>
       </main>
     </Layout>
+    </CategoryContext.Provider>
   );
 }
 
@@ -274,10 +296,11 @@ type CardProps = {
 };
 
 function Tags({game, chinese}: {game: DosGameIndexEntry; chinese: boolean}) {
+  const categoryById = React.useContext(CategoryContext);
   return (
     <span className={styles.tags}>
       {game.types.map((type, index) => {
-        const category = DOS_GAME_CATEGORY_BY_ID[type];
+        const category = categoryById[type];
         const label = chinese ? category?.labelZh ?? type : category?.label ?? type;
         return (
           <span className={styles.tag} key={type}>

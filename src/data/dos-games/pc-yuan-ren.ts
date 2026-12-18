@@ -161,14 +161,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jie-tou-di-xia-ge-dou", name: "街头地下格斗", nameEn: "Pit-Fighter"},
-    {id: "lei-she-tan-ke", name: "镭射坦克"},
-    {id: "mo-ke-ta-li-xian-ji", name: "莫克塔历险记", nameEn: "Moktar Adventure"},
-    {id: "mu-di-sang-shi", name: "墓地丧尸", nameEn: "Horror Zombies from the Crypt"},
-    {id: "ren-zhe-long-jian-chuan-2", name: "忍者龙剑传2", nameEn: "Ninja Gaiden II: The Dark Sword of Chaos"},
-    {id: "ren-zhe-shen-gui-2-man-ha-dun-zhi-zhan", name: "忍者神龟2曼哈顿之战", nameEn: "Teenage Mutant Ninja Turtles II: The Manhattan Project"},
-    {id: "ren-zhe-shen-gui-3", name: "忍者神龟3", nameEn: "Teenage Mutant Ninja Turtles III: The Tortoise's Lucky Pad"},
-    {id: "si-xing-zhi-jian", name: "死刑之剑", nameEn: "Deathbringer: The Sword of Abaddon"},
+    {id: "pachinco", name: "Pachinco"},
+    {id: "pacwars", name: "Pacwars"},
+    {id: "patriot", name: "Patriot"},
+    {id: "pc-ouija-board", name: "PC Ouija Board"},
+    {id: "pga", name: "PGA"},
+    {id: "progressive-word-match-game", name: "Progressive Word Match Game"},
+    {id: "pyromaniac", name: "Pyromaniac"},
+    {id: "rastermind", name: "Rastermind"},
   ],
 };
 

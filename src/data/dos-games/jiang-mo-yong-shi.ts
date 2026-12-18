@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
     {id: "dian-nao-mo-yu", name: "电脑魔域", nameEn: "Fantasy Zone of the Computer"},
     {id: "hei-an-yuan-su", name: "黑暗元素", nameEn: "Obitus"},
     {id: "mao-xian-zhi-hun", name: "冒险之魂", nameEn: "Spirit of Adventure"},
+    {id: "megatron", name: "Megatron"},
     {id: "mo-yan-sha-ji-2-yin-yue-chuan-qi", name: "魔眼杀机2隐月传奇", nameEn: "Eye of the Beholder II: The Legend of Darkmoon"},
-    {id: "po-huai-shen-chuan-shuo", name: "破坏神传说", nameEn: "Legend of the Zyca"},
-    {id: "shen-zhou-ba-jian", name: "神州八剑", nameEn: "The Other Side of the Predella"},
+    {id: "moraff", name: "Moraff"},
   ],
 };
 

@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ji-dou-zhan-shi", name: "激斗战士", nameEn: "Fighter"},
-    {id: "ji-er-zai-cong-lin-3-zheng-jiu-wang-zi", name: "吉尔在丛林3拯救王子", nameEn: "Jill of the Jungle: Jill Saves the Prince"},
     {id: "ji-xie-xiao-mi-feng", name: "机械小蜜蜂", nameEn: "Galactix"},
     {id: "kong-zhong-tu-ji-18", name: "空中突击18", nameEn: "18th Airborne"},
-    {id: "mo-fa-dai", name: "魔法袋", nameEn: "Magic Pockets"},
-    {id: "ou-zhou-xun-hui-shuai-jiao", name: "欧洲巡回摔角", nameEn: "WWF"},
-    {id: "shuang-jie-long-3", name: "双截龙3", nameEn: "Double Dragon III: The Rosetta Stone"},
-    {id: "song-bao-tong", name: "送报童", nameEn: "Paperboy 2"},
+    {id: "kosynka", name: "Kosynka"},
+    {id: "llamatron-2112", name: "Llamatron 2112"},
+    {id: "mech-war", name: "Mech War"},
+    {id: "menace-of-dr-spoil-sport", name: "Menace of Dr. Spoil Sport"},
+    {id: "mice-men-2", name: "Mice Men"},
+    {id: "micro-s-dilemma-ii", name: "Micro's Dilemma II"},
   ],
 };
 

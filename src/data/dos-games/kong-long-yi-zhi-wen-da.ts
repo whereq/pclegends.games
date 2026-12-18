@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "mei-nv-zong-yi", name: "美女综艺"},
     {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
     {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
-    {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
+    {id: "quote-tris", name: "Quote-Tris"},
   ],
 };
 

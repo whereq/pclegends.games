@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hai-yang-duo-mi-nuo", name: "海洋多米诺"},
     {id: "huan-le-cheng-shi", name: "欢乐城市", nameEn: "Happy City"},
     {id: "ka-men-mei-guo-zhi-lv", name: "卡门美国之旅", nameEn: "Where in the USA Is Carmen Sandiego?"},
     {id: "ma-li-ao-jiao-ni-da-zi", name: "马里奥教你打字", nameEn: "Mario Teaches Typing"},
+    {id: "math-you", name: "Math You"},
+    {id: "rainy-day", name: "Rainy Day"},
     {id: "ren-lei-jin-hua-1-2", name: "人类进化1+2", nameEn: "The Humans"},
+    {id: "rhyme", name: "Rhyme"},
     {id: "she-bo", name: "射波"},
-    {id: "wai-xing-da-fu-weng", name: "外星大富翁", nameEn: "Traders"},
-    {id: "xiang-qi-da-shi-3-jiang-zu", name: "象棋大师3将族", nameEn: "Chinese Chess Master3"},
   ],
 };
 

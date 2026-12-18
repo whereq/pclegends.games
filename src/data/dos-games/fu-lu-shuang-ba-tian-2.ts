@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-jie-zhe-2029", name: "终结者2029", nameEn: "The Terminator"},
-    {id: "zhua-zhu-ta-men", name: "抓住他们", nameEn: "Catch 'Em"},
-    {id: "ba-bi-chao-ji-mo-te", name: "芭比超级模特", nameEn: "Barbie Super Model"},
+    {id: "endless-horror", name: "Endless Horror"},
+    {id: "evil-crypt", name: "Evil Crypt"},
+    {id: "farkle", name: "Farkle"},
     {id: "feng-gou", name: "疯狗", nameEn: "Mad Dog McCree"},
+    {id: "game", name: "Поле чудес"},
     {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
+    {id: "howitzer", name: "Howitzer"},
     {id: "hui-mie-gong-jue-2", name: "毁灭公爵2", nameEn: "Duke Nukem II"},
-    {id: "ji-du-xing-jing", name: "缉毒刑警", nameEn: "Narco Police"},
-    {id: "ji-er-zai-cong-lin", name: "吉尔在丛林", nameEn: "Jill of the Jungle"},
   ],
 };
 

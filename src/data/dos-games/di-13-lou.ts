@@ -153,8 +153,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "lei-ji-zhan-ji", name: "雷击战机", nameEn: "Thunderstrike"},
     {id: "lie-sha-hong-se-shi-yue", name: "猎杀红色十月", nameEn: "The Hunt for Red October"},
+    {id: "lunar-lander", name: "Lunar Lander"},
     {id: "te-ji-jia-shi-yuan", name: "特技驾驶员"},
     {id: "te-ji-sai-che", name: "特技赛车", nameEn: "Stunts"},
     {id: "feng-kuang-dian-shi-tai", name: "疯狂电视台", nameEn: "Mad TV"},

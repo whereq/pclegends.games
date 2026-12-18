@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "da-hang-hai-2", name: "大航海2", nameEn: "Uncharted Waters II"},
     {id: "hei-ri-wei-ji-2", name: "黑日危机2", nameEn: "Dark Sun: Wake of the Ravager"},
+    {id: "larn", name: "Larn"},
     {id: "lu-ding-ji", name: "鹿鼎记", nameEn: "The Deer and the Cauldron"},
     {id: "mi-gong-luo-ge", name: "迷宫罗格", nameEn: "Forgotten Realms: Dungeon Hack"},
     {id: "mo-ri-bao-dian", name: "末日宝典"},

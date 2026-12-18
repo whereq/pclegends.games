@@ -166,7 +166,7 @@ const entry: AtlasEntry = {
     {id: "zhi-huan-wang", name: "指环王", nameEn: "The Lord of the Rings, Volume One"},
     {id: "long-xue-li-xian-ji-2", name: "龙穴历险记2", nameEn: "Dragon's Lair II: Time Warp"},
     {id: "long-xue-li-xian-ji-3", name: "龙穴历险记3", nameEn: "Dragon's Lair III: The Curse of Mordread"},
-    {id: "wan-pi-xiao-jing-ling", name: "顽皮小精灵", nameEn: "Gobliiins"},
+    {id: "caves-2", name: "Caves"},
   ],
 };
 

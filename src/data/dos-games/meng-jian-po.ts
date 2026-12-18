@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shi-liu-zhang-ji-ma-jiang", name: "十六张姬麻将"},
+    {id: "jacaranda-jim", name: "Jacaranda Jim"},
     {id: "3x3-zhi-yan", name: "3x3只眼", nameEn: "3x3 Eyes"},
     {id: "he-yuan-qi-jia-yi-zu-ri", name: "河源崎家一族(日)"},
     {id: "li-shou", name: "丽兽", nameEn: "Twin Road"},

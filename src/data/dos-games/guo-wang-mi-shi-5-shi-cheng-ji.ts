@@ -166,7 +166,7 @@ const entry: AtlasEntry = {
     {id: "jiao-cuo-de-ming-yun", name: "交错的命运", nameEn: "Altered Destiny"},
     {id: "long-xue-li-xian-ji", name: "龙穴历险记", nameEn: "Dragon's Lair"},
     {id: "long-zhi-jue-qi", name: "龙之崛起", nameEn: "Rise of the Dragon"},
-    {id: "wei-lai-zhan-zheng-shi-jian-lv-zhe", name: "未来战争时间旅者", nameEn: "Future Wars - Time Travellers"},
+    {id: "the-lost-adventures-of-kroz", name: "The Lost Adventures of Kroz"},
   ],
 };
 

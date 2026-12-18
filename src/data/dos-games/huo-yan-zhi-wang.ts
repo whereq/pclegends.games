@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hao-meng-lian-chuang", name: "好梦连床"},
     {id: "hei-wu-shi", name: "黑武士", nameEn: "Blade Warrior"},
+    {id: "hovercraft", name: "Hovercraft"},
     {id: "huang-guan", name: "皇冠", nameEn: "Crown"},
     {id: "hui-dao-da-mo-yu", name: "回到大魔域"},
-    {id: "mao-he-lao-shu", name: "猫和老鼠", nameEn: "Tom and Jerry"},
-    {id: "mo-deng-yuan-shi-ren", name: "摩登原始人", nameEn: "The Flintstones"},
-    {id: "mo-jing-chuan-shuo", name: "魔境传说", nameEn: "Rastan"},
-    {id: "nan-yu-bei", name: "南与北"},
+    {id: "insanity", name: "Insanity"},
+    {id: "intra-galactic-battles", name: "Intra-galactic Battles"},
+    {id: "ishido-the-way-of-stones", name: "Ishido: The Way of Stones"},
+    {id: "jigsaw-mania", name: "Jigsaw Mania"},
   ],
 };
 

@@ -166,7 +166,7 @@ const entry: AtlasEntry = {
     {id: "mo-fa-men-ying-xiong-wu-di-zhong-wen", name: "魔法门英雄无敌中文", nameEn: "Heroes of Might and Magic"},
     {id: "mo-yan-xie-shen-ying-ban", name: "魔眼邪神英版", nameEn: "Celtic Tales: Balor of Evil Eye"},
     {id: "ri-shi", name: "日蚀", nameEn: "Eclipse"},
-    {id: "tie-xue-lian-meng", name: "铁血联盟", nameEn: "Jagged Alliance"},
+    {id: "scorched-earth", name: "Scorched Earth"},
   ],
 };
 

@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "luo-en-qi-shi", name: "罗恩骑士", nameEn: "Rohan"},
-    {id: "san-guo-yan-yi", name: "三国演义", nameEn: "The Rising Dynasty"},
+    {id: "taktix", name: "Taktix"},
+    {id: "warships", name: "Warships"},
     {id: "zhan-dou-xing-dong", name: "战斗行动", nameEn: "Operation Combat"},
     {id: "bao-lei-fang-wei-zhan-ling-guo-zhan-yi", name: "堡垒防卫战/领国战役"},
     {id: "chu-han-zhi-zheng-2", name: "楚汉之争2", nameEn: "King of Dragonland II"},

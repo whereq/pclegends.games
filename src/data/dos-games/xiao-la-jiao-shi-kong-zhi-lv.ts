@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "wu-shi-xue-xiao-2-ru-xue-ji", name: "巫师学校2入学记", nameEn: "Spellcasting 201: The Sorcerer's Appliance"},
     {id: "ye-zhi-wang-ling", name: "夜之亡灵", nameEn: "Dylan Dog"},
     {id: "zhen-hong-de-sha-yi", name: "真红的杀意"},
+    {id: "billy-the-kid", name: "Billy The Kid"},
     {id: "bo-wu-guan-jing-hun-ye", name: "博物馆惊魂夜", nameEn: "Museum Madness"},
-    {id: "da-hong-da-mao-xian", name: "大红大冒险", nameEn: "Big Red Adventure"},
   ],
 };
 

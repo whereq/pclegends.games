@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "miao-hu-shen-tan", name: "妙狐神探", nameEn: "Inherit the Earth-Quest for the Orb"},
     {id: "qing-bai-wu-zui", name: "清白无罪", nameEn: "Innocent Until Caught"},
     {id: "qing-bai-wu-zui-2", name: "清白无罪2", nameEn: "Guilty"},
+    {id: "scubaman-s-quest", name: "Scubaman's Quest"},
     {id: "shuang-zi-xing-chuan-qi-da-xiao-bu-liang", name: "双子星传奇/大小不良"},
+    {id: "sword-quest-2", name: "Sword Quest 2"},
+    {id: "the-catacomb-abyss-in-3-d", name: "THE CATACOMB ABYSS in 3-D"},
     {id: "tian-di-wu-yong", name: "天地无用", nameEn: "TENCHIMUYO!RYO-OHKI"},
     {id: "xian-suo", name: "线索", nameEn: "The Clue!"},
-    {id: "xiao-fei-xia", name: "小飞侠", nameEn: "Peter Pan"},
-    {id: "ying-yan-chuan-shuo-lun-dun", name: "鹰眼传说:伦敦"},
   ],
 };
 

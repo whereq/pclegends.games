@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yuan-zi-tui-xiang-zi", name: "原子推箱子", nameEn: "Atomix"},
-    {id: "zhan-qi-2-zhong-guo-xiang-qi", name: "战棋2-中国象棋", nameEn: "Battle Chess 2"},
-    {id: "chao-ji-e-luo-si-fang-kuai", name: "超级俄罗斯方块", nameEn: "Super Tetris"},
-    {id: "chi-dou-ren-shan-zhai-ban", name: "吃豆人山寨版", nameEn: "CD-Man"},
-    {id: "ka-men-mei-guo-shi-kong-zhi-lv", name: "卡门美国时空之旅", nameEn: "Where in Time and America Is Carmen Sandiego?"},
-    {id: "qi-pu-si-de-tiao-zhan", name: "其普斯的挑战", nameEn: "Chip's Challenge"},
-    {id: "si-chuan-sheng-2", name: "四川省2", nameEn: "Sichuan Province"},
-    {id: "bu-ke-si-yi-de-ji-qi", name: "不可思议的机器", nameEn: "The Incredible Machine"},
+    {id: "descriptive-notation-chess-database", name: "Descriptive Notation Chess Database"},
+    {id: "double-down-video-poker", name: "Double Down Video Poker"},
+    {id: "drakklor", name: "Drakklor"},
+    {id: "draw-poker", name: "Draw Poker"},
+    {id: "ega-zonk", name: "Ega Zonk"},
+    {id: "f-godmom", name: "F.godmom"},
+    {id: "forzee", name: "Forzee"},
+    {id: "gridly", name: "Gridly"},
   ],
 };
 

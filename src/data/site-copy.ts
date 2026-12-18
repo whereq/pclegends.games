@@ -72,6 +72,8 @@ export type SiteCopy = {
     tallyCategories: (count: number) => string;
     empty: string;
   };
+  /** The software section's catalogue — the same shape, plus a link back to the games. */
+  softwareCatalogue: SiteCopy['catalogue'] & {toGames: string};
   game: {
     download: string;
     wholeCatalogue: string;
@@ -327,6 +329,20 @@ const en: SiteCopy = {
     tallyCategories: (count) => ` in ${count} categor${count === 1 ? 'y' : 'ies'}`,
     empty: 'Nothing matches that. Try a shorter word, or clear the categories.',
   },
+  softwareCatalogue: {
+    title: 'DOS Software',
+    description:
+      'The tools, editors, finance programs, graphics and music software that run on DOS — every one with a page, the download, and what the archive says about it.',
+    eyebrow: 'The DOS software shelf',
+    heading: 'Everything else that runs on DOS',
+    lead: (programs) =>
+      `Not every DOS program was a game. The shelf holds ${programs} programs from the Internet Archive’s MS-DOS Shareware library — the disk tools, editors, checkbooks, paint programs and music trackers of the era. Every one has a page: the files inside, the year they were built, the command it starts with, and a download straight from the archive. A-DOS and WhereQ-DOSBox run them the same way they run the games.`,
+    tallyOne: 'program',
+    tallyMany: 'programs',
+    tallyCategories: (count) => ` in ${count} categor${count === 1 ? 'y' : 'ies'}`,
+    empty: 'Nothing matches that. Try a shorter word, or clear the categories.',
+    toGames: 'Looking for games? They are in the games catalogue.',
+  },
   game: {
     download: 'Download the bundle',
     wholeCatalogue: 'The whole catalogue',
@@ -397,6 +413,7 @@ const en: SiteCopy = {
         paragraphs: [
           'Every bundle here is collected from the public archives that preserve DOS software. None of it is hosted by PC Legends: the download button on a page points straight at the external archive the page was generated from, so the file travels from that archive to you and never passes through this site. The SHA-256 printed on the page is that archive’s own checksum, so the copy you fetch can be checked against what the page describes rather than taken on trust.',
           'Those same archives are where the facts come from — the dates, the file list, the entry point and the category are read from what each collection already records, not guessed. The archives a game is drawn from may grow and change over time; a page always links at wherever its copy lives today, and says nothing about it beyond what that source does.',
+          'Two shelves make up the archive today. The first is the Chinese DOS collection gathered by [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) and served from dos-bin.zczc.cz — the games filed under their Chinese names. The second is the [Internet Archive’s MS-DOS Shareware library](https://archive.org/details/softwarelibrary_msdos_shareware): the games of the shareware era, made to be copied and passed on. Their pages are written from what the Internet Archive publishes about each one — its record, and its own listing of the files inside the zip — and the download goes straight to archive.org. The same library’s other programs, the disk tools, editors, checkbooks and paint programs, are on a shelf of their own: [DOS software](/dos-software/).',
         ],
       },
       {
@@ -706,6 +723,14 @@ const en: SiteCopy = {
       {
         date: '2026-12-17',
         dateLabel: '17 Dec 2026',
+        title: '704 shareware games, and a new shelf for everything else that runs on DOS',
+        body:
+          'The archive has a second source: the Internet Archive’s MS-DOS Shareware library, the software of the shareware era that was made to be copied and passed on. Its 704 games join the catalogue — Crystal Caves, Ken’s Labyrinth, Jetpack, Scorched Earth and hundreds more — and they show up in the More like this lists beside the games already here. And there is a new shelf, DOS software, for the 388 programs in the same library that are not games: disk tools and diagnostics, editors, checkbooks and budgets, paint programs, music trackers and tutors. Every page is written from what the Internet Archive publishes about the program — its record, and its listing of the files inside the zip — with the archive’s own description quoted, a link to play it in the browser there, and the download straight from archive.org. Nothing is copied to this site.',
+        link: {label: 'Open the software shelf', href: '/dos-software/'},
+      },
+      {
+        date: '2026-12-17',
+        dateLabel: '17 Dec 2026',
         title: 'Every game page links to eight more like it',
         body:
           'Near the foot of every game page there is now a More like this list: the eight games beside it in the catalogue, the same kind of game and from about the same years. Until now the only way to a game page was the catalogue, one list of 1,898 links; now every game is linked from about eight others, so a reader who liked one has somewhere to go next — and so does a search engine, which until now had found nearly a thousand of these pages only in the sitemap and not yet read them.',
@@ -952,7 +977,7 @@ const en: SiteCopy = {
     open: 'Open',
     whyTitle: 'Where it goes',
     why: [
-      'The domain and the hosting, so 1,898 pages and their downloads stay up.',
+      'The domain and the hosting, so every game page and its download stay up.',
       'The hours of playing a game through, finding the launcher and the key that works, and writing it down — the pages on the [played-through shelf](/played/) are the ones that cost the most.',
       'The players: [WhereQ-DOSBox](/playground/) is open source and its builds are free.',
     ],
@@ -1062,6 +1087,20 @@ const zhCN: SiteCopy = {
     tallyCategories: (count) => `，属于 ${count} 个分类`,
     empty: '没有匹配的结果。换一个更短的词，或者清除分类筛选。',
   },
+  softwareCatalogue: {
+    title: 'DOS 软件',
+    description:
+      '能在 DOS 上运行的工具、编辑器、理财程序、图形与音乐软件——每一款都有自己的页面、下载，以及档案馆对它的介绍。',
+    eyebrow: 'DOS 软件架',
+    heading: '其他能在 DOS 上运行的一切',
+    lead: (programs) =>
+      `并不是每个 DOS 程序都是游戏。这一架收了 ${programs} 款来自互联网档案馆 MS-DOS 共享软件库的程序——那个年代的磁盘工具、编辑器、记账软件、绘图程序和音乐编辑器。每一款都有自己的页面：里面有哪些文件、它们是哪一年构建的、用哪条命令启动，以及直接从档案馆下载的链接。A-DOS 和 WhereQ-DOSBox 运行它们的方式，和运行游戏一样。`,
+    tallyOne: '款程序',
+    tallyMany: '款程序',
+    tallyCategories: (count) => `，共 ${count} 个分类`,
+    empty: '没有符合的结果。换个短一点的词，或者清除分类。',
+    toGames: '想找游戏？它们在游戏目录里。',
+  },
   game: {
     download: '下载游戏包',
     wholeCatalogue: '完整目录',
@@ -1132,6 +1171,7 @@ const zhCN: SiteCopy = {
         paragraphs: [
           '这里的每一个游戏包，都收集自那些保存着 DOS 软件的公共归档。它们都不由 PC Legends 托管：页面上的下载按钮直接指向生成该页的那个外部归档，文件是从那个归档直接传到你这里，从不经过本站。页面印出的 SHA-256 是那个归档自己的校验和，因此你取到的副本可以与页面所述相核对，而不必被凭空信任。',
           '这些事实也同样来自那些归档——日期、文件清单、入口文件和分类，都是从每个归档已经记录的内容里读出来的，而不是猜测。一款游戏所取自的归档，可能会随时间增长或变化；页面始终链接到它的副本如今所在之处，对它的陈述不会超出那个来源本身所说的范围。',
+          '如今这个归档由两部分组成。第一部分是 [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) 收集、由 dos-bin.zczc.cz 提供下载的中文 DOS 游戏合集——这些游戏以中文名归档。第二部分是[互联网档案馆的 MS-DOS 共享软件库](https://archive.org/details/softwarelibrary_msdos_shareware)：共享软件时代的游戏，当年就允许自由复制、传给别人；它们的页面根据互联网档案馆对每一款公开的信息写成——它的条目记录，以及档案馆自己对 zip 内文件的清单——下载则直接指向 archive.org。同一个库里的其他程序，磁盘工具、编辑器、记账软件和绘图程序，放在另一架上：[DOS 软件](/dos-software/)。',
         ],
       },
       {
@@ -1441,6 +1481,14 @@ const zhCN: SiteCopy = {
       {
         date: '2026-12-17',
         dateLabel: '2026年12月17日',
+        title: '704 款共享软件游戏，以及一个给其他 DOS 程序的新架子',
+        body:
+          '这个归档有了第二个来源：互联网档案馆的 MS-DOS 共享软件库——共享软件时代那些当年就允许自由复制、传给别人的软件。其中 704 款游戏加入了游戏目录——Crystal Caves、Ken’s Labyrinth、Jetpack、Scorched Earth 以及几百款别的——它们也会出现在原有游戏旁边的「同类游戏」列表里。另外新开了一个架子「DOS 软件」，收的是同一个库里不是游戏的 388 款程序：磁盘工具与诊断程序、编辑器、记账和预算软件、绘图程序、音乐编辑器和辅导软件。每个页面都根据互联网档案馆对这款程序公开的信息写成——它的条目记录，以及它对 zip 内文件的清单——引用档案馆自己的介绍，附上在那里用浏览器直接运行的链接，下载则直接来自 archive.org。没有任何东西被复制到本站。',
+        link: {label: '打开软件架', href: '/dos-software/'},
+      },
+      {
+        date: '2026-12-17',
+        dateLabel: '2026年12月17日',
         title: '每个游戏页面都链接到八款同类游戏',
         body:
           '现在每个游戏页面靠近底部都有一个「同类游戏」列表：目录里挨着它的八款游戏，同一类、年代也相近。以前进入游戏页面的唯一途径是目录——一张 1,898 个链接的列表；现在每款游戏都被另外大约八款游戏链接着，喜欢某一款的读者有了下一个去处——搜索引擎也是，此前它只在站点地图里发现了将近一千个这样的页面，还没去读它们。',
@@ -1687,7 +1735,7 @@ const zhCN: SiteCopy = {
     open: '前往',
     whyTitle: '钱用在哪里',
     why: [
-      '域名和托管，让 1,898 个页面和它们的下载一直在线。',
+      '域名和托管，让每一个游戏页面和它的下载一直在线。',
       '把一款游戏玩通、找到能用的启动文件和按键、再把它写下来所花的时间——[已通关书架](/played/)上的页面最费工夫。',
       '播放器：[WhereQ-DOSBox](/playground/) 是开源的，它的安装包免费。',
     ],

@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mei-shao-nv-meng-gong-chang-2", name: "美少女梦工厂 2"},
+    {id: "noctis-i", name: "Noctis I"},
     {id: "tun-shi-tian-di-1", name: "吞食天地1", nameEn: "Sango Fighter"},
     {id: "tun-shi-tian-di-qing-shan-ban", name: "吞食天地青衫版", nameEn: "Sango Fighter"},
     {id: "an-ying-zhi-di", name: "暗影之地", nameEn: "Shadowlands"},
     {id: "san-guo-zhi-iii", name: "三国志III", nameEn: "Romance of the Three Kingdoms III"},
     {id: "tian-shi-di-guo", name: "天使帝国", nameEn: "Empire of Angels"},
     {id: "chi-bi-zhi-zhan", name: "赤壁之战", nameEn: "Battle of Red Cliffs"},
-    {id: "tun-shi-tian-di-2", name: "吞食天地2", nameEn: "Sangoku 2"},
+    {id: "jetpack", name: "Jetpack"},
   ],
 };
 

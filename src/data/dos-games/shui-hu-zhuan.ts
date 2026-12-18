@@ -167,10 +167,10 @@ const entry: AtlasEntry = {
     {id: "long-ba-tian-xia", name: "龙霸天下"},
     {id: "yin-he-ying-xiong-zhuan-shuo-4ex", name: "银河英雄传说4EX", nameEn: "Space War Simulation 4 EX"},
     {id: "zheng-fu-ad1086", name: "征服：AD1086", nameEn: "Conqueror 1086AD"},
-    {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
-    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
-    {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
-    {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
+    {id: "space-conquest", name: "Space Conquest"},
+    {id: "modern-conquest", name: "Modern Conquest"},
+    {id: "numbers-logic-i", name: "Numbers & Logic I"},
+    {id: "powermonger-demo", name: "Powermonger (demo)"},
   ],
 };
 

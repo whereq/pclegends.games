@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "meng-yan-guai-wu-da-zuo-zhan", name: "梦魇怪物大作战", nameEn: "Monster Bash"},
     {id: "mo-dao-zi", name: "魔道子", nameEn: "Prince of Evil"},
     {id: "mortal-kombat", name: "真人快打", nameEn: "Mortal Kombat"},
+    {id: "mx7", name: "Mx7"},
     {id: "na-su-mao-xian", name: "那苏冒险", nameEn: "Nashua"},
-    {id: "pao-hui-you-ming-xiao-bing-li-da-gong", name: "炮灰(又名小兵立大功)", nameEn: "Cannon Fodder"},
-    {id: "pc-yuan-ren-2", name: "PC原人2", nameEn: "Prehistorik 2"},
+    {id: "one-must-fall", name: "One Must Fall"},
   ],
 };
 

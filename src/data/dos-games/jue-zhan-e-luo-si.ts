@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yi-xing-fang-kuai", name: "异形方块", nameEn: "Alien Block"},
-    {id: "zhan-qi-1-guo-ji-xiang-qi", name: "战棋1-国际象棋", nameEn: "Battle Chess"},
-    {id: "bai-zhan-bai-sheng", name: "百战百胜"},
-    {id: "da-qi-ye-jia", name: "大企业家", nameEn: "Big Business"},
+    {id: "entrapment", name: "Entrapment"},
+    {id: "fictionary-2", name: "Fictionary"},
+    {id: "frac", name: "Frac"},
+    {id: "hotbox", name: "Hotbox"},
+    {id: "klondike-solitaire", name: "Klondike Solitaire"},
     {id: "kong-long-qi", name: "恐龙棋", nameEn: "Dino Wars"},
-    {id: "lian-pu-fang-kuai", name: "脸谱方块", nameEn: "Faces"},
-    {id: "ren-sheng-ju-chang", name: "人生剧场", nameEn: "Jones in the Fast Lane"},
-    {id: "shang-hai-ma-jiang-jie-long", name: "上海麻将接龙", nameEn: "Shanghai II: Dragon's Eye"},
+    {id: "l-word", name: "L-Word"},
+    {id: "laser-chess", name: "Laser Chess"},
   ],
 };
 

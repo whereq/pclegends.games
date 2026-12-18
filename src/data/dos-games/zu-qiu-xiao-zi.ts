@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
     {id: "zhong-jia-ji-shen", name: "重甲机神", nameEn: "Baryon"},
     {id: "zhong-jie-zhe-2-she-ji-ban", name: "终结者2射击版", nameEn: "Terminator 2: Judgment Day"},
     {id: "zi-fu-shi-jie-li-xian-ji", name: "字符世界历险记", nameEn: "ZZT"},
+    {id: "5-balls-in-line", name: "5 Balls In Line"},
     {id: "alpha-feng-bao", name: "ALPHA风暴", nameEn: "Alpha Storm"},
+    {id: "assault-trooper", name: "Assault Trooper"},
     {id: "bu-lai-ke-zhi-shi-yi-xing-huang-jin", name: "布莱克之石异星黄金", nameEn: "Blake Stone: Aliens of Gold"},
-    {id: "cang-bai-zhi-di", name: "苍白之地", nameEn: "Lurid Land"},
-    {id: "chi-dou-fu-ren", name: "吃豆夫人", nameEn: "CHAMP Ms. Pac-em"},
   ],
 };
 

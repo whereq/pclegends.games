@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "guan-zhuang-shi-jie", name: "管状世界", nameEn: "Tubeworld"},
-    {id: "huan-ying-ying-xiong", name: "幻影英雄"},
-    {id: "huang-gua-zhan-zheng-san-bu-qu", name: "黄瓜战争三部曲", nameEn: "Pickle Wars"},
+    {id: "indiana-jones-and-the-fate-of-atlantis-demo", name: "Indiana Jones and the Fate of Atlantis (demo)"},
+    {id: "jazz-jackrabbit-christmas-edition", name: "Jazz Jackrabbit Christmas Edition"},
+    {id: "jazz-jackrabbit-holiday-hare-1995", name: "Jazz Jackrabbit Holiday Hare 1995"},
     {id: "ji-qi-ren-jue-qi", name: "机器人崛起", nameEn: "Robots"},
+    {id: "jig-mania", name: "Jig-Mania"},
     {id: "ju-feng-ji-jia", name: "飓风机甲", nameEn: "CyClones"},
     {id: "jue-shi-tu", name: "爵士兔", nameEn: "Jazz Jackrabbit"},
     {id: "jue-shi-tu-guang-die-zeng-qiang-ban", name: "爵士兔:光碟增强版"},
-    {id: "jue-shi-tu-jia-ri-tu-94", name: "爵士兔:假日兔94"},
   ],
 };
 

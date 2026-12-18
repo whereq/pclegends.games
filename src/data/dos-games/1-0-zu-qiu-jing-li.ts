@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "zhuan-ye-wang-qiu-xun-hui-sai", name: "专业网球巡回赛", nameEn: "Pro Tennis Tour 2"},
     {id: "na-si-ka-sai-che-2", name: "纳斯卡赛车2", nameEn: "NASCAR Racing 2"},
     {id: "3d-zhuo-shang-ti-yu", name: "3D桌上体育", nameEn: "Table Sports"},
+    {id: "video-blackjack-from-federal-software", name: "Video Blackjack From Federal Software"},
     {id: "lei-tai-mei-shao-nv-tian-shi-shuai-jiao", name: "擂台美少女/天使摔角"},
-    {id: "tai-wan-mo-ni-xuan-zhan", name: "台湾模拟选战"},
   ],
 };
 

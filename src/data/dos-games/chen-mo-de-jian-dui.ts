@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "chuan-yue-zhi-zhan", name: "穿越之战", nameEn: "Battles in Time"},
     {id: "da-zhan-lve-sp2", name: "大战略SP2"},
     {id: "di-5-jian-dui", name: "第5舰队", nameEn: "5th Fleet"},
-    {id: "dui-kang-zhan-zheng", name: "对抗战争", nameEn: "Earthsiege"},
+    {id: "duff", name: "Duff"},
   ],
 };
 

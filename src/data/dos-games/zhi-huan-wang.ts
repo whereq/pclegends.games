@@ -159,8 +159,8 @@ const entry: AtlasEntry = {
     {id: "mo-yu-mi-zong-2", name: "魔域迷踪2", nameEn: "Ecstatica 2"},
     {id: "long-xue-li-xian-ji-2", name: "龙穴历险记2", nameEn: "Dragon's Lair II: Time Warp"},
     {id: "long-xue-li-xian-ji-3", name: "龙穴历险记3", nameEn: "Dragon's Lair III: The Curse of Mordread"},
-    {id: "wan-pi-xiao-jing-ling", name: "顽皮小精灵", nameEn: "Gobliiins"},
-    {id: "wan-pi-xiao-jing-ling-2", name: "顽皮小精灵2", nameEn: "Gobliins 2"},
+    {id: "caves-2", name: "Caves"},
+    {id: "diamaze", name: "Diamaze"},
   ],
 };
 

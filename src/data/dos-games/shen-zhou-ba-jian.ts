@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jiang-mo-yong-shi", name: "降魔勇士", nameEn: "Conan the Cimmerian"},
-    {id: "mao-xian-zhi-hun", name: "冒险之魂", nameEn: "Spirit of Adventure"},
     {id: "mo-yan-sha-ji-2-yin-yue-chuan-qi", name: "魔眼杀机2隐月传奇", nameEn: "Eye of the Beholder II: The Legend of Darkmoon"},
+    {id: "moraff", name: "Moraff"},
+    {id: "nethack-2", name: "Nethack"},
     {id: "po-huai-shen-chuan-shuo", name: "破坏神传说", nameEn: "Legend of the Zyca"},
     {id: "xue-wu", name: "血巫", nameEn: "Bloodwych"},
     {id: "yi-ren-dao", name: "伊忍道", nameEn: "Inindo: Way of the Ninja"},

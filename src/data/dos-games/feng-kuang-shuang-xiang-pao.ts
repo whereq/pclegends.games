@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ke-lai-de-mao-xian", name: "克莱德冒险", nameEn: "Clyde's Adventure"},
+    {id: "powers-of-ten-spanish", name: "Powers of Ten (Spanish)"},
     {id: "shi-yu-zuan", name: "石与钻", nameEn: "Rocks'n'Diamonds"},
     {id: "bu-ke-si-yi-de-ji-qi-tuo-zhan-bao", name: "不可思议的机器拓展包", nameEn: "The Incredible Machine: Even More Contraptions"},
     {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
     {id: "luo-si-ma-li-de-zhan-bu-wu", name: "罗斯玛丽的占卜屋", nameEn: "Rosemary West's House of Fortunes"},
     {id: "shen-mi-bo-wu-guan", name: "神秘博物馆", nameEn: "Mystery at the Museums"},
     {id: "xiao-lv-shu-e-luo-si", name: "小旅鼠俄罗斯", nameEn: "Lemmings"},
-    {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
+    {id: "animated-memory", name: "Animated Memory"},
   ],
 };
 

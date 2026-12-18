@@ -154,7 +154,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shen-qi-wang-guo", name: "神奇王国", nameEn: "King's Quest"},
+    {id: "cliff-diver", name: "Cliff Diver"},
     {id: "feng-kuang-shi-dai", name: "疯狂时代", nameEn: "Day of the Tentacle"},
     {id: "gu-bao-zhi-yan", name: "古堡之宴", nameEn: "Uninvited"},
     {id: "guo-wang-mi-shi-4-luo-sai-la-mao-xian", name: "国王密使4罗塞拉冒险", nameEn: "King's Quest IV: The Perils of Rosella"},

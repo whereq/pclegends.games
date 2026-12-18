@@ -164,9 +164,9 @@ const entry: AtlasEntry = {
     {id: "kai-sa-da-di-2", name: "凯撒大帝2", nameEn: "Caesar 2"},
     {id: "mo-fa-men-ying-xiong-wu-di-zhong-wen", name: "魔法门英雄无敌中文", nameEn: "Heroes of Might and Magic"},
     {id: "ri-shi", name: "日蚀", nameEn: "Eclipse"},
+    {id: "scorched-earth", name: "Scorched Earth"},
     {id: "tie-xue-lian-meng", name: "铁血联盟", nameEn: "Jagged Alliance"},
     {id: "tu-po-3", name: "突破3", nameEn: "Breach 3"},
-    {id: "xin-zhang-zhi-ye-wang-6", name: "信长之野望6", nameEn: "Nobunaga no Yabou 6: Tenshouki"},
   ],
 };
 

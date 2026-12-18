@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "fu-jia-tian-xia", name: "富甲天下", nameEn: "The Millionaire of Three Kingdoms"},
-    {id: "guo-ji-xiang-qi-wu-shu-dui-jue", name: "国际象棋巫术对决", nameEn: "Archon Ultra"},
     {id: "jue-jin-zhe", name: "掘金者", nameEn: "Diggers"},
+    {id: "laz-chess", name: "Laz Chess"},
     {id: "lei-shen", name: "雷神", nameEn: "God of Thunder"},
-    {id: "pu-ke-ju-le-bu", name: "扑克俱乐部"},
-    {id: "qiu-hun-365-ri", name: "求婚365日", nameEn: "Wooing 365 Days"},
-    {id: "san-guo-ma-jiang", name: "三国麻将", nameEn: "Three Kingdoms Mahjong"},
-    {id: "shu-ke-da-de-mo-fa-cheng-bao", name: "舒克达的魔法城堡"},
+    {id: "loader-larry", name: "Loader Larry"},
+    {id: "nchess", name: "Nchess"},
+    {id: "pc-gammon", name: "Pc Gammon"},
+    {id: "pow-chess", name: "POW Chess"},
+    {id: "pslot", name: "Pslot"},
   ],
 };
 

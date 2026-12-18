@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "guan-jian-ren-wu", name: "关键任务", nameEn: "Mission Critical"},
+    {id: "igor-objective-uikokahonia", name: "Igor: Objective Uikokahonia"},
     {id: "kai-tang-shou-jie-ke", name: "开膛手杰克", nameEn: "Ripper"},
     {id: "nan-ji-bing-guai", name: "南极冰怪", nameEn: "Call of Cthulhu- Prisoner of Ice"},
     {id: "shao-nian-zhen-tan", name: "少年侦探", nameEn: "Teen Agent"},

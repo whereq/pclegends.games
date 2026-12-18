@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
+    {id: "u-visa", name: "U-Visa"},
     {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
     {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
     {id: "wo-shi-mi-en", name: "我是米恩", nameEn: "I.M. Meen"},

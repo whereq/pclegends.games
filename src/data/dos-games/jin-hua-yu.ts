@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bai-zhan-pa-chong", name: "百战爬虫", nameEn: "Creepers"},
+    {id: "doubles-pinochle", name: "Doubles Pinochle"},
     {id: "geek-you-xi-ji", name: "GEEK游戏集", nameEn: "The Geekwad: Games of the Galaxy"},
     {id: "hei-dong-mi-ti", name: "黑洞谜题"},
     {id: "hei-jie-ke", name: "黑杰克", nameEn: "Blackjack Tutor"},

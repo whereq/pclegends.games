@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "di-dong-shan-yao", name: "地动山摇", nameEn: "Quiver"},
-    {id: "dian-zi-bo-dong", name: "电子波动", nameEn: "Electronic Popple"},
+    {id: "drugworm", name: "Drugworm"},
+    {id: "dyna-the-dynamiter-rabbit", name: "DYNA - the dynamiter rabbit"},
     {id: "fa-lan-ke-feng-kuang-fu-chou", name: "法兰克疯狂复仇", nameEn: "Franko: The Crazy Revenge"},
     {id: "fei-lang-tu-ji-dui", name: "飞狼突击队", nameEn: "Armor Alley"},
     {id: "gao-lu-ying-xiong-zhuan", name: "高卢英雄传", nameEn: "Asterix at the Olympic Games"},

@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "mo-dao-zi", name: "魔道子", nameEn: "Prince of Evil"},
     {id: "mo-fa-shao-nian", name: "魔法少年", nameEn: "Magic Boy"},
     {id: "mortal-kombat", name: "真人快打", nameEn: "Mortal Kombat"},
-    {id: "na-su-mao-xian", name: "那苏冒险", nameEn: "Nashua"},
+    {id: "mx7", name: "Mx7"},
   ],
 };
 

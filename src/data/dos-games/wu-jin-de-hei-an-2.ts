@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zuan-di-xiao-jing-ling", name: "钻地小精灵"},
     {id: "an-ying-wu-shi", name: "暗影武士", nameEn: "Shadow Warrior"},
     {id: "shuang-jie-long", name: "双截龙", nameEn: "Double Dragon"},
+    {id: "arctic-adventure-2", name: "Arctic Adventure"},
     {id: "die-xing-shi-jie", name: "碟形世界", nameEn: "Discworld"},
     {id: "wu-jin-de-hei-an-3", name: "无尽的黑暗3", nameEn: "The Last Half of Darkness III"},
     {id: "guo-wang-mi-shi-3-mo-fa-sheng-si-men", name: "国王密使3魔法生死门", nameEn: "King's Quest III: To Heir is Human"},

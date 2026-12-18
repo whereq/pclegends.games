@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "da-qi-ye-jia", name: "大企业家", nameEn: "Big Business"},
-    {id: "jue-zhan-e-luo-si", name: "决战俄罗斯", nameEn: "Face to Face"},
-    {id: "kong-long-qi", name: "恐龙棋", nameEn: "Dino Wars"},
-    {id: "lian-pu-fang-kuai", name: "脸谱方块", nameEn: "Faces"},
+    {id: "peg-solitaire-by-buti", name: "Peg Solitaire By Buti"},
+    {id: "powerchess", name: "Powerchess"},
+    {id: "push-your-luck", name: "Push Your Luck"},
+    {id: "quatris-pro", name: "Quatris Pro"},
+    {id: "roll5", name: "Roll5"},
+    {id: "satori", name: "Satori"},
     {id: "shang-hai-ma-jiang-jie-long", name: "上海麻将接龙", nameEn: "Shanghai II: Dragon's Eye"},
-    {id: "yuan-zi-tui-xiang-zi", name: "原子推箱子", nameEn: "Atomix"},
-    {id: "zhan-qi-2-zhong-guo-xiang-qi", name: "战棋2-中国象棋", nameEn: "Battle Chess 2"},
-    {id: "chao-ji-e-luo-si-fang-kuai", name: "超级俄罗斯方块", nameEn: "Super Tetris"},
+    {id: "shapes-letters", name: "Shapes & Letters"},
   ],
 };
 

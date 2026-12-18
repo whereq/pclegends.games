@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kong-long-kuai-da", name: "恐龙快打", nameEn: "Fighting Dragon"},
     {id: "lei-shen-zhi-chui", name: "雷神之锤", nameEn: "Quake"},
+    {id: "men-in-war", name: "Men In War"},
     {id: "men-wai-shi-jie-san-bu-qu", name: "门外世界三部曲", nameEn: "GateWorld"},
     {id: "meng-you-xiao-zi", name: "梦游小子", nameEn: "Sleepwalker"},
     {id: "mo-fa-fei-tan-2", name: "魔法飞毯2", nameEn: "Magic Carpet: Hidden Worlds"},

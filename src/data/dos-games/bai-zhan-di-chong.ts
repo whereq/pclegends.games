@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ren-jian-dao-shao-nian-yan-chi-xia", name: "人间道少年燕赤霞", nameEn: "Tao"},
-    {id: "tou-jin-zi", name: "偷金子", nameEn: "Lode Runner"},
+    {id: "tresh-3d", name: "Tresh 3D"},
+    {id: "vier-gewinnt", name: "Vier Gewinnt"},
     {id: "wu-xian-zhi-lei-tai-sai", name: "无限制擂台赛"},
     {id: "xue-ji", name: "血祭", nameEn: "Blood"},
     {id: "ban-ji-99", name: "班级99", nameEn: "Class 99"},
     {id: "ding-ding-li-xian-ji-tai-yang-zhi-zui", name: "丁丁历险记太阳之罪", nameEn: "Tintin: Prisoners of the Sun"},
     {id: "feng-shen-chuan-cheng", name: "风神传承", nameEn: "Stormbringer"},
-    {id: "ti-er-zhan-ji-2000", name: "提尔战机2000", nameEn: "Tyrian 2000"},
+    {id: "paranoid", name: "Paranoid"},
   ],
 };
 

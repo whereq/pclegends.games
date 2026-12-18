@@ -163,10 +163,10 @@ const entry: AtlasEntry = {
     {id: "cheng-ji-si-han", name: "成吉思汗", nameEn: "Genghis Khan"},
     {id: "xin-zhang-zhi-ye-wang", name: "信长之野望", nameEn: "Nobunaga's Ambition"},
     {id: "tian-xia-yi-tong", name: "天下一统"},
+    {id: "bomb", name: "Bomb"},
     {id: "chu-han-zhi-zheng", name: "楚汉之争", nameEn: "King of Dragonland"},
+    {id: "drop-zone", name: "Drop Zone"},
     {id: "gai-shi-long-wang", name: "盖世龙王", nameEn: "Dragon Lord"},
-    {id: "he-zhan-kuang-ren-meng", name: "核战狂人梦", nameEn: "Nuclear War"},
-    {id: "kai-sa-da-di", name: "凯撒大帝", nameEn: "Centurion: Defender of Rome"},
   ],
 };
 

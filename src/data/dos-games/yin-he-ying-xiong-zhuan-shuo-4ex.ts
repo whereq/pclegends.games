@@ -158,14 +158,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "you-fu-2-shen-hai-zhi-mi-ti", name: "幽浮2深海之谜题", nameEn: "X-COM: Terror from the Deep"},
     {id: "zhen-bao-te-qian-dui", name: "镇暴特遣队"},
+    {id: "empire-deluxe-demo", name: "Empire Deluxe (demo)"},
     {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
     {id: "long-ba-tian-xia", name: "龙霸天下"},
     {id: "zheng-fu-ad1086", name: "征服：AD1086", nameEn: "Conqueror 1086AD"},
     {id: "shui-hu-zhuan", name: "水浒传", nameEn: "Bandit Kings of Ancient China"},
-    {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
-    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
+    {id: "space-conquest", name: "Space Conquest"},
+    {id: "modern-conquest", name: "Modern Conquest"},
   ],
 };
 

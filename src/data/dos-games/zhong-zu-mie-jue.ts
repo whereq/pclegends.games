@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "zhan-zheng-you-xi-he-ji", name: "战争游戏合集", nameEn: "The Definitive Wargame Collection"},
     {id: "an-qi-sheng-shou", name: "暗棋圣手", nameEn: "Dark Chess Master"},
     {id: "gang-tie-zhi-lu-3", name: "钢铁之路3", nameEn: "Steel Panthers III: Brigade Commander"},
+    {id: "pentris", name: "Pentris"},
     {id: "shang-gu-ying-xiong-zhuan", name: "上古英雄传", nameEn: "King War"},
-    {id: "sheng-zhan-wu-yu", name: "圣战物语", nameEn: "Duel Succession"},
   ],
 };
 

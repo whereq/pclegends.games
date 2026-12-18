@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shi-luo-de-wei-jing-ren", name: "失落的维京人", nameEn: "The Lost Vikings"},
     {id: "tan-ke-da-jue-zhan", name: "坦克大决战", nameEn: "Battle Europe"},
+    {id: "tommy-s-hollywords", name: "Tommy's Hollywords"},
     {id: "wu-jiang-zheng-ba", name: "武将争霸", nameEn: "Sango Fighter"},
     {id: "yi-xing-can-sha-wan-sheng-jie-ha-li", name: "异形残杀:万圣节哈利"},
     {id: "zha-dan-dui-zhang", name: "炸弹队长"},

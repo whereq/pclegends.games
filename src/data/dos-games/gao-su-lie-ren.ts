@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "cong-lin-zhi-shu", name: "丛林之书", nameEn: "The Jungle Book"},
-    {id: "da-li-shui-shou-2", name: "大力水手2", nameEn: "Popeye 2"},
-    {id: "e-meng-3d", name: "噩梦3D"},
+    {id: "fallout", name: "Fallout"},
     {id: "feng-shen-bang-ge-dou", name: "封神榜格斗"},
+    {id: "floatris", name: "Floatris"},
+    {id: "gamma", name: "Gamma"},
     {id: "ge-dou-quan-wang", name: "格斗拳王", nameEn: "Act of Fighter"},
+    {id: "gotcha", name: "Gotcha"},
+    {id: "grubs", name: "Grubs"},
     {id: "guan-zhuang-shi-jie", name: "管状世界", nameEn: "Tubeworld"},
-    {id: "huan-ying-ying-xiong", name: "幻影英雄"},
-    {id: "huang-gua-zhan-zheng-san-bu-qu", name: "黄瓜战争三部曲", nameEn: "Pickle Wars"},
   ],
 };
 

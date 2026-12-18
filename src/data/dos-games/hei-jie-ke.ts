@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhuang-qiu-bu-xi-ban", name: "撞球补习班"},
-    {id: "bai-zhan-pa-chong", name: "百战爬虫", nameEn: "Creepers"},
+    {id: "big-math-attack", name: "Big Math Attack"},
+    {id: "doubles-pinochle", name: "Doubles Pinochle"},
     {id: "geek-you-xi-ji", name: "GEEK游戏集", nameEn: "The Geekwad: Games of the Galaxy"},
     {id: "hei-dong-mi-ti", name: "黑洞谜题"},
     {id: "jin-hua-yu", name: "进化鱼", nameEn: "Elfish"},

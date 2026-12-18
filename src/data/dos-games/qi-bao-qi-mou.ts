@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "shen-hai-tai-tan-ni-ke", name: "深海泰坦尼克"},
     {id: "zhi-hui-guan-ji-en-9-min-jian-ban", name: "指挥官基恩9民间版", nameEn: "Commander Keen 9"},
     {id: "zhong-ji-zhan-shi", name: "终极战士", nameEn: "Mars 3D"},
-    {id: "ai-wei-la-dong-zuo-ban", name: "艾薇拉动作版", nameEn: "Elvira: Mistress of the Dark"},
+    {id: "commander-keen-xmas-2010", name: "Commander Keen Xmas 2010"},
   ],
 };
 

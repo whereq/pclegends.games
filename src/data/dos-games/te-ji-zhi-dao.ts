@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
     {id: "hai-bao-tu-ji-dui", name: "海豹突击队", nameEn: "SEAL Team"},
     {id: "kuang-ye-xi-bu", name: "狂野西部", nameEn: "Wild West"},
     {id: "tai-kong-ji-hua", name: "太空计划"},
+    {id: "tornado-demo", name: "Tornado (demo)"},
     {id: "yu-mi-fei-ji-da-zhan-wai-xing-ren", name: "玉米飞机大战外星人", nameEn: "Corncob 3D"},
     {id: "1869-da-hang-hai", name: "1869大航海", nameEn: "1869"},
     {id: "chao-piao-qiang-qiang-gun", name: "钞票强强滚", nameEn: "Rags to Riches"},
-    {id: "du-li-che-sai", name: "独立车赛", nameEn: "Indianapolis 500: The Simulation"},
   ],
 };
 

@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "mo-ri-zhan-shen", name: "末日战神"},
     {id: "mo-tuo-che-yue-ye-sai", name: "摩托车越野赛", nameEn: "Action SuperCross"},
     {id: "mu-xue-zu-zhou", name: "墓穴诅咒", nameEn: "Curse of the Catacombs"},
+    {id: "orb-wars", name: "Orb Wars"},
     {id: "qi-huan-you-xi-san-he-yi", name: "奇幻游戏三合一"},
-    {id: "qian-zhao-hong-zha", name: "千兆轰炸", nameEn: "Epic"},
   ],
 };
 

@@ -162,9 +162,9 @@ const entry: AtlasEntry = {
     {id: "sha-qiu-mo-bao", name: "沙丘魔堡", nameEn: "Dune"},
     {id: "huan-xiang-kong-jian", name: "幻想空间", nameEn: "Leisure Suit Larry in the Land of the Lounge Lizards"},
     {id: "an-ying-zhi-li", name: "暗影之力", nameEn: "ShadowForce"},
+    {id: "chinese-chess", name: "Chinese Chess"},
     {id: "mo-shu-cai-qiu", name: "魔术彩球", nameEn: "X-ROCK"},
     {id: "mo-shu-fang-kuai", name: "魔术方块", nameEn: "Beyond"},
-    {id: "ou-zhou-nv-huang-pu-ke", name: "欧洲女皇扑克", nameEn: "Emile"},
   ],
 };
 

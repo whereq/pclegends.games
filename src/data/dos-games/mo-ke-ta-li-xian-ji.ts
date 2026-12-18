@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dang-mo-ping-yao-zhi", name: "荡魔平妖志", nameEn: "Wrath"},
-    {id: "huo-hu-mao-xian", name: "火狐冒险"},
-    {id: "jie-tou-di-xia-ge-dou", name: "街头地下格斗", nameEn: "Pit-Fighter"},
-    {id: "lei-she-tan-ke", name: "镭射坦克"},
+    {id: "light-cycle", name: "Light Cycle"},
+    {id: "mine", name: "Mine"},
+    {id: "minelayer", name: "Minelayer"},
+    {id: "mix-and-match", name: "Mix and Match"},
     {id: "mu-di-sang-shi", name: "墓地丧尸", nameEn: "Horror Zombies from the Crypt"},
-    {id: "pc-yuan-ren", name: "PC原人", nameEn: "Prehistorik"},
-    {id: "ren-zhe-long-jian-chuan-2", name: "忍者龙剑传2", nameEn: "Ninja Gaiden II: The Dark Sword of Chaos"},
-    {id: "ren-zhe-shen-gui-2-man-ha-dun-zhi-zhan", name: "忍者神龟2曼哈顿之战", nameEn: "Teenage Mutant Ninja Turtles II: The Manhattan Project"},
+    {id: "mustang", name: "Mustang"},
+    {id: "orion-odyssey", name: "Orion Odyssey"},
+    {id: "pachinco", name: "Pachinco"},
   ],
 };
 

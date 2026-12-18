@@ -167,8 +167,8 @@ const entry: AtlasEntry = {
     {id: "mo-ni-chui-diao", name: "模拟垂钓", nameEn: "Big Game Fishing"},
     {id: "mo-ni-ma-yi", name: "模拟蚂蚁", nameEn: "SimAnt"},
     {id: "na-cui-fei-xing-mi-shi-zi-liao-pian", name: "纳粹飞行秘史+资料片", nameEn: "B-17 Flying Fortress"},
+    {id: "sea-battle", name: "Sea Battle"},
     {id: "su-du-qiu", name: "速度球", nameEn: "Speedball"},
-    {id: "su-du-qiu-2", name: "速度球2", nameEn: "Speedball 2"},
   ],
 };
 

@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "chao-ji-san-jian-ke", name: "超级三剑客", nameEn: "Super Trio"},
-    {id: "da-zhuan-kuai-2", name: "打砖块2", nameEn: "Arkanoid II: Revenge of DoH"},
+    {id: "dunjax", name: "Dunjax"},
+    {id: "guzzle", name: "Guzzle"},
     {id: "he-jin-zhuang-bei", name: "合金装备", nameEn: "Metal Gear"},
     {id: "jie-tou-ba-wang-1", name: "街头霸王1", nameEn: "Street Fighter"},
     {id: "rs2", name: "RS2", nameEn: "RS2"},

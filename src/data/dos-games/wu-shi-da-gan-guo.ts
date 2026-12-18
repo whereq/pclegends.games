@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "song-shu-ao-si-ka", name: "松鼠奥斯卡", nameEn: "Oscar"},
-    {id: "tiao-tiao-tiao", name: "跳跳跳", nameEn: "Jump"},
+    {id: "vga-tron", name: "Vga-tron"},
     {id: "wang-hun-fu-chou", name: "亡魂复仇", nameEn: "Cadaver"},
     {id: "wei-xian-cong-lin", name: "危险丛林", nameEn: "Risky Woods"},
+    {id: "wildedit", name: "Wildedit"},
     {id: "zha-ke-yu-zhou-li-xian-ji", name: "扎克宇宙历险记", nameEn: "Cosmo's Cosmic Adventure"},
     {id: "zhi-hui-guan-ji-en-3", name: "指挥官基恩3", nameEn: "Commander Keen 3"},
     {id: "zhi-hui-guan-ji-en-5", name: "指挥官基恩5", nameEn: "Commander Keen 5"},

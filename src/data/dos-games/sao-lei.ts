@@ -158,10 +158,10 @@ const entry: AtlasEntry = {
     {id: "du-shen-zhi-zun-zhi-zhan", name: "赌神至尊之战"},
     {id: "heng-ban-e-luo-si-fang-kuai", name: "横版俄罗斯方块", nameEn: "SideTris"},
     {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
+    {id: "taso-130", name: "Taso 130"},
+    {id: "the-ultimate-virtuakeno", name: "The Ultimate VirtuaKENO"},
+    {id: "the-ultimate-virtualpoker-iii", name: "The Ultimate VirtualPOKER III"},
     {id: "wei-qi-da-zhan", name: "围棋大战"},
-    {id: "wei-qi-jing-hua", name: "围棋精华", nameEn: "Nemesis"},
-    {id: "zheng-zong-tai-wan-16-zhang-ma-jiang-2", name: "正宗台湾16张麻将2", nameEn: "Taiwan Mahjong 2"},
-    {id: "zhi-hui-dan-zhu", name: "智慧弹珠", nameEn: "Oxyd"},
   ],
 };
 

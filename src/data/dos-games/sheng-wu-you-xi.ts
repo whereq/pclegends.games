@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kong-long-yi-zhi-wen-da", name: "恐龙益智问答", nameEn: "Dinosaur Adventure 3D"},
-    {id: "mei-nv-zong-yi", name: "美女综艺"},
     {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
     {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
+    {id: "quote-tris", name: "Quote-Tris"},
+    {id: "school-mom", name: "School Mom"},
     {id: "shu-xue-da-zuo-zhan", name: "数学大作战", nameEn: "Mega Math"},
     {id: "si-chuan-sheng-3", name: "四川省3", nameEn: "Sichuan Province3"},
-    {id: "yi-bu-zhi-yao", name: "一步之遥", nameEn: "One Step Beyond"},
-    {id: "bai-zhan-shui-guan-gong", name: "百战水管工", nameEn: "Pipe Fight"},
+    {id: "tommy-s-clobby-klaberjass-card-game", name: "Tommy's Clobby Klaberjass Card Game"},
+    {id: "tommy-s-pitch", name: "Tommy's Pitch"},
   ],
 };
 

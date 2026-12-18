@@ -12,20 +12,20 @@
 
 /** How many games sit in each category. */
 export const DOS_GAMES_BY_CATEGORY: Record<string, number> = {
-  "action": 534,
-  "adventure": 252,
-  "puzzle": 198,
+  "action": 927,
+  "adventure": 297,
+  "puzzle": 398,
   "real-time-strategy": 51,
-  "role-playing": 329,
-  "simulation": 325,
-  "sports": 13,
-  "strategy": 276,
+  "role-playing": 342,
+  "simulation": 345,
+  "sports": 37,
+  "strategy": 324,
   "tactics": 73,
-  "text-adventure": 95,
+  "text-adventure": 99,
 };
 
 /** The size of the whole archive, in bytes. */
-export const DOS_GAMES_BYTES = 38127340107;
+export const DOS_GAMES_BYTES = 38351741053;
 
 /** How many games the archive holds. */
-export const DOS_GAMES_COUNT = 1898;
+export const DOS_GAMES_COUNT = 2602;

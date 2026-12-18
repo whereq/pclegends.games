@@ -154,7 +154,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yi-xing-ba-gong", name: "异形巴贡", nameEn: "Bargon Attack"},
+    {id: "noctis-ii", name: "Noctis II"},
     {id: "tu-ying-yi-an", name: "秃鹰疑案", nameEn: "The Case of the Cautious Condor"},
     {id: "yi-xing-shi-jian", name: "异形事件", nameEn: "Alien Incident"},
     {id: "zan-si-de-tong-ban", name: "赞斯的同伴", nameEn: "The Companions of Xanth"},

@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "na-cui-fei-xing-mi-shi-zi-liao-pian", name: "纳粹飞行秘史+资料片", nameEn: "B-17 Flying Fortress"},
     {id: "su-du-qiu", name: "速度球", nameEn: "Speedball"},
     {id: "su-du-qiu-2", name: "速度球2", nameEn: "Speedball 2"},
+    {id: "tank", name: "Tank"},
     {id: "wen-ming", name: "文明", nameEn: "Civilization"},
     {id: "zai-du-chu-ji", name: "再度出击", nameEn: "Strike II"},
     {id: "zhu-cheng-da-shi", name: "筑城大师", nameEn: "Castles"},

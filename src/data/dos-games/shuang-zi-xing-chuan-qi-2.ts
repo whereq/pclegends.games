@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "ren-mian-e", name: "人面蛾", nameEn: "Moth"},
     {id: "wu-jin-de-hei-an", name: "无尽的黑暗", nameEn: "The Last Half of Darkness"},
     {id: "xiao-chou-he-mi", name: "小丑荷米", nameEn: "Homey"},
-    {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
+    {id: "bajoran-mercenary-adventure", name: "Bajoran Mercenary Adventure"},
   ],
 };
 

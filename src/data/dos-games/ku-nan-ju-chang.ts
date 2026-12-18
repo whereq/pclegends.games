@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "ka-tong-kuai-da-sp", name: "卡通快打SP"},
     {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
     {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
-    {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
-    {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
+    {id: "mikrotietokone-visa", name: "Mikrotietokone Visa"},
+    {id: "risti-molla", name: "Risti Molla"},
   ],
 };
 

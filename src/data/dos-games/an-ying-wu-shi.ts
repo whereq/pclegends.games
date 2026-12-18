@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
     {id: "zuo-zhan-ji-tuan", name: "作战集团", nameEn: "Corporation"},
     {id: "zuan-di-xiao-jing-ling", name: "钻地小精灵"},
     {id: "shuang-jie-long", name: "双截龙", nameEn: "Double Dragon"},
+    {id: "arctic-adventure-2", name: "Arctic Adventure"},
     {id: "die-xing-shi-jie", name: "碟形世界", nameEn: "Discworld"},
     {id: "wu-jin-de-hei-an-2", name: "无尽的黑暗2", nameEn: "The Last Half of Darkness II"},
-    {id: "wu-jin-de-hei-an-3", name: "无尽的黑暗3", nameEn: "The Last Half of Darkness III"},
   ],
 };
 

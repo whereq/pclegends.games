@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tong-hua-xin-bian", name: "童话新编", nameEn: "Mixed-Up Fairy Tales"},
+    {id: "verse-quest", name: "Verse Quest"},
     {id: "wei-li-de-shu-jia", name: "威利的暑假"},
     {id: "xun-zhao-jing-yu-zuo", name: "寻找鲸鱼座", nameEn: "EcoQuest: The Search for Cetus"},
     {id: "yu-guo-de-kong-bu-zhi-wu-2", name: "雨果的恐怖之屋2", nameEn: "Hugo II, Whodunit?"},
     {id: "bao-li-bao-qi-qi-shi", name: "宝里宝气骑士", nameEn: "Eric the Unready"},
+    {id: "crystal-quest", name: "Crystal Quest"},
     {id: "fu-er-mo-sha", name: "福尔摩莎", nameEn: "Formosa in China"},
     {id: "gui-wu-mo-ying", name: "鬼屋魔影", nameEn: "Alone in the Dark"},
-    {id: "guo-wang-mi-shi-6-xi-wang-zhi-lv", name: "国王密使6希望之旅", nameEn: "King's Quest VI: Heir Today, Gone Tomorrow"},
   ],
 };
 

@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xiao-la-jiao-shi-kong-zhi-lv", name: "小辣椒时空之旅"},
     {id: "ye-zhi-wang-ling", name: "夜之亡灵", nameEn: "Dylan Dog"},
     {id: "zhen-hong-de-sha-yi", name: "真红的杀意"},
+    {id: "billy-the-kid", name: "Billy The Kid"},
     {id: "bo-wu-guan-jing-hun-ye", name: "博物馆惊魂夜", nameEn: "Museum Madness"},
     {id: "gui-wu-mo-ying-2", name: "鬼屋魔影2", nameEn: "Alone in the Dark 2"},
     {id: "kai-lan-di-ya-chuan-qi-2", name: "凯兰蒂亚传奇2", nameEn: "The Legend of Kyrandia 2: Hand of Fate"},
     {id: "kai-lan-di-ya-chuan-qi-3", name: "凯兰蒂亚传奇3", nameEn: "The Legend of Kyrandia 3: Malcolm's Revenge"},
-    {id: "lian-ai-shi-lian-chang", name: "恋爱试炼场", nameEn: "Love Laboratory"},
+    {id: "ken-s-labyrinth", name: "Ken's Labyrinth"},
   ],
 };
 

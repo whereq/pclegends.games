@@ -152,9 +152,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hong-lou-meng-zhi-shi-er-jin-chai", name: "红楼梦之十二金钗", nameEn: "Dream of the Red Chamber"},
-    {id: "mei-li-you-xi", name: "魅力游戏", nameEn: "Fascination"},
     {id: "shi-liu-zhang-ji-ma-jiang", name: "十六张姬麻将"},
+    {id: "adventure-in-humongous-cave", name: "Adventure In Humongous Cave"},
+    {id: "jacaranda-jim", name: "Jacaranda Jim"},
     {id: "3x3-zhi-yan", name: "3x3只眼", nameEn: "3x3 Eyes"},
     {id: "li-shou", name: "丽兽", nameEn: "Twin Road"},
     {id: "meng-jian-po", name: "梦见坡"},

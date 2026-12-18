@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
     {id: "quan-dou-shi", name: "拳斗士", nameEn: "Fistfight"},
     {id: "she-dou", name: "射豆"},
     {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
+    {id: "super-sales-acer", name: "Super Sales Acer"},
     {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
     {id: "tian-xia-wu-di", name: "天下无敌"},
-    {id: "tian-xuan-di-zhuan", name: "天旋地转", nameEn: "Descent"},
   ],
 };
 

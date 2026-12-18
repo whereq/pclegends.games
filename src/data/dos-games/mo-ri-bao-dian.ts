@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hei-ri-wei-ji-2", name: "黑日危机2", nameEn: "Dark Sun: Wake of the Ravager"},
+    {id: "larn", name: "Larn"},
     {id: "lu-ding-ji", name: "鹿鼎记", nameEn: "The Deer and the Cauldron"},
     {id: "mi-gong-luo-ge", name: "迷宫罗格", nameEn: "Forgotten Realms: Dungeon Hack"},
     {id: "ming-jie-huan-ji", name: "冥界幻姬", nameEn: "GHOST"},
     {id: "mo-wu-wang", name: "魔武王", nameEn: "Dark Knight Saga"},
     {id: "mo-yan-feng-yin", name: "魔眼封印", nameEn: "Seal"},
     {id: "mo-yu-chuan-qi-shi-te-ka-de-cai-bao-1-2", name: "魔域传奇:史特卡的财宝1.2"},
-    {id: "qi-lin-chuan-shuo", name: "麒麟传说", nameEn: "Kirin"},
+    {id: "moria", name: "Moria"},
   ],
 };
 

@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-guo", name: "中国", nameEn: "Everlasting Empire"},
-    {id: "zhong-guo-min-hang", name: "中国民航"},
-    {id: "zhong-guo-qiu-wang", name: "中国球王", nameEn: "Chinese king of soccer"},
+    {id: "action-supercross", name: "Action SuperCross"},
+    {id: "o-r-b-y", name: "O.r.b.y"},
+    {id: "battle-ground", name: "Battle Ground"},
     {id: "tai-hai-fang-wei-zhan", name: "台海防卫战"},
     {id: "cheng-ji-si-han", name: "成吉思汗", nameEn: "Genghis Khan"},
     {id: "xin-zhang-zhi-ye-wang", name: "信长之野望", nameEn: "Nobunaga's Ambition"},
