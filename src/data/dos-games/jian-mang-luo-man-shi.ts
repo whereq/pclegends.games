@@ -165,7 +165,7 @@ const entry: AtlasEntry = {
     {id: "qi-ying-xiong-wu-yu", name: "七英雄物语", nameEn: "Nanaei"},
     {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
     {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
-    {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
+    {id: "pruebas", name: "Pruebas"},
   ],
 };
 

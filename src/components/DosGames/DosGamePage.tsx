@@ -45,7 +45,7 @@ export default function DosGamePage({
   entry: AtlasEntry;
   entryZh?: AtlasEntry;
 }): React.JSX.Element {
-  const copy = useCopy();
+  const siteCopy = useCopy();
   const chinese = useIsChinese();
   const locale = useLocale();
 
@@ -63,6 +63,16 @@ export default function DosGamePage({
       facts: base.factsZh ?? base.facts ?? [],
     };
   }, [entry, entryZh, chinese]);
+
+  // A program's page shares a game's copy except where the wording is about
+  // playing (the A-DOS panel) or names the bundle a game's (the Chinese 游戏包).
+  const copy = React.useMemo(() => {
+    if (page.collection !== 'dos-software') {
+      return siteCopy;
+    }
+    const {ados, ...rest} = siteCopy.softwarePage;
+    return {...siteCopy, game: {...siteCopy.game, ...rest, ados: {...siteCopy.game.ados, ...ados}}};
+  }, [siteCopy, page.collection]);
 
   const names = gameNames(page.name, page.nameEn, chinese);
   const name = names.primary;

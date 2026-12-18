@@ -30,12 +30,12 @@ const entry: AtlasEntry = {
     {label: "Bundle", value: "85 files · 556 KB"},
   ],
   factsZh: [
-    {label: "开发", value: "游戏包中没有说明"},
+    {label: "开发", value: "软件包中没有说明"},
     {label: "发行", value: "2018"},
     {label: "类型", value: "Graphics · System & disk"},
     {label: "平台", value: "MS-DOS"},
     {label: "启动文件", value: "NEOPAINT.EXE"},
-    {label: "游戏包", value: "85 个文件 · 556 KB"},
+    {label: "软件包", value: "85 个文件 · 556 KB"},
   ],
   sections: [
     {
@@ -95,16 +95,16 @@ const entry: AtlasEntry = {
   ],
   sectionsZh: [
     {
-      title: "这是一款什么游戏",
+      title: "这是一款什么软件",
       blocks: [
-        {kind: "paragraph", text: "NeoPaint 是 WhereQ 归档中的一款 DOS 软件。 游戏包内的文件日期是 2018，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：85 个文件，556 KB，启动文件是 NEOPAINT.EXE。"},
+        {kind: "paragraph", text: "NeoPaint 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2018，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：85 个文件，556 KB，启动文件是 NEOPAINT.EXE。"},
         {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“NeoPaint 3.1 - A complete image editing/paint program for DOS! Includes powerful features and naturalistic tools (such as oil and water colors) usually found only in more costly apps. Resolutions up to 24-bit. Supports PCX, TIFF & BMP formats. SIA Awards runner-up, Ziff-Davis/PC Mag. s/w awards finalist 1994. Drivers for 300+ printers. Easy to use. Reqs: DOS 3.1+; 640K+; Hard disk; mouse; Herc.mono, EGA/VGA/SVGA graphics card & monitor.”档案馆注明的作者是 NeoSoft。"},
-        {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
+        {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
-      title: "下载游戏包",
+      title: "下载软件包",
       blocks: [
-        {kind: "paragraph", text: "游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
+        {kind: "paragraph", text: "软件包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
         {kind: "table", head: ["字段", "值"], rows: [
           ["文件", "NEOPAINT.zip"],
           ["大小", "569,692 字节（556 KB）"],
@@ -130,7 +130,7 @@ const entry: AtlasEntry = {
         {kind: "paragraph", text: "zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，也是最先该读的东西。"},
       ]},
     {
-      title: "游戏包里有什么",
+      title: "软件包里有什么",
       blocks: [
         {kind: "table", head: ["部分", "内容"], rows: [
           ["启动文件", "NEOPAINT.EXE"],
@@ -143,21 +143,21 @@ const entry: AtlasEntry = {
       title: "这些事实的来源",
       blocks: [
         {kind: "list", items: [
-          "游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
+          "软件包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
           "互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。",
           "原件，在 https://archive.org/download/msdos_shareware_neopaint/NEOPAINT.zip。",
         ]},
       ]},
   ],
   similar: [
-    {id: "picture-label", name: "Picture Label"},
-    {id: "image-gallery", name: "Image Gallery"},
-    {id: "dave-s-file-usage-graph-2", name: "Dave's File Usage Graph 2"},
+    {id: "starfield-stary-s-screen-savers", name: "Starfield - Stary's Screen Savers"},
+    {id: "pictview", name: "PictView"},
+    {id: "calc-5", name: "CALC (5)"},
     {id: "phantomscreen", name: "PhantomScreen"},
-    {id: "blaster-master", name: "Blaster Master"},
-    {id: "calliope-music-vision", name: "Calliope Music Vision"},
-    {id: "cd-box", name: "CD-Box"},
-    {id: "nohiss-digital-noise-reduction", name: "NOHISS: Digital Noise Reduction"},
+    {id: "metamorf", name: "METAMORF"},
+    {id: "microsoft-paintbrush", name: "Microsoft Paintbrush"},
+    {id: "the-cga-compatibility-tester", name: "The CGA Compatibility Tester"},
+    {id: "halo-paint-and-graph", name: "Halo Paint and Graph"},
   ],
 };
 

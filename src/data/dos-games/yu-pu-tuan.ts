@@ -156,9 +156,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "qi-ying-xiong-wu-yu", name: "七英雄物语", nameEn: "Nanaei"},
     {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
     {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
+    {id: "pruebas", name: "Pruebas"},
     {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
     {id: "long-qi-shi-4", name: "龙骑士4", nameEn: "Dragon Knight 4"},
     {id: "ba-nv-shen-wu-yu-2", name: "八女神物语2", nameEn: "EIGHT2"},

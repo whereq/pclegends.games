@@ -214,7 +214,7 @@ export default function DosGamesCatalogue({
           {groups.length === 0 && <p className={styles.empty}>{sectionCopy.empty}</p>}
 
           {groups.map((group) => (
-            <section className={styles.group} key={group.category.id}>
+            <section className={styles.group} key={group.category.id} id={group.category.id}>
               <div className={styles.groupHead}>
                 <h2 className={styles.groupTitle}>
                   <span className={styles.groupCode}>{group.category.code}</span>

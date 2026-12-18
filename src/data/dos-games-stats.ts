@@ -16,16 +16,16 @@ export const DOS_GAMES_BY_CATEGORY: Record<string, number> = {
   "adventure": 297,
   "puzzle": 398,
   "real-time-strategy": 51,
-  "role-playing": 342,
+  "role-playing": 343,
   "simulation": 345,
   "sports": 37,
   "strategy": 324,
   "tactics": 73,
-  "text-adventure": 99,
+  "text-adventure": 100,
 };
 
 /** The size of the whole archive, in bytes. */
-export const DOS_GAMES_BYTES = 38351741053;
+export const DOS_GAMES_BYTES = 38351803363;
 
 /** How many games the archive holds. */
-export const DOS_GAMES_COUNT = 2602;
+export const DOS_GAMES_COUNT = 2603;

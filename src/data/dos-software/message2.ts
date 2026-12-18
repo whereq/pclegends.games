@@ -30,12 +30,12 @@ const entry: AtlasEntry = {
     {label: "Bundle", value: "1 files · 38 KB"},
   ],
   factsZh: [
-    {label: "开发", value: "游戏包中没有说明"},
+    {label: "开发", value: "软件包中没有说明"},
     {label: "发行", value: "2000"},
     {label: "类型", value: "Utilities"},
     {label: "平台", value: "MS-DOS"},
     {label: "启动文件", value: "MESSAGE2.EXE"},
-    {label: "游戏包", value: "1 个文件 · 38 KB"},
+    {label: "软件包", value: "1 个文件 · 38 KB"},
   ],
   sections: [
     {
@@ -95,16 +95,16 @@ const entry: AtlasEntry = {
   ],
   sectionsZh: [
     {
-      title: "这是一款什么游戏",
+      title: "这是一款什么软件",
       blocks: [
-        {kind: "paragraph", text: "Message2 是 WhereQ 归档中的一款 DOS 软件。 游戏包内的文件日期是 2000，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：1 个文件，38 KB，启动文件是 MESSAGE2.EXE。"},
+        {kind: "paragraph", text: "Message2 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2000，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：1 个文件，38 KB，启动文件是 MESSAGE2.EXE。"},
         {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“A computer program that I sent my girlfriend in high school.”档案馆注明的作者是 Michael Fogleman。"},
-        {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
+        {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
-      title: "下载游戏包",
+      title: "下载软件包",
       blocks: [
-        {kind: "paragraph", text: "游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
+        {kind: "paragraph", text: "软件包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
         {kind: "table", head: ["字段", "值"], rows: [
           ["文件", "MSG.zip"],
           ["大小", "39,294 字节（38 KB）"],
@@ -130,7 +130,7 @@ const entry: AtlasEntry = {
         {kind: "paragraph", text: "zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，也是最先该读的东西。"},
       ]},
     {
-      title: "游戏包里有什么",
+      title: "软件包里有什么",
       blocks: [
         {kind: "table", head: ["部分", "内容"], rows: [
           ["启动文件", "MESSAGE2.EXE"],
@@ -143,21 +143,21 @@ const entry: AtlasEntry = {
       title: "这些事实的来源",
       blocks: [
         {kind: "list", items: [
-          "游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
+          "软件包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
           "互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。",
           "原件，在 https://archive.org/download/MESSAGE2.EXE/MSG.zip。",
         ]},
       ]},
   ],
   similar: [
-    {id: "mbnet-simulaattori", name: "MBnet Simulaattori"},
-    {id: "phase2", name: "Phase2"},
-    {id: "tieto-ohjelma", name: "Tieto-ohjelma"},
     {id: "freemacs", name: "Freemacs"},
-    {id: "asic", name: "Asic"},
-    {id: "infinite-fantasies", name: "Infinite Fantasies"},
-    {id: "lotto-prophet", name: "Lotto Prophet"},
-    {id: "pencil-and-paper-activity-maker", name: "Pencil and Paper Activity Maker"},
+    {id: "odyemu", name: "odyemu"},
+    {id: "compute-prime-factors-of-a-positive-32-bit-integer", name: "Compute prime factors of a positive 32-bit integer"},
+    {id: "integer-number-base-conversion-radix-2-8-10-16-dos-version", name: "Integer number base conversion, radix 2-8-10-16, DOS version"},
+    {id: "polynomial-decomposition-with-horner-s-scheme-english-version", name: "Polynomial decomposition with Horner's scheme (English version)"},
+    {id: "veelterm-en-afgeleide-schema-van-horner", name: "Veelterm en afgeleide (schema van Horner)"},
+    {id: "veeltermontbinding-met-het-schema-van-horner", name: "Veeltermontbinding met het schema van Horner"},
+    {id: "fill", name: "FILL"},
   ],
 };
 

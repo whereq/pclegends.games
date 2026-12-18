@@ -30,12 +30,12 @@ const entry: AtlasEntry = {
     {label: "Bundle", value: "12 files · 300 KB"},
   ],
   factsZh: [
-    {label: "开发", value: "游戏包中没有说明"},
+    {label: "开发", value: "软件包中没有说明"},
     {label: "发行", value: "1992"},
     {label: "类型", value: "Graphics"},
     {label: "平台", value: "MS-DOS"},
     {label: "启动文件", value: "GW.EXE"},
-    {label: "游戏包", value: "12 个文件 · 300 KB"},
+    {label: "软件包", value: "12 个文件 · 300 KB"},
   ],
   sections: [
     {
@@ -65,7 +65,7 @@ const entry: AtlasEntry = {
       title: "Set it up in WhereQ-DOSBox",
       blocks: [
         {kind: "paragraph", text: "The entry point is GW.EXE. Import the zip into WhereQ-DOSBox and press Play, and the app starts that program."},
-        {kind: "paragraph", text: "The bundle also ships a disk image (VIEW-ME.IMG) — a copy of the original floppy. If the game asks for a drive it cannot find, mount the image in the DOSBox prompt with IMGMOUNT D <file> and run it from D:."},
+        {kind: "paragraph", text: "The bundle also ships a disk image (VIEW-ME.IMG) — a copy of the original floppy. If the program asks for a drive it cannot find, mount the image in the DOSBox prompt with IMGMOUNT D <file> and run it from D:."},
         {kind: "paragraph", text: "This setup has not been played through on the emulator yet. If it does not work for you, write to whereq@gmail.com and say so — and what worked is worth writing down."},
       ]},
     {
@@ -97,16 +97,16 @@ const entry: AtlasEntry = {
   ],
   sectionsZh: [
     {
-      title: "这是一款什么游戏",
+      title: "这是一款什么软件",
       blocks: [
-        {kind: "paragraph", text: "Graphic Workshop 是 WhereQ 归档中的一款 DOS 软件。 游戏包内的文件日期是 1992，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：12 个文件，300 KB，启动文件是 GW.EXE。"},
+        {kind: "paragraph", text: "Graphic Workshop 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1992，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：12 个文件，300 KB，启动文件是 GW.EXE。"},
         {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。"},
-        {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
+        {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
-      title: "下载游戏包",
+      title: "下载软件包",
       blocks: [
-        {kind: "paragraph", text: "游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
+        {kind: "paragraph", text: "软件包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
         {kind: "table", head: ["字段", "值"], rows: [
           ["文件", "GW.zip"],
           ["大小", "307,300 字节（300 KB）"],
@@ -123,7 +123,7 @@ const entry: AtlasEntry = {
       title: "在 WhereQ-DOSBox 里运行",
       blocks: [
         {kind: "paragraph", text: "启动文件是 GW.EXE。把 zip 导入 WhereQ-DOSBox 并按下播放，应用就会启动这个程序。"},
-        {kind: "paragraph", text: "游戏包还附带一个磁盘镜像（VIEW-ME.IMG）——原始软盘的一份拷贝。如果游戏要求一个它找不到的驱动器，可以在 DOSBox 提示符下用 IMGMOUNT D <file> 挂载这个镜像，再从 D: 运行。"},
+        {kind: "paragraph", text: "软件包还附带一个磁盘镜像（VIEW-ME.IMG）——原始软盘的一份拷贝。如果程序要求一个它找不到的驱动器，可以在 DOSBox 提示符下用 IMGMOUNT D <file> 挂载这个镜像，再从 D: 运行。"},
         {kind: "paragraph", text: "这套运行方式还没有在模拟器上试过。如果在你那里不管用，写信到 whereq@gmail.com 说一声——而什么有效，值得写下来。"},
       ]},
     {
@@ -133,7 +133,7 @@ const entry: AtlasEntry = {
         {kind: "paragraph", text: "zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，也是最先该读的东西。"},
       ]},
     {
-      title: "游戏包里有什么",
+      title: "软件包里有什么",
       blocks: [
         {kind: "table", head: ["部分", "内容"], rows: [
           ["启动文件", "GW.EXE"],
@@ -147,7 +147,7 @@ const entry: AtlasEntry = {
       title: "这些事实的来源",
       blocks: [
         {kind: "list", items: [
-          "游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
+          "软件包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
           "互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。",
           "原件，在 https://archive.org/download/msdos_GW_shareware/GW.zip。",
         ]},

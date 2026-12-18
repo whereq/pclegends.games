@@ -30,12 +30,12 @@ const entry: AtlasEntry = {
     {label: "Bundle", value: "3 files · 42 KB"},
   ],
   factsZh: [
-    {label: "开发", value: "游戏包中没有说明"},
+    {label: "开发", value: "软件包中没有说明"},
     {label: "发行", value: "1997"},
     {label: "类型", value: "Utilities"},
     {label: "平台", value: "MS-DOS"},
     {label: "启动文件", value: "ALOITA.EXE"},
-    {label: "游戏包", value: "3 个文件 · 42 KB"},
+    {label: "软件包", value: "3 个文件 · 42 KB"},
   ],
   sections: [
     {
@@ -95,16 +95,16 @@ const entry: AtlasEntry = {
   ],
   sectionsZh: [
     {
-      title: "这是一款什么游戏",
+      title: "这是一款什么软件",
       blocks: [
-        {kind: "paragraph", text: "Tieto-ohjelma 是 WhereQ 归档中的一款 DOS 软件。 游戏包内的文件日期是 1997，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：3 个文件，42 KB，启动文件是 ALOITA.EXE。"},
+        {kind: "paragraph", text: "Tieto-ohjelma 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1997，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：3 个文件，42 KB，启动文件是 ALOITA.EXE。"},
         {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“TIETO-OHJELMA v 1.01 Tämä ohjelma kysyy sinulta Valtioita, ja Kaupunkeja. Tässä ohjelmassa kyllä tulee selville mitä tiedät maantiedosta. (C) Nekru software -1997”"},
-        {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
+        {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
-      title: "下载游戏包",
+      title: "下载软件包",
       blocks: [
-        {kind: "paragraph", text: "游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
+        {kind: "paragraph", text: "软件包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
         {kind: "table", head: ["字段", "值"], rows: [
           ["文件", "tieto_oh.zip"],
           ["大小", "42,848 字节（42 KB）"],
@@ -130,7 +130,7 @@ const entry: AtlasEntry = {
         {kind: "paragraph", text: "zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，也是最先该读的东西。"},
       ]},
     {
-      title: "游戏包里有什么",
+      title: "软件包里有什么",
       blocks: [
         {kind: "table", head: ["部分", "内容"], rows: [
           ["启动文件", "ALOITA.EXE"],
@@ -143,21 +143,21 @@ const entry: AtlasEntry = {
       title: "这些事实的来源",
       blocks: [
         {kind: "list", items: [
-          "游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
+          "软件包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
           "互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。",
           "原件，在 https://archive.org/download/msdos_tieto_oh_shareware/tieto_oh.zip。",
         ]},
       ]},
   ],
   similar: [
-    {id: "gallery", name: "Gallery"},
-    {id: "p-master-11", name: "P Master 11"},
+    {id: "wiskunde-programma-s-voor-het-vwo", name: "Wiskunde-programma's voor het VWO"},
+    {id: "ac-logo-wersja", name: "AC-LOGO wersja"},
     {id: "mbnet-simulaattori", name: "MBnet Simulaattori"},
     {id: "phase2", name: "Phase2"},
     {id: "freemacs", name: "Freemacs"},
-    {id: "message2", name: "Message2"},
-    {id: "asic", name: "Asic"},
-    {id: "infinite-fantasies", name: "Infinite Fantasies"},
+    {id: "odyemu", name: "odyemu"},
+    {id: "compute-prime-factors-of-a-positive-32-bit-integer", name: "Compute prime factors of a positive 32-bit integer"},
+    {id: "integer-number-base-conversion-radix-2-8-10-16-dos-version", name: "Integer number base conversion, radix 2-8-10-16, DOS version"},
   ],
 };
 

@@ -30,12 +30,12 @@ const entry: AtlasEntry = {
     {label: "Bundle", value: "9 files · 157 KB"},
   ],
   factsZh: [
-    {label: "开发", value: "游戏包中没有说明"},
+    {label: "开发", value: "软件包中没有说明"},
     {label: "发行", value: "1993"},
     {label: "类型", value: "Graphics · Editors & writing"},
     {label: "平台", value: "MS-DOS"},
     {label: "启动文件", value: "DW.EXE"},
-    {label: "游戏包", value: "9 个文件 · 157 KB"},
+    {label: "软件包", value: "9 个文件 · 157 KB"},
   ],
   sections: [
     {
@@ -95,16 +95,16 @@ const entry: AtlasEntry = {
   ],
   sectionsZh: [
     {
-      title: "这是一款什么游戏",
+      title: "这是一款什么软件",
       blocks: [
-        {kind: "paragraph", text: "Demo Workshop 是 WhereQ 归档中的一款 DOS 软件。 游戏包内的文件日期是 1993，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：9 个文件，157 KB，启动文件是 DW.EXE。"},
+        {kind: "paragraph", text: "Demo Workshop 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1993，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：9 个文件，157 KB，启动文件是 DW.EXE。"},
         {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Demo Workshop V1.1 - Demo & Tutorial Maker. Create standalone presentations using actual screens recorded (in motion) from DOS programs. Edit the recording with the DW presentation editor like editing a movie. Cut and resequence scenes, add pop-up menus & text windows. Special effects too! No programming required. Creates .EXE file as output. This release fixes bugs in V1.0. ASP Shareware from P2 Enterprises.”"},
-        {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
+        {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
-      title: "下载游戏包",
+      title: "下载软件包",
       blocks: [
-        {kind: "paragraph", text: "游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
+        {kind: "paragraph", text: "软件包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
         {kind: "table", head: ["字段", "值"], rows: [
           ["文件", "DWRK11.zip"],
           ["大小", "160,841 字节（157 KB）"],
@@ -130,7 +130,7 @@ const entry: AtlasEntry = {
         {kind: "paragraph", text: "zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，也是最先该读的东西。"},
       ]},
     {
-      title: "游戏包里有什么",
+      title: "软件包里有什么",
       blocks: [
         {kind: "table", head: ["部分", "内容"], rows: [
           ["启动文件", "DW.EXE"],
@@ -143,16 +143,16 @@ const entry: AtlasEntry = {
       title: "这些事实的来源",
       blocks: [
         {kind: "list", items: [
-          "游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
+          "软件包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
           "互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。",
           "原件，在 https://archive.org/download/msdos_DWRK11_shareware/DWRK11.zip。",
         ]},
       ]},
   ],
   similar: [
-    {id: "make-a-mess", name: "Make A Mess"},
-    {id: "vesa-test", name: "VESA Test"},
-    {id: "dazzle-ega-vga-super-kaleidoscope-screen-saver", name: "Dazzle Ega/vga Super-kaleidoscope Screen Saver"},
+    {id: "pc-paintbrush-5", name: "PC Paintbrush 5+"},
+    {id: "pc-paintbrush-plus", name: "PC Paintbrush Plus"},
+    {id: "pc-paintbrush-plus-2", name: "PC Paintbrush Plus"},
     {id: "icon-utilities", name: "Icon Utilities"},
     {id: "emsketcher", name: "Emsketcher"},
     {id: "magnipaint", name: "MagniPaint"},

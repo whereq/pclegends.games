@@ -713,6 +713,9 @@ SOFTWARE_CATEGORIES = [
      '数据库、通讯录、日历与收藏目录。', '#626567'),
     ('music', 'Music & sound', '音乐与声音', 'Trackers, MIDI players and sound tools.',
      '音乐编辑器、MIDI 播放器与声音工具。', '#D98880'),
+    ('communications', 'Communications', '通信与网络',
+     'Terminals, BBS and packet radio, web browsers, and the Morse code trainers of the ham shack.',
+     '终端程序、BBS 与分组无线电、网页浏览器，以及业余无线电爱好者的摩尔斯电码练习程序。', '#17A589'),
     ('programming', 'Programming', '编程', 'Compilers, languages, debuggers and disassemblers.',
      '编译器、编程语言、调试器与反汇编器。', '#2874A6'),
     ('demoscene', 'Demoscene', '演示场景', 'Demos and intros — real-time art from the demoscene.',
@@ -722,6 +725,31 @@ SOFTWARE_CATEGORIES = [
 
 # The software categories print by name in a page's "Type" fact, like the games' do.
 CATEGORY_LABELS = {**CATEGORY_LABELS, **{c[0]: c[1] for c in SOFTWARE_CATEGORIES}}
+
+# build_entry writes a game's page. A program's page says the same things,
+# but a few phrases name the thing a game: in Chinese the bundle is "游戏包"
+# and the first heading asks "这是一款什么游戏"; in both languages the setup
+# notes say a batch file "starts the game" and "if the game asks for a
+# drive". The archive's own descriptions are quotations and are never touched.
+SOFTWARE_WORDING = {
+    'en': [('then starts the game', 'then starts the program'),
+           ('If the game asks for a drive', 'If the program asks for a drive')],
+    'zh': [('这是一款什么游戏', '这是一款什么软件'), ('游戏包', '软件包'),
+           ('再启动游戏', '再启动程序'), ('如果游戏要求', '如果程序要求')],
+}
+
+
+def software_wording(value, lang):
+    if isinstance(value, str):
+        for game_words, software_words in SOFTWARE_WORDING[lang]:
+            value = value.replace(game_words, software_words)
+        return value
+    if isinstance(value, list):
+        return [software_wording(v, lang) for v in value]
+    if isinstance(value, dict):
+        return {k: software_wording(v, lang) for k, v in value.items()}
+    return value
+
 
 def ia_entry(item, slug, kind):
     """A page and an index row for one Internet Archive item, from its facts alone."""
@@ -789,6 +817,10 @@ def ia_entry(item, slug, kind):
     tag = initial_for(slug)
     accent = ACCENTS.get(tag, '#5D6D7E')
     entry = build_entry(game, meta, slug, tag, accent, item['types'], None, None, None)
+    if software:
+        for key in ('tagline', 'summary', 'facts', 'sections'):
+            entry[key] = software_wording(entry[key], 'en')
+            entry[key + 'Zh'] = software_wording(entry[key + 'Zh'], 'zh')
     year = item.get('yearFiles')
     row = {
         'id': slug,

@@ -64,6 +64,8 @@ USER_AGENT = 'pclegends-archive-collector/1.0'
 SOFTWARE_PREFIXES = {
     'Personal Finance', 'Diagnostics', 'Graphics', 'Disk Utility', 'Editor',
     'Shareware Utility', 'Music',
+    # the applications and text-editor libraries file their titles this way
+    'Text Editor', 'MS-DOS Application', 'MS-DOS', 'Programming Language', 'Emulation',
 }
 GAME_PREFIXES = {'Shareware Game'}
 PROGRAM_WORDS = (
@@ -121,8 +123,16 @@ SOFTWARE_PREFIX_CATEGORY = {
     'Educational': 'education',
     'Demo': 'demoscene',
     'Shareware Utility': 'utilities',
+    'Text Editor': 'editors',
 }
 SOFTWARE_CATEGORY_WORDS = [
+    # before education: a "Morse tutor" is a radio program first. Only words a
+    # radio or modem program would use; "e-mail me", "fax" and "internet" turn
+    # up in the notes of any program. COMMUNICATIONS_TITLE_WORDS adds the
+    # words that only count in the title.
+    ('communications', ('morse', ' cw ', 'ham radio', 'amateur radio', 'call sign', 'modem',
+                        'packet radio', 'packet terminal', ' tnc', 'telnet', 'procomm',
+                        'laplink', 'web browser', 'terminal emulator', 'terminal program')),
     ('demoscene', ('demoscene', 'demo group', 'intro', 'soundblaster demo', 'vga demo',
                    'demo party')),
     ('finance', ('finance', 'checkbook', 'budget', 'loan', 'mortgage', 'accounting', 'invoice',
@@ -141,6 +151,16 @@ SOFTWARE_CATEGORY_WORDS = [
                       'record', 'tracker')),
     ('programming', ('compiler', 'basic', 'pascal', 'assembler', 'programming', 'debugger',
                      'disassembler', 'language')),
+]
+
+# A category the title alone decides. A compiler's or a modem program's notes
+# mention sound, text, graphics and money; the title says what it is.
+TITLE_CATEGORIES = [
+    ('programming', ('turbo c ', 'turbo c+', 'turbo pascal', 'turbo assembler', 'qbasic', 'quickbasic',
+                     'gwbasic', 'visual basic', 'lua ', 'python', 'compiler', 'assembler',
+                     ' asm', 'ypsilax')),
+    ('communications', ('terminal', 'bbs', 'browser', 'lynx', ' cw', 'morse', 'procomm',
+                        'laplink')),
 ]
 
 _lock = threading.Lock()
@@ -207,6 +227,13 @@ def categorise(kind: str, title: str, description: str) -> list[str]:
     for category, keys in SOFTWARE_CATEGORY_WORDS:
         if category not in found and any(k in words for k in keys):
             found.append(category)
+    named = f' {title.lower()} '
+    for category, keys in TITLE_CATEGORIES:
+        if any(k in named for k in keys) or (category == 'communications' and category in found):
+            # The program does one thing: "sound", "text" and "introduction"
+            # in its notes do not make it a music program, an editor or a
+            # demo. A tutor or a trainer is education as well.
+            return [category] + (['education'] if 'education' in found else [])
     return found[:2] or ['utilities']
 
 
@@ -387,6 +414,24 @@ def entry_point(start: str, files: list[dict]):
     return None
 
 
+# Collections whose titles are "Name - what it does": the name is the part
+# before the dash. Only where it was true from the start — a collection
+# already published keeps its names, because a name is a page's URL.
+NAME_DASH_COLLECTIONS = {'softwarelibrary_msdos_apps'}
+
+
+def item_name(collection: str, item: dict) -> str:
+    """The page's name: a hand-set `name` in the manifest, else the cleaned title."""
+    if item.get('name'):
+        return item['name']
+    name = clean_title(item['title'])
+    if collection in NAME_DASH_COLLECTIONS and ' - ' in name:
+        head, tail = name.split(' - ', 1)
+        if len(tail.split()) >= 4 and len(head) >= 2:
+            name = head
+    return name
+
+
 def collect_facts(collection: str, out: str, workers: int) -> None:
     manifest = json.load(open(os.path.join(out, 'manifest.json'), encoding='utf-8'))
     path = os.path.join(out, 'facts.json')
@@ -405,9 +450,9 @@ def collect_facts(collection: str, out: str, workers: int) -> None:
             continue
         done[identifier].update({
             'kind': item['kind'],
-            'name': clean_title(item['title']),
+            'name': item_name(collection, item),
             'description': clean_description(item['description']),
-            'types': categorise(item['kind'], item['title'], item['description']),
+            'types': item.get('types') or categorise(item['kind'], item['title'], item['description']),
             'creator': item['creator'],
         })
     todo = [i for i in keep if i['identifier'] not in done]
@@ -427,9 +472,9 @@ def collect_facts(collection: str, out: str, workers: int) -> None:
             'identifier': item['identifier'],
             'collection': collection,
             'kind': item['kind'],
-            'name': clean_title(item['title']),
+            'name': item_name(collection, item),
             'description': clean_description(item['description']),
-            'types': categorise(item['kind'], item['title'], item['description']),
+            'types': item.get('types') or categorise(item['kind'], item['title'], item['description']),
             'creator': item['creator'],
             'start': item['start'],
             'entry': entry_point(item['start'], files),

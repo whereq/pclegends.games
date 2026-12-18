@@ -30,12 +30,12 @@ const entry: AtlasEntry = {
     {label: "Bundle", value: "4 files · 15 KB"},
   ],
   factsZh: [
-    {label: "开发", value: "游戏包中没有说明"},
+    {label: "开发", value: "软件包中没有说明"},
     {label: "发行", value: "1991"},
     {label: "类型", value: "Programming"},
     {label: "平台", value: "MS-DOS"},
     {label: "启动文件", value: "BOWLAVE.COM"},
-    {label: "游戏包", value: "4 个文件 · 15 KB"},
+    {label: "软件包", value: "4 个文件 · 15 KB"},
   ],
   sections: [
     {
@@ -96,16 +96,16 @@ const entry: AtlasEntry = {
   ],
   sectionsZh: [
     {
-      title: "这是一款什么游戏",
+      title: "这是一款什么软件",
       blocks: [
-        {kind: "paragraph", text: "Bowling Average 是 WhereQ 归档中的一款 DOS 软件。 游戏包内的文件日期是 1991，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：4 个文件，15 KB，启动文件是 BOWLAVE.COM。"},
+        {kind: "paragraph", text: "Bowling Average 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1991，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：4 个文件，15 KB，启动文件是 BOWLAVE.COM。"},
         {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Turbo Pascal Program That Keeps Track Of Your Bowling Average Week To Week And Also Gives Your High Game,average,series. Includes Source Code. V2.0.”"},
-        {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
+        {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
-      title: "下载游戏包",
+      title: "下载软件包",
       blocks: [
-        {kind: "paragraph", text: "游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
+        {kind: "paragraph", text: "软件包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
         {kind: "table", head: ["字段", "值"], rows: [
           ["文件", "BOWLAVE2.zip"],
           ["大小", "15,343 字节（15 KB）"],
@@ -132,7 +132,7 @@ const entry: AtlasEntry = {
         {kind: "paragraph", text: "zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，也是最先该读的东西。"},
       ]},
     {
-      title: "游戏包里有什么",
+      title: "软件包里有什么",
       blocks: [
         {kind: "table", head: ["部分", "内容"], rows: [
           ["启动文件", "BOWLAVE.COM"],
@@ -145,21 +145,21 @@ const entry: AtlasEntry = {
       title: "这些事实的来源",
       blocks: [
         {kind: "list", items: [
-          "游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
+          "软件包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
           "互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。",
           "原件，在 https://archive.org/download/msdos_BOWLAVE2_shareware/BOWLAVE2.zip。",
         ]},
       ]},
   ],
   similar: [
-    {id: "database-based-on-most-recent-medical-research", name: "Database, Based On Most Recent Medical Research"},
-    {id: "knife-collectors-database", name: "Knife Collectors Database"},
-    {id: "pro-football-edge", name: "Pro Football Edge"},
+    {id: "action-planner", name: "Action Planner"},
+    {id: "acd-another-change-directory", name: "ACD (Another change directory)"},
+    {id: "quickbasic", name: "QuickBASIC"},
     {id: "interactive-x86-disassembler", name: "Interactive X86 Disassembler"},
+    {id: "microsoft-visual-basic-1-0-professional-for-ms-dos", name: "Microsoft Visual Basic 1.0 Professional for MS-DOS"},
+    {id: "turbo-pascal-with-uve32", name: "Turbo Pascal with UVE32"},
     {id: "borland-pascal-mandelbrot", name: "Borland Pascal - Mandelbrot"},
-    {id: "borland-pascal-traffic-sim", name: "Borland Pascal - Traffic sim"},
-    {id: "coretest-v-2-92", name: "Coretest V.2.92"},
-    {id: "almanac-1991", name: "Almanac 1991"},
+    {id: "lua-1-0-online-demo-for-ms-dos", name: "Lua 1.0 Online Demo for MS-DOS"},
   ],
 };
 

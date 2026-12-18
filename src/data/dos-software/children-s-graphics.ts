@@ -30,12 +30,12 @@ const entry: AtlasEntry = {
     {label: "Bundle", value: "46 files · 181 KB"},
   ],
   factsZh: [
-    {label: "开发", value: "游戏包中没有说明"},
+    {label: "开发", value: "软件包中没有说明"},
     {label: "发行", value: "1992"},
     {label: "类型", value: "Graphics"},
     {label: "平台", value: "MS-DOS"},
     {label: "启动文件", value: "CG.EXE"},
-    {label: "游戏包", value: "46 个文件 · 181 KB"},
+    {label: "软件包", value: "46 个文件 · 181 KB"},
   ],
   sections: [
     {
@@ -95,16 +95,16 @@ const entry: AtlasEntry = {
   ],
   sectionsZh: [
     {
-      title: "这是一款什么游戏",
+      title: "这是一款什么软件",
       blocks: [
-        {kind: "paragraph", text: "Children's Graphics 是 WhereQ 归档中的一款 DOS 软件。 游戏包内的文件日期是 1992，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：46 个文件，181 KB，启动文件是 CG.EXE。"},
+        {kind: "paragraph", text: "Children's Graphics 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1992，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：46 个文件，181 KB，启动文件是 CG.EXE。"},
         {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Children's Graphics Ver. 4.0 and Dr. Motes' Colorbook Ver. 2.0. With this software you can use lines, circles, boxes, text, and macros to create pictures. You can also edit, save, paint and animate your drawings. Requires EGA, mouse and 640K RAM.”"},
-        {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
+        {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
-      title: "下载游戏包",
+      title: "下载软件包",
       blocks: [
-        {kind: "paragraph", text: "游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
+        {kind: "paragraph", text: "软件包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
         {kind: "table", head: ["字段", "值"], rows: [
           ["文件", "CG.zip"],
           ["大小", "184,943 字节（181 KB）"],
@@ -130,7 +130,7 @@ const entry: AtlasEntry = {
         {kind: "paragraph", text: "zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，也是最先该读的东西。"},
       ]},
     {
-      title: "游戏包里有什么",
+      title: "软件包里有什么",
       blocks: [
         {kind: "table", head: ["部分", "内容"], rows: [
           ["启动文件", "CG.EXE"],
@@ -143,15 +143,15 @@ const entry: AtlasEntry = {
       title: "这些事实的来源",
       blocks: [
         {kind: "list", items: [
-          "游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
+          "软件包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
           "互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。",
           "原件，在 https://archive.org/download/msdos_CG_shareware/CG.zip。",
         ]},
       ]},
   ],
   similar: [
-    {id: "george-bush-screen-saver", name: "George Bush Screen Saver"},
     {id: "makedemo", name: "MakeDemo"},
+    {id: "publisher-s-paintbrush", name: "Publisher's Paintbrush"},
     {id: "3d-5", name: "3D 5"},
     {id: "athabasca-university-micro-planetarium", name: "Athabasca University Micro Planetarium"},
     {id: "fractint", name: "Fractint"},

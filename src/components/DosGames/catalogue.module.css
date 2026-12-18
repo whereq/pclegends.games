@@ -228,6 +228,20 @@
 
 .group {
   margin-bottom: 48px;
+  /* A category link (/dos-software/#communications) lands the heading below
+     the sticky search bar, which is 190–265px tall on a desktop or a tablet
+     and about 400px on a phone, where the chips wrap. */
+  scroll-margin-top: 250px;
+}
+@media (max-width: 996px) {
+  .group {
+    scroll-margin-top: 280px;
+  }
+}
+@media (max-width: 600px) {
+  .group {
+    scroll-margin-top: 420px;
+  }
 }
 .groupHead {
   border-bottom: 2px solid var(--pcl-amber);

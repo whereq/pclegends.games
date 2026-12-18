@@ -30,12 +30,12 @@ const entry: AtlasEntry = {
     {label: "Bundle", value: "72 files · 280 KB"},
   ],
   factsZh: [
-    {label: "开发", value: "游戏包中没有说明"},
+    {label: "开发", value: "软件包中没有说明"},
     {label: "发行", value: "2015"},
     {label: "类型", value: "Finance · Editors & writing"},
     {label: "平台", value: "MS-DOS"},
     {label: "启动文件", value: "B.EXE"},
-    {label: "游戏包", value: "72 个文件 · 280 KB"},
+    {label: "软件包", value: "72 个文件 · 280 KB"},
   ],
   sections: [
     {
@@ -96,16 +96,16 @@ const entry: AtlasEntry = {
   ],
   sectionsZh: [
     {
-      title: "这是一款什么游戏",
+      title: "这是一款什么软件",
       blocks: [
-        {kind: "paragraph", text: "Boxer 是 WhereQ 归档中的一款 DOS 软件。 游戏包内的文件日期是 2015，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：72 个文件，280 KB，启动文件是 B.EXE。"},
+        {kind: "paragraph", text: "Boxer 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2015，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：72 个文件，280 KB，启动文件是 B.EXE。"},
         {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“BOXER Text Editor 5.0 - top rated editor! New: Color Syntax Highlighting for programs, scripts, etc. Displays reserved words, com- ments, constants in user-defined colors, Multi-level Redo, CUA-Compliant menus, pre- ferred file extensions, extension-specific configuration and 50+ other new features. Still: Undo, column marking, mouse, macros, WP, compilation, key reconfig, much more (ASP) Shareware $35-50 from David R. Hamel”"},
-        {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
+        {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
-      title: "下载游戏包",
+      title: "下载软件包",
       blocks: [
-        {kind: "paragraph", text: "游戏包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
+        {kind: "paragraph", text: "软件包就是生成该页的那个归档里的原件——同一个文件，逐字节相同。"},
         {kind: "table", head: ["字段", "值"], rows: [
           ["文件", "BOX500.zip"],
           ["大小", "286,713 字节（280 KB）"],
@@ -131,7 +131,7 @@ const entry: AtlasEntry = {
         {kind: "paragraph", text: "zip 里通常带着程序自己的说明——READ.ME、.DOC 或 .TXT。那是作者随程序附上的手册，也是最先该读的东西。"},
       ]},
     {
-      title: "游戏包里有什么",
+      title: "软件包里有什么",
       blocks: [
         {kind: "table", head: ["部分", "内容"], rows: [
           ["启动文件", "B.EXE"],
@@ -145,17 +145,17 @@ const entry: AtlasEntry = {
       title: "这些事实的来源",
       blocks: [
         {kind: "list", items: [
-          "游戏包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
+          "软件包本身——它的文件列表、文件日期，以及启动文件里的字符串。",
           "互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。",
           "原件，在 https://archive.org/download/msdos_BOX500_shareware/BOX500.zip。",
         ]},
       ]},
   ],
   similar: [
-    {id: "real-estate-program-explanations-and-qualification-section", name: "Real Estate program : Explanations And Qualification Section"},
-    {id: "realshare-market-analysis-program", name: "Realshare Market Analysis Program"},
-    {id: "tax-c-1-0-early-release-shareware-version", name: "Tax-c 1.0 (early Release Shareware Version)"},
-    {id: "turbo-check", name: "Turbo Check"},
+    {id: "psx", name: "PSX"},
+    {id: "filter", name: "Filter"},
+    {id: "archive-lister", name: "Archive Lister"},
+    {id: "change", name: "CHANGE"},
     {id: "simulated-stock-exchange-buy-sell", name: "Simulated Stock Exchange-buy/sell"},
     {id: "snotes", name: "Snotes"},
     {id: "mutual-fund-tracker", name: "Mutual Fund Tracker"},

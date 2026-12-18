@@ -110,6 +110,14 @@ export type SiteCopy = {
       button: string;
     };
   };
+  /**
+   * What a program's page says differently from a game's: the rest of
+   * `game` is shared. DosGamePage lays this over `game` when the page is in
+   * the software section.
+   */
+  softwarePage: Partial<Omit<SiteCopy['game'], 'ados' | 'support'>> & {
+    ados: Partial<SiteCopy['game']['ados']>;
+  };
   played: {
     title: string;
     description: string;
@@ -336,7 +344,7 @@ const en: SiteCopy = {
     eyebrow: 'The DOS software shelf',
     heading: 'Everything else that runs on DOS',
     lead: (programs) =>
-      `Not every DOS program was a game. The shelf holds ${programs} programs from the Internet Archive’s MS-DOS Shareware library — the disk tools, editors, checkbooks, paint programs and music trackers of the era. Every one has a page: the files inside, the year they were built, the command it starts with, and a download straight from the archive. A-DOS and WhereQ-DOSBox run them the same way they run the games.`,
+      `Not every DOS program was a game. The shelf holds ${programs} programs from three of the Internet Archive’s MS-DOS libraries — shareware, applications and text editors: the disk tools, editors, compilers, checkbooks, paint programs, terminals and music trackers of the era. Every one has a page: the files inside, the year they were built, the command it starts with, and a download straight from the archive. A-DOS and WhereQ-DOSBox run them the same way they run the games.`,
     tallyOne: 'program',
     tallyMany: 'programs',
     tallyCategories: (count) => ` in ${count} categor${count === 1 ? 'y' : 'ies'}`,
@@ -378,6 +386,14 @@ const en: SiteCopy = {
       button: '☕ Support the archive',
     },
   },
+  softwarePage: {
+    crtCaption: 'FIG. 1 — The way in, as the bundle’s shape implies it.',
+    ados: {
+      headerButton: 'Run it on Android',
+      kicker: 'Run it on a phone',
+      text: 'A-DOS runs DOS bundles like this one on an Android phone or tablet: download the zip, import it, press Play. The on-screen keyboard types what the program asks for, every button can be taught the keys it reads, and a save state freezes the whole machine. One purchase on Google Play, and every later update is included.',
+    },
+  },
   played: {
     title: 'Played through',
     description:
@@ -413,7 +429,7 @@ const en: SiteCopy = {
         paragraphs: [
           'Every bundle here is collected from the public archives that preserve DOS software. None of it is hosted by PC Legends: the download button on a page points straight at the external archive the page was generated from, so the file travels from that archive to you and never passes through this site. The SHA-256 printed on the page is that archive’s own checksum, so the copy you fetch can be checked against what the page describes rather than taken on trust.',
           'Those same archives are where the facts come from — the dates, the file list, the entry point and the category are read from what each collection already records, not guessed. The archives a game is drawn from may grow and change over time; a page always links at wherever its copy lives today, and says nothing about it beyond what that source does.',
-          'Two shelves make up the archive today. The first is the Chinese DOS collection gathered by [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) and served from dos-bin.zczc.cz — the games filed under their Chinese names. The second is the [Internet Archive’s MS-DOS Shareware library](https://archive.org/details/softwarelibrary_msdos_shareware): the games of the shareware era, made to be copied and passed on. Their pages are written from what the Internet Archive publishes about each one — its record, and its own listing of the files inside the zip — and the download goes straight to archive.org. The same library’s other programs, the disk tools, editors, checkbooks and paint programs, are on a shelf of their own: [DOS software](/dos-software/).',
+          'Two shelves make up the archive today. The first is the Chinese DOS collection gathered by [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) and served from dos-bin.zczc.cz — the games filed under their Chinese names. The second is the [Internet Archive’s MS-DOS Shareware library](https://archive.org/details/softwarelibrary_msdos_shareware): the games of the shareware era, made to be copied and passed on. Their pages are written from what the Internet Archive publishes about each one — its record, and its own listing of the files inside the zip — and the download goes straight to archive.org. The same library’s other programs, the disk tools, editors, checkbooks and paint programs, are on a shelf of their own: [DOS software](/dos-software/), together with the Internet Archive’s [MS-DOS applications](https://archive.org/details/softwarelibrary_msdos_apps) and [text editors](https://archive.org/details/softwarelibrary_msdos_texteditors) — the word processors, compilers, terminals and Morse code trainers. Only what runs on DOS itself is there: the programs that need Windows, and the operating systems themselves, are left out.',
         ],
       },
       {
@@ -720,6 +736,22 @@ const en: SiteCopy = {
     lead:
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
+      {
+        date: '2026-12-18',
+        dateLabel: '18 Dec 2026',
+        title: 'The software shelf doubles: 396 more programs, and a Communications category',
+        body:
+          'The DOS software shelf now holds 784 programs. The new 396 come from two more of the Internet Archive’s libraries — MS-DOS applications and text editors — and they are the big names as well as the small ones: Microsoft Word 5.5, WordPerfect, Quicken, Turbo C, Turbo Pascal, QBasic, Procomm Plus, the Lynx and Arachne web browsers, PC Paintbrush, XTree, UCDOS and forty-two text editors. A new category, Communications, holds the terminals, the BBS and packet-radio programs, the browsers and the sixty-odd Morse code trainers of the ham shack. Every item was read before it went in: the programs that need Windows, the operating systems themselves and the movie trailers are left out, and only what runs on DOS is on the shelf. One QBasic adventure, Pruebas, joins the games.',
+        link: {label: 'Open the Communications shelf', href: '/dos-software/#communications'},
+      },
+      {
+        date: '2026-12-17',
+        dateLabel: '17 Dec 2026',
+        title: 'A program’s page no longer calls it a game',
+        body:
+          'The pages on the DOS software shelf were written with a game’s words in a few places, and most of them in Chinese: the bundle was a 游戏包, a game bundle, the first heading asked what kind of game this was, the A-DOS panel offered to play it, and the list at the foot was of similar games. A program’s page now says program and software wherever a game’s says game, in both languages — the button reads Run it on Android, and the list is of similar software. The archive’s own descriptions are quoted as they are.',
+        link: {label: 'See Fractint’s page', href: '/dos-software/fractint/'},
+      },
       {
         date: '2026-12-17',
         dateLabel: '17 Dec 2026',
@@ -1094,7 +1126,7 @@ const zhCN: SiteCopy = {
     eyebrow: 'DOS 软件架',
     heading: '其他能在 DOS 上运行的一切',
     lead: (programs) =>
-      `并不是每个 DOS 程序都是游戏。这一架收了 ${programs} 款来自互联网档案馆 MS-DOS 共享软件库的程序——那个年代的磁盘工具、编辑器、记账软件、绘图程序和音乐编辑器。每一款都有自己的页面：里面有哪些文件、它们是哪一年构建的、用哪条命令启动，以及直接从档案馆下载的链接。A-DOS 和 WhereQ-DOSBox 运行它们的方式，和运行游戏一样。`,
+      `并不是每个 DOS 程序都是游戏。这一架收了 ${programs} 款程序，来自互联网档案馆的三个 MS-DOS 库——共享软件、应用程序和文本编辑器：那个年代的磁盘工具、编辑器、编译器、记账软件、绘图程序、终端程序和音乐编辑器。每一款都有自己的页面：里面有哪些文件、它们是哪一年构建的、用哪条命令启动，以及直接从档案馆下载的链接。A-DOS 和 WhereQ-DOSBox 运行它们的方式，和运行游戏一样。`,
     tallyOne: '款程序',
     tallyMany: '款程序',
     tallyCategories: (count) => `，共 ${count} 个分类`,
@@ -1136,6 +1168,18 @@ const zhCN: SiteCopy = {
       button: '☕ 支持本站',
     },
   },
+  softwarePage: {
+    download: '下载软件包',
+    related: '同类软件',
+    bundle: '软件包',
+    crtCaption: '图 1 —— 运行程序的路径，由软件包自身的结构推断而来。',
+    ados: {
+      headerButton: '在 Android 上运行',
+      kicker: '在手机上运行',
+      title: (name) => `在 Android 上运行${name}`,
+      text: 'A-DOS 能在 Android 手机或平板上运行像这样的 DOS 软件包：下载 zip，导入，按 Play。屏幕键盘可以输入程序要的内容，每个按键都能改成程序真正读的键，存档状态能把整台机器冻结下来。在 Google Play 上一次购买，以后的每次更新都包含在内。',
+    },
+  },
   played: {
     title: '已通关',
     description:
@@ -1171,7 +1215,7 @@ const zhCN: SiteCopy = {
         paragraphs: [
           '这里的每一个游戏包，都收集自那些保存着 DOS 软件的公共归档。它们都不由 PC Legends 托管：页面上的下载按钮直接指向生成该页的那个外部归档，文件是从那个归档直接传到你这里，从不经过本站。页面印出的 SHA-256 是那个归档自己的校验和，因此你取到的副本可以与页面所述相核对，而不必被凭空信任。',
           '这些事实也同样来自那些归档——日期、文件清单、入口文件和分类，都是从每个归档已经记录的内容里读出来的，而不是猜测。一款游戏所取自的归档，可能会随时间增长或变化；页面始终链接到它的副本如今所在之处，对它的陈述不会超出那个来源本身所说的范围。',
-          '如今这个归档由两部分组成。第一部分是 [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) 收集、由 dos-bin.zczc.cz 提供下载的中文 DOS 游戏合集——这些游戏以中文名归档。第二部分是[互联网档案馆的 MS-DOS 共享软件库](https://archive.org/details/softwarelibrary_msdos_shareware)：共享软件时代的游戏，当年就允许自由复制、传给别人；它们的页面根据互联网档案馆对每一款公开的信息写成——它的条目记录，以及档案馆自己对 zip 内文件的清单——下载则直接指向 archive.org。同一个库里的其他程序，磁盘工具、编辑器、记账软件和绘图程序，放在另一架上：[DOS 软件](/dos-software/)。',
+          '如今这个归档由两部分组成。第一部分是 [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) 收集、由 dos-bin.zczc.cz 提供下载的中文 DOS 游戏合集——这些游戏以中文名归档。第二部分是[互联网档案馆的 MS-DOS 共享软件库](https://archive.org/details/softwarelibrary_msdos_shareware)：共享软件时代的游戏，当年就允许自由复制、传给别人；它们的页面根据互联网档案馆对每一款公开的信息写成——它的条目记录，以及档案馆自己对 zip 内文件的清单——下载则直接指向 archive.org。同一个库里的其他程序，磁盘工具、编辑器、记账软件和绘图程序，放在另一架上：[DOS 软件](/dos-software/)，和互联网档案馆的 [MS-DOS 应用程序库](https://archive.org/details/softwarelibrary_msdos_apps)、[文本编辑器库](https://archive.org/details/softwarelibrary_msdos_texteditors)放在一起——文字处理器、编译器、终端程序和摩尔斯电码练习程序。只收直接在 DOS 上运行的程序：需要 Windows 的程序，以及操作系统本身，都没有收。',
         ],
       },
       {
@@ -1478,6 +1522,22 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-18',
+        dateLabel: '2026年12月18日',
+        title: '软件架翻了一倍：又添 396 个程序，以及新的「通信与网络」分类',
+        body:
+          'DOS 软件架现在有 784 个程序。新增的 396 个来自互联网档案馆的另外两个库——MS-DOS 应用程序和文本编辑器——大名鼎鼎的和默默无闻的都有：Microsoft Word 5.5、WordPerfect、Quicken、Turbo C、Turbo Pascal、QBasic、Procomm Plus、Lynx 和 Arachne 网页浏览器、PC Paintbrush、XTree、UCDOS（希望汉字系统），还有四十二个文本编辑器。新开的「通信与网络」分类，收的是终端程序、BBS 和分组无线电程序、浏览器，以及业余无线电爱好者的六十来个摩尔斯电码练习程序。每一项在收进来之前都看过一遍：需要 Windows 的程序、操作系统本身和电影预告片都没有收，架上只有直接在 DOS 上运行的东西。另外有一款 QBasic 写的冒险游戏 Pruebas 加入了游戏目录。',
+        link: {label: '打开「通信与网络」', href: '/dos-software/#communications'},
+      },
+      {
+        date: '2026-12-17',
+        dateLabel: '2026年12月17日',
+        title: '软件页面不再把程序叫作游戏',
+        body:
+          'DOS 软件架上的页面，有几处沿用了游戏页面的说法，中文里尤其明显：压缩包叫「游戏包」，第一节的标题问「这是一款什么游戏」，A-DOS 那一栏说「在 Android 上玩」，页面底部列的是「同类游戏」。现在程序的页面在这些地方都改成了程序和软件的说法，中英文都一样——按钮写的是「在 Android 上运行」，底部是「同类软件」。档案馆自己的介绍照原文引用，不做改动。',
+        link: {label: '看看 Fractint 的页面', href: '/dos-software/fractint/'},
+      },
       {
         date: '2026-12-17',
         dateLabel: '2026年12月17日',

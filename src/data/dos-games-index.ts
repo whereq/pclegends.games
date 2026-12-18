@@ -33926,6 +33926,18 @@ export const DOS_GAMES_INDEX: DosGameIndexEntry[] = [
     page: "/dos-games/zorlim-s-arcade-volleyball/",
   },
   {
+    id: "pruebas",
+    name: "Pruebas",
+    year: "2005",
+    size: 62310,
+    files: 3,
+    entry: "PRUEBAS.exe",
+    tag: "p",
+    types: ["text-adventure", "role-playing"],
+    url: "https://archive.org/download/pruebas_spanish/pruebas_spanish.zip",
+    page: "/dos-games/pruebas/",
+  },
+  {
     id: "lunchtime-of-the-damned-reality-on-the-norm-1",
     name: "Lunchtime of the Damned - Reality On The Norm 1",
     year: "2001",

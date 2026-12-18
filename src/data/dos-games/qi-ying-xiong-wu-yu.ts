@@ -164,8 +164,8 @@ const entry: AtlasEntry = {
     {id: "jian-mang-luo-man-shi", name: "剑芒罗曼史", nameEn: "The Last Crusader"},
     {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
     {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
+    {id: "pruebas", name: "Pruebas"},
     {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
-    {id: "yu-pu-tuan", name: "玉蒲团"},
   ],
 };
 
