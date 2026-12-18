@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Super Morse is a DOS program in the WhereQ archive. The bundle's own files are dated 2022, which is when this copy was built. The copy is the program as it was distributed: 47 files, 176 KB, and an entry point of SM.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Super Morse is the original comprehensive Morse Code training program for the PC. Super Morse permits the user to learn the Morse characters in a very orderly way using several different methods, including one unique to Super Morse; build speed with special exercises; enhance existing operating skills with even advanced exercises; measure progress with a testing feature; and even operate via radio or telephone modem. Super Morse permits the user to change speeds and other parameters on the fly, use standard spacing or Farnsworth methods, and insert interference to simulate an actual radio …” The archive credits it to Lee Murrah."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “Super Morse is the original comprehensive Morse Code training program for the PC. Super Morse permits the user to learn the Morse characters in a very orderly way using several different methods, including one unique to Super Morse; build speed with special exercises; enhance existing operating skills with even advanced exercises; measure progress with a testing feature; and even operate via radio or telephone modem. Super Morse permits the user to change speeds and other parameters on the fly, use standard spacing or Farnsworth methods, and insert interference to simulate an actual radio …” The archive credits it to Lee Murrah."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Super Morse 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2022，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：47 个文件，176 KB，启动文件是 SM.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Super Morse is the original comprehensive Morse Code training program for the PC. Super Morse permits the user to learn the Morse characters in a very orderly way using several different methods, including one unique to Super Morse; build speed with special exercises; enhance existing operating skills with even advanced exercises; measure progress with a testing feature; and even operate via radio or telephone modem. Super Morse permits the user to change speeds and other parameters on the fly, use standard spacing or Farnsworth methods, and insert interference to simulate an actual radio …”档案馆注明的作者是 Lee Murrah。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“Super Morse is the original comprehensive Morse Code training program for the PC. Super Morse permits the user to learn the Morse characters in a very orderly way using several different methods, including one unique to Super Morse; build speed with special exercises; enhance existing operating skills with even advanced exercises; measure progress with a testing feature; and even operate via radio or telephone modem. Super Morse permits the user to change speeds and other parameters on the fly, use standard spacing or Farnsworth methods, and insert interference to simulate an actual radio …”档案馆注明的作者是 Lee Murrah。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "morse-code-training-program-teaching-machine", name: "Morse Code Training Program (Teaching Machine)"},
     {id: "morsequiz", name: "MorseQuiz"},
     {id: "smiley-intro", name: "Smiley Intro"},
-    {id: "crystal-demo-ii", name: "Crystal Demo II"},
-    {id: "stellar-nights-demo", name: "Stellar Nights Demo"},
-    {id: "shadowlands-bbs-intro", name: "Shadowlands BBS Intro"},
+    {id: "sierra-christmas-card-1986-a-computer-christmas", name: "Sierra Christmas Card 1986: A Computer Christmas"},
+    {id: "sierra-christmas-card-1988", name: "Sierra Christmas Card 1988"},
+    {id: "sierra-christmas-card-1992", name: "Sierra Christmas Card 1992"},
   ],
 };
 

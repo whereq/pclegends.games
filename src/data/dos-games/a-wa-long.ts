@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
     {id: "a-er-bi-en", name: "阿尔比恩", nameEn: "Albion"},
     {id: "a-ka-ni-ya-zhi-di-xing-hen", name: "阿卡尼亚之地星痕", nameEn: "Realms of Arkania: Star Trail"},
     {id: "a-lei-sha-bing-feng-shi-jie", name: "阿蕾莎冰封世界", nameEn: "Aleshar: The World of Ice"},
+    {id: "angband", name: "Angband"},
     {id: "bai-yin-ta-li-si-man-chuan-qi", name: "白银塔里斯曼传奇", nameEn: "Legend of the Silver Talisman"},
+    {id: "barbarian", name: "Barbarian"},
     {id: "bing-cheng-chuan-qi-3", name: "冰城传奇3", nameEn: "The Bard's Tale III: Thief of Fate"},
-    {id: "bo-shi-dun-shou-wei-zhe", name: "波士顿守卫者"},
-    {id: "chuan-shuo-ji-yuan-hei-an-zhi-wu", name: "传说纪元黑暗之屋"},
   ],
 };
 

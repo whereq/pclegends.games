@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "sha-ke-lang", name: "沙克狼", nameEn: "Shakii the Wolf"},
-    {id: "sha-lu-ji-qi", name: "杀戮机器", nameEn: "Amok"},
     {id: "sha-sheng-yi-xing", name: "杀生异形", nameEn: "Xenophage"},
+    {id: "shadow-knights", name: "Shadow Knights"},
     {id: "sheng-dan-can-sha", name: "圣诞残杀", nameEn: "Xmas Carnage"},
+    {id: "sherlock-holmes-the-case-of-the-serrated-scalpel", name: "Sherlock Holmes - The Case of the Serrated Scalpel"},
     {id: "shi-kong-sha-lu", name: "时空杀戮", nameEn: "TimeSlaughter"},
     {id: "shi-kong-you-xia", name: "时空游侠", nameEn: "Time Commando"},
     {id: "shi-luo-de-wei-jing-ren-2", name: "失落的维京人2", nameEn: "The Lost Vikings 2"},

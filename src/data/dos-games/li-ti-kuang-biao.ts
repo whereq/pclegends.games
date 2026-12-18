@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "lian-yu-fei-xing", name: "炼狱飞行", nameEn: "Inferno"},
     {id: "lu-fu-de-mi-mi-wu-qi", name: "卢夫的秘密武器", nameEn: "Secret Weapons of the Luftwaffe"},
     {id: "man-lian-chuan-qi", name: "曼联传奇", nameEn: "Manchester United: The Double"},
-    {id: "mei-gui-qi-shi", name: "玫瑰骑士", nameEn: "Rose Knight"},
+    {id: "mechwarrior", name: "MechWarrior"},
   ],
 };
 

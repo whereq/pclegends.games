@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hou-dao-xiao-ying-xiong-2", name: "猴岛小英雄2", nameEn: "Monkey Island 2"},
+    {id: "the-varginha-incident", name: "The Varginha Incident"},
     {id: "wei-en-de-yu-yan", name: "韦恩的预言", nameEn: "Ween: The Prophecy"},
     {id: "yi-gong-de-jia-qi", name: "伊贡的假期", nameEn: "Igor: Objective Uikokahonia"},
     {id: "yu-zhou-chuan-qi-7", name: "宇宙传奇7", nameEn: "Space Quest V"},

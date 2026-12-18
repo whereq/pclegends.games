@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "di-yu-ye-feng-kuang", name: "地狱也疯狂"},
-    {id: "du-shen-zhi-zun-zhi-zhan", name: "赌神至尊之战"},
-    {id: "heng-ban-e-luo-si-fang-kuai", name: "横版俄罗斯方块", nameEn: "SideTris"},
     {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
+    {id: "ihmepokeri", name: "Ihmepokeri"},
+    {id: "miniwar", name: "Miniwar"},
+    {id: "ristimolla-professional", name: "Ristimolla Professional"},
+    {id: "taso", name: "Taso"},
     {id: "taso-130", name: "Taso 130"},
     {id: "the-ultimate-virtuakeno", name: "The Ultimate VirtuaKENO"},
     {id: "the-ultimate-virtualpoker-iii", name: "The Ultimate VirtualPOKER III"},
-    {id: "wei-qi-da-zhan", name: "围棋大战"},
   ],
 };
 

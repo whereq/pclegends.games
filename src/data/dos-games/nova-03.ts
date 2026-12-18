@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mosaix", name: "Mosaix"},
     {id: "muehle", name: "Muehle"},
     {id: "mug", name: "Mug"},
+    {id: "muksu", name: "Muksu"},
     {id: "mx7-2", name: "MX7"},
     {id: "nukem", name: "Nukem"},
     {id: "oktavian", name: "Oktavian"},
     {id: "omega", name: "Omega"},
-    {id: "osmosis-2", name: "Osmosis"},
+    {id: "omena-olttu", name: "Omena Olttu"},
   ],
 };
 

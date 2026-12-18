@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "sanguo-yingjie-zhuan", name: "三国志英杰传", nameEn: "Romance of the Three Kingdoms Heroic Legend"},
     {id: "tai-ge-li-zhi-chuan", name: "太阁立志传", nameEn: "Taikō Risshiden"},
     {id: "yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi", name: "炎龙骑士团II‧黄金城之谜", nameEn: "Flame Dragon 2: Legend of Golden Castle"},
-    {id: "chuang-shi-ji-wai-zhuan-2-huo-xing-zhi-lv", name: "创世纪外传2火星之旅", nameEn: "Worlds of Ultima: Martian Dreams"},
+    {id: "2400-ad", name: "2400 AD"},
   ],
 };
 

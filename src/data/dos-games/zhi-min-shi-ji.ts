@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bugs-alive", name: "Bugs Alive"},
-    {id: "one-arm-bandit", name: "One Arm Bandit"},
-    {id: "plague", name: "Plague"},
+    {id: "ultimate-virtuapoker", name: "Ultimate VirtuaPoker"},
+    {id: "virtua-potti-ii", name: "Virtua Potti II"},
+    {id: "cyrus", name: "Cyrus"},
     {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
     {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},
     {id: "b17-fei-xing-bao-lei", name: "B17飞行堡垒", nameEn: "B-17 Flying Fortress"},

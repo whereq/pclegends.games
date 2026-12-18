@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "commander-keen-xmas-2010", name: "Commander Keen Xmas 2010"},
-    {id: "the-3d-kit-game", name: "The 3D Kit Game"},
+    {id: "blackthorne", name: "Blackthorne"},
+    {id: "manic-mansion", name: "Manic Mansion"},
     {id: "3d-cyberblaster", name: "3D CyberBlaster"},
     {id: "alien-rampage", name: "Alien Rampage"},
     {id: "betrayal-at-krondor-demo", name: "Betrayal at Krondor (demo)"},

@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "axoru", name: "AxorU"},
-    {id: "robomaze-ii", name: "RoboMaze II"},
     {id: "wan-pi-xiao-jing-ling", name: "顽皮小精灵", nameEn: "Gobliiins"},
+    {id: "dyna-blaster-bomberman", name: "Dyna Blaster (Bomberman)"},
+    {id: "la-abad-a-del-crimen", name: "La Abadía del Crimen"},
     {id: "wan-pi-xiao-jing-ling-2", name: "顽皮小精灵2", nameEn: "Gobliins 2"},
     {id: "bei-lian-hu-sha-ren-shi-jian", name: "悲恋湖杀人事件", nameEn: "Sad Lake"},
     {id: "wan-pi-xiao-jing-ling-3", name: "顽皮小精灵3", nameEn: "Goblins 3"},
-    {id: "sha-qiu-mo-bao-guang-die-ban", name: "沙丘魔堡光碟版", nameEn: "Dune"},
-    {id: "rong-yao-zhi-lu-2", name: "荣耀之路2", nameEn: "Quest for Glory II: Trial by Fire"},
+    {id: "3-skulls-of-the-toltecs", name: "3 Skulls of the Toltecs"},
+    {id: "adventures-in-math", name: "Adventures in Math"},
   ],
 };
 

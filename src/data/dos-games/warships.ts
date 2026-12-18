@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "san-guo-yan-yi", name: "三国演义", nameEn: "The Rising Dynasty"},
     {id: "ships", name: "Ships"},
     {id: "slime", name: "Slime"},
     {id: "taktix", name: "Taktix"},
+    {id: "the-castle-linna", name: "The Castle / Linna"},
     {id: "zhan-dou-xing-dong", name: "战斗行动", nameEn: "Operation Combat"},
     {id: "bao-lei-fang-wei-zhan-ling-guo-zhan-yi", name: "堡垒防卫战/领国战役"},
     {id: "chao-ji-da-zhan-lve", name: "超级大战略", nameEn: "Super Great Strategy"},

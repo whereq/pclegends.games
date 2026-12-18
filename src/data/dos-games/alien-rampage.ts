@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-ji-zhan-shi", name: "终极战士", nameEn: "Mars 3D"},
-    {id: "commander-keen-xmas-2010", name: "Commander Keen Xmas 2010"},
-    {id: "the-3d-kit-game", name: "The 3D Kit Game"},
+    {id: "zoo-keeper", name: "Zoo Keeper"},
+    {id: "blackthorne", name: "Blackthorne"},
+    {id: "manic-mansion", name: "Manic Mansion"},
     {id: "3d-cyberblaster", name: "3D CyberBlaster"},
     {id: "bert-s-african-animals", name: "Bert's African Animals"},
     {id: "betrayal-at-krondor-demo", name: "Betrayal at Krondor (demo)"},

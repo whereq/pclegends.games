@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "valgus-2", name: "Valgus^2"},
     {id: "vga-solitaire", name: "VGA Solitaire"},
     {id: "wilf", name: "Wilf"},
-    {id: "xword", name: "Xword"},
+    {id: "word-munchers", name: "Word Munchers"},
   ],
 };
 

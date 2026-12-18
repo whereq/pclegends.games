@@ -159,8 +159,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hu-xiao-sai-che", name: "呼啸赛车"},
     {id: "yin-he-fei-jiang-1", name: "银河飞将1", nameEn: "Wing Commander"},
+    {id: "galaga-94", name: "Galaga 94"},
     {id: "gan-guan-zu-qiu", name: "感官足球", nameEn: "Sensible Soccer"},
     {id: "hu-xiao-la-li-sai", name: "呼啸拉力赛"},
     {id: "yao-sai", name: "要塞", nameEn: "Stronghold"},

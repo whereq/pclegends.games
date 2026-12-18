@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kosynka-2", name: "Kosynka"},
+    {id: "lameduke", name: "LameDuke"},
     {id: "lan-chong-da-zhan", name: "懒虫大战", nameEn: "H.U.R.L."},
     {id: "leaper", name: "Leaper"},
     {id: "lei-dian", name: "雷电", nameEn: "Raiden"},

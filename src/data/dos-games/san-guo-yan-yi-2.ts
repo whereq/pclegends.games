@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-fa-fu-ji", name: "魔法伏击", nameEn: "Ambush at Sorinor"},
-    {id: "mo-huan-jiang-jun", name: "魔幻将军", nameEn: "Fantasy General"},
-    {id: "mo-yan-xie-shen", name: "魔眼邪神", nameEn: "Celtic Tales - Balor of Evil Eye"},
+    {id: "pro-pinball-timeshock", name: "Pro Pinball - Timeshock"},
+    {id: "risk", name: "Risk"},
+    {id: "romance-of-the-three-kingdoms-ii", name: "Romance of the Three Kingdoms II"},
     {id: "rong-yao-zhan-chang", name: "荣耀战场", nameEn: "Fields of Glory"},
     {id: "san-guo-zhi-1", name: "三国志1", nameEn: "Romance of the Three Kingdoms"},
     {id: "san-guo-zhi-5-jia-qiang-ban", name: "三国志5加强版", nameEn: "Romance of the Three Kingdoms V"},

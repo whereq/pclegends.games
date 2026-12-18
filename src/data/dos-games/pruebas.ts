@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Pruebas is a DOS game in the WhereQ archive. The bundle's own files are dated 2005, which is when this copy was built. The copy is the program as it was distributed: 3 files, 61 KB, and an entry point of PRUEBAS.exe."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Mix of text adventure game and RPG totally written in QBasic. Pruebas is an open source game combination of text adventure and RPG written in Microsoft QBasic (under MS-DOS 6.22) that uses keyboard. Runs natively under MS-DOS and compatible OS like Windows (use emulators like DosBox to run it under BeOS, Linux, *BSD, etc). Web site: https://dhtmlgames.com/pruebas/ Mirror: https://pruebas.tuxfamily.org/” The archive credits it to Joan Alba Maldonado."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “Mix of text adventure game and RPG totally written in QBasic. Pruebas is an open source game combination of text adventure and RPG written in Microsoft QBasic (under MS-DOS 6.22) that uses keyboard. Runs natively under MS-DOS and compatible OS like Windows (use emulators like DosBox to run it under BeOS, Linux, *BSD, etc). Web site: https://dhtmlgames.com/pruebas/ Mirror: https://pruebas.tuxfamily.org/” The archive credits it to Joan Alba Maldonado."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么游戏",
       blocks: [
         {kind: "paragraph", text: "Pruebas 是 WhereQ 归档中的一款 DOS 游戏。 游戏包内的文件日期是 2005，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：3 个文件，61 KB，启动文件是 PRUEBAS.exe。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Mix of text adventure game and RPG totally written in QBasic. Pruebas is an open source game combination of text adventure and RPG written in Microsoft QBasic (under MS-DOS 6.22) that uses keyboard. Runs natively under MS-DOS and compatible OS like Windows (use emulators like DosBox to run it under BeOS, Linux, *BSD, etc). Web site: https://dhtmlgames.com/pruebas/ Mirror: https://pruebas.tuxfamily.org/”档案馆注明的作者是 Joan Alba Maldonado。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“Mix of text adventure game and RPG totally written in QBasic. Pruebas is an open source game combination of text adventure and RPG written in Microsoft QBasic (under MS-DOS 6.22) that uses keyboard. Runs natively under MS-DOS and compatible OS like Windows (use emulators like DosBox to run it under BeOS, Linux, *BSD, etc). Web site: https://dhtmlgames.com/pruebas/ Mirror: https://pruebas.tuxfamily.org/”档案馆注明的作者是 Joan Alba Maldonado。"},
         {kind: "paragraph", text: "本页由游戏包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jian-mang-luo-man-shi", name: "剑芒罗曼史", nameEn: "The Last Crusader"},
-    {id: "qi-ying-xiong-wu-yu", name: "七英雄物语", nameEn: "Nanaei"},
     {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
+    {id: "zork-iii-the-dungeon-master", name: "Zork III - The Dungeon Master"},
     {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
+    {id: "miscellaneous-finnish-dos-games", name: "Miscellaneous Finnish DOS games"},
     {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
     {id: "yu-pu-tuan", name: "玉蒲团"},
     {id: "long-qi-shi-4", name: "龙骑士4", nameEn: "Dragon Knight 4"},

@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "5-balls-in-line", name: "5 Balls In Line"},
-    {id: "alpha-feng-bao", name: "ALPHA风暴", nameEn: "Alpha Storm"},
     {id: "assault-trooper", name: "Assault Trooper"},
+    {id: "bmf", name: "BMF"},
+    {id: "bomber-brothers", name: "Bomber Brothers"},
     {id: "bu-lai-ke-zhi-shi-yi-xing-huang-jin", name: "布莱克之石异星黄金", nameEn: "Blake Stone: Aliens of Gold"},
     {id: "chi-dou-fu-ren", name: "吃豆夫人", nameEn: "CHAMP Ms. Pac-em"},
     {id: "chi-dou-ren", name: "吃豆人", nameEn: "CHAMP Pac-em"},

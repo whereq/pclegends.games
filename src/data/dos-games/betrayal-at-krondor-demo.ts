@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "the-3d-kit-game", name: "The 3D Kit Game"},
+    {id: "manic-mansion", name: "Manic Mansion"},
     {id: "3d-cyberblaster", name: "3D CyberBlaster"},
     {id: "alien-rampage", name: "Alien Rampage"},
     {id: "bert-s-african-animals", name: "Bert's African Animals"},

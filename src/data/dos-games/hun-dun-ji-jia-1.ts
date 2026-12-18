@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "hun-dun-zhi-di", name: "混沌之地", nameEn: "Realms of Chaos"},
     {id: "huo-jian-shou", name: "火箭手", nameEn: "The Rocketeer"},
     {id: "huo-xian-jiao-cha", name: "火线交叉", nameEn: "Strife"},
-    {id: "iznogoud", name: "Iznogoud"},
+    {id: "hyper-tank", name: "Hyper Tank"},
   ],
 };
 

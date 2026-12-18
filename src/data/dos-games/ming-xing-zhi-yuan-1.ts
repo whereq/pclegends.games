@@ -150,8 +150,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kong-zhan-hei-qi-shi", name: "空战黑骑士", nameEn: "Black Knight"},
     {id: "ma-chang-da-heng", name: "马场大亨"},
+    {id: "magic-carpet-plus", name: "Magic Carpet Plus"},
     {id: "ming-ri-zhi-xing", name: "明日之星", nameEn: "Star Maker"},
     {id: "ming-xing-zhi-yuan", name: "明星志愿", nameEn: "Stardom"},
     {id: "mo-ni-cheng-shi-2000", name: "模拟城市 2000"},

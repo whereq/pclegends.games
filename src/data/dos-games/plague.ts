@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "noctis-iv", name: "Noctis IV"},
+    {id: "the-oregon-trail-deluxe-pc-speaker", name: "The Oregon Trail Deluxe (PC Speaker)"},
     {id: "martian-colony-water-simulator", name: "Martian Colony Water Simulator"},
     {id: "bugs-alive", name: "Bugs Alive"},
     {id: "one-arm-bandit", name: "One Arm Bandit"},
-    {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
-    {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
-    {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},
-    {id: "b17-fei-xing-bao-lei", name: "B17飞行堡垒", nameEn: "B-17 Flying Fortress"},
+    {id: "american-gladiators", name: "American Gladiators"},
+    {id: "ante-up-at-the-friday-night-poker-club", name: "Ante-Up at The Friday Night Poker Club"},
+    {id: "arcade-fruit-machine", name: "Arcade Fruit Machine"},
+    {id: "car-builder", name: "Car Builder"},
   ],
 };
 

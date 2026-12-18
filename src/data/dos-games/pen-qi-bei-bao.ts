@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zenero", name: "Zenero"},
-    {id: "zui-hou-de-wu-shi", name: "最后的武士"},
-    {id: "bert-higgins-the-man-from-hell", name: "Bert Higgins: The Man From Hell"},
-    {id: "ji-an-na-jie-mei", name: "吉安娜姐妹", nameEn: "Giana Sisters 32K"},
+    {id: "koiratappelu", name: "Koiratappelu"},
+    {id: "lihonacochi", name: "Lihonacochi"},
+    {id: "pekka-kana", name: "Pekka Kana"},
+    {id: "peliarvostelusimulaattori", name: "Peliarvostelusimulaattori"},
+    {id: "pointworm", name: "PointWorm"},
     {id: "ren-jian-dao-shao-nian-yan-chi-xia", name: "人间道少年燕赤霞", nameEn: "Tao"},
+    {id: "titanic-the-legend", name: "Titanic the Legend"},
     {id: "tou-jin-zi", name: "偷金子", nameEn: "Lode Runner"},
-    {id: "tresh-3d", name: "Tresh 3D"},
-    {id: "vier-gewinnt", name: "Vier Gewinnt"},
   ],
 };
 

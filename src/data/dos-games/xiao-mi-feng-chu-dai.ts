@@ -146,9 +146,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wu-mo-tian-jing-2", name: "巫魔天境2", nameEn: "Witchaven II"},
-    {id: "wu-zhuang-huan-ji", name: "武装还击"},
+    {id: "wwf-european-rampage", name: "WWF European Rampage"},
     {id: "x-ren-wu", name: "X任务", nameEn: "XQuest"},
+    {id: "xi-you-ji-2", name: "Xi You Ji"},
     {id: "xian-xing-yi-xing", name: "氙星异形", nameEn: "Xenon"},
     {id: "xin-lang-ren-mo-tian-lou", name: "新狼人摩天楼"},
     {id: "xing-ji-pao-shou", name: "星际炮手", nameEn: "Stargunner"},

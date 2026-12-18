@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "yue-qiu-zhi-hui-guan", name: "月球指挥官", nameEn: "Lunar Commander"},
     {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
     {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
-    {id: "noctis-iv", name: "Noctis IV"},
+    {id: "skyworker", name: "Skyworker"},
   ],
 };
 

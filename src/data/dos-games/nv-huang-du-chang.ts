@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ma-li-ao-you-xi-zhan", name: "马里奥游戏展", nameEn: "Mario's Game Gallery"},
-    {id: "mang-zhan", name: "盲战", nameEn: "Blind Wars"},
-    {id: "mei-shao-nv-zhan-ji", name: "美少女战记", nameEn: "Beauty Girl"},
     {id: "mo-dao-da-fu-weng", name: "魔岛大富翁", nameEn: "Evil Island's Richman"},
-    {id: "sen-lin-xiao-jing-ling", name: "森林小精灵"},
-    {id: "shen-jing-dan-zhu-tai", name: "神经弹珠台", nameEn: "Psycho Pinball"},
-    {id: "sheng-dan-xiao-lv-shu", name: "圣诞小旅鼠", nameEn: "Xmas Lemmings"},
-    {id: "shi-qi-shi-dai", name: "石器时代", nameEn: "Stone Age"},
+    {id: "ms-pac-man", name: "Ms. Pac-Man"},
+    {id: "night-stalker", name: "Night Stalker"},
+    {id: "number-munchers", name: "Number Munchers"},
+    {id: "nyet", name: "Nyet"},
+    {id: "oh-no-more-lemmings", name: "Oh No! More Lemmings"},
+    {id: "paku-paku", name: "Paku Paku"},
+    {id: "pango", name: "Pango"},
   ],
 };
 

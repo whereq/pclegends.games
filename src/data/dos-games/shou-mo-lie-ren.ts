@@ -146,14 +146,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ma-ya-yong-shi-de-zu-zhou", name: "玛雅勇士的诅咒"},
-    {id: "ni-pang-shi-wu-suo", name: "尼旁事务所"},
+    {id: "rambo-iii", name: "Rambo III"},
     {id: "sheng-zhan-lu", name: "圣战录", nameEn: "Ash"},
     {id: "shi-luo-de-wang-guo", name: "失落的王国"},
+    {id: "shogun", name: "Shogun"},
+    {id: "taco-bell-tasty-temple-challenge", name: "Taco Bell - Tasty Temple Challenge"},
     {id: "tao-li-feng-ren-yuan", name: "逃离疯人院", nameEn: "Escape from Delirium"},
-    {id: "tie-gou-chuan-zhang", name: "铁钩船长", nameEn: "Hook"},
-    {id: "tong-lu-1", name: "通路1", nameEn: "Gateway"},
-    {id: "xi-xue-gui-zhi-ta", name: "吸血鬼之塔", nameEn: "Vampiric Tower"},
+    {id: "the-adventures-of-captain-comic", name: "The Adventures of Captain Comic"},
+    {id: "the-adventures-of-tintin-prisoners-of-the-sun", name: "The Adventures of Tintin - Prisoners of the Sun"},
   ],
 };
 

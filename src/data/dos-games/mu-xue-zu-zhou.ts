@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-fa-shi-lian", name: "魔法试炼", nameEn: "Trial by Magic"},
-    {id: "mo-ri-zhan-shen", name: "末日战神"},
-    {id: "mo-ri-zhi-niu", name: "末日之牛", nameEn: "Apocalypse Cow"},
-    {id: "mo-tuo-che-yue-ye-sai", name: "摩托车越野赛", nameEn: "Action SuperCross"},
-    {id: "orb-wars", name: "Orb Wars"},
-    {id: "qi-huan-you-xi-san-he-yi", name: "奇幻游戏三合一"},
-    {id: "qian-zhao-hong-zha", name: "千兆轰炸", nameEn: "Epic"},
-    {id: "qie-ke-si-li-xian-ji", name: "切克斯历险记", nameEn: "Chex Quest"},
+    {id: "monty-python-s-flying-circus", name: "Monty Python's Flying Circus"},
+    {id: "moonwalker", name: "Moonwalker"},
+    {id: "mr-blobby", name: "Mr. Blobby"},
+    {id: "mr-pibb", name: "Mr. Pibb"},
+    {id: "mutan-zone", name: "Mutan Zone"},
+    {id: "oil-s-well", name: "Oil's Well"},
+    {id: "on-line-hirsipuu", name: "On-Line HirsiPuu"},
+    {id: "operation-body-count", name: "Operation Body Count"},
   ],
 };
 

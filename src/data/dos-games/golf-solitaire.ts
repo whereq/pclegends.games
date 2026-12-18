@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "death-rally", name: "Death Rally"},
-    {id: "rally-kar", name: "Rally Kar"},
-    {id: "tennis-elbow", name: "Tennis Elbow"},
-    {id: "maze-race", name: "Maze Race"},
+    {id: "secret-agent", name: "Secret Agent"},
+    {id: "the-adventures-of-willy-beamish", name: "The Adventures of Willy Beamish"},
+    {id: "little-big-adventure", name: "Little Big Adventure"},
+    {id: "bicycle-solitaire", name: "Bicycle Solitaire"},
     {id: "road-rally-trivia", name: "Road Rally Trivia"},
     {id: "arcy-2", name: "Arcy 2"},
-    {id: "rally-sport", name: "Rally-Sport"},
-    {id: "bike-racing", name: "Bike Racing"},
+    {id: "a-j-s-world-of-discovery", name: "A.J.'s World of Discovery"},
+    {id: "bunny-bricks", name: "Bunny Bricks"},
   ],
 };
 

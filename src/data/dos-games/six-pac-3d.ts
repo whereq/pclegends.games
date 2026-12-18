@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
-    {id: "mikrotietokone-visa", name: "Mikrotietokone Visa"},
+    {id: "radiation-threat", name: "Radiation Threat"},
     {id: "risti-molla", name: "Risti Molla"},
+    {id: "rusinacochi", name: "Rusinacochi"},
     {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
     {id: "slicks-n-slide", name: "Slicks 'n' Slide"},
+    {id: "tapan-kaikki", name: "Tapan Kaikki"},
+    {id: "the-trooper", name: "The Trooper"},
     {id: "the-ultimate-virtuaventti", name: "The Ultimate VirtuaVENTTI"},
-    {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
-    {id: "tk-tapan-kaikki", name: "TK - Tapan Kaikki"},
   ],
 };
 

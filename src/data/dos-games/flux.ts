@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bao-li-xin-di-jia", name: "暴力辛迪加", nameEn: "Syndicate"},
+    {id: "bunde", name: "Bunde"},
     {id: "color-cross", name: "Color Cross"},
     {id: "da-hang-hai-shi-dai-2", name: "大航海时代2", nameEn: "Uncharted Waters II"},
     {id: "dotso", name: "Dotso"},

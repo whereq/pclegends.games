@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hun-dun-ji-jia-1", name: "混沌机甲1", nameEn: "Bedlam"},
-    {id: "hun-dun-zhi-di", name: "混沌之地", nameEn: "Realms of Chaos"},
-    {id: "huo-jian-shou", name: "火箭手", nameEn: "The Rocketeer"},
-    {id: "huo-xian-jiao-cha", name: "火线交叉", nameEn: "Strife"},
-    {id: "ji-er-zai-cong-lin-3-he-1", name: "吉尔在丛林3合1", nameEn: "Jill of the Jungle: The Complete Trilogy"},
-    {id: "jin-ji-guan-tou", name: "紧急关头", nameEn: "Extrémis"},
-    {id: "jue-dou-shi", name: "角斗士", nameEn: "Gladiator"},
-    {id: "ken-de-mi-gong", name: "肯的迷宫", nameEn: "Ken's Labyrinth"},
+    {id: "indiana-jones-and-the-temple-of-doom", name: "Indiana Jones and the Temple of Doom"},
+    {id: "international-ninja-rabbits", name: "International Ninja Rabbits"},
+    {id: "invaders-1978", name: "Invaders 1978"},
+    {id: "isometric-bomber", name: "Isometric Bomber"},
+    {id: "j-bird", name: "J-Bird"},
+    {id: "jeopardy-2nd-edition", name: "Jeopardy! 2nd Edition"},
+    {id: "jeopardy-3rd-edition", name: "Jeopardy! 3rd Edition"},
+    {id: "jet-set-willy", name: "Jet Set Willy"},
   ],
 };
 

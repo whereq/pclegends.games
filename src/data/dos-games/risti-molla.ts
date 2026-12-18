@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
-    {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
-    {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
-    {id: "mikrotietokone-visa", name: "Mikrotietokone Visa"},
+    {id: "nibbles-qbasic", name: "Nibbles Qbasic"},
+    {id: "oikeutta-el-imille", name: "Oikeutta Eläimille"},
+    {id: "pets-petoel-in-rex", name: "Pets \"Petoeläin\" Rex"},
+    {id: "radiation-threat", name: "Radiation Threat"},
+    {id: "rusinacochi", name: "Rusinacochi"},
     {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
     {id: "six-pac-3d", name: "Six-Pac 3D"},
     {id: "slicks-n-slide", name: "Slicks 'n' Slide"},
-    {id: "the-ultimate-virtuaventti", name: "The Ultimate VirtuaVENTTI"},
   ],
 };
 

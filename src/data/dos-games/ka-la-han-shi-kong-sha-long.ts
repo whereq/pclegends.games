@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "jing-cha-gu-shi-1-zhong-zhi-ban", name: "警察故事1重制版", nameEn: "Police Quest"},
     {id: "ju-ku-wen-zi-mao-xian", name: "巨窟文字冒险", nameEn: "Adventure in Humongous Cave"},
     {id: "lan-bing", name: "蓝冰", nameEn: "Blue Ice"},
+    {id: "last-knight-in-camelot", name: "Last Knight in Camelot"},
     {id: "liang-zi-bo-shi-zhi-dao", name: "量子博士之岛", nameEn: "Quandry"},
     {id: "ma-ya-yong-shi-de-zu-zhou", name: "玛雅勇士的诅咒"},
-    {id: "ni-pang-shi-wu-suo", name: "尼旁事务所"},
   ],
 };
 

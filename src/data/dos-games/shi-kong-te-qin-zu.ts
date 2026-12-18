@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "nan-ji-da-mao-xian", name: "南极大冒险"},
-    {id: "pu-pu-chuang-tong-guan", name: "噗噗闯通关", nameEn: "Bubu"},
     {id: "quan-dou-shi", name: "拳斗士", nameEn: "Fistfight"},
+    {id: "reiska-vs-repa", name: "Reiska vs Repa"},
+    {id: "ryss-n-kauhu", name: "Ryssän Kauhu"},
     {id: "she-dou", name: "射豆"},
     {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
     {id: "super-sales-acer", name: "Super Sales Acer"},
     {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
-    {id: "tian-xia-wu-di", name: "天下无敌"},
+    {id: "the-fad-pryller", name: "The Fad / Pryller"},
   ],
 };
 

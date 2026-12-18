@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bu-ke-si-yi-de-ji-qi-tuo-zhan-bao", name: "不可思议的机器拓展包", nameEn: "The Incredible Machine: Even More Contraptions"},
+    {id: "color-lines", name: "Color Lines"},
     {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
     {id: "feng-kuang-shuang-xiang-pao", name: "疯狂双响炮", nameEn: "Crazy Bomber"},
     {id: "luo-si-ma-li-de-zhan-bu-wu", name: "罗斯玛丽的占卜屋", nameEn: "Rosemary West's House of Fortunes"},

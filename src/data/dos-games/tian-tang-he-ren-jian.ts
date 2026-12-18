@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tai-ping-yang-gong-jue", name: "太平洋公爵"},
-    {id: "tai-ping-yang-wang-pai-fei-xing-yuan", name: "太平洋王牌飞行员", nameEn: "Ace of the Pacific"},
     {id: "tai-ping-yang-wang-pai-fei-xing-yuan-zi-liao-pian", name: "太平洋王牌飞行员+资料片", nameEn: "Ace of the Pacific"},
+    {id: "the-oakflat-nuclear-power-plant-simulator", name: "The Oakflat Nuclear Power Plant Simulator"},
+    {id: "the-war-college-universal-military-simulator-3", name: "The War College - Universal Military Simulator 3"},
     {id: "tian-lu-sai-che", name: "天路赛车"},
     {id: "tie-lu-da-heng-hao-hua-ban", name: "铁路大亨豪华版", nameEn: "Railroad Tycoon"},
-    {id: "wai-tai-kong", name: "外太空", nameEn: "Outer Ridge"},
-    {id: "wai-xing-ao-lin-pi-ke", name: "外星奥林匹克", nameEn: "Alien Olympics"},
-    {id: "wei-ruan-fei-xing-mo-ni-3-ge-zi-liao-pian", name: "微软飞行模拟+3个资料片", nameEn: "Microsoft Flight Simulator 5.0"},
+    {id: "timothy-leary-s-mind-mirror", name: "Timothy Leary's Mind Mirror"},
+    {id: "tracon-ii", name: "Tracon II"},
+    {id: "tristan-pinball", name: "Tristan Pinball"},
   ],
 };
 

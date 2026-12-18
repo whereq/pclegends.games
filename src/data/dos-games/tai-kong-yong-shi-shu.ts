@@ -157,14 +157,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shui-guan-ma-li-ao", name: "水管马里奥", nameEn: "Mario Bros."},
-    {id: "si-xing-zhan-jiang", name: "死星战将", nameEn: "Dark Forces"},
+    {id: "syndicate-plus", name: "Syndicate Plus"},
+    {id: "tacos", name: "Tacos"},
     {id: "tai-ke-zhan-zheng", name: "泰克战争", nameEn: "William Shatner's TekWar"},
     {id: "tai-kong-bian-fu-da-zhan", name: "太空蝙蝠大战", nameEn: "Invasion of the Mutant Space Bats of Doom"},
     {id: "tan-yu-su-qiu", name: "贪欲诉求", nameEn: "In Pursuit of Greed"},
+    {id: "tapper", name: "Tapper"},
     {id: "te-gong-gai-zhi-hui-mie-shui-jing", name: "特工盖之毁灭水晶", nameEn: "Guy Spy"},
-    {id: "ti-er-zhan-ji", name: "提尔战机", nameEn: "Tyrian"},
-    {id: "tian-xuan-di-zhuan-2", name: "天旋地转2", nameEn: "Descent II"},
+    {id: "the-amazing-spider-man-and-captain-america-in-dr-doom-s-revenge", name: "The Amazing Spider-Man and Captain America in Dr. Doom's Revenge!"},
   ],
 };
 

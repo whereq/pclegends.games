@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "qie-ke-si-li-xian-ji-2", name: "切克斯历险记2", nameEn: "Chex Quest 2"},
-    {id: "qiu-yin-ji-mu", name: "蚯蚓吉姆", nameEn: "Earthworm Jim"},
     {id: "qiu-yin-ji-mu-2", name: "蚯蚓吉姆2", nameEn: "Earthworm Jim 2"},
+    {id: "qtest", name: "QTest"},
     {id: "re-neng-zhan-ji", name: "热能战机", nameEn: "Pyrotechnica"},
+    {id: "redneck-rampage-rides-again", name: "Redneck Rampage Rides Again"},
     {id: "ren-zhe-tu", name: "忍者兔", nameEn: "Ninja Rabbits"},
+    {id: "robocop", name: "RoboCop"},
     {id: "rong-yao-zhi-jian", name: "荣耀之剑", nameEn: "Sword of Honour"},
-    {id: "sai-er-da-jing-dian-ban", name: "赛尔达经典版", nameEn: "Zelda Classic"},
-    {id: "sha-bao", name: "沙暴", nameEn: "Sand Storm"},
+    {id: "saboteur-ii", name: "Saboteur II"},
   ],
 };
 

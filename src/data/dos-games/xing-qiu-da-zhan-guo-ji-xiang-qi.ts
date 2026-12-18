@@ -157,14 +157,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tian-cai-bao-bao-da-jin-ji", name: "天才宝宝大进击", nameEn: "Genius"},
+    {id: "tietovisa", name: "Tietovisa"},
     {id: "xi-xiao-chun-qiu", name: "嬉笑春秋"},
     {id: "xi-yang-tiao-qi-gong-xiang-ban", name: "西洋跳棋(共享版)", nameEn: "Argo Checkers"},
     {id: "xiang-qi-e-luo-si", name: "象棋俄罗斯", nameEn: "Chetris"},
     {id: "xu-ni-zhuo-qiu", name: "虚拟桌球", nameEn: "Virtual Pool"},
     {id: "zhan-di-da-heng", name: "战地大亨", nameEn: "King-Men"},
-    {id: "boppin-wu-li-you-xi", name: "BOPPIN物理游戏", nameEn: "Boppin'"},
-    {id: "chuang-shi-dan-zhu-tai", name: "创世弹珠台", nameEn: "Tsumera"},
+    {id: "100-000-pyramid", name: "$100,000 Pyramid"},
+    {id: "4d-prince-of-persia", name: "4D Prince of Persia"},
   ],
 };
 

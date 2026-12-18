@@ -157,8 +157,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "pc-yuan-ren-2", name: "PC原人2", nameEn: "Prehistorik 2"},
     {id: "pinocle", name: "Pinocle"},
+    {id: "putt-putt-goes-to-the-moon", name: "Putt-Putt Goes to the Moon"},
     {id: "san-bing-da-zhan", name: "伞兵大战", nameEn: "Night Raid"},
     {id: "shan-hui-zhui-xun-ji-yi-zhi-lv", name: "闪回-追寻记忆之旅", nameEn: "Flashback"},
     {id: "starmines-ii-the-planet-of-mines", name: "StarMines II - The Planet of Mines"},

@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "return-to-zork-demo", name: "Return to Zork (demo)"},
     {id: "3d-workshop-lite", name: "3D Workshop Lite"},
     {id: "check-pronto-plus-vers-o-5-4c", name: "CHECK-PRONTO PLUS versão 5.4C"},
-    {id: "neobook-professional", name: "NeoBook Professional"},
+    {id: "checkit-3-0-pc-diagnose-programm", name: "CheckIt 3.0 - PC Diagnose Programm"},
   ],
 };
 

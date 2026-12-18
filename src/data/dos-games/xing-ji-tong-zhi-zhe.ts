@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "yin-he-ba-zhu-2", name: "银河霸主2", nameEn: "Master of Orion II"},
     {id: "ying-lun-ba-zhu-2-zi-liao-pian", name: "英伦霸主2+资料片", nameEn: "Lords of the Realm 2"},
     {id: "you-fu-3-tian-qi-guang-die-ban", name: "幽浮3天启光碟版", nameEn: "X-COM: Apocalypse"},
-    {id: "zhan-dou-qi-si", name: "战斗起司", nameEn: "Battle Cheese"},
+    {id: "z", name: "Z"},
   ],
 };
 

@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "framed", name: "Framed"},
+    {id: "chao-adventure", name: "Chao Adventure"},
     {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
     {id: "feng-gou-wei-lian-de-di-xia-cheng-zhi-lv", name: "疯狗威廉的地下城之旅", nameEn: "The Adventures of Maddog Williams in the Dungeons of Duridian"},
     {id: "gui-wu-mo-ying-3", name: "鬼屋魔影3", nameEn: "Alone in the Dark 3"},

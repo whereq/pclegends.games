@@ -154,7 +154,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hong-liu-jian-ke", name: "洪流剑客", nameEn: "Zyclunt"},
+    {id: "hovertank", name: "Hovertank"},
     {id: "hua-lun-xiao-zi", name: "滑轮小子", nameEn: "Rolling Ronny"},
     {id: "hua-lun-xiao-zi-2", name: "滑轮小子2", nameEn: "Rolling Ronny 2"},
     {id: "huan-xiang-huo-yan", name: "幻想火焰", nameEn: "Illusion Blaze"},

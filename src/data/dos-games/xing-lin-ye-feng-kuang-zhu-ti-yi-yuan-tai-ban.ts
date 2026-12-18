@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "nv-shen-xue-yuan", name: "女神学院"},
     {id: "re-li-che-sai", name: "热力车赛", nameEn: "Ignition"},
     {id: "si-wang-fei-che", name: "死亡飞车", nameEn: "Carmageddon"},
+    {id: "virtuaventti", name: "VirtuaVentti"},
     {id: "wang-qiu-xun-lian", name: "网球训练", nameEn: "Tennis Elbow"},
     {id: "zhen-shi-zu-qiu-ju-le-bu-ban", name: "真实足球俱乐部版", nameEn: "Actua Soccer Club Edition"},
     {id: "zhu-ti-yi-yuan-wu-sheng-yin-ban", name: "主题医院 无声音版"},
     {id: "hu-xiao-sai-che", name: "呼啸赛车"},
-    {id: "yin-he-fei-jiang-1", name: "银河飞将1", nameEn: "Wing Commander"},
+    {id: "ski-jump-international-2", name: "Ski Jump International 2"},
   ],
 };
 

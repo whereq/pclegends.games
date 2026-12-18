@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bloxit", name: "Bloxit"},
     {id: "boogle-deluxe", name: "Boogle Deluxe"},
     {id: "chexo", name: "Chexo"},
     {id: "chong-fan-de-jun-zong-bu-3d", name: "重返德军总部3D", nameEn: "Wolfenstein 3D"},
+    {id: "commander-keen-v-the-armageddon-machine", name: "Commander Keen V: The Armageddon Machine"},
     {id: "da-zhuan-kuai", name: "打砖块", nameEn: "Aquanoid"},
     {id: "di-yi-wu-shi", name: "第一武士", nameEn: "The First Samurai"},
     {id: "earth-nap", name: "Earth Nap"},

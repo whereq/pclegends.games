@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Eztext is a DOS program in the WhereQ archive. The bundle's own files are dated 1991, which is when this copy was built. The copy is the program as it was distributed: 8 files, 46 KB, and an entry point of EDIT.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Eztext V3.5: Full-screen Text Editor; With Mouse Draw & Menus, Ansi Store; 160 Char Line Edit W/auto-margin; Robert Ossowski.”"},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS text editors library. The archive describes it this way: “Eztext V3.5: Full-screen Text Editor; With Mouse Draw & Menus, Ansi Store; 160 Char Line Edit W/auto-margin; Robert Ossowski.”"},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Eztext 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1991，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：8 个文件，46 KB，启动文件是 EDIT.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Eztext V3.5: Full-screen Text Editor; With Mouse Draw & Menus, Ansi Store; 160 Char Line Edit W/auto-margin; Robert Ossowski.”"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 文本编辑器库里。档案馆对它的介绍（英文原文）是：“Eztext V3.5: Full-screen Text Editor; With Mouse Draw & Menus, Ansi Store; 160 Char Line Edit W/auto-margin; Robert Ossowski.”"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {

@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "kai-sa-li-zhi-chuan", name: "凯撒立志传", nameEn: "Kaiser"},
     {id: "king-arthur-s-k-o-r-t", name: "King Arthur's K.O.R.T"},
     {id: "mei-guo-e-meng", name: "美国噩梦"},
-    {id: "mo-fa-tian-shi", name: "魔法天师", nameEn: "Master of Magic"},
+    {id: "micro-oft-simulaattori", name: "Micro$oft Simulaattori"},
   ],
 };
 

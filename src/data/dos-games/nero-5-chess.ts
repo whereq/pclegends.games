@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "ma-li-ao-bu-jian-le", name: "马里奥不见了", nameEn: "Mario Is Missing"},
     {id: "mo-fa-zhi-jing", name: "魔法之镜", nameEn: "Mirror Magic"},
     {id: "nero-5-blitz-chess", name: "NERO 5 Blitz (Chess)"},
+    {id: "xirtrix", name: "Xirtrix"},
     {id: "lunchtime-of-the-damned-reality-on-the-norm-1", name: "Lunchtime of the Damned - Reality On The Norm 1"},
     {id: "ke-lai-de-mao-xian", name: "克莱德冒险", nameEn: "Clyde's Adventure"},
     {id: "abc-formula-dutch", name: "ABC-Formula (Dutch)"},
-    {id: "first-degree-equations-dutch", name: "First Degree Equations (Dutch)"},
   ],
 };
 

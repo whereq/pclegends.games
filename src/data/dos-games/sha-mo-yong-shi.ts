@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-ni-cheng-shi-2000-zeng-qiang-ban", name: "模拟城市2000增强版", nameEn: "SimCity 2000"},
-    {id: "nuo-man-ji-hua-93", name: "诺曼计划93", nameEn: "Nomad"},
-    {id: "ou-zhou-zu-qiu-96", name: "欧洲足球96", nameEn: "Eurochamp 96"},
+    {id: "pinball-2000", name: "Pinball 2000"},
+    {id: "pinball-wizard-2000", name: "Pinball Wizard 2000"},
+    {id: "ports-of-call", name: "Ports of Call"},
     {id: "sen-lin-jiu-huo-yuan", name: "森林救火员", nameEn: "Firestorm"},
     {id: "shang-di", name: "上帝", nameEn: "God"},
     {id: "shi-jie-quan-ji-jing-li", name: "世界拳击经理", nameEn: "World Championship Boxing Manager"},

@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "iznogoud", name: "Iznogoud"},
-    {id: "ji-er-zai-cong-lin-3-he-1", name: "吉尔在丛林3合1", nameEn: "Jill of the Jungle: The Complete Trilogy"},
     {id: "jin-ji-guan-tou", name: "紧急关头", nameEn: "Extrémis"},
+    {id: "joust", name: "Joust"},
     {id: "jue-dou-shi", name: "角斗士", nameEn: "Gladiator"},
+    {id: "jumpman", name: "Jumpman"},
+    {id: "knightmare", name: "Knightmare"},
     {id: "kong-long-kuai-da", name: "恐龙快打", nameEn: "Fighting Dragon"},
-    {id: "lei-shen-zhi-chui", name: "雷神之锤", nameEn: "Quake"},
-    {id: "men-in-war", name: "Men In War"},
-    {id: "men-wai-shi-jie-san-bu-qu", name: "门外世界三部曲", nameEn: "GateWorld"},
+    {id: "kops", name: "Kops"},
+    {id: "krypton-egg", name: "Krypton Egg"},
   ],
 };
 

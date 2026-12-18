@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ye-ren-sheng-cun-3", name: "野人生存3", nameEn: "Clonk 3.4 Radikal"},
     {id: "yin-he-fei-jiang-xun-lian-ying", name: "银河飞将训练营", nameEn: "Wing Commander Academy"},
     {id: "yin-ka-zhan-ji", name: "因卡战机"},
     {id: "yin-ka-zhan-ji-2", name: "因卡战机2"},
+    {id: "zaxxon", name: "Zaxxon"},
     {id: "zhuang-zhi-ling-yun", name: "壮志凌云", nameEn: "Top Gun: Fire at Will"},
     {id: "ban-qiu-97", name: "板球97", nameEn: "Cricket 97"},
     {id: "die-xue-sai-che", name: "喋血赛车"},

@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "yu-zhou-shen-feng-hao", name: "宇宙神风号"},
     {id: "zhuo-gui-gan-si-dui-2", name: "捉鬼敢死队2", nameEn: "Ghostbusters II"},
     {id: "3weighs", name: "3Weighs"},
-    {id: "amazing-mystifying-card-trick", name: "Amazing, Mystifying Card Trick"},
+    {id: "altered-beast", name: "Altered Beast"},
   ],
 };
 

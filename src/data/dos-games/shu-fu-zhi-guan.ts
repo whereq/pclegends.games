@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
-    {id: "yu-pu-tuan", name: "玉蒲团"},
-    {id: "long-qi-shi-4", name: "龙骑士4", nameEn: "Dragon Knight 4"},
-    {id: "ba-nv-shen-wu-yu-2", name: "八女神物语2", nameEn: "EIGHT2"},
-    {id: "hua-li-ren-sheng-2", name: "华丽人生2"},
-    {id: "ma-jiang-qing-qu-wu-2", name: "麻将情趣屋2", nameEn: "Mahjong House 2"},
-    {id: "nv-huang-bei-ri", name: "女皇杯(日)", nameEn: "Queen's Cup"},
-    {id: "ma-que-huan-xiang-qu-3", name: "麻雀幻想曲3", nameEn: "Mahjong Fantasia the 3rd Stage"},
+    {id: "lemonade-stand", name: "Lemonade Stand"},
+    {id: "midway-campaign", name: "Midway Campaign"},
+    {id: "president-elect-1988-edition", name: "President Elect - 1988 Edition"},
+    {id: "rockstar", name: "Rockstar"},
+    {id: "bureaucracy", name: "Bureaucracy"},
+    {id: "championship-manager", name: "Championship Manager"},
+    {id: "championship-manager-93-94", name: "Championship Manager 93-94"},
+    {id: "championship-manager-96-97", name: "Championship Manager 96-97"},
   ],
 };
 

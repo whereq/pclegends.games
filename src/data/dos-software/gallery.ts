@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "animotive", name: "Animotive"},
     {id: "bg-pro", name: "BG Pro"},
     {id: "citydisc-amsterdam", name: "CityDisc Amsterdam"},
+    {id: "motorola-rss-r05-00-00", name: "Motorola RSS R05.00.00"},
     {id: "p-master-11", name: "P Master 11"},
+    {id: "pcf-cheats-1995", name: "PCF Cheats 1995"},
     {id: "control-lab-online-danish", name: "Control lab online danish"},
-    {id: "norton-tools-chinese-edition", name: "Norton Tools Chinese Edition"},
-    {id: "numero", name: "numero"},
   ],
 };
 

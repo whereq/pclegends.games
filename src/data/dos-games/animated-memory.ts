@@ -163,7 +163,7 @@ const entry: AtlasEntry = {
     {id: "quizzle", name: "Quizzle"},
     {id: "tubes", name: "Tubes"},
     {id: "tetris", name: "Tetris"},
-    {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
+    {id: "yogi-bear-visits-the-national-parks", name: "Yogi Bear visits the National Parks"},
   ],
 };
 

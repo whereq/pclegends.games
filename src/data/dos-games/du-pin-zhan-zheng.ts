@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dian-zi-xia", name: "电子侠", nameEn: "Electro Man"},
     {id: "ding-ding-zai-xi-zang", name: "丁丁在西藏", nameEn: "Tintin in Tibet"},
     {id: "dou-shen-chuan", name: "斗神传", nameEn: "Battle Arena Toshinden"},
     {id: "drilling-billy", name: "Drilling Billy"},
+    {id: "dstroy", name: "Dstroy"},
     {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
+    {id: "duck-hunt", name: "Duck Hunt"},
     {id: "dui-shou", name: "对手", nameEn: "Antagony"},
-    {id: "fang-she-bo-shi-de-cheng-bao", name: "放射博士的城堡", nameEn: "The Fortress of Dr. Radiaki"},
-    {id: "fx-zhan-shi", name: "FX战士", nameEn: "FX Fighter"},
+    {id: "duke-assault", name: "Duke Assault"},
   ],
 };
 

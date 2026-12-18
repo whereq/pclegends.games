@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "yao-sai", name: "要塞", nameEn: "Stronghold"},
     {id: "chao-su-jia-shi", name: "超速驾驶", nameEn: "Overdrive"},
     {id: "ka-tong-sai-che", name: "卡通赛车", nameEn: "Wacky Wheels"},
+    {id: "paybacktime-2", name: "PaybackTime 2"},
     {id: "zhu-cheng-da-shi-2", name: "筑城大师2", nameEn: "Castles II"},
     {id: "shi-jie-xun-hui-che-sai-2", name: "世界巡回车赛2", nameEn: "Grand Prix 2"},
     {id: "jian-dui-shou-hu-shen", name: "舰队守护神", nameEn: "Aegis"},
-    {id: "lian-hua-sai-che-wu-xian", name: "莲花赛车无限", nameEn: "Lotus"},
   ],
 };
 

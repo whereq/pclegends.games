@@ -156,7 +156,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "rags-to-riches-demo", name: "Rags to Riches (demo)"},
+    {id: "retro-city-rampage-dx", name: "Retro City Rampage - DX"},
     {id: "revenge-of-frogger", name: "Revenge of Frogger"},
     {id: "rocket-chase", name: "Rocket Chase"},
     {id: "stargunner", name: "Stargunner"},

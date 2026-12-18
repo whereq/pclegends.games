@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ka-la-han-shi-kong-sha-long", name: "卡拉汉时空沙龙", nameEn: "Callahan's Crosstime Saloon"},
-    {id: "lan-bing", name: "蓝冰", nameEn: "Blue Ice"},
+    {id: "last-knight-in-camelot", name: "Last Knight in Camelot"},
     {id: "liang-zi-bo-shi-zhi-dao", name: "量子博士之岛", nameEn: "Quandry"},
     {id: "ma-ya-yong-shi-de-zu-zhou", name: "玛雅勇士的诅咒"},
+    {id: "neuromancer", name: "Neuromancer"},
+    {id: "plan-9-from-outer-space", name: "Plan 9 From Outer Space"},
+    {id: "portal", name: "Portal"},
+    {id: "rambo-iii", name: "Rambo III"},
     {id: "sheng-zhan-lu", name: "圣战录", nameEn: "Ash"},
-    {id: "shi-luo-de-wang-guo", name: "失落的王国"},
-    {id: "shou-mo-lie-ren", name: "狩魔猎人"},
-    {id: "tao-li-feng-ren-yuan", name: "逃离疯人院", nameEn: "Escape from Delirium"},
   ],
 };
 

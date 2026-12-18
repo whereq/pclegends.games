@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "make-a-mess", name: "Make A Mess"},
     {id: "vesa-test", name: "VESA Test"},
     {id: "neopaint-2", name: "NeoPaint"},
     {id: "vr386", name: "vr386"},
+    {id: "electric-crayon-3-1-super-mario-bros-friends-when-i-grow-up", name: "Electric Crayon 3.1 - Super Mario Bros & Friends - When I Grow Up"},
     {id: "sensor", name: "Sensor"},
-    {id: "pc-paintbrush", name: "PC Paintbrush"},
-    {id: "pc-paintbrush-5", name: "PC Paintbrush 5+"},
-    {id: "pc-paintbrush-plus", name: "PC Paintbrush Plus"},
+    {id: "eaz-flower-visuals", name: "EAZ Flower Visuals"},
+    {id: "printmaster-gold", name: "PrintMaster Gold"},
+    {id: "kid-pix", name: "Kid Pix"},
   ],
 };
 

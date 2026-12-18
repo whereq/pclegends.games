@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhen-tan-lao-la-2", name: "侦探劳拉2", nameEn: "Laura Bow II: The Dagger of Amon Ra"},
-    {id: "bei-fu-li-shan-ren", name: "贝弗利山人", nameEn: "The Beverly Hillbillies"},
     {id: "bian-fu-xia-gui-lai", name: "蝙蝠侠归来", nameEn: "Batman Returns"},
+    {id: "disney-s-animated-storybook-hercules", name: "Disney's Animated Storybook: Hercules"},
+    {id: "doom-alpha", name: "DOOM Alpha"},
     {id: "e-mo-jin-di-ying-wen-ban", name: "恶魔禁地英文版", nameEn: "Veil of Darkness"},
     {id: "gui-wu-mo-ying-wan-sheng-jie-te-bie-pian", name: "鬼屋魔影万圣节特别篇", nameEn: "Jack in the Dark"},
     {id: "hei-an-zhi-gu", name: "黑暗之蛊", nameEn: "Dark Seed"},

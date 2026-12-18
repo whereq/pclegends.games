@@ -152,9 +152,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dogtrack", name: "Dogtrack"},
-    {id: "action-supercross", name: "Action SuperCross"},
-    {id: "o-r-b-y", name: "O.r.b.y"},
+    {id: "striker", name: "Striker"},
+    {id: "styx", name: "Styx"},
+    {id: "microleague-baseball", name: "MicroLeague Baseball"},
     {id: "battle-ground", name: "Battle Ground"},
     {id: "da-ming-ying-xiong-zhuan", name: "大明英雄传", nameEn: "Da Ming Ying Xiong Zhuan - Long Teng Tian Xia"},
     {id: "cheng-ji-si-han", name: "成吉思汗", nameEn: "Genghis Khan"},

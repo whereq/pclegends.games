@@ -156,14 +156,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "song-bao-tong", name: "送报童", nameEn: "Paperboy 2"},
     {id: "song-shu-ao-si-ka", name: "松鼠奥斯卡", nameEn: "Oscar"},
     {id: "station", name: "Station"},
     {id: "streak-ii", name: "Streak II"},
+    {id: "summer-challenge", name: "Summer Challenge"},
+    {id: "super-space-invaders", name: "Super Space Invaders"},
     {id: "textris", name: "Textris"},
     {id: "texttris", name: "Texttris"},
     {id: "the-lost-monkeys", name: "The Lost Monkeys"},
-    {id: "the-magic-cube", name: "The Magic Cube"},
   ],
 };
 

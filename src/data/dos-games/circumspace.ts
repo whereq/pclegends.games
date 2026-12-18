@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "cliff-diver-p-i-case-2", name: "Cliff Diver, P.I. Case 2"},
     {id: "crusher-castle-ii", name: "Crusher Castle II"},
     {id: "dani-squares", name: "Dani Squares"},
-    {id: "diamond-dash", name: "Diamond Dash"},
+    {id: "das-telekommando-kehrt-zur-ck", name: "Das Telekommando kehrt zurück"},
   ],
 };
 

@@ -157,14 +157,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "speculator-tm-a-game-of-land-acquisition", name: "Speculator(tm) - A Game of Land Acquisition"},
-    {id: "tai-wan-mo-ni-xuan-zhan", name: "台湾模拟选战"},
+    {id: "war-of-the-lance", name: "War of the Lance"},
+    {id: "when-two-worlds-war", name: "When Two Worlds War"},
     {id: "ye-ren-sheng-cun-2", name: "野人生存2", nameEn: "Clonk A.P.E."},
     {id: "zhong-guo", name: "中国", nameEn: "Everlasting Empire"},
+    {id: "castles-2-siege-conquest", name: "Castles 2 - Siege & Conquest"},
     {id: "crystal-pixels", name: "Crystal Pixels"},
-    {id: "cunning-football", name: "Cunning Football"},
-    {id: "jim-kobbe-s-3d-pool", name: "Jim Kobbe's 3d Pool"},
-    {id: "darts", name: "Darts"},
+    {id: "president-s-choice", name: "President's Choice"},
+    {id: "sid-meier-s-railroad-tycoon", name: "Sid Meier’s RailRoad Tycoon"},
   ],
 };
 

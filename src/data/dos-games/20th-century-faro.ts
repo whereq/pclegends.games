@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "trivia-game", name: "Trivia Game"},
+    {id: "wheel-of-fortune-golden-edition", name: "Wheel of Fortune - Golden Edition"},
     {id: "yi-xing-fang-kuai", name: "异形方块", nameEn: "Alien Block"},
     {id: "yotto", name: "Yotto"},
     {id: "zhan-qi-1-guo-ji-xiang-qi", name: "战棋1-国际象棋", nameEn: "Battle Chess"},

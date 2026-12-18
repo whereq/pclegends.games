@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Wordstar is a DOS program in the WhereQ archive. The bundle's own files are dated 2025, which is when this copy was built. The copy is the program as it was distributed: 283 files, 215.4 MB, and an entry point of m.bat."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “The earliest preserved DOS version of Wordstar text processor plus Mailmerge and Spellstar addons plus the manual . Some Wordstar's shortcuts conflict with the browser's hotkeys, so better to run in the fullscreen mode.” The archive credits it to MicroPro Inc."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “The earliest preserved DOS version of Wordstar text processor plus Mailmerge and Spellstar addons plus the manual . Some Wordstar's shortcuts conflict with the browser's hotkeys, so better to run in the fullscreen mode.” The archive credits it to MicroPro Inc."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -97,7 +97,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Wordstar 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2025，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：283 个文件，215.4 MB，启动文件是 m.bat。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“The earliest preserved DOS version of Wordstar text processor plus Mailmerge and Spellstar addons plus the manual . Some Wordstar's shortcuts conflict with the browser's hotkeys, so better to run in the fullscreen mode.”档案馆注明的作者是 MicroPro Inc。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“The earliest preserved DOS version of Wordstar text processor plus Mailmerge and Spellstar addons plus the manual . Some Wordstar's shortcuts conflict with the browser's hotkeys, so better to run in the fullscreen mode.”档案馆注明的作者是 MicroPro Inc。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "vfpview", name: "VFPView"},
     {id: "htmstrip", name: "HTMSTRIP"},
     {id: "4dos", name: "4DOS"},
+    {id: "freedos-edit", name: "FreeDOS Edit"},
     {id: "ktavkat", name: "Ktavkat - כתבקט"},
     {id: "ux2dos-dos2ux", name: "ux2dos & dos2ux"},
     {id: "captain-blackbeard", name: "Captain Blackbeard"},

@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
     {id: "mo-dong-wang-zi-hei-se-jing-ji", name: "魔动王子/黑色荆棘"},
     {id: "muehle", name: "Muehle"},
     {id: "mug", name: "Mug"},
+    {id: "muksu", name: "Muksu"},
     {id: "mx7-2", name: "MX7"},
-    {id: "nova-03", name: "Nova 03"},
   ],
 };
 

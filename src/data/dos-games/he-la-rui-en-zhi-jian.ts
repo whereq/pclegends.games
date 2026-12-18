@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "chuan-shuo-yong-shi", name: "传说勇士", nameEn: "Warriors of Legend"},
+    {id: "eojjeonji-joheun-il-i-saenggil-geot-gateun-jeonyeok", name: "Eojjeonji Joheun Il-i Saenggil Geot Gateun Jeonyeok"},
     {id: "gang-tie-xin-tiao", name: "钢铁信条", nameEn: "Disciples of Steel"},
     {id: "gu-yong-zhi-qiang", name: "雇佣之枪", nameEn: "Hired Guns"},
     {id: "gui-ma-xiao-ying-xiong", name: "鬼马小英雄", nameEn: "Monk"},

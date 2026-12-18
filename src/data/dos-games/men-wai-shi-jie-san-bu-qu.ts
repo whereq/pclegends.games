@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ken-de-mi-gong", name: "肯的迷宫", nameEn: "Ken's Labyrinth"},
-    {id: "kong-long-kuai-da", name: "恐龙快打", nameEn: "Fighting Dragon"},
-    {id: "lei-shen-zhi-chui", name: "雷神之锤", nameEn: "Quake"},
+    {id: "little-fighter", name: "Little Fighter"},
+    {id: "major-stryker", name: "Major Stryker"},
+    {id: "master-levels-for-doom-ii", name: "Master Levels for DOOM II"},
     {id: "men-in-war", name: "Men In War"},
     {id: "meng-you-xiao-zi", name: "梦游小子", nameEn: "Sleepwalker"},
+    {id: "mikrobitti-1996-mbnet-ohjelmat", name: "MikroBitti 1996 - MBnet-ohjelmat"},
+    {id: "mine-bombers", name: "Mine Bombers"},
     {id: "ming-yun-zhi-mao-zhong-zhi-ban", name: "命运之矛重制版", nameEn: "Spear Resurrection"},
-    {id: "mo-fa-fei-tan-2", name: "魔法飞毯2", nameEn: "Magic Carpet: Hidden Worlds"},
-    {id: "mo-fa-fei-tan-plus", name: "魔法飞毯PLUS", nameEn: "Magic Carpet"},
   ],
 };
 

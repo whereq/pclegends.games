@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zheng-zong-tai-wan-16-zhang-ma-jiang-2", name: "正宗台湾16张麻将2", nameEn: "Taiwan Mahjong 2"},
-    {id: "zhi-hui-dan-zhu", name: "智慧弹珠", nameEn: "Oxyd"},
+    {id: "dirty-harry", name: "Dirty Harry"},
     {id: "fu-jia-tian-xia-2", name: "富甲天下2", nameEn: "The Millionaire of 3 Kingdoms2"},
     {id: "jiang-hu-ren-wo-xing", name: "江湖任我行", nameEn: "Jiang Hu Stalker"},
+    {id: "jos", name: "JOS"},
+    {id: "plastris", name: "Plastris"},
     {id: "guo-wang-de-zhuo-you", name: "国王的桌游"},
+    {id: "snood", name: "Snood"},
     {id: "takatron-2098", name: "Takatron: 2098"},
-    {id: "tetris-4", name: "Tetris"},
-    {id: "valgebra", name: "Valgebra"},
   ],
 };
 

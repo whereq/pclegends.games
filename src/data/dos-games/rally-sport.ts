@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "maze-race", name: "Maze Race"},
-    {id: "golf-solitaire", name: "Golf Solitaire"},
-    {id: "road-rally-trivia", name: "Road Rally Trivia"},
-    {id: "arcy-2", name: "Arcy 2"},
+    {id: "european-championship-1992", name: "European Championship 1992"},
+    {id: "marble-madness", name: "Marble Madness"},
+    {id: "oddworld-abe-s-oddysee", name: "Oddworld - Abe's Oddysee"},
+    {id: "pc-sherlock-a-game-of-logic-deduction", name: "PC-Sherlock - A Game of Logic & Deduction"},
+    {id: "super-solvers-gizmos-and-gadgets", name: "Super Solvers Gizmos and Gadgets"},
+    {id: "street-rod-se", name: "Street Rod SE"},
     {id: "bike-racing", name: "Bike Racing"},
     {id: "dogtrack", name: "Dogtrack"},
-    {id: "action-supercross", name: "Action SuperCross"},
-    {id: "o-r-b-y", name: "O.r.b.y"},
   ],
 };
 

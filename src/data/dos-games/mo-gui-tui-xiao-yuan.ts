@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ji-yi-ce-yan", name: "记忆测验", nameEn: "Flasher II"},
-    {id: "jie-long-777", name: "接龙777"},
+    {id: "katetris", name: "Katetris"},
     {id: "li-ti-e-luo-si", name: "立体俄罗斯", nameEn: "3-D Pitfall"},
     {id: "ma-jiang-zheng-ba", name: "麻将争霸"},
+    {id: "math-circus-act-1", name: "Math Circus - Act 1"},
     {id: "peng-mei-long-zhan-shi", name: "碰美龙战士", nameEn: "Legend of Pong Long Fighter Sunnyna"},
     {id: "rival-chess", name: "Rival Chess"},
     {id: "shui-guo-da-heng", name: "水果大亨", nameEn: "King of Fruit"},

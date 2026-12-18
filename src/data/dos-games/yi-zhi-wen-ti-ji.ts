@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "yuan-su-qiu", name: "元素球", nameEn: "Elements"},
     {id: "zhe-zhi-mi-gong", name: "折纸迷宫", nameEn: "Origamo"},
     {id: "zheng-zong-tai-wan-16-zhang-ma-jiang", name: "正宗台湾16张麻将", nameEn: "Taiwan 16brands Mahjong"},
-    {id: "bao-xiao-bao-ling-qiu", name: "爆笑保龄球", nameEn: "Panda Bowling"},
+    {id: "ahmatti-antero", name: "Ahmatti Antero"},
   ],
 };
 

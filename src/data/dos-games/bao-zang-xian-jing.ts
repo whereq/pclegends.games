@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhuo-gui-gan-si-dui-2", name: "捉鬼敢死队2", nameEn: "Ghostbusters II"},
     {id: "3weighs", name: "3Weighs"},
+    {id: "altered-beast", name: "Altered Beast"},
     {id: "amazing-mystifying-card-trick", name: "Amazing, Mystifying Card Trick"},
     {id: "bag-of-marbles", name: "Bag Of Marbles"},
     {id: "bian-fu-xia-dian-ying-ban", name: "蝙蝠侠电影版", nameEn: "Batman: The Movie"},

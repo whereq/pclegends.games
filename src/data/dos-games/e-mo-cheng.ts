@@ -164,7 +164,7 @@ const entry: AtlasEntry = {
     {id: "galaga-clone", name: "Galaga Clone"},
     {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
     {id: "hu-ren-dui-kai-er-te-ren", name: "湖人对凯尔特人", nameEn: "Lakers versus Celtics and the NBA Playoffs"},
-    {id: "meng-gui-jie", name: "猛鬼街", nameEn: "A Nightmare on Elm Street"},
+    {id: "mah-jongg-v-g-a", name: "Mah Jongg -V-G-A"},
   ],
 };
 

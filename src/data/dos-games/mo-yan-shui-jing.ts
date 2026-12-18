@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shi-luo-de-da-di", name: "失落的大地", nameEn: "The Story of Atria Land"},
     {id: "tie-xue-yong-bing", name: "铁血佣兵", nameEn: "Mercenaries"},
     {id: "xie-ling-shi-ji", name: "邪灵世纪"},
     {id: "xing-yue-qi-yuan", name: "星月奇缘"},
+    {id: "bussisimulaattori", name: "Bussisimulaattori"},
     {id: "hai-mu-da", name: "海姆达", nameEn: "Heimdall"},
     {id: "hai-mu-da-2", name: "海姆达2", nameEn: "Heimdall 2: The Gates of Asgard"},
     {id: "mo-yan-sha-ji", name: "魔眼杀机", nameEn: "Eye of the Beholder"},

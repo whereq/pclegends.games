@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "double-solitree", name: "Double Solitree"},
     {id: "doublelink", name: "DoubleLink"},
     {id: "dune-demo", name: "Dune (demo)"},
+    {id: "f-117a-stealth-fighter", name: "F-117A Stealth Fighter"},
     {id: "fairy-godmother", name: "Fairy Godmother"},
     {id: "fly-the-grand-canyon", name: "Fly the Grand Canyon"},
     {id: "flying-game", name: "Flying Game"},
-    {id: "fowl-play", name: "Fowl Play"},
   ],
 };
 

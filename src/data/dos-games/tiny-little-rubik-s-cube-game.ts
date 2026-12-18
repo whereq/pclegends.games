@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "teetris", name: "Teetris"},
+    {id: "terminator-ii", name: "Terminator II"},
     {id: "textwars", name: "Textwars"},
     {id: "the-orion-odyssey", name: "The Orion Odyssey"},
     {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
     {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
     {id: "ungaria", name: "Ungaria"},
+    {id: "uss-john-young-2", name: "USS John Young 2"},
     {id: "vga-muck-men", name: "VGA Muck Men"},
-    {id: "volcano", name: "Volcano"},
   ],
 };
 

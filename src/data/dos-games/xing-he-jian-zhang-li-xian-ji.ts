@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "xin-xing-9-long-ji-gui-lai", name: "新星9龙机归来", nameEn: "Nova 9"},
     {id: "xing-ji-you-qi-bing", name: "星际游骑兵", nameEn: "Star Rangers"},
     {id: "xing-qiu-da-zhan-x-zhan-ji", name: "星球大战X战机", nameEn: "X-Wing"},
+    {id: "xwing-fighter", name: "XWing Fighter"},
     {id: "ye-ren-sheng-cun-3", name: "野人生存3", nameEn: "Clonk 3.4 Radikal"},
-    {id: "yin-he-fei-jiang-xun-lian-ying", name: "银河飞将训练营", nameEn: "Wing Commander Academy"},
   ],
 };
 

@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "man-lian-chuan-qi", name: "曼联传奇", nameEn: "Manchester United: The Double"},
-    {id: "mei-gui-qi-shi", name: "玫瑰骑士", nameEn: "Rose Knight"},
-    {id: "mei-guo-hai-jun-zhan-ji", name: "美国海军战机", nameEn: "US Navy Fighters"},
+    {id: "mig-29-deadly-adversary-of-falcon", name: "MiG-29 - Deadly Adversary of Falcon"},
+    {id: "mig-29m-super-fulcrum", name: "MiG-29M Super Fulcrum"},
     {id: "mo-ni-cheng-shi-2000-zeng-qiang-ban", name: "模拟城市2000增强版", nameEn: "SimCity 2000"},
+    {id: "moonbase", name: "Moonbase"},
     {id: "ou-zhou-zu-qiu-96", name: "欧洲足球96", nameEn: "Eurochamp 96"},
-    {id: "sen-lin-jiu-huo-yuan", name: "森林救火员", nameEn: "Firestorm"},
-    {id: "sha-mo-yong-shi", name: "沙漠勇士"},
-    {id: "shang-di", name: "上帝", nameEn: "God"},
+    {id: "pacific-strike", name: "Pacific Strike"},
+    {id: "pinball-2000", name: "Pinball 2000"},
+    {id: "pinball-wizard-2000", name: "Pinball Wizard 2000"},
   ],
 };
 

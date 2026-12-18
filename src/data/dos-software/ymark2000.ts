@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "YMARK2000 is a DOS program in the WhereQ archive. The bundle's own files are dated 1998, which is when this copy was built. The copy is the program as it was distributed: 2 files, 19 KB, and an entry point of 2000.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “\"This program tests the personal computer's ability to support the year 2000, not the operating system or software applications. Separate testing must be performed on software.\" Returns error levels that can be used in batch files. Can't be run under Windows. This file is originally from the Free DOS Software list. Original description from Free DOS Software: YMARK2000 Test PC for Year 2000 (Y2K) compliance. unrated [updated 2005-06-05] \"This program tests the personal computer's ability to support the year 2000, not the operating system or software applications. Separate testing must be …” The archive credits it to NSTL - National Software Testing Labs."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “\"This program tests the personal computer's ability to support the year 2000, not the operating system or software applications. Separate testing must be performed on software.\" Returns error levels that can be used in batch files. Can't be run under Windows. This file is originally from the Free DOS Software list. Original description from Free DOS Software: YMARK2000 Test PC for Year 2000 (Y2K) compliance. unrated [updated 2005-06-05] \"This program tests the personal computer's ability to support the year 2000, not the operating system or software applications. Separate testing must be …” The archive credits it to NSTL - National Software Testing Labs."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "YMARK2000 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1998，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：2 个文件，19 KB，启动文件是 2000.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“\"This program tests the personal computer's ability to support the year 2000, not the operating system or software applications. Separate testing must be performed on software.\" Returns error levels that can be used in batch files. Can't be run under Windows. This file is originally from the Free DOS Software list. Original description from Free DOS Software: YMARK2000 Test PC for Year 2000 (Y2K) compliance. unrated [updated 2005-06-05] \"This program tests the personal computer's ability to support the year 2000, not the operating system or software applications. Separate testing must be …”档案馆注明的作者是 NSTL - National Software Testing Labs。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“\"This program tests the personal computer's ability to support the year 2000, not the operating system or software applications. Separate testing must be performed on software.\" Returns error levels that can be used in batch files. Can't be run under Windows. This file is originally from the Free DOS Software list. Original description from Free DOS Software: YMARK2000 Test PC for Year 2000 (Y2K) compliance. unrated [updated 2005-06-05] \"This program tests the personal computer's ability to support the year 2000, not the operating system or software applications. Separate testing must be …”档案馆注明的作者是 NSTL - National Software Testing Labs。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "md5sum", name: "MD5SUM"},
     {id: "nieuwe-nummerdiskette-ptt-telecom", name: "Nieuwe Nummerdiskette PTT Telecom"},
     {id: "terminate-character-selector-t-char-non-tsr-ascii-chart", name: "Terminate Character Selector (T-CHAR) - Non-TSR ASCII chart"},
+    {id: "executor-2-0", name: "Executor 2.0"},
     {id: "syschk-46-7-beta", name: "SysChk 46; 7 Beta"},
     {id: "d2", name: "D2"},
     {id: "wipefree", name: "WipeFree"},

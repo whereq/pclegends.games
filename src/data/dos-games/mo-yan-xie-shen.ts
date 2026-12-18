@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hui-jin-di-guo", name: "灰烬帝国", nameEn: "Ashes of Empire"},
+    {id: "lords-of-the-realm-ii", name: "Lords of the Realm II"},
     {id: "ming-yun-zhi-zhan", name: "命运之战"},
     {id: "mo-fa-fu-ji", name: "魔法伏击", nameEn: "Ambush at Sorinor"},
     {id: "mo-huan-jiang-jun", name: "魔幻将军", nameEn: "Fantasy General"},
-    {id: "rong-yao-zhan-chang", name: "荣耀战场", nameEn: "Fields of Glory"},
-    {id: "san-guo-yan-yi-2", name: "三国演义2", nameEn: "The Rising Dinasty2"},
-    {id: "san-guo-zhi-1", name: "三国志1", nameEn: "Romance of the Three Kingdoms"},
-    {id: "san-guo-zhi-5-jia-qiang-ban", name: "三国志5加强版", nameEn: "Romance of the Three Kingdoms V"},
+    {id: "mr-boom", name: "Mr. Boom"},
+    {id: "nobunaga-s-ambition-ii", name: "Nobunaga's Ambition II"},
+    {id: "north-south", name: "North & South"},
+    {id: "panzer-battles", name: "Panzer Battles"},
   ],
 };
 

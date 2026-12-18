@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tietop", name: "Tietopää"},
-    {id: "tietoviisas-1996", name: "Tietoviisas 1996"},
+    {id: "toppler", name: "Toppler"},
     {id: "triplane-turmoil", name: "Triplane Turmoil"},
     {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
+    {id: "tunnel-b1", name: "Tunnel B1"},
+    {id: "ugh", name: "Ugh"},
+    {id: "ultima-0-akalabeth", name: "Ultima 0 - Akalabeth"},
+    {id: "ultimate-pinball", name: "Ultimate Pinball"},
     {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
-    {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
-    {id: "wo-shi-mi-en", name: "我是米恩", nameEn: "I.M. Meen"},
-    {id: "wu-mo-tian-jing-2", name: "巫魔天境2", nameEn: "Witchaven II"},
   ],
 };
 

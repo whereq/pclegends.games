@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "zhi-hui-guan-ji-en-10-min-jian-ban", name: "指挥官基恩10民间版", nameEn: "Commander Keen in Secret of the Oracle"},
     {id: "chao-ji-xing-chen", name: "超级星尘", nameEn: "Super Stardust 96"},
     {id: "ji-chao-hao-quan", name: "极超豪拳"},
-    {id: "hui-mie-zhan-shi-heng-ban", name: "毁灭战士横版", nameEn: "Doom 2D"},
+    {id: "abort-retry-fail", name: "Abort, Retry, Fail?"},
   ],
 };
 

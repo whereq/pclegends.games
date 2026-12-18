@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "plague", name: "Plague"},
+    {id: "cyrus", name: "Cyrus"},
     {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
     {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
     {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},

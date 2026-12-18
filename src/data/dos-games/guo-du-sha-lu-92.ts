@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ge-ming-li-liang", name: "革命力量", nameEn: "Revolution Force"},
+    {id: "giana-sisters-x-mas-98", name: "Giana Sisters X-Mas 98"},
     {id: "gu-guai-xiao-da-dang", name: "古怪小搭档", nameEn: "Doofus"},
     {id: "gu-mu-li-ying", name: "古墓丽影", nameEn: "Tomb Raider"},
     {id: "guan-lan-jin-gang", name: "灌篮金刚", nameEn: "King Kong 10"},
     {id: "guo-ji-ren-zhe-tu", name: "国际忍者兔"},
+    {id: "h-zone", name: "H!Zone"},
     {id: "hai-tan-dou-ren-zhe", name: "海滩斗忍者", nameEn: "Surf Ninjas"},
-    {id: "he-jin-zhuang-bei-2", name: "合金装备2", nameEn: "Metal Gear 2: Solid Snake"},
-    {id: "heng-sao", name: "横扫", nameEn: "Strife"},
+    {id: "hard-hat-mack", name: "Hard Hat Mack"},
   ],
 };
 

@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xie-ling-shi-ji", name: "邪灵世纪"},
     {id: "xing-yue-qi-yuan", name: "星月奇缘"},
+    {id: "bussisimulaattori", name: "Bussisimulaattori"},
     {id: "mo-yan-shui-jing", name: "魔眼水晶", nameEn: "Legend"},
     {id: "hai-mu-da", name: "海姆达", nameEn: "Heimdall"},
     {id: "mo-yan-sha-ji", name: "魔眼杀机", nameEn: "Eye of the Beholder"},

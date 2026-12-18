@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
     {id: "di-si-dan-pao-pao-mao-xian", name: "蒂斯蛋泡泡冒险", nameEn: "Bubble Dizzy"},
     {id: "di-yu-fu-fei-zhi-lv", name: "地狱付费之旅", nameEn: "Hell to Pay"},
     {id: "di-yu-huo", name: "地狱火", nameEn: "Hellfire Zone"},
+    {id: "die-hard", name: "Die Hard"},
     {id: "ding-ding-zai-xi-zang", name: "丁丁在西藏", nameEn: "Tintin in Tibet"},
     {id: "dou-shen-chuan", name: "斗神传", nameEn: "Battle Arena Toshinden"},
     {id: "drilling-billy", name: "Drilling Billy"},
-    {id: "du-pin-zhan-zheng", name: "毒品战争", nameEn: "Drug Wars"},
   ],
 };
 

@@ -155,10 +155,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bian-tai-sha-shou", name: "变态杀手", nameEn: "Psycho Killer"},
-    {id: "bu-gei-tang-jiu-dao-dan", name: "不给糖就捣蛋", nameEn: "Trick or Treat"},
-    {id: "chao-ji-ying-xiong-lian-meng", name: "超级英雄联盟", nameEn: "Superhero League of Hoboken"},
+    {id: "chip-n-dale-rescue-rangers-the-adventures-in-nimnul-s-castle", name: "Chip 'N Dale Rescue Rangers - The Adventures in Nimnul's Castle"},
     {id: "cong-qian-you-pian-lin", name: "从前有片林", nameEn: "Once Upon a Forest"},
+    {id: "dark-castle", name: "Dark Castle"},
+    {id: "dick-tracy", name: "Dick Tracy"},
     {id: "escape-from-delirium", name: "Escape From Delirium"},
     {id: "feng-yu-he-an-liu", name: "风语河岸柳", nameEn: "Winds in the Willows"},
     {id: "fu-er-mo-si-2-mei-gui-wen-shen", name: "福尔摩斯2玫瑰纹身", nameEn: "The Lost Files of Sherlock Holmes: Case of the Rose Tattoo"},

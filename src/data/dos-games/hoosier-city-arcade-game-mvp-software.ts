@@ -162,8 +162,8 @@ const entry: AtlasEntry = {
     {id: "powermonger-demo", name: "Powermonger (demo)"},
     {id: "diggers", name: "Diggers"},
     {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
-    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
-    {id: "plotz", name: "Plotz"},
+    {id: "all-new-family-feud", name: "All New Family Feud"},
+    {id: "asterix-caesar-s-challenge", name: "Asterix - Caesar's Challenge"},
   ],
 };
 

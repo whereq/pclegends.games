@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "yi-zhi-wen-ti-ji", name: "益智问题集", nameEn: "Kids' Trivia"},
     {id: "yuan-su-qiu", name: "元素球", nameEn: "Elements"},
     {id: "zhe-zhi-mi-gong", name: "折纸迷宫", nameEn: "Origamo"},
+    {id: "ahmatti-antero", name: "Ahmatti Antero"},
     {id: "bao-xiao-bao-ling-qiu", name: "爆笑保龄球", nameEn: "Panda Bowling"},
     {id: "bu-ke-si-yi-de-ji-qi-2", name: "不可思议的机器2", nameEn: "The Incredible Machine 2"},
     {id: "chao-ji-da-fu-weng", name: "超级大富翁", nameEn: "Super Monopoly"},
-    {id: "da-hai-zhan-13", name: "大海战13", nameEn: "Operation Just Because"},
   ],
 };
 

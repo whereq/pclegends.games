@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tian-lu-sai-che", name: "天路赛车"},
-    {id: "tian-tang-he-ren-jian", name: "天堂和人间", nameEn: "Heaven & Earth"},
-    {id: "tie-lu-da-heng-hao-hua-ban", name: "铁路大亨豪华版", nameEn: "Railroad Tycoon"},
+    {id: "tracon-ii", name: "Tracon II"},
+    {id: "tristan-pinball", name: "Tristan Pinball"},
+    {id: "virtual-squadron", name: "Virtual Squadron"},
     {id: "wai-tai-kong", name: "外太空", nameEn: "Outer Ridge"},
     {id: "wei-ruan-fei-xing-mo-ni-3-ge-zi-liao-pian", name: "微软飞行模拟+3个资料片", nameEn: "Microsoft Flight Simulator 5.0"},
     {id: "wei-ruan-tai-kong-mo-ni", name: "微软太空模拟", nameEn: "Microsoft Space Simulator"},

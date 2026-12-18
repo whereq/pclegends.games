@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "wu-xian-zhi-lei-tai-sai", name: "无限制擂台赛"},
     {id: "xue-ji", name: "血祭", nameEn: "Blood"},
     {id: "bai-zhan-di-chong", name: "百战地虫", nameEn: "Liero"},
+    {id: "beyond-wolfenstein", name: "Beyond Wolfenstein"},
     {id: "ding-ding-li-xian-ji-tai-yang-zhi-zui", name: "丁丁历险记太阳之罪", nameEn: "Tintin: Prisoners of the Sun"},
     {id: "feng-shen-chuan-cheng", name: "风神传承", nameEn: "Stormbringer"},
-    {id: "paranoid", name: "Paranoid"},
-    {id: "ti-er-zhan-ji-2000", name: "提尔战机2000", nameEn: "Tyrian 2000"},
+    {id: "final-sieni", name: "Final Sieni"},
   ],
 };
 

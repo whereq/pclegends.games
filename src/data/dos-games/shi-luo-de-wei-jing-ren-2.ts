@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "sheng-dan-can-sha", name: "圣诞残杀", nameEn: "Xmas Carnage"},
+    {id: "sherlock-holmes-the-case-of-the-serrated-scalpel", name: "Sherlock Holmes - The Case of the Serrated Scalpel"},
     {id: "shi-jie-shuai-jiao-lian-meng", name: "世界摔角联盟", nameEn: "WWF in Your House"},
     {id: "shi-kong-sha-lu", name: "时空杀戮", nameEn: "TimeSlaughter"},
     {id: "shi-kong-you-xia", name: "时空游侠", nameEn: "Time Commando"},

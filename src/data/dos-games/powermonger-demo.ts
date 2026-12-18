@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "hoosier-city-arcade-game-mvp-software", name: "Hoosier City arcade game. MVP Software"},
     {id: "diggers", name: "Diggers"},
     {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
-    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
+    {id: "all-new-family-feud", name: "All New Family Feud"},
   ],
 };
 

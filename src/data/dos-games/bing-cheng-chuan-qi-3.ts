@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "a-ka-ni-ya-zhi-di-xing-hen", name: "阿卡尼亚之地星痕", nameEn: "Realms of Arkania: Star Trail"},
-    {id: "a-lei-sha-bing-feng-shi-jie", name: "阿蕾莎冰封世界", nameEn: "Aleshar: The World of Ice"},
     {id: "a-wa-long", name: "阿瓦隆", nameEn: "Avalon"},
+    {id: "angband", name: "Angband"},
     {id: "bai-yin-ta-li-si-man-chuan-qi", name: "白银塔里斯曼传奇", nameEn: "Legend of the Silver Talisman"},
+    {id: "barbarian", name: "Barbarian"},
     {id: "bo-shi-dun-shou-wei-zhe", name: "波士顿守卫者"},
     {id: "chuan-shuo-ji-yuan-hei-an-zhi-wu", name: "传说纪元黑暗之屋"},
     {id: "chuan-shuo-yong-shi", name: "传说勇士", nameEn: "Warriors of Legend"},
-    {id: "gang-tie-xin-tiao", name: "钢铁信条", nameEn: "Disciples of Steel"},
+    {id: "death-sword", name: "Death Sword"},
   ],
 };
 

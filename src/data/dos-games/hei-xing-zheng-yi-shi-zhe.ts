@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "hei-se-jie-qu", name: "黑色街区", nameEn: "Black Sect"},
     {id: "hong-se-di-yu-na-cui-bei-lun", name: "红色地狱纳粹悖论", nameEn: "Red Hell"},
     {id: "hou-dao-xiao-ying-xiong", name: "猴岛小英雄", nameEn: "Monkey Island"},
-    {id: "ji-yin-ji-qi", name: "基因机器", nameEn: "The Gene Machine"},
-    {id: "jie-jiu-hua-sheng-dun", name: "解救华盛顿", nameEn: "Free D.C.!"},
+    {id: "hugo-2-whodunit", name: "Hugo 2 - Whodunit"},
+    {id: "it-came-from-the-desert", name: "It Came from the Desert"},
   ],
 };
 

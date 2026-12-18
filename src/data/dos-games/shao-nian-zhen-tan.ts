@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
     {id: "kai-tang-shou-jie-ke", name: "开膛手杰克", nameEn: "Ripper"},
     {id: "nan-ji-bing-guai", name: "南极冰怪", nameEn: "Call of Cthulhu- Prisoner of Ice"},
     {id: "shi-kong-bei-lun", name: "时空悖论", nameEn: "Time Paradox"},
-    {id: "bian-tai-sha-shou", name: "变态杀手", nameEn: "Psycho Killer"},
-    {id: "bu-gei-tang-jiu-dao-dan", name: "不给糖就捣蛋", nameEn: "Trick or Treat"},
-    {id: "chao-ji-ying-xiong-lian-meng", name: "超级英雄联盟", nameEn: "Superhero League of Hoboken"},
+    {id: "aldo-s-adventure", name: "Aldo's Adventure"},
+    {id: "alf-the-first-adventure", name: "ALF - The First Adventure"},
+    {id: "beetlejuice-in-skeletons-in-the-closet", name: "Beetlejuice in - Skeletons in the Closet"},
   ],
 };
 

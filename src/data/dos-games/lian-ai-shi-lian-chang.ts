@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
     {id: "kai-lan-di-ya-chuan-qi-2", name: "凯兰蒂亚传奇2", nameEn: "The Legend of Kyrandia 2: Hand of Fate"},
     {id: "kai-lan-di-ya-chuan-qi-3", name: "凯兰蒂亚传奇3", nameEn: "The Legend of Kyrandia 3: Malcolm's Revenge"},
     {id: "ken-s-labyrinth", name: "Ken's Labyrinth"},
+    {id: "m-ntyliemi", name: "Mäntyliemi"},
     {id: "miao-hu-shen-tan", name: "妙狐神探", nameEn: "Inherit the Earth-Quest for the Orb"},
     {id: "qing-bai-wu-zui", name: "清白无罪", nameEn: "Innocent Until Caught"},
     {id: "qing-bai-wu-zui-2", name: "清白无罪2", nameEn: "Guilty"},
-    {id: "scubaman-s-quest", name: "Scubaman's Quest"},
   ],
 };
 

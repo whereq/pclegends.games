@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "UCDOS 7.0 (希望汉字系统) is a DOS program in the WhereQ archive. The bundle's own files are dated 2018, which is when this copy was built. The copy is the program as it was distributed: 2 files, 3.5 MB, and an entry point of startuc.BAT."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “UCDOS 7.0 (希望汉字系统)”"},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “UCDOS 7.0 (希望汉字系统)”"},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -100,7 +100,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "UCDOS 7.0 (希望汉字系统) 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2018，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：2 个文件，3.5 MB，启动文件是 startuc.BAT。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“UCDOS 7.0 (希望汉字系统)”"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“UCDOS 7.0 (希望汉字系统)”"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "return-to-zork-demo", name: "Return to Zork (demo)"},
     {id: "3d-workshop-lite", name: "3D Workshop Lite"},
     {id: "check-pronto-plus-vers-o-5-4c", name: "CHECK-PRONTO PLUS versão 5.4C"},
+    {id: "checkit-3-0-pc-diagnose-programm", name: "CheckIt 3.0 - PC Diagnose Programm"},
     {id: "neobook-professional", name: "NeoBook Professional"},
     {id: "tedi", name: "Tedi"},
+    {id: "norton-commander-5-0", name: "Norton Commander 5.0"},
+    {id: "adobe-acrobat-reader", name: "Adobe Acrobat Reader"},
     {id: "classical-mechanics-simulations", name: "Classical Mechanics Simulations"},
-    {id: "electricity-and-magnetism-simulations", name: "Electricity and Magnetism Simulations"},
-    {id: "microsoft-word-5-5-for-dos-french-fran-ais", name: "Microsoft Word 5.5 for DOS (French/Français)"},
   ],
 };
 

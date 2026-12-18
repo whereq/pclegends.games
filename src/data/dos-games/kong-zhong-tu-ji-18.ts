@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "kosynka", name: "Kosynka"},
     {id: "llamatron-2112", name: "Llamatron 2112"},
     {id: "luo-ke-ren-3", name: "洛克人3", nameEn: "Mega Man 3"},
-    {id: "mech-war", name: "Mech War"},
+    {id: "major-stryker-beta", name: "Major Stryker beta"},
   ],
 };
 

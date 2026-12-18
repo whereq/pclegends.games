@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "yin-he-ying-xiong-zhuan-shuo-3", name: "银河英雄传说3", nameEn: "Legend of the Galactic Heroes III"},
     {id: "zhi-pei-li-liang", name: "支配力量", nameEn: "Ascendancy"},
     {id: "2601-di-guo-lian-he-jian-dui", name: "2601帝国联合舰队", nameEn: "2601"},
-    {id: "chen-mo-de-jian-dui", name: "沉默的舰队", nameEn: "The Silence Service"},
-    {id: "chuan-yue-zhi-zhan", name: "穿越之战", nameEn: "Battles in Time"},
+    {id: "ancient-art-of-war", name: "Ancient Art of War"},
+    {id: "ancient-art-of-war-at-sea", name: "Ancient Art of War at Sea"},
   ],
 };
 

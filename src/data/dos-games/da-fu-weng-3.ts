@@ -158,14 +158,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "microlink-s-crux-puzzle-strategy-game", name: "Microlink's Crux Puzzle Strategy Game"},
-    {id: "robix", name: "Robix"},
-    {id: "strategy-poker", name: "Strategy Poker"},
-    {id: "mice-men", name: "Mice Men"},
-    {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
-    {id: "mo-shou-da-zhan-lve", name: "魔兽大战略"},
-    {id: "san-guo-yan-yi-1-jia-qiang-ban", name: "三国演义1加强版", nameEn: "Romance of the Three Kingdoms"},
-    {id: "mo-fa-men-ying-xiong-wu-di", name: "魔法门英雄无敌", nameEn: "Heroes of Might and Magic"},
+    {id: "chess-system-tal", name: "Chess System Tal"},
+    {id: "chess-wars-a-medieval-fantasy", name: "Chess Wars - A Medieval Fantasy"},
+    {id: "complete-chess-system", name: "Complete Chess System"},
+    {id: "crusade-in-europe", name: "Crusade in Europe"},
+    {id: "empire-wargame-of-the-century", name: "Empire - Wargame of the Century"},
+    {id: "hong-kong-mahjong-pro", name: "Hong Kong Mahjong Pro"},
+    {id: "hoyle-official-book-of-games-volume-1", name: "Hoyle Official Book of Games - Volume 1"},
+    {id: "l-empereur", name: "L'Empereur"},
   ],
 };
 

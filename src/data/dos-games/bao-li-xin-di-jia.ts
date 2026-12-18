@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "zhan-3-ri-wen", name: "斩3(日文)", nameEn: "Zan"},
     {id: "zhan-dou-xing-dong-2", name: "战斗行动2", nameEn: "Operation Combat 2"},
     {id: "admirals-command", name: "Admirals Command"},
+    {id: "bunde", name: "Bunde"},
     {id: "color-cross", name: "Color Cross"},
     {id: "da-hang-hai-shi-dai-2", name: "大航海时代2", nameEn: "Uncharted Waters II"},
     {id: "dotso", name: "Dotso"},
-    {id: "flux", name: "Flux"},
   ],
 };
 

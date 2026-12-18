@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "o-r-b-y", name: "O.r.b.y"},
+    {id: "microleague-baseball", name: "MicroLeague Baseball"},
     {id: "battle-ground", name: "Battle Ground"},
     {id: "tai-hai-fang-wei-zhan", name: "台海防卫战"},
     {id: "da-ming-ying-xiong-zhuan", name: "大明英雄传", nameEn: "Da Ming Ying Xiong Zhuan - Long Teng Tian Xia"},

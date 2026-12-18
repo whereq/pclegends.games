@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhi-hui-guan-ji-en-10-min-jian-ban", name: "指挥官基恩10民间版", nameEn: "Commander Keen in Secret of the Oracle"},
-    {id: "chao-ji-xing-chen", name: "超级星尘", nameEn: "Super Stardust 96"},
     {id: "ji-chao-hao-quan", name: "极超豪拳"},
+    {id: "abort-retry-fail", name: "Abort, Retry, Fail?"},
+    {id: "complete-carriers-at-war", name: "Complete Carriers at War"},
     {id: "hui-mie-zhan-shi-heng-ban", name: "毁灭战士横版", nameEn: "Doom 2D"},
     {id: "lei-dian-tu", name: "雷电兔"},
     {id: "li-zhi-nu-pu", name: "力之奴仆", nameEn: "Power Slave"},

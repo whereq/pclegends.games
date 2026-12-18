@@ -148,10 +148,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "one-must-fall", name: "One Must Fall"},
     {id: "pao-hui-you-ming-xiao-bing-li-da-gong", name: "炮灰(又名小兵立大功)", nameEn: "Cannon Fodder"},
     {id: "pc-yuan-ren-2", name: "PC原人2", nameEn: "Prehistorik 2"},
     {id: "pinocle", name: "Pinocle"},
+    {id: "putt-putt-goes-to-the-moon", name: "Putt-Putt Goes to the Moon"},
     {id: "shan-hui-zhui-xun-ji-yi-zhi-lv", name: "闪回-追寻记忆之旅", nameEn: "Flashback"},
     {id: "shi-luo-de-wei-jing-ren", name: "失落的维京人", nameEn: "The Lost Vikings"},
     {id: "starmines-ii-the-planet-of-mines", name: "StarMines II - The Planet of Mines"},

@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "fallout", name: "Fallout"},
     {id: "feng-shen-bang-ge-dou", name: "封神榜格斗"},
     {id: "floatris", name: "Floatris"},
+    {id: "four-hills", name: "Four Hills"},
     {id: "gamma", name: "Gamma"},
     {id: "ge-dou-quan-wang", name: "格斗拳王", nameEn: "Act of Fighter"},
     {id: "gotcha", name: "Gotcha"},

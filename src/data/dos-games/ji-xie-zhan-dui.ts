@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "ji-jia-zhan-shen", name: "机甲战神"},
     {id: "jian-qiu-luo", name: "剪秋罗", nameEn: "Lychnis"},
     {id: "jin-yong-kuai-da", name: "金庸快打", nameEn: "Kin Yeo Fighting Game"},
-    {id: "long-ba-san-he-hui", name: "龙霸三合会", nameEn: "Rise of the Triad"},
-    {id: "long-ba-san-he-hui-zi-liao-pian", name: "龙霸三合会资料片", nameEn: "Rise of the Triad"},
+    {id: "kinkku-karoliina", name: "Kinkku Karoliina"},
+    {id: "lartzan-skijump", name: "Lartzan Skijump"},
   ],
 };
 

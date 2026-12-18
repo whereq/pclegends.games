@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
     {id: "sheng-zhan-wu-yu", name: "圣战物语", nameEn: "Duel Succession"},
     {id: "feng-yun-ba-zhu", name: "风云霸主", nameEn: "PowerMonger"},
     {id: "grenades", name: "Grenades"},
+    {id: "mato-kai-risku", name: "Mato (Kai Risku)"},
     {id: "ran-shao-shi-ke", name: "燃烧时刻"},
     {id: "xin-shi-jie-zheng-fu-zhe", name: "新世界征服者", nameEn: "Conquest of the New World"},
     {id: "you-fu-3-tian-qi", name: "幽浮3天启", nameEn: "X-COM: Apocalypse"},
-    {id: "di-guo-hao-hua-ban", name: "帝国豪华版", nameEn: "Empire Deluxe"},
   ],
 };
 

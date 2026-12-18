@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "da-zhan-lve-sp2", name: "大战略SP2"},
-    {id: "di-5-jian-dui", name: "第5舰队", nameEn: "5th Fleet"},
-    {id: "duff", name: "Duff"},
     {id: "dui-kang-zhan-zheng", name: "对抗战争", nameEn: "Earthsiege"},
+    {id: "dune-2-the-building-of-a-dynasty", name: "Dune 2 - The Building of a Dynasty"},
+    {id: "dune-iii", name: "Dune III"},
+    {id: "edward-grabowski-s-the-blue-the-gray", name: "Edward Grabowski's The Blue & The Gray"},
     {id: "feng-bao-ling-zhu", name: "风暴领主", nameEn: "Storm Master"},
     {id: "gang-tie-shi-zi", name: "钢铁十字", nameEn: "Iron Cross"},
     {id: "gang-tie-zhi-lu-2", name: "钢铁之路2", nameEn: "Steel Panthers II: Modern Battles"},

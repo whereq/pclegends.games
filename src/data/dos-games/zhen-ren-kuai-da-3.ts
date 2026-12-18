@@ -164,7 +164,7 @@ const entry: AtlasEntry = {
     {id: "zhi-guan-bei-guan-lan-da-sai", name: "智冠杯灌篮大赛"},
     {id: "zhong-ji-kuai-da", name: "终极快打", nameEn: "Ultimate Body Blows"},
     {id: "zuo-luo", name: "佐罗", nameEn: "Zorro"},
-    {id: "3d-yun-shi", name: "3D陨石", nameEn: "Astro3D"},
+    {id: "1-ton", name: "1 Ton"},
   ],
 };
 

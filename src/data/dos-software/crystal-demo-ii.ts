@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "morse-code-training-program-teaching-machine", name: "Morse Code Training Program (Teaching Machine)"},
-    {id: "morsequiz", name: "MorseQuiz"},
-    {id: "super-morse", name: "Super Morse"},
     {id: "smiley-intro", name: "Smiley Intro"},
+    {id: "sierra-christmas-card-1986-a-computer-christmas", name: "Sierra Christmas Card 1986: A Computer Christmas"},
+    {id: "sierra-christmas-card-1988", name: "Sierra Christmas Card 1988"},
+    {id: "sierra-christmas-card-1992", name: "Sierra Christmas Card 1992"},
     {id: "stellar-nights-demo", name: "Stellar Nights Demo"},
     {id: "shadowlands-bbs-intro", name: "Shadowlands BBS Intro"},
     {id: "the-byron-question", name: "The BYRON Question"},

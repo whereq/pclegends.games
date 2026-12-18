@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mario-andretti-s-racing-demo", name: "Mario Andretti's Racing (demo)"},
-    {id: "vga-darts", name: "VGA Darts"},
+    {id: "crow-ii", name: "Crow II"},
     {id: "mean-mini-golf", name: "Mean Mini-Golf"},
     {id: "race-the-nags", name: "Race The Nags"},
+    {id: "vorona", name: "Vorona"},
     {id: "ant-run", name: "Ant Run"},
+    {id: "cpb2-zhong-hua-zhi-bang-ii", name: "CPB2 (中華職棒 II)"},
     {id: "pool", name: "Pool"},
     {id: "softball", name: "Softball"},
-    {id: "zorlim-s-arcade-volleyball", name: "Zorlim's Arcade Volleyball"},
   ],
 };
 

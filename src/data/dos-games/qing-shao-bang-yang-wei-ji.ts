@@ -154,7 +154,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "she-men-95", name: "射门95"},
+    {id: "descent-ii-vertigo-series", name: "Descent II Vertigo Series"},
     {id: "lan-se-xing-dong", name: "蓝色行动", nameEn: "Blue Force"},
     {id: "ming-ri-zhi-xing-2", name: "明日之星2", nameEn: "Star Maker 2"},
     {id: "nan-hai-ba-zhu", name: "南海霸主", nameEn: "Oil Master"},

@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhi-ming-du-yao", name: "致命毒药", nameEn: "Poison"},
+    {id: "the-great-managerointi", name: "The Great Managerointi"},
     {id: "xing-gan-ji-qi", name: "性感机器", nameEn: "Sexy Droids"},
     {id: "hei-zhi-duan-zhang", name: "黑之断章", nameEn: "The Literary Fragment"},
     {id: "hong-lou-meng-zhi-shi-er-jin-chai", name: "红楼梦之十二金钗", nameEn: "Dream of the Red Chamber"},

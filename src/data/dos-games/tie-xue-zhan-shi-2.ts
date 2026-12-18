@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tan-yu-su-qiu", name: "贪欲诉求", nameEn: "In Pursuit of Greed"},
-    {id: "te-gong-gai-zhi-hui-mie-shui-jing", name: "特工盖之毁灭水晶", nameEn: "Guy Spy"},
+    {id: "the-simpsons-arcade-game", name: "The Simpsons Arcade Game"},
+    {id: "thomas-the-tank-engine-friends-the-collection", name: "Thomas the Tank Engine & Friends - The Collection"},
     {id: "ti-er-zhan-ji", name: "提尔战机", nameEn: "Tyrian"},
     {id: "tian-xuan-di-zhuan-2", name: "天旋地转2", nameEn: "Descent II"},
     {id: "tietop", name: "Tietopää"},
     {id: "tietoviisas-1996", name: "Tietoviisas 1996"},
-    {id: "triplane-turmoil", name: "Triplane Turmoil"},
-    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
+    {id: "titus-the-fox-to-marrakech-and-back", name: "Titus the Fox - To Marrakech and Back"},
+    {id: "toad", name: "Toad"},
   ],
 };
 

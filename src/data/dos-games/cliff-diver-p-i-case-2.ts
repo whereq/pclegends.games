@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
     {id: "circumspace", name: "Circumspace"},
     {id: "crusher-castle-ii", name: "Crusher Castle II"},
     {id: "dani-squares", name: "Dani Squares"},
+    {id: "das-telekommando-kehrt-zur-ck", name: "Das Telekommando kehrt zurück"},
     {id: "diamond-dash", name: "Diamond Dash"},
-    {id: "electron-havoc-2", name: "Electron Havoc"},
   ],
 };
 

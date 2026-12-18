@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shen-hai-tai-tan-ni-ke", name: "深海泰坦尼克"},
     {id: "zhi-hui-guan-ji-en-9-min-jian-ban", name: "指挥官基恩9民间版", nameEn: "Commander Keen 9"},
     {id: "zhong-ji-zhan-shi", name: "终极战士", nameEn: "Mars 3D"},
     {id: "commander-keen-xmas-2010", name: "Commander Keen Xmas 2010"},
-    {id: "3d-cyberblaster", name: "3D CyberBlaster"},
-    {id: "alien-rampage", name: "Alien Rampage"},
-    {id: "bert-s-african-animals", name: "Bert's African Animals"},
-    {id: "betrayal-at-krondor-demo", name: "Betrayal at Krondor (demo)"},
+    {id: "space-invaders", name: "Space Invaders"},
+    {id: "tony-friends-in-kelloggs-land-promo-game", name: "Tony & Friends in Kelloggs Land - Promo Game"},
+    {id: "vamp-one-half", name: "Vamp One-Half"},
+    {id: "ef2000", name: "EF2000"},
+    {id: "star-wars-return-of-the-jedi", name: "Star Wars: Return of the Jedi"},
   ],
 };
 

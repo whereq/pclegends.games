@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jiang-hu-ren-wo-xing", name: "江湖任我行", nameEn: "Jiang Hu Stalker"},
-    {id: "lei-mi-tu-chuan-qi", name: "雷米兔传奇", nameEn: "Legend of Myra"},
+    {id: "plastris", name: "Plastris"},
     {id: "guo-wang-de-zhuo-you", name: "国王的桌游"},
+    {id: "snood", name: "Snood"},
     {id: "takatron-2098", name: "Takatron: 2098"},
     {id: "valgebra", name: "Valgebra"},
     {id: "valgetal", name: "Valgetal"},

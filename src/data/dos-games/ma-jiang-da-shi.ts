@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jie-ji-zhuo-qiu", name: "街机桌球", nameEn: "Arcade Pool"},
-    {id: "jue-jin-zhe-2", name: "掘金者2", nameEn: "Extractors"},
-    {id: "ka-men-shi-kong-zhi-lv", name: "卡门时空之旅", nameEn: "Where in Time Is Carmen Sandiego?"},
+    {id: "lemmings-3d", name: "Lemmings 3D"},
+    {id: "logical", name: "Logical"},
+    {id: "lucky-luke", name: "Lucky Luke"},
     {id: "ma-ji-zhi-huan", name: "玛吉之环", nameEn: "Rings of the Magi"},
     {id: "ma-li-ao-you-xi-zhan", name: "马里奥游戏展", nameEn: "Mario's Game Gallery"},
+    {id: "mach-3", name: "Mach 3"},
     {id: "mang-zhan", name: "盲战", nameEn: "Blind Wars"},
-    {id: "mei-shao-nv-zhan-ji", name: "美少女战记", nameEn: "Beauty Girl"},
-    {id: "mo-dao-da-fu-weng", name: "魔岛大富翁", nameEn: "Evil Island's Richman"},
+    {id: "math-blaster-plus", name: "Math Blaster Plus"},
   ],
 };
 

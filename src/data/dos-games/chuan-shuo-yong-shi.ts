@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bai-yin-ta-li-si-man-chuan-qi", name: "白银塔里斯曼传奇", nameEn: "Legend of the Silver Talisman"},
+    {id: "barbarian", name: "Barbarian"},
     {id: "bing-cheng-chuan-qi-3", name: "冰城传奇3", nameEn: "The Bard's Tale III: Thief of Fate"},
     {id: "bo-shi-dun-shou-wei-zhe", name: "波士顿守卫者"},
     {id: "chuan-shuo-ji-yuan-hei-an-zhi-wu", name: "传说纪元黑暗之屋"},
-    {id: "gang-tie-xin-tiao", name: "钢铁信条", nameEn: "Disciples of Steel"},
-    {id: "gu-yong-zhi-qiang", name: "雇佣之枪", nameEn: "Hired Guns"},
-    {id: "gui-ma-xiao-ying-xiong", name: "鬼马小英雄", nameEn: "Monk"},
-    {id: "he-la-rui-en-zhi-jian", name: "赫拉瑞恩之剑", nameEn: "Hera: The Sword of Rhin"},
+    {id: "death-sword", name: "Death Sword"},
+    {id: "disney-s-aladdin", name: "Disney's Aladdin"},
+    {id: "dragon-wars", name: "Dragon Wars"},
+    {id: "dungeons-of-death", name: "Dungeons of Death"},
   ],
 };
 

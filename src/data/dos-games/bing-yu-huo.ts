@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bai-zhan-tian-chong-guang-die-ban", name: "百战天虫光碟版", nameEn: "Worms"},
-    {id: "bao-bo-tao-li-di-yu", name: "鲍勃逃离地狱", nameEn: "Construction Bob Escapes from Hell"},
     {id: "bao-bo-tiao-yue-yin-zi", name: "鲍勃跳跃因子", nameEn: "Construction Bob in the Bouncing Factory"},
+    {id: "beerworm", name: "Beerworm"},
     {id: "bei-duo-fen-er-shi-quan", name: "贝多芬二世犬", nameEn: "Beethoven the 2nd"},
-    {id: "can-ku-shi-jie", name: "残酷世界", nameEn: "Cruel World"},
-    {id: "can-sha-xing-dong", name: "残杀行动", nameEn: "Carnage"},
-    {id: "chao-ji-wa", name: "超级蛙", nameEn: "Superfrog"},
-    {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
+    {id: "beyond-castle-wolfenstein", name: "Beyond Castle Wolfenstein"},
+    {id: "blockage", name: "Blockage"},
+    {id: "body-blows", name: "Body Blows"},
+    {id: "boulder-dash-remake", name: "Boulder Dash Remake"},
+    {id: "bouncing-babies", name: "Bouncing Babies"},
   ],
 };
 

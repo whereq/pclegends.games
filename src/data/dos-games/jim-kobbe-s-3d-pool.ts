@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-guo", name: "中国", nameEn: "Everlasting Empire"},
-    {id: "zhong-guo-min-hang", name: "中国民航"},
-    {id: "crystal-pixels", name: "Crystal Pixels"},
+    {id: "transport-tycoon-deluxe", name: "Transport Tycoon Deluxe"},
+    {id: "space-adventure", name: "Space Adventure"},
     {id: "cunning-football", name: "Cunning Football"},
+    {id: "ivan-ironman-stewart-s-super-off-road", name: "Ivan \"Ironman\" Stewart's Super Off Road"},
     {id: "darts", name: "Darts"},
     {id: "mario-andretti-s-racing-demo", name: "Mario Andretti's Racing (demo)"},
     {id: "vga-darts", name: "VGA Darts"},
-    {id: "mean-mini-golf", name: "Mean Mini-Golf"},
+    {id: "crow-ii", name: "Crow II"},
   ],
 };
 

@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mice-men", name: "Mice Men"},
-    {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
+    {id: "volfied", name: "Volfied"},
+    {id: "grandmaster-chess", name: "Grandmaster Chess"},
     {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
     {id: "mo-shou-da-zhan-lve", name: "魔兽大战略"},
     {id: "mo-fa-men-ying-xiong-wu-di", name: "魔法门英雄无敌", nameEn: "Heroes of Might and Magic"},

@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tresh-3d", name: "Tresh 3D"},
+    {id: "ultimate-tapan-kaikki-3", name: "Ultimate Tapan Kaikki 3"},
     {id: "vier-gewinnt", name: "Vier Gewinnt"},
     {id: "wu-xian-zhi-lei-tai-sai", name: "无限制擂台赛"},
     {id: "xue-ji", name: "血祭", nameEn: "Blood"},
     {id: "ban-ji-99", name: "班级99", nameEn: "Class 99"},
+    {id: "beyond-wolfenstein", name: "Beyond Wolfenstein"},
     {id: "ding-ding-li-xian-ji-tai-yang-zhi-zui", name: "丁丁历险记太阳之罪", nameEn: "Tintin: Prisoners of the Sun"},
     {id: "feng-shen-chuan-cheng", name: "风神传承", nameEn: "Stormbringer"},
-    {id: "paranoid", name: "Paranoid"},
   ],
 };
 

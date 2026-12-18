@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
     {id: "super-blast", name: "Super Blast"},
     {id: "tank-wars", name: "Tank Wars"},
     {id: "teetris", name: "Teetris"},
+    {id: "terminator-ii", name: "Terminator II"},
     {id: "textwars", name: "Textwars"},
     {id: "the-orion-odyssey", name: "The Orion Odyssey"},
-    {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
   ],
 };
 

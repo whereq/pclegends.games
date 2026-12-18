@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "mo-fa-shi-xi-meng", name: "魔法师西蒙", nameEn: "Simon the Sorcerer"},
     {id: "mo-mei-da-lu-de-zu-zhou", name: "魔魅大陆的诅咒", nameEn: "Curse of Enchantia"},
     {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
-    {id: "qi-miao-de-zha-ke", name: "奇妙的扎克", nameEn: "Zack"},
+    {id: "muppet-treasure-island", name: "Muppet Treasure Island"},
   ],
 };
 

@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jian-qiu-luo", name: "剪秋罗", nameEn: "Lychnis"},
-    {id: "jin-yong-kuai-da", name: "金庸快打", nameEn: "Kin Yeo Fighting Game"},
+    {id: "kinkku-karoliina", name: "Kinkku Karoliina"},
+    {id: "lartzan-skijump", name: "Lartzan Skijump"},
     {id: "long-ba-san-he-hui", name: "龙霸三合会", nameEn: "Rise of the Triad"},
     {id: "long-ba-san-he-hui-zi-liao-pian", name: "龙霸三合会资料片", nameEn: "Rise of the Triad"},
+    {id: "mikrobitti-94-95-mbnet-ohjelmat", name: "MikroBitti '94/'95 - MBnet-ohjelmat"},
     {id: "nan-ji-da-mao-xian", name: "南极大冒险"},
+    {id: "pizza-worm", name: "Pizza Worm"},
     {id: "pu-pu-chuang-tong-guan", name: "噗噗闯通关", nameEn: "Bubu"},
-    {id: "quan-dou-shi", name: "拳斗士", nameEn: "Fistfight"},
-    {id: "she-dou", name: "射豆"},
   ],
 };
 

@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "guo-wang-mi-shi-4-luo-sai-la-mao-xian", name: "国王密使4罗塞拉冒险", nameEn: "King's Quest IV: The Perils of Rosella"},
     {id: "huan-xiang-kong-jian-2", name: "幻想空间2", nameEn: "Leisure Suit Larry II"},
     {id: "jing-cha-gu-shi-2", name: "警察故事2", nameEn: "Police Quest 2: The Vengeance"},
-    {id: "yi-xing-da-jin-ji", name: "异形大进击", nameEn: "Zak McKracken and the Alien Mindbenders"},
+    {id: "sparola", name: "Sparola"},
   ],
 };
 

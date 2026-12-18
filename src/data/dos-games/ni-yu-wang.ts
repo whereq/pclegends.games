@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "qi-ying-xiong-wu-yu", name: "七英雄物语", nameEn: "Nanaei"},
-    {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
+    {id: "zork-iii-the-dungeon-master", name: "Zork III - The Dungeon Master"},
     {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
+    {id: "miscellaneous-finnish-dos-games", name: "Miscellaneous Finnish DOS games"},
     {id: "pruebas", name: "Pruebas"},
     {id: "yu-pu-tuan", name: "玉蒲团"},
     {id: "long-qi-shi-4", name: "龙骑士4", nameEn: "Dragon Knight 4"},
     {id: "ba-nv-shen-wu-yu-2", name: "八女神物语2", nameEn: "EIGHT2"},
-    {id: "shu-fu-zhi-guan", name: "束缚之馆", nameEn: "Kinbaku"},
+    {id: "air-traffic-controller", name: "Air Traffic Controller"},
   ],
 };
 

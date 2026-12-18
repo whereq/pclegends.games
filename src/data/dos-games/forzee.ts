@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "gridly", name: "Gridly"},
     {id: "gripple", name: "Gripple"},
     {id: "high-low-video-poker", name: "High-low Video Poker"},
-    {id: "john-s-animated-computer-game", name: "John's Animated Computer Game"},
+    {id: "island-a-game-of-survival", name: "Island A Game Of Survival"},
   ],
 };
 

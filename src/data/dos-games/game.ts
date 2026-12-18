@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "evil-crypt", name: "Evil Crypt"},
     {id: "farkle", name: "Farkle"},
+    {id: "fatty-bear-s-birthday-surprise", name: "Fatty Bear's Birthday Surprise"},
     {id: "feng-gou", name: "疯狗", nameEn: "Mad Dog McCree"},
     {id: "fu-lu-shuang-ba-tian-2", name: "福禄双霸天2", nameEn: "The Blues Brothers II"},
     {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
+    {id: "halloween-harry", name: "Halloween Harry"},
     {id: "howitzer", name: "Howitzer"},
     {id: "hui-mie-gong-jue-2", name: "毁灭公爵2", nameEn: "Duke Nukem II"},
-    {id: "interactive-word-search", name: "Interactive Word Search"},
   ],
 };
 

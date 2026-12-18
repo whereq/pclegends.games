@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
     {id: "san-guo-zhi-v-wei-li-jia-qiang-ban", name: "三国志V 威力加强版"},
     {id: "sha-zhi-zhan-xian", name: "沙之战线", nameEn: "A Line in the Sand"},
     {id: "shi-zi-jun-quan-li-zhi-zhan", name: "十字军权利之战", nameEn: "Crusade"},
+    {id: "sid-meier-s-civilization", name: "Sid Meier's Civilization"},
+    {id: "the-cival-war", name: "The Cival War"},
     {id: "tie-jia-zhan-jian", name: "铁甲战舰", nameEn: "ATRA"},
     {id: "tie-xue-lian-meng-si-wang-you-xi", name: "铁血联盟死亡游戏", nameEn: "Jagged Alliance: Deadly Games"},
-    {id: "wan-mei-jiang-jun-2", name: "完美将军2", nameEn: "Perfect General 2"},
-    {id: "wu-jin-de-ye-xin", name: "无尽的野心", nameEn: "Inordinate Desire"},
   ],
 };
 

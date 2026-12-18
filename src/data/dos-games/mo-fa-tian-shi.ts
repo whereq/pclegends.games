@@ -153,10 +153,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hexxagon-the-animated-strategy-game", name: "Hexxagon - The Animated Strategy Game"},
     {id: "kai-sa-li-zhi-chuan", name: "凯撒立志传", nameEn: "Kaiser"},
     {id: "king-arthur-s-k-o-r-t", name: "King Arthur's K.O.R.T"},
     {id: "mei-guo-e-meng", name: "美国噩梦"},
+    {id: "micro-oft-simulaattori", name: "Micro$oft Simulaattori"},
     {id: "mo-huan-ba-zhu", name: "魔幻霸主"},
     {id: "ontarget", name: "OnTarget"},
     {id: "ou-lu-zhan-xian", name: "欧陆战线", nameEn: "Operation Europe: Path to Victory"},

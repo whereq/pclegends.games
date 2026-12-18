@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "the-ultimate-virtualpoker-iii", name: "The Ultimate VirtualPOKER III"},
+    {id: "tomaatti-sota", name: "Tomaatti Sota"},
     {id: "wei-qi-da-zhan", name: "围棋大战"},
     {id: "wei-qi-jing-hua", name: "围棋精华", nameEn: "Nemesis"},
     {id: "yiff", name: "Yiff"},
     {id: "zhi-hui-dan-zhu", name: "智慧弹珠", nameEn: "Oxyd"},
+    {id: "bluetris", name: "Bluetris"},
+    {id: "dirty-harry", name: "Dirty Harry"},
     {id: "fu-jia-tian-xia-2", name: "富甲天下2", nameEn: "The Millionaire of 3 Kingdoms2"},
-    {id: "jiang-hu-ren-wo-xing", name: "江湖任我行", nameEn: "Jiang Hu Stalker"},
-    {id: "lei-mi-tu-chuan-qi", name: "雷米兔传奇", nameEn: "Legend of Myra"},
   ],
 };
 

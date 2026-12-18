@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tai-kong-yong-shi-shu", name: "太空勇士鼠", nameEn: "Galactic Warrior Rats"},
-    {id: "tan-yu-su-qiu", name: "贪欲诉求", nameEn: "In Pursuit of Greed"},
-    {id: "te-gong-gai-zhi-hui-mie-shui-jing", name: "特工盖之毁灭水晶", nameEn: "Guy Spy"},
+    {id: "the-secret-of-monkey-island", name: "The Secret of Monkey Island"},
+    {id: "the-simpsons-arcade-game", name: "The Simpsons Arcade Game"},
+    {id: "thomas-the-tank-engine-friends-the-collection", name: "Thomas the Tank Engine & Friends - The Collection"},
     {id: "ti-er-zhan-ji", name: "提尔战机", nameEn: "Tyrian"},
     {id: "tie-xue-zhan-shi-2", name: "铁血战士2", nameEn: "Predator 2"},
     {id: "tietop", name: "Tietopää"},
     {id: "tietoviisas-1996", name: "Tietoviisas 1996"},
-    {id: "triplane-turmoil", name: "Triplane Turmoil"},
+    {id: "titus-the-fox-to-marrakech-and-back", name: "Titus the Fox - To Marrakech and Back"},
   ],
 };
 

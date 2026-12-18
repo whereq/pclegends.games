@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "nan-ji-bing-guai", name: "南极冰怪", nameEn: "Call of Cthulhu- Prisoner of Ice"},
-    {id: "shao-nian-zhen-tan", name: "少年侦探", nameEn: "Teen Agent"},
-    {id: "shi-kong-bei-lun", name: "时空悖论", nameEn: "Time Paradox"},
+    {id: "alf-the-first-adventure", name: "ALF - The First Adventure"},
+    {id: "beetlejuice-in-skeletons-in-the-closet", name: "Beetlejuice in - Skeletons in the Closet"},
     {id: "bian-tai-sha-shou", name: "变态杀手", nameEn: "Psycho Killer"},
+    {id: "billy-the-kid-returns", name: "Billy The Kid Returns"},
     {id: "chao-ji-ying-xiong-lian-meng", name: "超级英雄联盟", nameEn: "Superhero League of Hoboken"},
+    {id: "charlie-ii", name: "Charlie II"},
+    {id: "chip-n-dale-rescue-rangers-the-adventures-in-nimnul-s-castle", name: "Chip 'N Dale Rescue Rangers - The Adventures in Nimnul's Castle"},
     {id: "cong-qian-you-pian-lin", name: "从前有片林", nameEn: "Once Upon a Forest"},
-    {id: "die-xing-shi-jie-2", name: "碟形世界2", nameEn: "Discworld II"},
-    {id: "escape-from-delirium", name: "Escape From Delirium"},
   ],
 };
 

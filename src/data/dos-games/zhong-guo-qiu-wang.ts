@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ant-run", name: "Ant Run"},
-    {id: "pool", name: "Pool"},
-    {id: "softball", name: "Softball"},
-    {id: "zorlim-s-arcade-volleyball", name: "Zorlim's Arcade Volleyball"},
+    {id: "world-games", name: "World Games"},
+    {id: "world-tour-golf", name: "World Tour Golf"},
+    {id: "zone-raiders", name: "Zone Raiders"},
+    {id: "fatal-fumes", name: "Fatal Fumes"},
+    {id: "maso-software-hockey-manager-97", name: "Maso Software Hockey Manager '97"},
+    {id: "xtol", name: "Xtol"},
+    {id: "donkey", name: "Donkey"},
     {id: "death-rally", name: "Death Rally"},
-    {id: "rally-kar", name: "Rally Kar"},
-    {id: "tennis-elbow", name: "Tennis Elbow"},
-    {id: "maze-race", name: "Maze Race"},
   ],
 };
 

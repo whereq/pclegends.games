@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhan-zheng-you-xi", name: "战争游戏", nameEn: "Airborn"},
-    {id: "zhan-zheng-you-xi-he-ji", name: "战争游戏合集", nameEn: "The Definitive Wargame Collection"},
-    {id: "zhong-zu-mie-jue", name: "种族灭绝", nameEn: "Genocide"},
     {id: "an-qi-sheng-shou", name: "暗棋圣手", nameEn: "Dark Chess Master"},
+    {id: "down-by-the-laituri", name: "Down by the Laituri"},
+    {id: "firmat", name: "Firmat"},
+    {id: "fuse", name: "Fuse"},
     {id: "pentris", name: "Pentris"},
+    {id: "potkulautaseikkailu-strataaripeli", name: "Potkulautaseikkailu strataaripeli"},
     {id: "shang-gu-ying-xiong-zhuan", name: "上古英雄传", nameEn: "King War"},
     {id: "sheng-zhan-wu-yu", name: "圣战物语", nameEn: "Duel Succession"},
-    {id: "feng-yun-ba-zhu", name: "风云霸主", nameEn: "PowerMonger"},
   ],
 };
 

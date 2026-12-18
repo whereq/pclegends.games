@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kiloblaster-episode-1-death-of-a-starship", name: "Kiloblaster Episode 1- Death of a Starship"},
+    {id: "final-doom-the-plutonia-experiment", name: "Final Doom - The Plutonia Experiment"},
     {id: "ai-wei-la-dong-zuo-ban", name: "艾薇拉动作版", nameEn: "Elvira: Mistress of the Dark"},
     {id: "de-jun-zong-bu-mod-carven", name: "德军总部MOD-CARVEN", nameEn: "Romanstein Caverns"},
     {id: "de-jun-zong-bu-mod-doom-ban", name: "德军总部MOD-DOOM版", nameEn: "Gloomstein"},

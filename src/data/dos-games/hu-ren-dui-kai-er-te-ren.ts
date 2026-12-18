@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
     {id: "e-mo-cheng", name: "恶魔城", nameEn: "Castlevania"},
     {id: "galaga-clone", name: "Galaga Clone"},
     {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
+    {id: "mah-jongg-v-g-a", name: "Mah Jongg -V-G-A"},
     {id: "meng-gui-jie", name: "猛鬼街", nameEn: "A Nightmare on Elm Street"},
     {id: "pang-zi-zhi-nu", name: "胖子之怒", nameEn: "Tongue of the Fatman"},
     {id: "planet-wars", name: "Planet Wars"},
-    {id: "railroad-tracks", name: "Railroad Tracks"},
   ],
 };
 

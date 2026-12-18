@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "chi-dou-fu-ren", name: "吃豆夫人", nameEn: "CHAMP Ms. Pac-em"},
     {id: "chi-dou-ren", name: "吃豆人", nameEn: "CHAMP Pac-em"},
     {id: "cyber-antero", name: "Cyber Antero"},
+    {id: "da-mbnet-chatsim", name: "Da MBnet ChatSim"},
     {id: "di-dong-shan-yao", name: "地动山摇", nameEn: "Quiver"},
     {id: "dian-zi-bo-dong", name: "电子波动", nameEn: "Electronic Popple"},
     {id: "down-by-the-laituri-peli", name: "Down By The Laituri Peli"},
-    {id: "drugworm", name: "Drugworm"},
   ],
 };
 

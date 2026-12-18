@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
     {id: "qie-ke-si-li-xian-ji", name: "切克斯历险记", nameEn: "Chex Quest"},
     {id: "qie-ke-si-li-xian-ji-2", name: "切克斯历险记2", nameEn: "Chex Quest 2"},
     {id: "qiu-yin-ji-mu", name: "蚯蚓吉姆", nameEn: "Earthworm Jim"},
+    {id: "qtest", name: "QTest"},
     {id: "re-neng-zhan-ji", name: "热能战机", nameEn: "Pyrotechnica"},
+    {id: "redneck-rampage-rides-again", name: "Redneck Rampage Rides Again"},
     {id: "ren-zhe-long-jian-chuan-1", name: "忍者龙剑传1", nameEn: "Ninja Gaiden"},
-    {id: "ren-zhe-tu", name: "忍者兔", nameEn: "Ninja Rabbits"},
-    {id: "rong-yao-zhi-jian", name: "荣耀之剑", nameEn: "Sword of Honour"},
   ],
 };
 

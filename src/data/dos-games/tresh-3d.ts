@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ji-an-na-jie-mei", name: "吉安娜姐妹", nameEn: "Giana Sisters 32K"},
-    {id: "pen-qi-bei-bao", name: "喷气背包", nameEn: "Jetpack"},
+    {id: "pointworm", name: "PointWorm"},
     {id: "ren-jian-dao-shao-nian-yan-chi-xia", name: "人间道少年燕赤霞", nameEn: "Tao"},
+    {id: "titanic-the-legend", name: "Titanic the Legend"},
     {id: "tou-jin-zi", name: "偷金子", nameEn: "Lode Runner"},
+    {id: "tyhm-peli-rossska", name: "Tyhmä peli / rossska"},
+    {id: "ufohippa", name: "Ufohippa"},
+    {id: "ultimate-tapan-kaikki-3", name: "Ultimate Tapan Kaikki 3"},
     {id: "vier-gewinnt", name: "Vier Gewinnt"},
-    {id: "wu-xian-zhi-lei-tai-sai", name: "无限制擂台赛"},
-    {id: "xue-ji", name: "血祭", nameEn: "Blood"},
-    {id: "bai-zhan-di-chong", name: "百战地虫", nameEn: "Liero"},
   ],
 };
 

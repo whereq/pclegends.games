@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "gao-bao-chou-zhan-jiang", name: "高报酬战将", nameEn: "High Reward"},
     {id: "gui-zu", name: "贵族", nameEn: "The Patrician"},
     {id: "hang-hai-shi-ji", name: "航海世纪", nameEn: "Voyage Century"},
-    {id: "hui-jin-di-guo", name: "灰烬帝国", nameEn: "Ashes of Empire"},
+    {id: "hexxagon-2", name: "Hexxagon 2"},
   ],
 };
 

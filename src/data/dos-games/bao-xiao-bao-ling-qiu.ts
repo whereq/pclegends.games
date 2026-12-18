@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yi-zhi-wen-ti-ji", name: "益智问题集", nameEn: "Kids' Trivia"},
     {id: "yuan-su-qiu", name: "元素球", nameEn: "Elements"},
     {id: "zhe-zhi-mi-gong", name: "折纸迷宫", nameEn: "Origamo"},
     {id: "zheng-zong-tai-wan-16-zhang-ma-jiang", name: "正宗台湾16张麻将", nameEn: "Taiwan 16brands Mahjong"},
+    {id: "ahmatti-antero", name: "Ahmatti Antero"},
     {id: "bu-ke-si-yi-de-ji-qi-2", name: "不可思议的机器2", nameEn: "The Incredible Machine 2"},
     {id: "chao-ji-da-fu-weng", name: "超级大富翁", nameEn: "Super Monopoly"},
     {id: "da-hai-zhan-13", name: "大海战13", nameEn: "Operation Just Because"},

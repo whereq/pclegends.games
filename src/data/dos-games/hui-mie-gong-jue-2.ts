@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "fu-lu-shuang-ba-tian-2", name: "福禄双霸天2", nameEn: "The Blues Brothers II"},
     {id: "game", name: "Поле чудес"},
     {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
+    {id: "halloween-harry", name: "Halloween Harry"},
     {id: "howitzer", name: "Howitzer"},
     {id: "interactive-word-search", name: "Interactive Word Search"},
     {id: "ji-du-xing-jing", name: "缉毒刑警", nameEn: "Narco Police"},
     {id: "ji-er-zai-cong-lin", name: "吉尔在丛林", nameEn: "Jill of the Jungle"},
-    {id: "kong-long-gui-lai", name: "恐龙归来"},
+    {id: "ke-anka", name: "Åke Anka"},
   ],
 };
 

@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "crypto-mania", name: "Crypto-Mania"},
     {id: "domino", name: "Domino"},
     {id: "ega-solitaire", name: "EGA Solitaire"},
-    {id: "fu-jia-tian-xia", name: "富甲天下", nameEn: "The Millionaire of Three Kingdoms"},
+    {id: "fintris", name: "Fintris"},
   ],
 };
 

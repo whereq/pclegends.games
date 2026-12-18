@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "gridly", name: "Gridly"},
     {id: "gripple", name: "Gripple"},
     {id: "high-low-video-poker", name: "High-low Video Poker"},
+    {id: "island-a-game-of-survival", name: "Island A Game Of Survival"},
     {id: "john-s-animated-computer-game", name: "John's Animated Computer Game"},
     {id: "keno", name: "Keno"},
     {id: "koolah", name: "Koolah"},

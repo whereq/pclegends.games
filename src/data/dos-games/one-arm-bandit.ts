@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
     {id: "noctis-iv", name: "Noctis IV"},
+    {id: "the-oregon-trail-deluxe-pc-speaker", name: "The Oregon Trail Deluxe (PC Speaker)"},
     {id: "martian-colony-water-simulator", name: "Martian Colony Water Simulator"},
     {id: "bugs-alive", name: "Bugs Alive"},
     {id: "plague", name: "Plague"},
-    {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
-    {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
-    {id: "yi-sheng-ye-feng-kuang", name: "医生也疯狂", nameEn: "Life & Death"},
+    {id: "american-gladiators", name: "American Gladiators"},
+    {id: "ante-up-at-the-friday-night-poker-club", name: "Ante-Up at The Friday Night Poker Club"},
+    {id: "arcade-fruit-machine", name: "Arcade Fruit Machine"},
   ],
 };
 

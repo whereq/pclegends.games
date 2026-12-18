@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "meng-you-xiao-zi", name: "梦游小子", nameEn: "Sleepwalker"},
+    {id: "mine-bombers", name: "Mine Bombers"},
     {id: "ming-yun-zhi-mao-zhong-zhi-ban", name: "命运之矛重制版", nameEn: "Spear Resurrection"},
     {id: "mo-fa-fei-tan-2", name: "魔法飞毯2", nameEn: "Magic Carpet: Hidden Worlds"},
     {id: "mo-fa-fei-tan-plus", name: "魔法飞毯PLUS", nameEn: "Magic Carpet"},
     {id: "mo-ri-zhan-shen", name: "末日战神"},
     {id: "mo-ri-zhi-niu", name: "末日之牛", nameEn: "Apocalypse Cow"},
     {id: "mo-tuo-che-yue-ye-sai", name: "摩托车越野赛", nameEn: "Action SuperCross"},
-    {id: "mu-xue-zu-zhou", name: "墓穴诅咒", nameEn: "Curse of the Catacombs"},
+    {id: "mole-machines", name: "Mole Machines"},
   ],
 };
 

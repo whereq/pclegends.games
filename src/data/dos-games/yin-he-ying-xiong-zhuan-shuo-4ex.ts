@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhen-bao-te-qian-dui", name: "镇暴特遣队"},
-    {id: "empire-deluxe-demo", name: "Empire Deluxe (demo)"},
+    {id: "gorillas-qbasic", name: "Gorillas Qbasic"},
+    {id: "die-geheimnisse-von-monkey-island", name: "Die Geheimnisse von Monkey Island"},
     {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
     {id: "long-ba-tian-xia", name: "龙霸天下"},
     {id: "zheng-fu-ad1086", name: "征服：AD1086", nameEn: "Conqueror 1086AD"},

@@ -159,8 +159,8 @@ const entry: AtlasEntry = {
     {id: "zi-fu-shi-jie-li-xian-ji", name: "字符世界历险记", nameEn: "ZZT"},
     {id: "5-balls-in-line", name: "5 Balls In Line"},
     {id: "alpha-feng-bao", name: "ALPHA风暴", nameEn: "Alpha Storm"},
+    {id: "apt", name: "APT"},
     {id: "assault-trooper", name: "Assault Trooper"},
-    {id: "bu-lai-ke-zhi-shi-yi-xing-huang-jin", name: "布莱克之石异星黄金", nameEn: "Blake Stone: Aliens of Gold"},
   ],
 };
 

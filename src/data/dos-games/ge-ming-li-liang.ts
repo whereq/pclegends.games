@@ -156,14 +156,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dui-shou", name: "对手", nameEn: "Antagony"},
-    {id: "fang-she-bo-shi-de-cheng-bao", name: "放射博士的城堡", nameEn: "The Fortress of Dr. Radiaki"},
     {id: "fx-zhan-shi", name: "FX战士", nameEn: "FX Fighter"},
+    {id: "galacta-the-battle-for-saturn", name: "Galacta - The Battle for Saturn"},
+    {id: "galaxian", name: "Galaxian"},
     {id: "gang-tie-zhi-xue", name: "钢铁之血", nameEn: "Iron Blood"},
+    {id: "ghosts-n-goblins", name: "Ghosts 'N Goblins"},
+    {id: "giana-sisters", name: "Giana Sisters"},
+    {id: "giana-sisters-x-mas-98", name: "Giana Sisters X-Mas 98"},
     {id: "gu-guai-xiao-da-dang", name: "古怪小搭档", nameEn: "Doofus"},
-    {id: "gu-mu-li-ying", name: "古墓丽影", nameEn: "Tomb Raider"},
-    {id: "guan-lan-jin-gang", name: "灌篮金刚", nameEn: "King Kong 10"},
-    {id: "guo-du-sha-lu-92", name: "过度杀戮92", nameEn: "Overkill"},
   ],
 };
 

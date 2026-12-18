@@ -146,10 +146,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "rival-chess", name: "Rival Chess"},
-    {id: "shui-guo-da-heng", name: "水果大亨", nameEn: "King of Fruit"},
     {id: "tao-jin-zhe", name: "淘金者", nameEn: "Lode Runner: The Legend Returns"},
+    {id: "tetrix", name: "Tetrix"},
     {id: "tian-cai-bao-bao-da-jin-ji", name: "天才宝宝大进击", nameEn: "Genius"},
+    {id: "tietovisa", name: "Tietovisa"},
     {id: "xi-yang-tiao-qi-gong-xiang-ban", name: "西洋跳棋(共享版)", nameEn: "Argo Checkers"},
     {id: "xiang-qi-e-luo-si", name: "象棋俄罗斯", nameEn: "Chetris"},
     {id: "xing-qiu-da-zhan-guo-ji-xiang-qi", name: "星球大战国际象棋", nameEn: "Star Wars Chess"},

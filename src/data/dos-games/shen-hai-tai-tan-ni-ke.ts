@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
     {id: "zhi-hui-guan-ji-en-9-min-jian-ban", name: "指挥官基恩9民间版", nameEn: "Commander Keen 9"},
     {id: "zhong-ji-zhan-shi", name: "终极战士", nameEn: "Mars 3D"},
     {id: "commander-keen-xmas-2010", name: "Commander Keen Xmas 2010"},
-    {id: "the-3d-kit-game", name: "The 3D Kit Game"},
+    {id: "space-invaders", name: "Space Invaders"},
   ],
 };
 

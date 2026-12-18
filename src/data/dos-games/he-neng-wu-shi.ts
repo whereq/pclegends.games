@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
     {id: "lan-se-guai-mo", name: "蓝色怪魔", nameEn: "Demon Blue"},
     {id: "luo-te-zhan-ji", name: "罗特战机", nameEn: "Rotor"},
     {id: "shen-ru-hu-xue", name: "深入虎穴"},
-    {id: "chang-qiang-ying-xiong", name: "长枪英雄", nameEn: "Goldmoon"},
+    {id: "battle-hawks-1942", name: "Battle Hawks 1942"},
   ],
 };
 

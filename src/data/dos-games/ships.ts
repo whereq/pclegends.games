@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "san-guo-yan-yi", name: "三国演义", nameEn: "The Rising Dynasty"},
     {id: "slime", name: "Slime"},
     {id: "taktix", name: "Taktix"},
+    {id: "the-castle-linna", name: "The Castle / Linna"},
     {id: "warships", name: "Warships"},
-    {id: "zhan-dou-xing-dong", name: "战斗行动", nameEn: "Operation Combat"},
   ],
 };
 

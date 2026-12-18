@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jing-cha-gu-shi-2", name: "警察故事2", nameEn: "Police Quest 2: The Vengeance"},
+    {id: "sparola", name: "Sparola"},
     {id: "yi-xing-da-jin-ji", name: "异形大进击", nameEn: "Zak McKracken and the Alien Mindbenders"},
     {id: "huan-xiang-kong-jian-3", name: "幻想空间3", nameEn: "Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals"},
     {id: "yu-guo-de-kong-bu-zhi-wu-1", name: "雨果的恐怖之屋1", nameEn: "Hugo's House of Horrors"},

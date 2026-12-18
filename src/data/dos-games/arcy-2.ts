@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tennis-elbow", name: "Tennis Elbow"},
-    {id: "maze-race", name: "Maze Race"},
+    {id: "little-big-adventure", name: "Little Big Adventure"},
+    {id: "bicycle-solitaire", name: "Bicycle Solitaire"},
     {id: "golf-solitaire", name: "Golf Solitaire"},
     {id: "road-rally-trivia", name: "Road Rally Trivia"},
-    {id: "rally-sport", name: "Rally-Sport"},
-    {id: "bike-racing", name: "Bike Racing"},
-    {id: "dogtrack", name: "Dogtrack"},
-    {id: "action-supercross", name: "Action SuperCross"},
+    {id: "a-j-s-world-of-discovery", name: "A.J.'s World of Discovery"},
+    {id: "bunny-bricks", name: "Bunny Bricks"},
+    {id: "earl-weaver-baseball-ii", name: "Earl Weaver Baseball II"},
+    {id: "european-championship-1992", name: "European Championship 1992"},
   ],
 };
 

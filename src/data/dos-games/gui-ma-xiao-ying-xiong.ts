@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "chuan-shuo-ji-yuan-hei-an-zhi-wu", name: "传说纪元黑暗之屋"},
-    {id: "chuan-shuo-yong-shi", name: "传说勇士", nameEn: "Warriors of Legend"},
+    {id: "dungeons-of-death", name: "Dungeons of Death"},
+    {id: "eojjeonji-joheun-il-i-saenggil-geot-gateun-jeonyeok", name: "Eojjeonji Joheun Il-i Saenggil Geot Gateun Jeonyeok"},
     {id: "gang-tie-xin-tiao", name: "钢铁信条", nameEn: "Disciples of Steel"},
     {id: "gu-yong-zhi-qiang", name: "雇佣之枪", nameEn: "Hired Guns"},
     {id: "he-la-rui-en-zhi-jian", name: "赫拉瑞恩之剑", nameEn: "Hera: The Sword of Rhin"},

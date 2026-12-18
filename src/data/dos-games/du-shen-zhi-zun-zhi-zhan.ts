@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "di-yu-ye-feng-kuang", name: "地狱也疯狂"},
     {id: "heng-ban-e-luo-si-fang-kuai", name: "横版俄罗斯方块", nameEn: "SideTris"},
     {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
-    {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
-    {id: "taso-130", name: "Taso 130"},
+    {id: "ihmepokeri", name: "Ihmepokeri"},
+    {id: "miniwar", name: "Miniwar"},
   ],
 };
 

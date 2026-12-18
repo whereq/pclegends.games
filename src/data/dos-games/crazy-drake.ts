@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "can-ku-shi-jie", name: "残酷世界", nameEn: "Cruel World"},
-    {id: "can-sha-xing-dong", name: "残杀行动", nameEn: "Carnage"},
-    {id: "chao-ji-wa", name: "超级蛙", nameEn: "Superfrog"},
-    {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
+    {id: "click-the-color", name: "Click the Color"},
+    {id: "commander-keen-keen-dreams", name: "Commander Keen - Keen Dreams"},
+    {id: "congo-bongo", name: "Congo Bongo"},
+    {id: "cool-world", name: "Cool World"},
     {id: "cyril-cyberpunk-cyberboard-kid", name: "Cyril Cyberpunk / Cyberboard Kid"},
+    {id: "dalek-attack", name: "Dalek Attack"},
+    {id: "dave-goes-nutz", name: "Dave Goes Nutz"},
     {id: "deep-fortress", name: "Deep Fortress"},
-    {id: "di-4-ri-yi-ka-luo-si", name: "第4日伊卡洛斯", nameEn: "Icarus 4"},
-    {id: "di-si-dan-pao-pao-mao-xian", name: "蒂斯蛋泡泡冒险", nameEn: "Bubble Dizzy"},
   ],
 };
 

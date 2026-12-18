@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tietoviisas-1996", name: "Tietoviisas 1996"},
-    {id: "triplane-turmoil", name: "Triplane Turmoil"},
-    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
     {id: "u-visa", name: "U-Visa"},
-    {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
-    {id: "wo-shi-mi-en", name: "我是米恩", nameEn: "I.M. Meen"},
-    {id: "wu-mo-tian-jing-2", name: "巫魔天境2", nameEn: "Witchaven II"},
-    {id: "wu-zhuang-huan-ji", name: "武装还击"},
+    {id: "ugh", name: "Ugh"},
+    {id: "ultima-0-akalabeth", name: "Ultima 0 - Akalabeth"},
+    {id: "ultimate-pinball", name: "Ultimate Pinball"},
+    {id: "vegetarian-haters", name: "Vegetarian Haters"},
+    {id: "vette", name: "Vette"},
+    {id: "wall-street-raider", name: "Wall Street Raider"},
+    {id: "war-inc", name: "War Inc"},
   ],
 };
 

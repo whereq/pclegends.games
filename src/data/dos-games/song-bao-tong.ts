@@ -166,7 +166,7 @@ const entry: AtlasEntry = {
     {id: "song-shu-ao-si-ka", name: "松鼠奥斯卡", nameEn: "Oscar"},
     {id: "station", name: "Station"},
     {id: "streak-ii", name: "Streak II"},
-    {id: "super-retriss", name: "Super-Retriss"},
+    {id: "summer-challenge", name: "Summer Challenge"},
   ],
 };
 

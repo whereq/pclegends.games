@@ -161,8 +161,8 @@ const entry: AtlasEntry = {
     {id: "dyna-the-dynamiter-rabbit", name: "DYNA - the dynamiter rabbit"},
     {id: "fei-lang-tu-ji-dui", name: "飞狼突击队", nameEn: "Armor Alley"},
     {id: "fen-qi-lie-hen", name: "分歧:裂痕"},
+    {id: "fight-2", name: "Fight 2"},
     {id: "gao-lu-ying-xiong-zhuan", name: "高卢英雄传", nameEn: "Asterix at the Olympic Games"},
-    {id: "ge-dou-guo-du-sha-lu", name: "格斗:过度杀戮"},
   ],
 };
 

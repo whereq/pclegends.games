@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "zhong-duan-kong-ju", name: "终端恐惧"},
     {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
     {id: "abuse", name: "Abuse"},
-    {id: "backlash", name: "Backlash"},
+    {id: "auts", name: "Auts"},
   ],
 };
 

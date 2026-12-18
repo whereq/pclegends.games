@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ji-zhan-m-xing-yun-2", name: "激战M星云2", nameEn: "Star Control II"},
     {id: "jian-dao-bu-dui", name: "尖刀部队"},
     {id: "jiu-jin-shan-jing-che-da-sai", name: "旧金山警车大赛", nameEn: "Cisco Heat"},
+    {id: "jump-jet", name: "Jump Jet"},
     {id: "kai-qiu-96", name: "开球96", nameEn: "Kick Off 96"},
     {id: "kong-zhong-jue-dou", name: "空中决斗", nameEn: "Fighter Duel"},
     {id: "kuang-re-che-sai", name: "狂热车赛", nameEn: "Race Mania"},

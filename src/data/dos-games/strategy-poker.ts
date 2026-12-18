@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "microlink-s-crux-puzzle-strategy-game", name: "Microlink's Crux Puzzle Strategy Game"},
     {id: "robix", name: "Robix"},
     {id: "mice-men", name: "Mice Men"},
-    {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
-    {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
-    {id: "mo-shou-da-zhan-lve", name: "魔兽大战略"},
+    {id: "paybacktime", name: "PaybackTime"},
+    {id: "3-d-tic-tac-toe", name: "3-D Tic-Tac-Toe"},
+    {id: "3d-pifall", name: "3D Pifall"},
   ],
 };
 

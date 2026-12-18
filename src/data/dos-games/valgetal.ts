@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "guo-wang-de-zhuo-you", name: "国王的桌游"},
+    {id: "snood", name: "Snood"},
     {id: "takatron-2098", name: "Takatron: 2098"},
     {id: "tetris-4", name: "Tetris"},
     {id: "valgebra", name: "Valgebra"},

@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wu-shu-2", name: "巫术2", nameEn: "Wizardry II: The Knight of Diamonds"},
     {id: "a-ka-ni-ya-zhi-di-li-wa-yin-ying", name: "阿卡尼亚之地莉娃阴影", nameEn: "Realms of Arkania III: Shadows Over Riva"},
     {id: "qq-san-guo-zhi", name: "QQ三国志"},
+    {id: "the-elder-scrolls-adventures-redguard", name: "The Elder Scrolls Adventures - Redguard"},
     {id: "tun-shi-tian-di-4", name: "吞食天地4", nameEn: "Devour World 4"},
     {id: "guan-jun-la-li-sai", name: "冠军拉力赛", nameEn: "Rally Championships"},
     {id: "ji-su-kuang-biao", name: "急速狂飙", nameEn: "Speed Haste"},

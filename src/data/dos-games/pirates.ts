@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "pod", name: "POD"},
     {id: "pong-kombat", name: "Pong Kombat"},
     {id: "pref-club", name: "Pref Club"},
-    {id: "qi-tian-da-sheng", name: "齐天大圣", nameEn: "Monkey King"},
+    {id: "putt-putt-joins-the-parade", name: "Putt-Putt Joins the Parade"},
   ],
 };
 

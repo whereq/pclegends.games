@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "wu-zhuang-huan-ji", name: "武装还击"},
     {id: "x-ren-wu", name: "X任务", nameEn: "XQuest"},
+    {id: "xi-you-ji-2", name: "Xi You Ji"},
     {id: "xian-xing-yi-xing", name: "氙星异形", nameEn: "Xenon"},
     {id: "xiao-mi-feng-chu-dai", name: "小蜜蜂初代"},
     {id: "xing-ji-pao-shou", name: "星际炮手", nameEn: "Stargunner"},

@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zorlim-s-arcade-volleyball", name: "Zorlim's Arcade Volleyball"},
-    {id: "zhong-guo-qiu-wang", name: "中国球王", nameEn: "Chinese king of soccer"},
+    {id: "xtol", name: "Xtol"},
+    {id: "donkey", name: "Donkey"},
     {id: "death-rally", name: "Death Rally"},
     {id: "rally-kar", name: "Rally Kar"},
+    {id: "international-sensible-soccer", name: "International Sensible Soccer"},
+    {id: "euro-racer", name: "Euro Racer"},
     {id: "maze-race", name: "Maze Race"},
-    {id: "golf-solitaire", name: "Golf Solitaire"},
-    {id: "road-rally-trivia", name: "Road Rally Trivia"},
-    {id: "arcy-2", name: "Arcy 2"},
+    {id: "aro-ii", name: "Aro II"},
   ],
 };
 

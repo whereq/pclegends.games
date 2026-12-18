@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
-    {id: "abuse", name: "Abuse"},
+    {id: "auts", name: "Auts"},
+    {id: "avaruusromu", name: "Avaruusromu"},
     {id: "backlash", name: "Backlash"},
     {id: "baryon", name: "Baryon"},
     {id: "chao-ji-jie-ba-xin-tiao-zhan-zhe", name: "超级街霸新挑战者", nameEn: "Super Street Fighter II"},

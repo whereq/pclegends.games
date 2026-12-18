@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Javelin is a DOS program in the WhereQ archive. The bundle's own files are dated 2016, which is when this copy was built. The copy is the program as it was distributed: 22 files, 1.0 MB, and an entry point of JAV.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Brilliant DOS program dating back to the 80's. Avant-la-lettre Business Intelligence, aka \"the un-spreadsheet\".” The archive credits it to Javelin Software Corporation."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “Brilliant DOS program dating back to the 80's. Avant-la-lettre Business Intelligence, aka \"the un-spreadsheet\".” The archive credits it to Javelin Software Corporation."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Javelin 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2016，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：22 个文件，1.0 MB，启动文件是 JAV.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Brilliant DOS program dating back to the 80's. Avant-la-lettre Business Intelligence, aka \"the un-spreadsheet\".”档案馆注明的作者是 Javelin Software Corporation。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“Brilliant DOS program dating back to the 80's. Avant-la-lettre Business Intelligence, aka \"the un-spreadsheet\".”档案馆注明的作者是 Javelin Software Corporation。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "ns-reisplanner-1995-1996-dos", name: "NS Reisplanner 1995-1996 (DOS)"},
     {id: "0-qa-1", name: "0 QA 1"},
     {id: "pro-football-edge", name: "Pro Football Edge"},
+    {id: "breadbox-ensemble-lite", name: "Breadbox Ensemble Lite"},
     {id: "action-planner", name: "Action Planner"},
     {id: "acd-another-change-directory", name: "ACD (Another change directory)"},
     {id: "quickbasic", name: "QuickBASIC"},
-    {id: "interactive-x86-disassembler", name: "Interactive X86 Disassembler"},
   ],
 };
 

@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bing-qiu-lian-sai-97", name: "冰球联赛97", nameEn: "NHL 97"},
-    {id: "cba-jia-nian-hua", name: "CBA嘉年华", nameEn: "College Slam"},
-    {id: "chao-ji-hua-xue-zhuan-ye-ban", name: "超级滑雪专业版", nameEn: "Super Ski Pro"},
+    {id: "deus", name: "Deus"},
     {id: "di-shi-ping-bao-ling", name: "第十瓶-保龄", nameEn: "10th Frame"},
+    {id: "f-14-tomcat", name: "F-14 Tomcat"},
+    {id: "f-15-strike-eagle", name: "F-15 Strike Eagle"},
     {id: "feng-bao-zhi-yan", name: "风暴之眼", nameEn: "Eye of the Storm"},
+    {id: "flight-unlimited", name: "Flight Unlimited"},
     {id: "gan-lan-qiu-shi-jie-bei-95", name: "橄榄球世界杯95", nameEn: "Rugby World Cup 95"},
-    {id: "guan-jun-zu-qiu-jing-li-2", name: "冠军足球经理2", nameEn: "Championship Manager 2"},
-    {id: "guo-ji-chao-ji-che-sai", name: "国际超级车赛", nameEn: "Super Cars"},
+    {id: "gato", name: "Gato"},
   ],
 };
 

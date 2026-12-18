@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "song-bao-tong", name: "送报童", nameEn: "Paperboy 2"},
     {id: "station", name: "Station"},
     {id: "streak-ii", name: "Streak II"},
+    {id: "summer-challenge", name: "Summer Challenge"},
     {id: "super-retriss", name: "Super-Retriss"},
-    {id: "textris", name: "Textris"},
   ],
 };
 

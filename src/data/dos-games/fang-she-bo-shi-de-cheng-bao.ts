@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "drilling-billy", name: "Drilling Billy"},
-    {id: "du-pin-zhan-zheng", name: "毒品战争", nameEn: "Drug Wars"},
-    {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
-    {id: "dui-shou", name: "对手", nameEn: "Antagony"},
+    {id: "duke-caribbean-life-s-a-beach", name: "Duke Caribbean - Life's A Beach"},
+    {id: "duke-it-out-in-d-c", name: "Duke it out in D.C"},
+    {id: "duke-zone-ii", name: "Duke!ZONE II"},
+    {id: "extreme-rise-of-the-triad", name: "Extreme Rise of the Triad"},
+    {id: "fast-food", name: "Fast Food"},
+    {id: "fox-ranger", name: "Fox Ranger"},
     {id: "fx-zhan-shi", name: "FX战士", nameEn: "FX Fighter"},
-    {id: "gang-tie-zhi-xue", name: "钢铁之血", nameEn: "Iron Blood"},
-    {id: "ge-ming-li-liang", name: "革命力量", nameEn: "Revolution Force"},
-    {id: "gu-guai-xiao-da-dang", name: "古怪小搭档", nameEn: "Doofus"},
+    {id: "galacta-the-battle-for-saturn", name: "Galacta - The Battle for Saturn"},
   ],
 };
 

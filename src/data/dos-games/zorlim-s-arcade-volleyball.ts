@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "3-point-basketball-game", name: "3 Point Basketball game"},
-    {id: "ant-run", name: "Ant Run"},
+    {id: "cpb2-zhong-hua-zhi-bang-ii", name: "CPB2 (中華職棒 II)"},
     {id: "pool", name: "Pool"},
     {id: "softball", name: "Softball"},
-    {id: "zhong-guo-qiu-wang", name: "中国球王", nameEn: "Chinese king of soccer"},
-    {id: "death-rally", name: "Death Rally"},
-    {id: "rally-kar", name: "Rally Kar"},
-    {id: "tennis-elbow", name: "Tennis Elbow"},
+    {id: "sensible-world-of-soccer-2016-2017", name: "Sensible World of Soccer 2016/2017"},
+    {id: "3d-world-boxing", name: "3D World Boxing"},
+    {id: "abc-monday-night-football", name: "ABC Monday Night Football"},
+    {id: "allan-border-s-cricket", name: "Allan Border's Cricket"},
+    {id: "am-s-mini-golf-3d", name: "AM's Mini Golf 3D"},
   ],
 };
 

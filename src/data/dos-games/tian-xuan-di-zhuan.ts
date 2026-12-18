@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
-    {id: "super-sales-acer", name: "Super Sales Acer"},
     {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
+    {id: "the-fad-pryller", name: "The Fad / Pryller"},
+    {id: "the-ultimate-doom", name: "The Ultimate Doom"},
     {id: "tian-xia-wu-di", name: "天下无敌"},
+    {id: "turb-raketten", name: "Turbåraketten"},
+    {id: "ven-l-inen-ruletti", name: "Venäläinen ruletti"},
     {id: "wan-an-zuo-zhan", name: "湾岸作战", nameEn: "Desert Strike"},
     {id: "wei-xing-ji-qi-2", name: "微型机器2", nameEn: "Micro Machines 2"},
-    {id: "wu-jiang-zheng-ba-2", name: "武将争霸2", nameEn: "Sango Fighter 2"},
-    {id: "x-ji-hua", name: "X计划", nameEn: "Project X"},
   ],
 };
 

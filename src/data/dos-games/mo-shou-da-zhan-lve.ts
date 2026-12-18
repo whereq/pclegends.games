@@ -146,9 +146,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "strategy-poker", name: "Strategy Poker"},
-    {id: "mice-men", name: "Mice Men"},
-    {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
+    {id: "ultimate-cards", name: "Ultimate Cards"},
+    {id: "volfied", name: "Volfied"},
+    {id: "grandmaster-chess", name: "Grandmaster Chess"},
     {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
     {id: "san-guo-yan-yi-1-jia-qiang-ban", name: "三国演义1加强版", nameEn: "Romance of the Three Kingdoms"},
     {id: "mo-fa-men-ying-xiong-wu-di", name: "魔法门英雄无敌", nameEn: "Heroes of Might and Magic"},

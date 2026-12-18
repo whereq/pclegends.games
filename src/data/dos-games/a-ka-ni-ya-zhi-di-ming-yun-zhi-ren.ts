@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
     {id: "ai-wei-la", name: "艾薇拉", nameEn: "Elvira: Mistress of the Dark"},
     {id: "xia-ke-ying-xiong-zhuan", name: "侠客英雄传", nameEn: "Paladin of the Ancient China"},
     {id: "di-xia-chuang-shi-ji", name: "地下创世纪", nameEn: "Ultima Underworld: The Stygian Abyss"},
+    {id: "mick", name: "Mick"},
     {id: "an-zhi-wen-zhang", name: "暗之纹章", nameEn: "Menzoberranzan"},
     {id: "mo-fa-gong-zhu", name: "魔法公主", nameEn: "Princess Mononoke Adventure"},
-    {id: "ai-wei-la-2", name: "艾薇拉2", nameEn: "Elvira II: The Jaws of Cerberus"},
-    {id: "chuang-shi-ji-wai-zhuan-1-huang-wu-di-guo", name: "创世纪外传1荒芜帝国", nameEn: "The Savage Empire"},
+    {id: "adventure-construction-set", name: "Adventure Construction Set"},
   ],
 };
 

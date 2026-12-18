@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "bajoran-mercenary-adventure", name: "Bajoran Mercenary Adventure"},
     {id: "clyde-s-adventure", name: "Clyde's Adventure"},
     {id: "framed", name: "Framed"},
-    {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
-    {id: "feng-gou-wei-lian-de-di-xia-cheng-zhi-lv", name: "疯狗威廉的地下城之旅", nameEn: "The Adventures of Maddog Williams in the Dungeons of Duridian"},
-    {id: "gui-wu-mo-ying-3", name: "鬼屋魔影3", nameEn: "Alone in the Dark 3"},
+    {id: "in-vacanza-con-sylvia", name: "In vacanza con Sylvia"},
+    {id: "3-d-body-adventure", name: "3-D Body Adventure"},
+    {id: "indiana-jones-and-the-last-crusade-ega-graphics-and-soundblaster", name: "Indiana Jones and the Last Crusade (EGA Graphics and SoundBlaster)"},
   ],
 };
 

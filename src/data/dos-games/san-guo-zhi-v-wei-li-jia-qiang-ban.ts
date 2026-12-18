@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "sha-zhi-zhan-xian", name: "沙之战线", nameEn: "A Line in the Sand"},
     {id: "shi-zi-jun-quan-li-zhi-zhan", name: "十字军权利之战", nameEn: "Crusade"},
     {id: "si-da-lin-ge-lei", name: "斯大林格勒", nameEn: "Stalingrad"},
-    {id: "tie-jia-zhan-jian", name: "铁甲战舰", nameEn: "ATRA"},
+    {id: "sid-meier-s-civilization", name: "Sid Meier's Civilization"},
   ],
 };
 

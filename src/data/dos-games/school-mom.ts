@@ -156,14 +156,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mei-nv-zong-yi", name: "美女综艺"},
     {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
+    {id: "potti", name: "Potti"},
     {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
     {id: "quote-tris", name: "Quote-Tris"},
     {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
     {id: "shu-xue-da-zuo-zhan", name: "数学大作战", nameEn: "Mega Math"},
     {id: "si-chuan-sheng-3", name: "四川省3", nameEn: "Sichuan Province3"},
-    {id: "tommy-s-clobby-klaberjass-card-game", name: "Tommy's Clobby Klaberjass Card Game"},
+    {id: "the-even-more-incredible-machine", name: "The Even More Incredible Machine"},
   ],
 };
 

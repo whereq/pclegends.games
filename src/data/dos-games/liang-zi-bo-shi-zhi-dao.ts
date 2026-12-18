@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jing-cha-gu-shi-1-zhong-zhi-ban", name: "警察故事1重制版", nameEn: "Police Quest"},
     {id: "ju-ku-wen-zi-mao-xian", name: "巨窟文字冒险", nameEn: "Adventure in Humongous Cave"},
     {id: "ka-la-han-shi-kong-sha-long", name: "卡拉汉时空沙龙", nameEn: "Callahan's Crosstime Saloon"},
     {id: "lan-bing", name: "蓝冰", nameEn: "Blue Ice"},
+    {id: "last-knight-in-camelot", name: "Last Knight in Camelot"},
     {id: "ma-ya-yong-shi-de-zu-zhou", name: "玛雅勇士的诅咒"},
+    {id: "neuromancer", name: "Neuromancer"},
     {id: "ni-pang-shi-wu-suo", name: "尼旁事务所"},
-    {id: "sheng-zhan-lu", name: "圣战录", nameEn: "Ash"},
-    {id: "shi-luo-de-wang-guo", name: "失落的王国"},
+    {id: "plan-9-from-outer-space", name: "Plan 9 From Outer Space"},
   ],
 };
 

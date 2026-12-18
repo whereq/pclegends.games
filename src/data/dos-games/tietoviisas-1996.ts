@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "tian-xuan-di-zhuan-2", name: "天旋地转2", nameEn: "Descent II"},
     {id: "tie-xue-zhan-shi-2", name: "铁血战士2", nameEn: "Predator 2"},
     {id: "tietop", name: "Tietopää"},
-    {id: "triplane-turmoil", name: "Triplane Turmoil"},
-    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
-    {id: "u-visa", name: "U-Visa"},
-    {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
+    {id: "titus-the-fox-to-marrakech-and-back", name: "Titus the Fox - To Marrakech and Back"},
+    {id: "toad", name: "Toad"},
+    {id: "tom-jerry", name: "Tom & Jerry"},
+    {id: "toppler", name: "Toppler"},
   ],
 };
 

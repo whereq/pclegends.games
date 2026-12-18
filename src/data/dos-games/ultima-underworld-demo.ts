@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "threat", name: "Threat"},
     {id: "xmas-lemmings", name: "Xmas Lemmings"},
     {id: "bounce", name: "Bounce"},
+    {id: "die-siedler-2-gold-edition", name: "Die Siedler 2 – Gold Edition"},
     {id: "kiloblaster-episode-1-death-of-a-starship", name: "Kiloblaster Episode 1- Death of a Starship"},
-    {id: "ai-wei-la-dong-zuo-ban", name: "艾薇拉动作版", nameEn: "Elvira: Mistress of the Dark"},
   ],
 };
 

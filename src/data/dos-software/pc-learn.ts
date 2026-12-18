@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "weather-map", name: "Weather Map"},
     {id: "what-s-in-that-box", name: "What's In That Box?"},
+    {id: "babytype", name: "BabyType"},
     {id: "grade-book-power", name: "Grade Book Power"},
     {id: "math-practice", name: "Math practice"},
+    {id: "thinkin-things-collection-1", name: "Thinkin Things Collection 1"},
     {id: "the-chess-tutor", name: "The Chess Tutor"},
-    {id: "speaking-of-jews", name: "Speaking of Jews"},
-    {id: "computer-tutor", name: "Computer Tutor"},
-    {id: "flags-of-every-nation-under-the-sun", name: "Flags of Every Nation Under the Sun"},
+    {id: "friendlyware-pc-introductory-set", name: "FriendlyWare PC Introductory Set"},
+    {id: "mavis-beacon-teaches-typing", name: "Mavis Beacon Teaches Typing"},
   ],
 };
 

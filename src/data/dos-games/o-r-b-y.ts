@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "rally-sport", name: "Rally-Sport"},
-    {id: "bike-racing", name: "Bike Racing"},
-    {id: "dogtrack", name: "Dogtrack"},
     {id: "action-supercross", name: "Action SuperCross"},
-    {id: "battle-ground", name: "Battle Ground"},
-    {id: "tai-hai-fang-wei-zhan", name: "台海防卫战"},
-    {id: "da-ming-ying-xiong-zhuan", name: "大明英雄传", nameEn: "Da Ming Ying Xiong Zhuan - Long Teng Tian Xia"},
-    {id: "cheng-ji-si-han", name: "成吉思汗", nameEn: "Genghis Khan"},
+    {id: "conflict-middle-east-political-simulator", name: "Conflict: Middle East Political Simulator"},
+    {id: "uefa-champions-league-1996-97", name: "UEFA Champions League 1996-97"},
+    {id: "doom-engine", name: "DOOM Engine"},
+    {id: "abc-wide-world-of-sports-boxing", name: "ABC Wide World of Sports Boxing"},
+    {id: "spectre", name: "Spectre"},
+    {id: "striker", name: "Striker"},
+    {id: "styx", name: "Styx"},
   ],
 };
 

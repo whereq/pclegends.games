@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "qq-san-guo-zhi", name: "QQ三国志"},
+    {id: "the-elder-scrolls-adventures-redguard", name: "The Elder Scrolls Adventures - Redguard"},
     {id: "tun-shi-tian-di-4", name: "吞食天地4", nameEn: "Devour World 4"},
     {id: "jiang-nan-cai-zi-tang-bo-hu", name: "江南才子唐伯虎", nameEn: "JiangNan talent TANG BOHU"},
     {id: "guan-jun-la-li-sai", name: "冠军拉力赛", nameEn: "Rally Championships"},

@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
     {id: "guo-ji-mo-tuo-sai", name: "国际摩托赛"},
     {id: "hai-jun-chu-ji", name: "海军出击", nameEn: "Navy Strike"},
     {id: "hai-xia-luo-ge", name: "海下罗格", nameEn: "Sea Rogue"},
+    {id: "jetfighter-ii-operation-lighting-storm", name: "JetFighter II Operation Lighting Storm"},
+    {id: "jetfighter-iii-platinum", name: "JetFighter III Platinum"},
     {id: "ji-jia-bu-dui", name: "机甲部队", nameEn: "Earthsiege"},
     {id: "ji-jia-zhan-shi-2-gu-yong-bing", name: "机甲战士2雇佣兵", nameEn: "MechWarrior 2: Mercenaries"},
-    {id: "ji-pin-fei-che", name: "极品飞车", nameEn: "Need for Speed"},
-    {id: "ji-zhan-m-xing-yun-2", name: "激战M星云2", nameEn: "Star Control II"},
   ],
 };
 

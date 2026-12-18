@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "xiao-jing-ling-li-xian", name: "小精灵历险"},
     {id: "chao-ji-xing-chen", name: "超级星尘", nameEn: "Super Stardust 96"},
     {id: "ji-chao-hao-quan", name: "极超豪拳"},
-    {id: "hui-mie-zhan-shi-heng-ban", name: "毁灭战士横版", nameEn: "Doom 2D"},
-    {id: "huo-jian-che", name: "火箭车"},
+    {id: "abort-retry-fail", name: "Abort, Retry, Fail?"},
+    {id: "complete-carriers-at-war", name: "Complete Carriers at War"},
   ],
 };
 

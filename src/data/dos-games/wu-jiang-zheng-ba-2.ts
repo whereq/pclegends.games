@@ -150,8 +150,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tian-xia-wu-di", name: "天下无敌"},
-    {id: "tian-xuan-di-zhuan", name: "天旋地转", nameEn: "Descent"},
+    {id: "turb-raketten", name: "Turbåraketten"},
+    {id: "ven-l-inen-ruletti", name: "Venäläinen ruletti"},
     {id: "wan-an-zuo-zhan", name: "湾岸作战", nameEn: "Desert Strike"},
     {id: "wei-xing-ji-qi-2", name: "微型机器2", nameEn: "Micro Machines 2"},
     {id: "x-ji-hua", name: "X计划", nameEn: "Project X"},

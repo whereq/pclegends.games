@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
-    {id: "typingmaster-five-games-pack", name: "TypingMaster Five Games Pack"},
+    {id: "ultra-deluxe-pallo-zone", name: "Ultra Deluxe Pallo Zone"},
     {id: "visadisu", name: "Visadisu"},
+    {id: "wararena", name: "Wararena"},
     {id: "wings", name: "Wings"},
     {id: "worm-zone", name: "Worm Zone"},
     {id: "wormup", name: "WORMup"},
     {id: "x-0", name: "X-0"},
-    {id: "xia-dao-lie-che-shou", name: "侠盗猎车手", nameEn: "Grand Theft Auto"},
+    {id: "x-0-2", name: "X-0"},
   ],
 };
 

@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yin-he-fei-jiang-1", name: "银河飞将1", nameEn: "Wing Commander"},
+    {id: "galaga-94", name: "Galaga 94"},
     {id: "gan-guan-zu-qiu", name: "感官足球", nameEn: "Sensible Soccer"},
     {id: "hu-xiao-la-li-sai", name: "呼啸拉力赛"},
     {id: "wu-di-fei-lang", name: "无敌飞狼", nameEn: "Gunship 2000"},
     {id: "chao-su-jia-shi", name: "超速驾驶", nameEn: "Overdrive"},
     {id: "ka-tong-sai-che", name: "卡通赛车", nameEn: "Wacky Wheels"},
     {id: "chao-ji-hua-xue-3", name: "超级滑雪3", nameEn: "Super Ski 3"},
-    {id: "zhu-cheng-da-shi-2", name: "筑城大师2", nameEn: "Castles II"},
+    {id: "paybacktime-2", name: "PaybackTime 2"},
   ],
 };
 

@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "si-wang-zhi-men", name: "死亡之门", nameEn: "Daemon's Gate"},
     {id: "sword-quest-2", name: "Sword Quest 2"},
     {id: "the-catacomb-abyss-in-3-d", name: "THE CATACOMB ABYSS in 3-D"},
     {id: "tian-di-wu-yong", name: "天地无用", nameEn: "TENCHIMUYO!RYO-OHKI"},
+    {id: "xargon-trilogy", name: "Xargon Trilogy"},
     {id: "xiao-fei-xia", name: "小飞侠", nameEn: "Peter Pan"},
     {id: "ying-yan-chuan-shuo-lun-dun", name: "鹰眼传说:伦敦"},
+    {id: "antarctic-adventure", name: "Antarctic Adventure"},
     {id: "chu-liu-xiang-chuan-qi", name: "楚留香传奇"},
-    {id: "di-13-zhi-ju", name: "第13支局", nameEn: "Bureau 13"},
   ],
 };
 

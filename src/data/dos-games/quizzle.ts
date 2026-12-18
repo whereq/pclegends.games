@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
     {id: "animated-memory", name: "Animated Memory"},
     {id: "tubes", name: "Tubes"},
     {id: "tetris", name: "Tetris"},
-    {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
-    {id: "e-luo-si-pin-pan", name: "俄罗斯拼盘", nameEn: "Russian 6 Pak"},
+    {id: "yogi-bear-visits-the-national-parks", name: "Yogi Bear visits the National Parks"},
+    {id: "bolo", name: "Bolo"},
   ],
 };
 

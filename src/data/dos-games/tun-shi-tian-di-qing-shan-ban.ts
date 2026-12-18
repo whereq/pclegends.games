@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "san-jie-yu-bang-pei-zhi-mi", name: "三界谕：邦沛之迷"},
-    {id: "mei-shao-nv-meng-gong-chang-2", name: "美少女梦工厂 2"},
-    {id: "noctis-i", name: "Noctis I"},
+    {id: "secret-of-the-silver-blades", name: "Secret of the Silver Blades"},
+    {id: "might-and-magic-4-clouds-of-xeen", name: "Might and Magic 4 - Clouds of Xeen"},
+    {id: "pools-of-darkness", name: "Pools of Darkness"},
     {id: "tun-shi-tian-di-1", name: "吞食天地1", nameEn: "Sango Fighter"},
     {id: "an-ying-zhi-di", name: "暗影之地", nameEn: "Shadowlands"},
     {id: "mo-fa-men-5-hei-an-mo-jun", name: "魔法门5黑暗魔君", nameEn: "Might and Magic V: The Dark Side of Xeen"},

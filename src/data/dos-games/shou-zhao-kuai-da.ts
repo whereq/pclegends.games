@@ -160,7 +160,7 @@ const entry: AtlasEntry = {
     {id: "shuai-jiao-lian-meng-1995", name: "摔角联盟1995", nameEn: "WWF WrestleMania: The Arcade Game"},
     {id: "shui-guan-ma-li-ao", name: "水管马里奥", nameEn: "Mario Bros."},
     {id: "si-xing-zhan-jiang", name: "死星战将", nameEn: "Dark Forces"},
-    {id: "tai-ke-zhan-zheng", name: "泰克战争", nameEn: "William Shatner's TekWar"},
+    {id: "sidewinder", name: "SideWinder"},
   ],
 };
 

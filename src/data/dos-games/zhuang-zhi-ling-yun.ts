@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yin-he-fei-jiang-xun-lian-ying", name: "银河飞将训练营", nameEn: "Wing Commander Academy"},
     {id: "yin-ka-zhan-ji", name: "因卡战机"},
     {id: "yin-ka-zhan-ji-2", name: "因卡战机2"},
+    {id: "zaxxon", name: "Zaxxon"},
     {id: "zhong-ji-su-du", name: "终极速度", nameEn: "Terminal Velocity"},
     {id: "ban-qiu-97", name: "板球97", nameEn: "Cricket 97"},
     {id: "die-xue-sai-che", name: "喋血赛车"},

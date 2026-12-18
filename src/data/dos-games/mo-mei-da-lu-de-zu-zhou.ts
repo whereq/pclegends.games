@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
     {id: "long-zhi-wang-guo", name: "龙之王国", nameEn: "Dragonsphere"},
     {id: "mo-fa-shi-xi-meng", name: "魔法师西蒙", nameEn: "Simon the Sorcerer"},
     {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
+    {id: "muppet-treasure-island", name: "Muppet Treasure Island"},
     {id: "qi-miao-de-zha-ke", name: "奇妙的扎克", nameEn: "Zack"},
     {id: "qian-xian-yao-ji-shi", name: "前线药剂师", nameEn: "Freddy Pharkas, Frontier Pharmacist"},
-    {id: "re-dai-yu-lin-de-mi-mi", name: "热带雨林的秘密", nameEn: "EcoQuest II: The Lost Secret of the Rainforest"},
   ],
 };
 

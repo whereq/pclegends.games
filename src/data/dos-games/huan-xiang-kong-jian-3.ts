@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "guo-wang-mi-shi-4-luo-sai-la-mao-xian", name: "国王密使4罗塞拉冒险", nameEn: "King's Quest IV: The Perils of Rosella"},
     {id: "huan-xiang-kong-jian-2", name: "幻想空间2", nameEn: "Leisure Suit Larry II"},
     {id: "jing-cha-gu-shi-2", name: "警察故事2", nameEn: "Police Quest 2: The Vengeance"},
+    {id: "sparola", name: "Sparola"},
     {id: "yi-xing-da-jin-ji", name: "异形大进击", nameEn: "Zak McKracken and the Alien Mindbenders"},
     {id: "yu-guo-de-kong-bu-zhi-wu-1", name: "雨果的恐怖之屋1", nameEn: "Hugo's House of Horrors"},
     {id: "fei-yue-feng-ren-yuan", name: "飞跃疯人院", nameEn: "Countdown to Oblivion"},

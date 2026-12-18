@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "guzzle", name: "Guzzle"},
     {id: "he-jin-zhuang-bei", name: "合金装备", nameEn: "Metal Gear"},
     {id: "jie-tou-ba-wang-1", name: "街头霸王1", nameEn: "Street Fighter"},
+    {id: "l-pi", name: "Läpi"},
     {id: "luo-te-si-ji-xie-ren", name: "罗特斯机械人", nameEn: "RotoscapE"},
     {id: "wu-zi-xu", name: "伍子胥"},
     {id: "xiao-mo-guai-2", name: "小魔怪2", nameEn: "Gremlins 2"},

@@ -150,8 +150,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yi-sheng-ye-feng-kuang-2", name: "医生也疯狂2", nameEn: "Life & Death 2: The Brain"},
     {id: "she-men-95", name: "射门95"},
+    {id: "descent-ii-vertigo-series", name: "Descent II Vertigo Series"},
     {id: "lan-se-xing-dong", name: "蓝色行动", nameEn: "Blue Force"},
     {id: "ming-ri-zhi-xing-2", name: "明日之星2", nameEn: "Star Maker 2"},
     {id: "qing-shao-bang-yang-wei-ji", name: "青少棒扬威记", nameEn: "Virtual Reality Baseball"},

@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hu-xiao-sai-che-2", name: "呼啸赛车2"},
+    {id: "jetfighter-iii-platinum", name: "JetFighter III Platinum"},
     {id: "ji-jia-bu-dui", name: "机甲部队", nameEn: "Earthsiege"},
     {id: "ji-jia-zhan-shi-2-gu-yong-bing", name: "机甲战士2雇佣兵", nameEn: "MechWarrior 2: Mercenaries"},
     {id: "ji-pin-fei-che", name: "极品飞车", nameEn: "Need for Speed"},
     {id: "jian-dao-bu-dui", name: "尖刀部队"},
     {id: "jiu-jin-shan-jing-che-da-sai", name: "旧金山警车大赛", nameEn: "Cisco Heat"},
+    {id: "jump-jet", name: "Jump Jet"},
     {id: "kai-qiu-96", name: "开球96", nameEn: "Kick Off 96"},
-    {id: "kong-long-gong-yuan-da-heng", name: "恐龙公园大亨", nameEn: "DinoPark Tycoon"},
   ],
 };
 

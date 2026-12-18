@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "xiao-jing-ling-li-xian", name: "小精灵历险"},
     {id: "zhi-hui-guan-ji-en-10-min-jian-ban", name: "指挥官基恩10民间版", nameEn: "Commander Keen in Secret of the Oracle"},
     {id: "ji-chao-hao-quan", name: "极超豪拳"},
+    {id: "abort-retry-fail", name: "Abort, Retry, Fail?"},
+    {id: "complete-carriers-at-war", name: "Complete Carriers at War"},
     {id: "hui-mie-zhan-shi-heng-ban", name: "毁灭战士横版", nameEn: "Doom 2D"},
-    {id: "huo-jian-che", name: "火箭车"},
-    {id: "lei-dian-tu", name: "雷电兔"},
   ],
 };
 

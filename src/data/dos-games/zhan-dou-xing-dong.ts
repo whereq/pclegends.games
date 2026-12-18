@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ships", name: "Ships"},
     {id: "slime", name: "Slime"},
     {id: "taktix", name: "Taktix"},
+    {id: "the-castle-linna", name: "The Castle / Linna"},
     {id: "warships", name: "Warships"},
     {id: "bao-lei-fang-wei-zhan-ling-guo-zhan-yi", name: "堡垒防卫战/领国战役"},
     {id: "chao-ji-da-zhan-lve", name: "超级大战略", nameEn: "Super Great Strategy"},

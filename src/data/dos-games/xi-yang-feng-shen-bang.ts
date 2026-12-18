@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ungaria", name: "Ungaria"},
+    {id: "uss-john-young-2", name: "USS John Young 2"},
     {id: "vga-muck-men", name: "VGA Muck Men"},
     {id: "volcano", name: "Volcano"},
     {id: "waterputer", name: "Waterputer"},

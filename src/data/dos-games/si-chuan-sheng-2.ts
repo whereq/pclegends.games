@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "super-zzt", name: "Super Zzt"},
     {id: "t3tris", name: "T3tris"},
     {id: "telecards", name: "Telecards"},
-    {id: "tetrill", name: "Tetrill"},
+    {id: "tetcolor", name: "Tetcolor"},
   ],
 };
 

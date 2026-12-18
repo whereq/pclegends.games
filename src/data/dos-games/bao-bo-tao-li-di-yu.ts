@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "armed-worms", name: "Armed Worms"},
+    {id: "back-to-the-future-part-iii", name: "Back to the Future Part III"},
     {id: "back-to-the-moon", name: "Back to the Moon"},
     {id: "bai-zhan-tian-chong", name: "百战天虫", nameEn: "Worms"},
     {id: "bai-zhan-tian-chong-guang-die-ban", name: "百战天虫光碟版", nameEn: "Worms"},
     {id: "bao-bo-tiao-yue-yin-zi", name: "鲍勃跳跃因子", nameEn: "Construction Bob in the Bouncing Factory"},
+    {id: "beerworm", name: "Beerworm"},
     {id: "bei-duo-fen-er-shi-quan", name: "贝多芬二世犬", nameEn: "Beethoven the 2nd"},
-    {id: "bing-yu-huo", name: "冰与火", nameEn: "Fire & Ice"},
-    {id: "can-ku-shi-jie", name: "残酷世界", nameEn: "Cruel World"},
+    {id: "beyond-castle-wolfenstein", name: "Beyond Castle Wolfenstein"},
   ],
 };
 

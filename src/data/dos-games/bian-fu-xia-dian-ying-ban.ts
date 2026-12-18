@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "3weighs", name: "3Weighs"},
+    {id: "altered-beast", name: "Altered Beast"},
     {id: "amazing-mystifying-card-trick", name: "Amazing, Mystifying Card Trick"},
     {id: "bag-of-marbles", name: "Bag Of Marbles"},
     {id: "bao-zang-xian-jing", name: "宝藏陷阱"},

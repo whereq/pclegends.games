@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "long-qi-shi-3", name: "龙骑士3", nameEn: "Knights of Xentar"},
     {id: "jian-mang-luo-man-shi", name: "剑芒罗曼史", nameEn: "The Last Crusader"},
     {id: "qi-ying-xiong-wu-yu", name: "七英雄物语", nameEn: "Nanaei"},
-    {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
+    {id: "beyond-zork-the-coconut-of-quendor", name: "Beyond Zork - The Coconut of Quendor"},
   ],
 };
 

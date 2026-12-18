@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "clyde-s-adventure", name: "Clyde's Adventure"},
-    {id: "ecoquest-2-lost-secret-of-the-rainforest-demo", name: "EcoQuest 2: Lost Secret of the Rainforest (demo)"},
-    {id: "framed", name: "Framed"},
+    {id: "teenage-mutant-hero-turtles", name: "Teenage Mutant Hero Turtles"},
+    {id: "loser", name: "Loser"},
+    {id: "chao-adventure", name: "Chao Adventure"},
     {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
     {id: "gui-wu-mo-ying-3", name: "鬼屋魔影3", nameEn: "Alone in the Dark 3"},
     {id: "huan-shi-jie", name: "环世界", nameEn: "Ringworld"},

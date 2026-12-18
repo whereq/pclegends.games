@@ -162,9 +162,9 @@ const entry: AtlasEntry = {
     {id: "shang-di", name: "上帝", nameEn: "God"},
     {id: "shi-jie-quan-ji-jing-li", name: "世界拳击经理", nameEn: "World Championship Boxing Manager"},
     {id: "shou-xi-zhi-xing-guan", name: "首席执行官", nameEn: "A4 Networks"},
-    {id: "su27-ce-yi-bu-dui", name: "SU27侧翼部队", nameEn: "Su-27 Flanker"},
-    {id: "tai-ping-yang-gong-jue", name: "太平洋公爵"},
-    {id: "tai-ping-yang-wang-pai-fei-xing-yuan", name: "太平洋王牌飞行员", nameEn: "Ace of the Pacific"},
+    {id: "shuttle-the-space-flight-simulator", name: "Shuttle The Space Flight Simulator"},
+    {id: "silpheed", name: "Silpheed"},
+    {id: "sopwith", name: "Sopwith"},
   ],
 };
 

@@ -156,9 +156,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhan-dou-xing-dong-2", name: "战斗行动2", nameEn: "Operation Combat 2"},
     {id: "admirals-command", name: "Admirals Command"},
     {id: "bao-li-xin-di-jia", name: "暴力辛迪加", nameEn: "Syndicate"},
+    {id: "bunde", name: "Bunde"},
     {id: "color-cross", name: "Color Cross"},
     {id: "dotso", name: "Dotso"},
     {id: "flux", name: "Flux"},

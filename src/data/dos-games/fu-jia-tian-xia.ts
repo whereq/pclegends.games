@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "computer-chess", name: "Computer Chess"},
     {id: "crypto-mania", name: "Crypto-Mania"},
     {id: "domino", name: "Domino"},
     {id: "ega-solitaire", name: "EGA Solitaire"},
+    {id: "fintris", name: "Fintris"},
     {id: "gemma", name: "Gemma"},
     {id: "ginrummy", name: "GinRummy"},
     {id: "guo-ji-xiang-qi-wu-shu-dui-jue", name: "国际象棋巫术对决", nameEn: "Archon Ultra"},

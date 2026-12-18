@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "pang-zi-zhi-nu", name: "胖子之怒", nameEn: "Tongue of the Fatman"},
     {id: "planet-wars", name: "Planet Wars"},
     {id: "railroad-tracks", name: "Railroad Tracks"},
     {id: "re-xue-ying-pai", name: "热血硬派", nameEn: "Renegade"},
+    {id: "sega-outrun-pc", name: "Sega Outrun PC"},
     {id: "squasher", name: "Squasher"},
     {id: "wei-xian-de-li-ke-1", name: "危险的里克1", nameEn: "Rick Dangerous"},
     {id: "wesp", name: "Wesp"},

@@ -158,10 +158,10 @@ const entry: AtlasEntry = {
     {id: "ka-men-tai-kong-zhi-lv", name: "卡门太空之旅", nameEn: "Carmen Sandiego's Space Chase"},
     {id: "kong-long-yi-zhi-wen-da", name: "恐龙益智问答", nameEn: "Dinosaur Adventure 3D"},
     {id: "mei-nv-zong-yi", name: "美女综艺"},
+    {id: "potti", name: "Potti"},
     {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
     {id: "quote-tris", name: "Quote-Tris"},
     {id: "school-mom", name: "School Mom"},
-    {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
   ],
 };
 

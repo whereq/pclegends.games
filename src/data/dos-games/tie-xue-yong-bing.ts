@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "shi-luo-de-da-di", name: "失落的大地", nameEn: "The Story of Atria Land"},
     {id: "xie-ling-shi-ji", name: "邪灵世纪"},
     {id: "xing-yue-qi-yuan", name: "星月奇缘"},
+    {id: "bussisimulaattori", name: "Bussisimulaattori"},
     {id: "mo-yan-shui-jing", name: "魔眼水晶", nameEn: "Legend"},
-    {id: "hai-mu-da", name: "海姆达", nameEn: "Heimdall"},
   ],
 };
 

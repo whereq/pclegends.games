@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-tai", name: "魔胎", nameEn: "The Dark Half"},
+    {id: "muppet-treasure-island", name: "Muppet Treasure Island"},
     {id: "qi-miao-de-zha-ke", name: "奇妙的扎克", nameEn: "Zack"},
     {id: "qian-xian-yao-ji-shi", name: "前线药剂师", nameEn: "Freddy Pharkas, Frontier Pharmacist"},
     {id: "re-dai-yu-lin-de-mi-mi", name: "热带雨林的秘密", nameEn: "EcoQuest II: The Lost Secret of the Rainforest"},

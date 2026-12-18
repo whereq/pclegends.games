@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "super-blast", name: "Super Blast"},
     {id: "tanks-game-program", name: "Tanks Game Program"},
     {id: "teetris", name: "Teetris"},
+    {id: "terminator-ii", name: "Terminator II"},
     {id: "textwars", name: "Textwars"},
-    {id: "the-orion-odyssey", name: "The Orion Odyssey"},
   ],
 };
 

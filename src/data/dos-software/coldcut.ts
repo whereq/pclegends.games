@@ -154,7 +154,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "envisage-3d", name: "Envisage 3D"},
+    {id: "assembly-8086-bad-apple-with-pc-speaker-music-demo", name: "Assembly 8086 Bad Apple!! with PC-Speaker Music Demo"},
     {id: "mi-shell-msh", name: "Mi-Shell (MSH)"},
     {id: "cronologia", name: "Cronologia"},
     {id: "time-wave-zero", name: "Time Wave Zero"},

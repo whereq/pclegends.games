@@ -161,8 +161,8 @@ const entry: AtlasEntry = {
     {id: "shou-zhao-kuai-da", name: "兽爪快打", nameEn: "Brutal: Paws of Fury"},
     {id: "shui-guan-ma-li-ao", name: "水管马里奥", nameEn: "Mario Bros."},
     {id: "si-xing-zhan-jiang", name: "死星战将", nameEn: "Dark Forces"},
-    {id: "tai-ke-zhan-zheng", name: "泰克战争", nameEn: "William Shatner's TekWar"},
-    {id: "tai-kong-bian-fu-da-zhan", name: "太空蝙蝠大战", nameEn: "Invasion of the Mutant Space Bats of Doom"},
+    {id: "sidewinder", name: "SideWinder"},
+    {id: "simcity-classic", name: "SimCity Classic"},
   ],
 };
 

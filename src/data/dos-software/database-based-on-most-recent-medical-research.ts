@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "compugro-database-program-for-use-of-flowers-in-gardening", name: "Compugro Database Program For Use Of Flowers In Gardening"},
     {id: "knife-collectors-database", name: "Knife Collectors Database"},
     {id: "perfectview-2", name: "PerfectView"},
+    {id: "presentation-harvard-graphics", name: "Presentation: Harvard Graphics"},
     {id: "ns-reisplanner-1994-1995-dos", name: "NS Reisplanner 1994-1995 (DOS)"},
-    {id: "cal2", name: "CAL2"},
   ],
 };
 

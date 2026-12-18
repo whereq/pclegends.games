@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "golf-solitaire", name: "Golf Solitaire"},
-    {id: "road-rally-trivia", name: "Road Rally Trivia"},
-    {id: "arcy-2", name: "Arcy 2"},
+    {id: "pc-sherlock-a-game-of-logic-deduction", name: "PC-Sherlock - A Game of Logic & Deduction"},
     {id: "rally-sport", name: "Rally-Sport"},
+    {id: "super-solvers-gizmos-and-gadgets", name: "Super Solvers Gizmos and Gadgets"},
+    {id: "street-rod-se", name: "Street Rod SE"},
     {id: "dogtrack", name: "Dogtrack"},
-    {id: "action-supercross", name: "Action SuperCross"},
-    {id: "o-r-b-y", name: "O.r.b.y"},
-    {id: "battle-ground", name: "Battle Ground"},
+    {id: "pc-futbol", name: "PC Futbol"},
+    {id: "3-point-basketball", name: "3 Point Basketball"},
+    {id: "4x4-team", name: "4x4 Team"},
   ],
 };
 

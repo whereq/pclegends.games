@@ -163,9 +163,9 @@ const entry: AtlasEntry = {
     {id: "mo-yu-chuan-shuo-bo-si-zhan-ji", name: "魔域传说Ⅳ：波斯战记"},
     {id: "sanguo-yingjie-zhuan", name: "三国志英杰传", nameEn: "Romance of the Three Kingdoms Heroic Legend"},
     {id: "yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi", name: "炎龙骑士团II‧黄金城之谜", nameEn: "Flame Dragon 2: Legend of Golden Castle"},
-    {id: "chuang-shi-ji-wai-zhuan-2-huo-xing-zhi-lv", name: "创世纪外传2火星之旅", nameEn: "Worlds of Ultima: Martian Dreams"},
-    {id: "huang-di", name: "皇帝", nameEn: "Emperor"},
-    {id: "jin-yong-qun-xia-chuan", name: "金庸群侠传", nameEn: "All Heros of Kam Gung Storys"},
+    {id: "2400-ad", name: "2400 AD"},
+    {id: "birthright-the-gorgon-s-alliance", name: "Birthright - The Gorgon's Alliance"},
+    {id: "burntime", name: "Burntime"},
   ],
 };
 

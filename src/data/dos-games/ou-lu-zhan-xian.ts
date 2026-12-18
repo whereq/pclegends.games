@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mei-guo-e-meng", name: "美国噩梦"},
+    {id: "micro-oft-simulaattori", name: "Micro$oft Simulaattori"},
     {id: "mo-fa-tian-shi", name: "魔法天师", nameEn: "Master of Magic"},
     {id: "mo-huan-ba-zhu", name: "魔幻霸主"},
     {id: "ontarget", name: "OnTarget"},

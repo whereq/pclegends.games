@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "database-based-on-most-recent-medical-research", name: "Database, Based On Most Recent Medical Research"},
     {id: "knife-collectors-database", name: "Knife Collectors Database"},
     {id: "perfectview-2", name: "PerfectView"},
-    {id: "ns-reisplanner-1994-1995-dos", name: "NS Reisplanner 1994-1995 (DOS)"},
+    {id: "presentation-harvard-graphics", name: "Presentation: Harvard Graphics"},
   ],
 };
 

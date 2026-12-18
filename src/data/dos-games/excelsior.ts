@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "fallout", name: "Fallout"},
     {id: "feng-shen-bang-ge-dou", name: "封神榜格斗"},
     {id: "floatris", name: "Floatris"},
-    {id: "gamma", name: "Gamma"},
+    {id: "four-hills", name: "Four Hills"},
   ],
 };
 

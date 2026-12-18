@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Speaking of Jews is a DOS program in the WhereQ archive. The bundle's own files are dated 1997, which is when this copy was built. The copy is the program as it was distributed: 5 files, 423 KB, and an entry point of TALKJEWS.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Welcome to \"Speaking of Jews,\" a DOS tutorial program by Yonassan Gershom. This program is shareware, and may may be freely distributed anywhere on earth (or elsewhere if you encounter a visiting UFO) on BBSs, online services, at computer clubs, schools, to your friends and enemies -- as long as you are not charging more than the cost of your own expenses (disks, postage, etc.) The latest update can be downloaded for free anytime on my website at: http://www.pinenet.com/~rooster/talkjews.html Or you can search shareware archives for TALKJEW?.ZIP, where \"?\" is the version number. (The version …” The archive credits it to Yonassan Gershom."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “Welcome to \"Speaking of Jews,\" a DOS tutorial program by Yonassan Gershom. This program is shareware, and may may be freely distributed anywhere on earth (or elsewhere if you encounter a visiting UFO) on BBSs, online services, at computer clubs, schools, to your friends and enemies -- as long as you are not charging more than the cost of your own expenses (disks, postage, etc.) The latest update can be downloaded for free anytime on my website at: http://www.pinenet.com/~rooster/talkjews.html Or you can search shareware archives for TALKJEW?.ZIP, where \"?\" is the version number. (The version …” The archive credits it to Yonassan Gershom."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Speaking of Jews 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1997，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：5 个文件，423 KB，启动文件是 TALKJEWS.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Welcome to \"Speaking of Jews,\" a DOS tutorial program by Yonassan Gershom. This program is shareware, and may may be freely distributed anywhere on earth (or elsewhere if you encounter a visiting UFO) on BBSs, online services, at computer clubs, schools, to your friends and enemies -- as long as you are not charging more than the cost of your own expenses (disks, postage, etc.) The latest update can be downloaded for free anytime on my website at: http://www.pinenet.com/~rooster/talkjews.html Or you can search shareware archives for TALKJEW?.ZIP, where \"?\" is the version number. (The version …”档案馆注明的作者是 Yonassan Gershom。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“Welcome to \"Speaking of Jews,\" a DOS tutorial program by Yonassan Gershom. This program is shareware, and may may be freely distributed anywhere on earth (or elsewhere if you encounter a visiting UFO) on BBSs, online services, at computer clubs, schools, to your friends and enemies -- as long as you are not charging more than the cost of your own expenses (disks, postage, etc.) The latest update can be downloaded for free anytime on my website at: http://www.pinenet.com/~rooster/talkjews.html Or you can search shareware archives for TALKJEW?.ZIP, where \"?\" is the version number. (The version …”档案馆注明的作者是 Yonassan Gershom。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "grade-book-power", name: "Grade Book Power"},
-    {id: "math-practice", name: "Math practice"},
-    {id: "pc-learn", name: "PC-Learn"},
     {id: "the-chess-tutor", name: "The Chess Tutor"},
+    {id: "friendlyware-pc-introductory-set", name: "FriendlyWare PC Introductory Set"},
+    {id: "mavis-beacon-teaches-typing", name: "Mavis Beacon Teaches Typing"},
+    {id: "reader-rabbit", name: "Reader Rabbit"},
+    {id: "soyuz-tma-display-simulator", name: "Soyuz TMA display simulator"},
     {id: "computer-tutor", name: "Computer Tutor"},
     {id: "flags-of-every-nation-under-the-sun", name: "Flags of Every Nation Under the Sun"},
     {id: "grade-guide", name: "Grade Guide"},
-    {id: "mathmatics-tutor", name: "Mathmatics Tutor"},
   ],
 };
 

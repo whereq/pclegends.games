@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ai-wei-la", name: "艾薇拉", nameEn: "Elvira: Mistress of the Dark"},
     {id: "xia-ke-ying-xiong-zhuan", name: "侠客英雄传", nameEn: "Paladin of the Ancient China"},
     {id: "di-xia-chuang-shi-ji", name: "地下创世纪", nameEn: "Ultima Underworld: The Stygian Abyss"},
     {id: "a-ka-ni-ya-zhi-di-ming-yun-zhi-ren", name: "阿卡尼亚之地命运之刃", nameEn: "Realms of Arkania: Blade of Destiny"},
+    {id: "mick", name: "Mick"},
     {id: "mo-fa-gong-zhu", name: "魔法公主", nameEn: "Princess Mononoke Adventure"},
+    {id: "adventure-construction-set", name: "Adventure Construction Set"},
     {id: "ai-wei-la-2", name: "艾薇拉2", nameEn: "Elvira II: The Jaws of Cerberus"},
-    {id: "chuang-shi-ji-wai-zhuan-1-huang-wu-di-guo", name: "创世纪外传1荒芜帝国", nameEn: "The Savage Empire"},
-    {id: "yi-zhao-lv-xing-zhe-1", name: "亿兆旅行者1", nameEn: "MegaTraveller 1: The Zhodani Conspiracy"},
+    {id: "amberstar", name: "Amberstar"},
   ],
 };
 

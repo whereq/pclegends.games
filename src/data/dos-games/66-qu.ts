@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-ji-kuai-da", name: "终极快打", nameEn: "Ultimate Body Blows"},
-    {id: "zuo-luo", name: "佐罗", nameEn: "Zorro"},
+    {id: "1st-person-pinball", name: "1st Person Pinball"},
+    {id: "3d-pinball", name: "3D Pinball"},
     {id: "3d-yun-shi", name: "3D陨石", nameEn: "Astro3D"},
     {id: "3d-zha-dan-ren", name: "3D炸弹人", nameEn: "3D Bomber"},
+    {id: "achtung-die-kurve", name: "Achtung, die Kurve"},
+    {id: "alien-syndrome", name: "Alien Syndrome"},
     {id: "an-ya-zhan-ji", name: "安雅战机", nameEn: "Arya Vaiv"},
     {id: "ao-ni-da-zuo-zhan-2", name: "奥尼大作战2", nameEn: "Arnie 2"},
-    {id: "armed-worms", name: "Armed Worms"},
-    {id: "back-to-the-moon", name: "Back to the Moon"},
   ],
 };
 

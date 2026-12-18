@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
     {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
     {id: "tiny-little-rubik-s-cube-game", name: "Tiny Little Rubik's Cube Game"},
     {id: "ungaria", name: "Ungaria"},
+    {id: "uss-john-young-2", name: "USS John Young 2"},
     {id: "vga-muck-men", name: "VGA Muck Men"},
     {id: "volcano", name: "Volcano"},
-    {id: "waterputer", name: "Waterputer"},
   ],
 };
 

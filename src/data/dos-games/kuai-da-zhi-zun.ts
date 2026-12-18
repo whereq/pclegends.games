@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "interactive-word-search", name: "Interactive Word Search"},
     {id: "ji-du-xing-jing", name: "缉毒刑警", nameEn: "Narco Police"},
     {id: "ji-er-zai-cong-lin", name: "吉尔在丛林", nameEn: "Jill of the Jungle"},
+    {id: "ke-anka", name: "Åke Anka"},
     {id: "kong-long-gui-lai", name: "恐龙归来"},
     {id: "long-zhan-ji-x", name: "龙战记X", nameEn: "Xargon"},
     {id: "mao-he-lao-shu-2", name: "猫和老鼠2", nameEn: "Tom and Jerry 2"},

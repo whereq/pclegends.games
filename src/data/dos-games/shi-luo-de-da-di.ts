@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "tie-xue-yong-bing", name: "铁血佣兵", nameEn: "Mercenaries"},
     {id: "xie-ling-shi-ji", name: "邪灵世纪"},
     {id: "xing-yue-qi-yuan", name: "星月奇缘"},
-    {id: "mo-yan-shui-jing", name: "魔眼水晶", nameEn: "Legend"},
+    {id: "bussisimulaattori", name: "Bussisimulaattori"},
   ],
 };
 

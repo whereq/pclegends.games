@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Arachne Web Browser is a DOS program in the WhereQ archive. The bundle's own files are dated 2015, which is when this copy was built. The copy is the program as it was distributed: 416 files, 1.2 MB, and an entry point of ARACHNE.BAT."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Arachne is a full-screen Internet suite containing a graphical web browser, email client, and dialer. Originally, Arachne was developed by Michal Polák under his xChaos label, a name he later changed into Arachne Labs. It was written in C and compiled using Borland C++ 3.1. Arachne has since been released under the GPL as Arachne GPL. Arachne supports many file formats, protocols and standards including video modes from CGA 640×200 in monochrome to VESA 1024×768 in high color mode (65,536 colors). It is designed for systems that do not have any windowing systems installed. Arachne supports …”"},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “Arachne is a full-screen Internet suite containing a graphical web browser, email client, and dialer. Originally, Arachne was developed by Michal Polák under his xChaos label, a name he later changed into Arachne Labs. It was written in C and compiled using Borland C++ 3.1. Arachne has since been released under the GPL as Arachne GPL. Arachne supports many file formats, protocols and standards including video modes from CGA 640×200 in monochrome to VESA 1024×768 in high color mode (65,536 colors). It is designed for systems that do not have any windowing systems installed. Arachne supports …”"},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -101,7 +101,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Arachne Web Browser 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2015，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：416 个文件，1.2 MB，启动文件是 ARACHNE.BAT。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Arachne is a full-screen Internet suite containing a graphical web browser, email client, and dialer. Originally, Arachne was developed by Michal Polák under his xChaos label, a name he later changed into Arachne Labs. It was written in C and compiled using Borland C++ 3.1. Arachne has since been released under the GPL as Arachne GPL. Arachne supports many file formats, protocols and standards including video modes from CGA 640×200 in monochrome to VESA 1024×768 in high color mode (65,536 colors). It is designed for systems that do not have any windowing systems installed. Arachne supports …”"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“Arachne is a full-screen Internet suite containing a graphical web browser, email client, and dialer. Originally, Arachne was developed by Michal Polák under his xChaos label, a name he later changed into Arachne Labs. It was written in C and compiled using Borland C++ 3.1. Arachne has since been released under the GPL as Arachne GPL. Arachne supports many file formats, protocols and standards including video modes from CGA 640×200 in monochrome to VESA 1024×768 in high color mode (65,536 colors). It is designed for systems that do not have any windowing systems installed. Arachne supports …”"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -162,8 +162,8 @@ const entry: AtlasEntry = {
     {id: "supermorse-terminal", name: "Supermorse Terminal"},
     {id: "lynx-web-browser", name: "Lynx Web Browser"},
     {id: "terminal", name: "Terminal"},
+    {id: "worlds-chat-gold", name: "Worlds Chat Gold"},
     {id: "the-incredible-1-44m-demo", name: "The Incredible 1.44M Demo"},
-    {id: "ipco-morse-code", name: "IPCO Morse Code"},
   ],
 };
 

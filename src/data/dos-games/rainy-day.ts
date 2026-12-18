@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ka-men-mei-guo-zhi-lv", name: "卡门美国之旅", nameEn: "Where in the USA Is Carmen Sandiego?"},
     {id: "ma-li-ao-jiao-ni-da-zi", name: "马里奥教你打字", nameEn: "Mario Teaches Typing"},
     {id: "math-you", name: "Math You"},
+    {id: "mickey-s-123-s-the-big-surprise-party", name: "Mickey's 123's - The Big Surprise Party"},
     {id: "qiang-shou-qi", name: "强手棋", nameEn: "Monopoly Deluxe"},
     {id: "ren-lei-jin-hua-1-2", name: "人类进化1+2", nameEn: "The Humans"},
     {id: "rhyme", name: "Rhyme"},

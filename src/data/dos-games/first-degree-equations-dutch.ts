@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "nero-5-chess", name: "NERO 5 (Chess)"},
+    {id: "xirtrix", name: "Xirtrix"},
     {id: "lunchtime-of-the-damned-reality-on-the-norm-1", name: "Lunchtime of the Damned - Reality On The Norm 1"},
     {id: "ke-lai-de-mao-xian", name: "克莱德冒险", nameEn: "Clyde's Adventure"},
     {id: "abc-formula-dutch", name: "ABC-Formula (Dutch)"},

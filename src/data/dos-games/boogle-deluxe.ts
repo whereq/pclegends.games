@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "bloxit", name: "Bloxit"},
     {id: "chexo", name: "Chexo"},
     {id: "chong-fan-de-jun-zong-bu-3d", name: "重返德军总部3D", nameEn: "Wolfenstein 3D"},
+    {id: "commander-keen-v-the-armageddon-machine", name: "Commander Keen V: The Armageddon Machine"},
     {id: "da-lan-ke-chu-ji", name: "达兰科出击", nameEn: "Doctor Who"},
-    {id: "da-zhuan-kuai", name: "打砖块", nameEn: "Aquanoid"},
   ],
 };
 

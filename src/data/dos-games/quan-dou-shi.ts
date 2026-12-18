@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "long-ba-san-he-hui-zi-liao-pian", name: "龙霸三合会资料片", nameEn: "Rise of the Triad"},
-    {id: "luo-ke-ren-x", name: "洛克人X", nameEn: "Mega Man X"},
+    {id: "mikrobitti-94-95-mbnet-ohjelmat", name: "MikroBitti '94/'95 - MBnet-ohjelmat"},
     {id: "nan-ji-da-mao-xian", name: "南极大冒险"},
+    {id: "pizza-worm", name: "Pizza Worm"},
     {id: "pu-pu-chuang-tong-guan", name: "噗噗闯通关", nameEn: "Bubu"},
+    {id: "reiska-vs-repa", name: "Reiska vs Repa"},
+    {id: "ryss-n-kauhu", name: "Ryssän Kauhu"},
     {id: "she-dou", name: "射豆"},
     {id: "shi-kong-te-qin-zu", name: "时空特勤组", nameEn: "Time Circle"},
-    {id: "shi-zi-wang", name: "狮子王", nameEn: "The Lion King"},
-    {id: "super-sales-acer", name: "Super Sales Acer"},
   ],
 };
 

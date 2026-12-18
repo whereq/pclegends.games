@@ -155,10 +155,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "chopper-commando", name: "Chopper Commando"},
     {id: "connect-the-dots", name: "Connect The Dots"},
     {id: "craps", name: "Craps"},
     {id: "dangerous-dave", name: "Dangerous Dave"},
+    {id: "deluxe-moposota", name: "Deluxe Moposota"},
     {id: "dress-me-up", name: "Dress Me Up"},
     {id: "fan-zui-lang-chao", name: "犯罪浪潮", nameEn: "Crime Wave"},
     {id: "fbi", name: "FBI"},

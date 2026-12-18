@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mei-shao-nv-pu-ke", name: "美少女扑克", nameEn: "Girl Pocker"},
-    {id: "scrabble-game", name: "Scrabble Game"},
+    {id: "nero-2000", name: "Nero 2000"},
+    {id: "popcorn", name: "Popcorn"},
     {id: "ega-poker-solitaire", name: "EGA Poker Solitaire"},
     {id: "huan-le-jie-long", name: "欢乐接龙", nameEn: "Poker Relay"},
     {id: "shui-guan-gong", name: "水管工", nameEn: "Pipe Dream"},
     {id: "tetris-2", name: "Tetris"},
     {id: "the-noid-game", name: "The Noid Game"},
-    {id: "trivia-game", name: "Trivia Game"},
+    {id: "timo-salmi-games", name: "Timo Salmi Games"},
   ],
 };
 

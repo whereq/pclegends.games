@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "a-ka-ni-ya-zhi-di-xing-hen", name: "阿卡尼亚之地星痕", nameEn: "Realms of Arkania: Star Trail"},
     {id: "a-lei-sha-bing-feng-shi-jie", name: "阿蕾莎冰封世界", nameEn: "Aleshar: The World of Ice"},
     {id: "a-wa-long", name: "阿瓦隆", nameEn: "Avalon"},
-    {id: "bai-yin-ta-li-si-man-chuan-qi", name: "白银塔里斯曼传奇", nameEn: "Legend of the Silver Talisman"},
+    {id: "angband", name: "Angband"},
   ],
 };
 

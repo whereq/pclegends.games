@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tie-jia-zhan-jian", name: "铁甲战舰", nameEn: "ATRA"},
-    {id: "tie-xue-lian-meng-si-wang-you-xi", name: "铁血联盟死亡游戏", nameEn: "Jagged Alliance: Deadly Games"},
     {id: "wan-mei-jiang-jun-2", name: "完美将军2", nameEn: "Perfect General 2"},
+    {id: "wargame-construction-set-iii-age-of-rifles-1846-1905", name: "Wargame Construction Set III Age of Rifles 1846-1905"},
+    {id: "world-at-war-stalingrad", name: "World at War - Stalingrad"},
     {id: "wu-jin-de-ye-xin", name: "无尽的野心", nameEn: "Inordinate Desire"},
     {id: "xin-di-jia-zhan-zheng", name: "辛迪加战争", nameEn: "Syndicate Wars"},
     {id: "xing-ji-ba-zhu", name: "星际霸主", nameEn: "Star Lords"},

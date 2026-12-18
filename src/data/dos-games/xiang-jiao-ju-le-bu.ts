@@ -161,7 +161,7 @@ const entry: AtlasEntry = {
     {id: "xiao-hui-de-xing-zhi-shi", name: "小惠的性知识"},
     {id: "yao-ji-dui", name: "妖击队"},
     {id: "zhi-ming-du-yao", name: "致命毒药", nameEn: "Poison"},
-    {id: "xing-gan-ji-qi", name: "性感机器", nameEn: "Sexy Droids"},
+    {id: "the-great-managerointi", name: "The Great Managerointi"},
   ],
 };
 

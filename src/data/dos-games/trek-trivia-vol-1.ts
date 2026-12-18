@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "axoru", name: "AxorU"},
     {id: "robomaze-ii", name: "RoboMaze II"},
     {id: "wan-pi-xiao-jing-ling", name: "顽皮小精灵", nameEn: "Gobliiins"},
-    {id: "wan-pi-xiao-jing-ling-2", name: "顽皮小精灵2", nameEn: "Gobliins 2"},
+    {id: "dyna-blaster-bomberman", name: "Dyna Blaster (Bomberman)"},
   ],
 };
 

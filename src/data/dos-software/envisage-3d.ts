@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "the-fried-bios-demo", name: "The Fried Bios Demo"},
     {id: "enigmag-2", name: "Enigmag #2"},
     {id: "mazzembly-1997", name: "Mazzembly 1997"},
+    {id: "turing-family-christmas-card-2017", name: "Turing Family Christmas Card 2017"},
+    {id: "assembly-8086-bad-apple-with-pc-speaker-music-demo", name: "Assembly 8086 Bad Apple!! with PC-Speaker Music Demo"},
     {id: "mi-shell-msh", name: "Mi-Shell (MSH)"},
     {id: "cronologia", name: "Cronologia"},
-    {id: "time-wave-zero", name: "Time Wave Zero"},
-    {id: "coldcut", name: "Coldcut"},
   ],
 };
 

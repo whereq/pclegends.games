@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hoosier-city-arcade-game-mvp-software", name: "Hoosier City arcade game. MVP Software"},
-    {id: "diggers", name: "Diggers"},
-    {id: "a-man-da-2525", name: "阿曼达2525", nameEn: "Armada 2525"},
+    {id: "patton-strikes-back-the-battle-of-the-bulge", name: "Patton Strikes Back - The Battle of the Bulge"},
+    {id: "pharaoh-s-tomb", name: "Pharaoh's Tomb"},
+    {id: "quarky-quaysoo-s-turbo-science", name: "Quarky & Quaysoo's Turbo Science"},
     {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
     {id: "microlink-s-crux-puzzle-strategy-game", name: "Microlink's Crux Puzzle Strategy Game"},
     {id: "robix", name: "Robix"},

@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "sheng-hua-wei-xie", name: "生化威胁", nameEn: "Bio Menace"},
     {id: "mampfi-man-1", name: "Mampfi Man 1"},
     {id: "xiao-mo-xing-zhi-zhu-kong-ju-zheng", name: "小魔星/蜘蛛恐惧症"},
-    {id: "ge-dou-han-jiang", name: "格斗悍将", nameEn: "Tough Guy"},
-    {id: "si-wang-dao", name: "死亡岛", nameEn: "Discworld II: The Missing Dungeons"},
+    {id: "cheops-pyramid", name: "Cheops Pyramid"},
+    {id: "spear-end-of-destiny", name: "Spear End of Destiny"},
   ],
 };
 

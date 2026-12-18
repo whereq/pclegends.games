@@ -157,8 +157,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tie-gou-chuan-zhang", name: "铁钩船长", nameEn: "Hook"},
     {id: "tong-lu-1", name: "通路1", nameEn: "Gateway"},
+    {id: "ultima-worlds-of-adventure-2-martian-dreams", name: "Ultima: Worlds of Adventure 2 - Martian Dreams"},
     {id: "xi-xue-gui-zhi-ta", name: "吸血鬼之塔", nameEn: "Vampiric Tower"},
     {id: "xiao-e-mo", name: "小恶魔", nameEn: "Little Devil"},
     {id: "xue-chao", name: "血巢", nameEn: "BloodNet"},

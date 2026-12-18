@@ -148,10 +148,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "powers-of-ten-dutch", name: "Powers of Ten (Dutch)"},
-    {id: "powers-of-ten-spanish", name: "Powers of Ten (Spanish)"},
     {id: "shi-yu-zuan", name: "石与钻", nameEn: "Rocks'n'Diamonds"},
     {id: "bu-ke-si-yi-de-ji-qi-tuo-zhan-bao", name: "不可思议的机器拓展包", nameEn: "The Incredible Machine: Even More Contraptions"},
+    {id: "monika-s-tic-tac-toe", name: "Monika's Tic Tac Toe"},
+    {id: "color-lines", name: "Color Lines"},
     {id: "feng-kuang-shuang-xiang-pao", name: "疯狂双响炮", nameEn: "Crazy Bomber"},
     {id: "luo-si-ma-li-de-zhan-bu-wu", name: "罗斯玛丽的占卜屋", nameEn: "Rosemary West's House of Fortunes"},
     {id: "shen-mi-bo-wu-guan", name: "神秘博物馆", nameEn: "Mystery at the Museums"},

@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
     {id: "cong-lin-li-xian-ji", name: "丛林历险记", nameEn: "Hugo III: Jungle of Doom!"},
     {id: "da-di-zhi-nu", name: "大地之怒", nameEn: "Wrath of Earth"},
     {id: "di-5-ri-long-ji-tu-ji", name: "第5日龙机突击", nameEn: "The Day 5: Assault Dragon"},
+    {id: "dig-dogs-dumm-gelaufen", name: "Dig-Dogs: Dumm gelaufen?"},
     {id: "du-shi-fei-ya", name: "都市飞鸭"},
     {id: "dun-ru-hei-an", name: "遁入黑暗", nameEn: "Fade to Black"},
-    {id: "fei-hu-dui", name: "飞虎队", nameEn: "Flying Tigers"},
   ],
 };
 

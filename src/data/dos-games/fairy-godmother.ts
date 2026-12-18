@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "double-solitree", name: "Double Solitree"},
     {id: "doublelink", name: "DoubleLink"},
     {id: "dune-demo", name: "Dune (demo)"},
     {id: "engineering-jones-and-the-time-thieves-of-dspea", name: "Engineering Jones And The Time Thieves Of Dspea"},
+    {id: "f-117a-stealth-fighter", name: "F-117A Stealth Fighter"},
     {id: "fly-the-grand-canyon", name: "Fly the Grand Canyon"},
     {id: "flying-game", name: "Flying Game"},
     {id: "fowl-play", name: "Fowl Play"},

@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "yu-guo-de-kong-bu-zhi-wu-3", name: "雨果的恐怖之屋3", nameEn: "Hugo III, Jungle of Doom!"},
     {id: "bei-fu-li-shan-ren", name: "贝弗利山人", nameEn: "The Beverly Hillbillies"},
     {id: "bian-fu-xia-gui-lai", name: "蝙蝠侠归来", nameEn: "Batman Returns"},
-    {id: "e-mo-jin-di-ying-wen-ban", name: "恶魔禁地英文版", nameEn: "Veil of Darkness"},
-    {id: "fu-er-mo-si-shi-luo-de-wen-jian", name: "福尔摩斯失落的文件", nameEn: "The Lost Files of Sherlock Holmes: The Case of the Serrated Scalpel"},
+    {id: "disney-s-animated-storybook-hercules", name: "Disney's Animated Storybook: Hercules"},
+    {id: "doom-alpha", name: "DOOM Alpha"},
   ],
 };
 

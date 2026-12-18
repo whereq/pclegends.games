@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
     {id: "di-yu-ye-feng-kuang", name: "地狱也疯狂"},
     {id: "du-shen-zhi-zun-zhi-zhan", name: "赌神至尊之战"},
     {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
-    {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
-    {id: "taso-130", name: "Taso 130"},
-    {id: "the-ultimate-virtuakeno", name: "The Ultimate VirtuaKENO"},
+    {id: "ihmepokeri", name: "Ihmepokeri"},
+    {id: "miniwar", name: "Miniwar"},
+    {id: "ristimolla-professional", name: "Ristimolla Professional"},
   ],
 };
 

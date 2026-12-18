@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ren-zhe-tu", name: "忍者兔", nameEn: "Ninja Rabbits"},
-    {id: "rong-yao-zhi-jian", name: "荣耀之剑", nameEn: "Sword of Honour"},
     {id: "sai-er-da-jing-dian-ban", name: "赛尔达经典版", nameEn: "Zelda Classic"},
+    {id: "santa-s-xmas-caper", name: "Santa's Xmas Caper"},
+    {id: "save-larisa", name: "Save Larisa"},
     {id: "sha-bao", name: "沙暴", nameEn: "Sand Storm"},
     {id: "sha-lu-ji-qi", name: "杀戮机器", nameEn: "Amok"},
     {id: "sha-sheng-yi-xing", name: "杀生异形", nameEn: "Xenophage"},
+    {id: "shadow-knights", name: "Shadow Knights"},
     {id: "sheng-dan-can-sha", name: "圣诞残杀", nameEn: "Xmas Carnage"},
-    {id: "shi-jie-shuai-jiao-lian-meng", name: "世界摔角联盟", nameEn: "WWF in Your House"},
   ],
 };
 

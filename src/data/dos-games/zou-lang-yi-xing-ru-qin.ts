@@ -158,9 +158,9 @@ const entry: AtlasEntry = {
     {id: "zhen-ren-kuai-da-2", name: "真人快打2", nameEn: "Mortal Kombat II"},
     {id: "zhong-duan-kong-ju", name: "终端恐惧"},
     {id: "abuse", name: "Abuse"},
+    {id: "auts", name: "Auts"},
+    {id: "avaruusromu", name: "Avaruusromu"},
     {id: "backlash", name: "Backlash"},
-    {id: "baryon", name: "Baryon"},
-    {id: "bei-ji-xing-dong", name: "北极行动"},
   ],
 };
 

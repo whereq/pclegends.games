@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "kai-lan-di-ya-chuan-qi-3", name: "凯兰蒂亚传奇3", nameEn: "The Legend of Kyrandia 3: Malcolm's Revenge"},
     {id: "ken-s-labyrinth", name: "Ken's Labyrinth"},
     {id: "lian-ai-shi-lian-chang", name: "恋爱试炼场", nameEn: "Love Laboratory"},
-    {id: "miao-hu-shen-tan", name: "妙狐神探", nameEn: "Inherit the Earth-Quest for the Orb"},
+    {id: "m-ntyliemi", name: "Mäntyliemi"},
   ],
 };
 

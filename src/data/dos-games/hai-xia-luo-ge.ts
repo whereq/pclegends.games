@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "guan-jun-zu-qiu-jing-li-2", name: "冠军足球经理2", nameEn: "Championship Manager 2"},
+    {id: "gunboat", name: "Gunboat"},
     {id: "guo-ji-chao-ji-che-sai", name: "国际超级车赛", nameEn: "Super Cars"},
     {id: "guo-ji-mo-tuo-sai", name: "国际摩托赛"},
     {id: "hai-jun-chu-ji", name: "海军出击", nameEn: "Navy Strike"},
     {id: "hu-xiao-sai-che-2", name: "呼啸赛车2"},
+    {id: "jetfighter-ii-operation-lighting-storm", name: "JetFighter II Operation Lighting Storm"},
+    {id: "jetfighter-iii-platinum", name: "JetFighter III Platinum"},
     {id: "ji-jia-bu-dui", name: "机甲部队", nameEn: "Earthsiege"},
-    {id: "ji-jia-zhan-shi-2-gu-yong-bing", name: "机甲战士2雇佣兵", nameEn: "MechWarrior 2: Mercenaries"},
-    {id: "ji-pin-fei-che", name: "极品飞车", nameEn: "Need for Speed"},
   ],
 };
 

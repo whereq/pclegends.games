@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "nan-ji-bing-guai", name: "南极冰怪", nameEn: "Call of Cthulhu- Prisoner of Ice"},
     {id: "shao-nian-zhen-tan", name: "少年侦探", nameEn: "Teen Agent"},
     {id: "shi-kong-bei-lun", name: "时空悖论", nameEn: "Time Paradox"},
-    {id: "bian-tai-sha-shou", name: "变态杀手", nameEn: "Psycho Killer"},
+    {id: "aldo-s-adventure", name: "Aldo's Adventure"},
   ],
 };
 

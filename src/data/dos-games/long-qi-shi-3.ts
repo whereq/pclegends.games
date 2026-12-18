@@ -161,8 +161,8 @@ const entry: AtlasEntry = {
     {id: "ba-nv-shen-wu-yu", name: "八女神物语", nameEn: "EIGHT"},
     {id: "jian-mang-luo-man-shi", name: "剑芒罗曼史", nameEn: "The Last Crusader"},
     {id: "qi-ying-xiong-wu-yu", name: "七英雄物语", nameEn: "Nanaei"},
-    {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
-    {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
+    {id: "beyond-zork-the-coconut-of-quendor", name: "Beyond Zork - The Coconut of Quendor"},
+    {id: "dnd", name: "DND"},
   ],
 };
 

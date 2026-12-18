@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "huang-di", name: "皇帝", nameEn: "Emperor"},
     {id: "jin-yong-qun-xia-chuan", name: "金庸群侠传", nameEn: "All Heros of Kam Gung Storys"},
+    {id: "mission-impossible", name: "Mission Impossible"},
     {id: "psy-you-ji", name: "PSY幽记", nameEn: "Manji"},
     {id: "wu-shu-2", name: "巫术2", nameEn: "Wizardry II: The Knight of Diamonds"},
     {id: "qq-san-guo-zhi", name: "QQ三国志"},
+    {id: "the-elder-scrolls-adventures-redguard", name: "The Elder Scrolls Adventures - Redguard"},
     {id: "tun-shi-tian-di-4", name: "吞食天地4", nameEn: "Devour World 4"},
     {id: "jiang-nan-cai-zi-tang-bo-hu", name: "江南才子唐伯虎", nameEn: "JiangNan talent TANG BOHU"},
-    {id: "guan-jun-la-li-sai", name: "冠军拉力赛", nameEn: "Rally Championships"},
   ],
 };
 

@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tong-ji-sheng-2", name: "同级生 2"},
-    {id: "yi-zuo-ri", name: "遗作(日）"},
-    {id: "zhuan-xiao-sheng", name: "转校生", nameEn: "Tenkou"},
-    {id: "zhuan-xiao-sheng-tian-shi-men-de-wu-hou", name: "转校生-天使们的午后"},
+    {id: "the-lurking-horror", name: "The Lurking Horror"},
+    {id: "timequest", name: "Timequest"},
+    {id: "vampire-s-castle-adventure", name: "Vampire's Castle Adventure"},
+    {id: "wishbringer", name: "Wishbringer"},
     {id: "ying-hua-de-ji-jie", name: "樱花的季节"},
+    {id: "erno-tauno-tauno-2-kps", name: "Erno, Tauno, Tauno 2, KPS"},
     {id: "jin-ping-mei-zhi-tou-qing-bao-jian-2", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
-    {id: "zu-ye-lv-xing", name: "卒业旅行"},
-    {id: "guan-neng-xi-jiao", name: "官能习教"},
+    {id: "spurgux", name: "SpurguX"},
   ],
 };
 

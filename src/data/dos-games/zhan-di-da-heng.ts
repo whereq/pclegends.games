@@ -162,10 +162,10 @@ const entry: AtlasEntry = {
     {id: "xiang-qi-e-luo-si", name: "象棋俄罗斯", nameEn: "Chetris"},
     {id: "xing-qiu-da-zhan-guo-ji-xiang-qi", name: "星球大战国际象棋", nameEn: "Star Wars Chess"},
     {id: "xu-ni-zhuo-qiu", name: "虚拟桌球", nameEn: "Virtual Pool"},
-    {id: "boppin-wu-li-you-xi", name: "BOPPIN物理游戏", nameEn: "Boppin'"},
-    {id: "chuang-shi-dan-zhu-tai", name: "创世弹珠台", nameEn: "Tsumera"},
-    {id: "e-luo-si-fang-kuai-jing-dian-ban", name: "俄罗斯方块经典版", nameEn: "Tetris Classic"},
-    {id: "feng-kuang-xiao-lv-shu-2", name: "疯狂小旅鼠2", nameEn: "Lemmings 2: The Tribes"},
+    {id: "100-000-pyramid", name: "$100,000 Pyramid"},
+    {id: "4d-prince-of-persia", name: "4D Prince of Persia"},
+    {id: "avoid-the-noid", name: "Avoid the Noid"},
+    {id: "battle-chess-enhanced", name: "Battle Chess Enhanced"},
   ],
 };
 

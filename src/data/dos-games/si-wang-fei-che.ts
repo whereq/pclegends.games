@@ -159,10 +159,10 @@ const entry: AtlasEntry = {
     {id: "nba-zhi-bo", name: "NBA直播", nameEn: "TV Sports Basketball"},
     {id: "nv-shen-xue-yuan", name: "女神学院"},
     {id: "re-li-che-sai", name: "热力车赛", nameEn: "Ignition"},
+    {id: "virtuaventti", name: "VirtuaVentti"},
     {id: "wang-qiu-xun-lian", name: "网球训练", nameEn: "Tennis Elbow"},
     {id: "xing-lin-ye-feng-kuang-zhu-ti-yi-yuan-tai-ban", name: "杏林也疯狂(主题医院台版)", nameEn: "Theme Hospital"},
     {id: "zhen-shi-zu-qiu-ju-le-bu-ban", name: "真实足球俱乐部版", nameEn: "Actua Soccer Club Edition"},
-    {id: "zhu-ti-yi-yuan-wu-sheng-yin-ban", name: "主题医院 无声音版"},
   ],
 };
 

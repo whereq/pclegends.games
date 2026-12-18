@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
     {id: "si-chuan-sheng-2", name: "四川省2", nameEn: "Sichuan Province"},
     {id: "t3tris", name: "T3tris"},
     {id: "telecards", name: "Telecards"},
+    {id: "tetcolor", name: "Tetcolor"},
     {id: "tetrill", name: "Tetrill"},
-    {id: "tetrin", name: "Tetrin"},
   ],
 };
 

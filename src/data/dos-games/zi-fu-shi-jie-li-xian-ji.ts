@@ -160,7 +160,7 @@ const entry: AtlasEntry = {
     {id: "zu-qiu-xiao-zi", name: "足球小子", nameEn: "Soccer Kid"},
     {id: "5-balls-in-line", name: "5 Balls In Line"},
     {id: "alpha-feng-bao", name: "ALPHA风暴", nameEn: "Alpha Storm"},
-    {id: "assault-trooper", name: "Assault Trooper"},
+    {id: "apt", name: "APT"},
   ],
 };
 

@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Dr. Mystik's Oracle is a DOS program in the WhereQ archive. The bundle's own files are dated 2025, which is when this copy was built. The copy is the program as it was distributed: 32 files, 95 KB, and an entry point of ORACLE.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “DR. MYSTIK has agreed to place himself in your hands. With the mystical wisdom of the East, he can answer your questions, leading you through the complex search for truth. To consult the Oracle, simply give the command ORACLE to your computer. Of course, the program ORACLE.EXE, plus all files which came with this program, must be in your current directory. That includes PLAY.EXE, and all 28 *.SAY files. DR. MYSTIK can give his answers quickly or slowly, depending on the type of PC you have. If you use a slower PC or XT, give the command this way: DRMYSTIK PC <ENTER>. If you have an AT or 386 …” The archive credits it to George Campbell."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “DR. MYSTIK has agreed to place himself in your hands. With the mystical wisdom of the East, he can answer your questions, leading you through the complex search for truth. To consult the Oracle, simply give the command ORACLE to your computer. Of course, the program ORACLE.EXE, plus all files which came with this program, must be in your current directory. That includes PLAY.EXE, and all 28 *.SAY files. DR. MYSTIK can give his answers quickly or slowly, depending on the type of PC you have. If you use a slower PC or XT, give the command this way: DRMYSTIK PC <ENTER>. If you have an AT or 386 …” The archive credits it to George Campbell."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Dr. Mystik's Oracle 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2025，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：32 个文件，95 KB，启动文件是 ORACLE.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“DR. MYSTIK has agreed to place himself in your hands. With the mystical wisdom of the East, he can answer your questions, leading you through the complex search for truth. To consult the Oracle, simply give the command ORACLE to your computer. Of course, the program ORACLE.EXE, plus all files which came with this program, must be in your current directory. That includes PLAY.EXE, and all 28 *.SAY files. DR. MYSTIK can give his answers quickly or slowly, depending on the type of PC you have. If you use a slower PC or XT, give the command this way: DRMYSTIK PC <ENTER>. If you have an AT or 386 …”档案馆注明的作者是 George Campbell。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“DR. MYSTIK has agreed to place himself in your hands. With the mystical wisdom of the East, he can answer your questions, leading you through the complex search for truth. To consult the Oracle, simply give the command ORACLE to your computer. Of course, the program ORACLE.EXE, plus all files which came with this program, must be in your current directory. That includes PLAY.EXE, and all 28 *.SAY files. DR. MYSTIK can give his answers quickly or slowly, depending on the type of PC you have. If you use a slower PC or XT, give the command this way: DRMYSTIK PC <ENTER>. If you have an AT or 386 …”档案馆注明的作者是 George Campbell。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "sh-archive-identifier-shaid-archid", name: "SH Archive Identifier (SHAID, Archid)"},
     {id: "aida", name: "AIDA"},
     {id: "wordperfect", name: "WordPerfect"},
+    {id: "zsnes", name: "Zsnes"},
     {id: "displaywrite-4", name: "DisplayWrite 4"},
     {id: "personal-ancestral-file-release", name: "Personal Ancestral File Release"},
     {id: "scicalc", name: "SciCalc"},

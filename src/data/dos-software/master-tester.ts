@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "grade-guide", name: "Grade Guide"},
-    {id: "mathmatics-tutor", name: "Mathmatics Tutor"},
+    {id: "jumpstart-kindergarten", name: "Jumpstart Kindergarten"},
+    {id: "ibm-touch-typing-for-beginners", name: "IBM Touch Typing for Beginners"},
     {id: "professor-weissman-s-statistics-tutorials", name: "Professor Weissman's Statistics Tutorials"},
     {id: "abc-talk", name: "Abc-talk"},
     {id: "roster-master", name: "Roster Master"},

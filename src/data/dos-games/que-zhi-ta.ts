@@ -148,10 +148,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ka-men-tai-kong-zhi-lv", name: "卡门太空之旅", nameEn: "Carmen Sandiego's Space Chase"},
     {id: "kong-long-yi-zhi-wen-da", name: "恐龙益智问答", nameEn: "Dinosaur Adventure 3D"},
     {id: "mei-nv-zong-yi", name: "美女综艺"},
     {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
+    {id: "potti", name: "Potti"},
     {id: "quote-tris", name: "Quote-Tris"},
     {id: "school-mom", name: "School Mom"},
     {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},

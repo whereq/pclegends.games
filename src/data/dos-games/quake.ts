@@ -162,8 +162,8 @@ const entry: AtlasEntry = {
     {id: "pune", name: "Pune"},
     {id: "r-t-f-r-radiation-threat-from-russia", name: "R.T.F.R - Radiation Threat From Russia"},
     {id: "rags-to-riches-demo", name: "Rags to Riches (demo)"},
+    {id: "retro-city-rampage-dx", name: "Retro City Rampage - DX"},
     {id: "revenge-of-frogger", name: "Revenge of Frogger"},
-    {id: "rocket-chase", name: "Rocket Chase"},
   ],
 };
 

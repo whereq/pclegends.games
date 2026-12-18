@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
     {id: "animotive", name: "Animotive"},
     {id: "citydisc-amsterdam", name: "CityDisc Amsterdam"},
     {id: "gallery", name: "Gallery"},
+    {id: "motorola-rss-r05-00-00", name: "Motorola RSS R05.00.00"},
     {id: "p-master-11", name: "P Master 11"},
-    {id: "control-lab-online-danish", name: "Control lab online danish"},
   ],
 };
 

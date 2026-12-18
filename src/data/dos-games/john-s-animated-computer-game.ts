@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "forzee", name: "Forzee"},
     {id: "gridly", name: "Gridly"},
     {id: "gripple", name: "Gripple"},
     {id: "high-low-video-poker", name: "High-low Video Poker"},
+    {id: "island-a-game-of-survival", name: "Island A Game Of Survival"},
     {id: "ka-men-mei-guo-shi-kong-zhi-lv", name: "卡门美国时空之旅", nameEn: "Where in Time and America Is Carmen Sandiego?"},
     {id: "keno", name: "Keno"},
     {id: "koolah", name: "Koolah"},

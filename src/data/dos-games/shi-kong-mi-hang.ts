@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yu-yan-2", name: "预言", nameEn: "Ween: The Prophecy"},
     {id: "yu-zhou-da-mao-xian", name: "宇宙大冒险"},
     {id: "zui-e-du-shi", name: "罪恶都市", nameEn: "Crime City"},
+    {id: "martti-hemmink-inen-madeiralta-kotiin", name: "Martti Hemminkäinen: Madeiralta kotiin"},
     {id: "sha-la-na-zhi-jian", name: "沙拉那之剑", nameEn: "Shannara"},
     {id: "tong-meng-shi-hun-ye-mi-er-cheng", name: "童梦失魂夜/迷儿城"},
     {id: "wu-shi-xue-xiao-3-chun-jia", name: "巫师学校3春假", nameEn: "Spellcasting 301: Spring Break"},

@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Autocw is a DOS program in the WhereQ archive. The bundle's own files are dated 1989, which is when this copy was built. The copy is the program as it was distributed: 3 files, 44 KB, and an entry point of AUTOCW.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “AUTOCW v1.03 by Rich Bono, call sign: NM1D This utility is designed to give practice in Morse code. It will allow the speed and sound frequency to be adjusted to suit the student. Documentation: User manual Uploader notes: Found on World of Communication (USD-025) CD-ROM; also in Simtel.Net MS-DOS Collection (Ham Radio programs) AUTOCW v1.04 is in AUTOEXAM DOSBox uses Ctrl-F11 and Ctrl-F12 to adjust emulated CPU speed Not the original zip file but contains the original contents (to fix file access errors in DOSBox), plus a dosbox.conf to slow down emulation” The archive credits it to Rich Bono."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “AUTOCW v1.03 by Rich Bono, call sign: NM1D This utility is designed to give practice in Morse code. It will allow the speed and sound frequency to be adjusted to suit the student. Documentation: User manual Uploader notes: Found on World of Communication (USD-025) CD-ROM; also in Simtel.Net MS-DOS Collection (Ham Radio programs) AUTOCW v1.04 is in AUTOEXAM DOSBox uses Ctrl-F11 and Ctrl-F12 to adjust emulated CPU speed Not the original zip file but contains the original contents (to fix file access errors in DOSBox), plus a dosbox.conf to slow down emulation” The archive credits it to Rich Bono."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Autocw 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1989，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：3 个文件，44 KB，启动文件是 AUTOCW.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“AUTOCW v1.03 by Rich Bono, call sign: NM1D This utility is designed to give practice in Morse code. It will allow the speed and sound frequency to be adjusted to suit the student. Documentation: User manual Uploader notes: Found on World of Communication (USD-025) CD-ROM; also in Simtel.Net MS-DOS Collection (Ham Radio programs) AUTOCW v1.04 is in AUTOEXAM DOSBox uses Ctrl-F11 and Ctrl-F12 to adjust emulated CPU speed Not the original zip file but contains the original contents (to fix file access errors in DOSBox), plus a dosbox.conf to slow down emulation”档案馆注明的作者是 Rich Bono。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“AUTOCW v1.03 by Rich Bono, call sign: NM1D This utility is designed to give practice in Morse code. It will allow the speed and sound frequency to be adjusted to suit the student. Documentation: User manual Uploader notes: Found on World of Communication (USD-025) CD-ROM; also in Simtel.Net MS-DOS Collection (Ham Radio programs) AUTOCW v1.04 is in AUTOEXAM DOSBox uses Ctrl-F11 and Ctrl-F12 to adjust emulated CPU speed Not the original zip file but contains the original contents (to fix file access errors in DOSBox), plus a dosbox.conf to slow down emulation”档案馆注明的作者是 Rich Bono。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "w9cf-cw", name: "W9cf Cw"},
     {id: "e13-morsetrainer", name: "E13 Morsetrainer"},
     {id: "procw", name: "Procw"},
+    {id: "prodigy-service-preview", name: "Prodigy Service Preview"},
     {id: "super-morse-2", name: "Super Morse"},
     {id: "w1hkj-cw", name: "W1hkj Cw"},
-    {id: "autoexam", name: "AutoExam"},
   ],
 };
 

@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "hei-se-jie-qu", name: "黑色街区", nameEn: "Black Sect"},
     {id: "hei-xing-zheng-yi-shi-zhe", name: "黑星正义使者", nameEn: "Blackstar: Agent of Justice"},
     {id: "hou-dao-xiao-ying-xiong", name: "猴岛小英雄", nameEn: "Monkey Island"},
+    {id: "hugo-2-whodunit", name: "Hugo 2 - Whodunit"},
+    {id: "it-came-from-the-desert", name: "It Came from the Desert"},
     {id: "ji-yin-ji-qi", name: "基因机器", nameEn: "The Gene Machine"},
-    {id: "jie-jiu-hua-sheng-dun", name: "解救华盛顿", nameEn: "Free D.C.!"},
-    {id: "jing-cha-gu-shi-1-zhong-zhi-ban", name: "警察故事1重制版", nameEn: "Police Quest"},
   ],
 };
 

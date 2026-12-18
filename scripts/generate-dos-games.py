@@ -751,6 +751,34 @@ def software_wording(value, lang):
     return value
 
 
+# The line on a page that says which of the Internet Archive's collections the item is from.
+IA_SHELVES = {
+    None: ('The Internet Archive keeps it in its MS-DOS Shareware library — software that '
+           'was made to be copied and passed on.',
+           '互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。'),
+    'softwarelibrary_msdos_apps': (
+        'The Internet Archive keeps it in its MS-DOS applications library — the working '
+        'software of the DOS years.',
+        '互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。'),
+    'softwarelibrary_msdos_texteditors': (
+        'The Internet Archive keeps it in its MS-DOS text editors library.',
+        '互联网档案馆把它收在 MS-DOS 文本编辑器库里。'),
+    'softwarelibrary_msdos_games': (
+        'The Internet Archive keeps it in its MS-DOS Games library — the games of the DOS '
+        'years, playable in the browser.',
+        '互联网档案馆把它收在 MS-DOS Games 库里——DOS 年代的游戏，可以直接在浏览器里玩。'),
+    'softwarelibrary_msdos_showcase': (
+        'The Internet Archive keeps it in its MS-DOS Showcase — a hand-picked selection from '
+        'its DOS libraries.',
+        '互联网档案馆把它收在 MS-DOS Showcase 里——从它的各个 DOS 库里挑出来的精选。'),
+    'fin-dos-games': (
+        'The Internet Archive keeps it in its Finnish DOS games collection — games made at home '
+        'in Finland.',
+        '互联网档案馆把它收在芬兰 DOS 游戏合集里——芬兰人自己做的游戏。'),
+}
+IA_SHELVES['softwarelibrary_msdos_shareware'] = IA_SHELVES[None]
+
+
 def ia_entry(item, slug, kind):
     """A page and an index row for one Internet Archive item, from its facts alone."""
     files = item['files']
@@ -784,12 +812,12 @@ def ia_entry(item, slug, kind):
         'indexNoteEn': ("The Internet Archive's record of the item and its listing of the zip — the "
                         'title, the description, the files with their dates, and the checksum above.'),
         'indexNoteZh': '互联网档案馆对这一条目的记录，以及它对 zip 内容的清单——标题、介绍、各个文件及其日期，以及上面的校验和。',
-        'shelfEn': ('The Internet Archive keeps it in its MS-DOS Shareware library — software that '
-                    'was made to be copied and passed on.'),
-        'shelfZh': '互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。',
+        'shelfEn': IA_SHELVES.get(item.get('collection'), IA_SHELVES[None])[0],
+        'shelfZh': IA_SHELVES.get(item.get('collection'), IA_SHELVES[None])[1],
         'blurb': item.get('description') or '',
         'credit': item.get('creator') or '',
-        'playUrl': item['page'],
+        # no browser link where the archive has no emulator set up for the item
+        'playUrl': item['page'] if item.get('browserPlay', True) else None,
         'collection': 'dos-software' if software else 'dos-games',
     }
     if software:

@@ -153,8 +153,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "one-arm-bandit", name: "One Arm Bandit"},
-    {id: "plague", name: "Plague"},
+    {id: "virtua-potti-ii", name: "Virtua Potti II"},
+    {id: "cyrus", name: "Cyrus"},
     {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
     {id: "zhi-min-shi-ji", name: "殖民世纪", nameEn: "Colonization"},
     {id: "b17-fei-xing-bao-lei", name: "B17飞行堡垒", nameEn: "B-17 Flying Fortress"},

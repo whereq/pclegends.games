@@ -165,8 +165,8 @@ const entry: AtlasEntry = {
     {id: "xing-ji-tong-zhi-zhe", name: "星际统治者", nameEn: "Imperium Galactica"},
     {id: "ying-lun-ba-zhu-2-zi-liao-pian", name: "英伦霸主2+资料片", nameEn: "Lords of the Realm 2"},
     {id: "you-fu-3-tian-qi-guang-die-ban", name: "幽浮3天启光碟版", nameEn: "X-COM: Apocalypse"},
-    {id: "zhan-dou-qi-si", name: "战斗起司", nameEn: "Battle Cheese"},
-    {id: "zhan-guo-shi-dai", name: "战国时代"},
+    {id: "z", name: "Z"},
+    {id: "zee-artillery", name: "Zee Artillery"},
   ],
 };
 

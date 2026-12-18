@@ -148,10 +148,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "lei-shen-zhi-chui", name: "雷神之锤", nameEn: "Quake"},
-    {id: "men-in-war", name: "Men In War"},
     {id: "men-wai-shi-jie-san-bu-qu", name: "门外世界三部曲", nameEn: "GateWorld"},
     {id: "meng-you-xiao-zi", name: "梦游小子", nameEn: "Sleepwalker"},
+    {id: "mikrobitti-1996-mbnet-ohjelmat", name: "MikroBitti 1996 - MBnet-ohjelmat"},
+    {id: "mine-bombers", name: "Mine Bombers"},
     {id: "mo-fa-fei-tan-2", name: "魔法飞毯2", nameEn: "Magic Carpet: Hidden Worlds"},
     {id: "mo-fa-fei-tan-plus", name: "魔法飞毯PLUS", nameEn: "Magic Carpet"},
     {id: "mo-fa-shi-lian", name: "魔法试炼", nameEn: "Trial by Magic"},

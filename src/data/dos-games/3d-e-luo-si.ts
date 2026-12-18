@@ -163,7 +163,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xiong-mao-da-jin-ji", name: "熊猫大进击", nameEn: "Panda- Go Home!"},
+    {id: "xonix", name: "Xonix"},
     {id: "yin-se-dan-qiu-95", name: "银色弹球95", nameEn: "Silverball"},
     {id: "zheng-fen-duo-miao", name: "争分夺秒", nameEn: "Clockwiser"},
     {id: "zui-e-ke-xing", name: "罪恶克星", nameEn: "Crime Fighter"},

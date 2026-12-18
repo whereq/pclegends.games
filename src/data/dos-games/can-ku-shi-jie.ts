@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bao-bo-tao-li-di-yu", name: "鲍勃逃离地狱", nameEn: "Construction Bob Escapes from Hell"},
-    {id: "bao-bo-tiao-yue-yin-zi", name: "鲍勃跳跃因子", nameEn: "Construction Bob in the Bouncing Factory"},
-    {id: "bei-duo-fen-er-shi-quan", name: "贝多芬二世犬", nameEn: "Beethoven the 2nd"},
-    {id: "bing-yu-huo", name: "冰与火", nameEn: "Fire & Ice"},
+    {id: "c-dogs", name: "C-Dogs"},
+    {id: "cabal", name: "Cabal"},
+    {id: "cadillacs-and-dinosaurs-the-second-cataclysm", name: "Cadillacs and Dinosaurs - The Second Cataclysm"},
+    {id: "california-games-ii", name: "California Games II"},
     {id: "can-sha-xing-dong", name: "残杀行动", nameEn: "Carnage"},
-    {id: "chao-ji-wa", name: "超级蛙", nameEn: "Superfrog"},
-    {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
-    {id: "crazy-drake", name: "Crazy Drake"},
+    {id: "captain-comic-ii-fractured-reality", name: "Captain Comic II - Fractured Reality"},
+    {id: "champ-centiped-em", name: "Champ Centiped-em"},
+    {id: "champ-kong", name: "CHAMP Kong"},
   ],
 };
 

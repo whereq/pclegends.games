@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ge-dou-guo-du-sha-lu", name: "格斗:过度杀戮"},
+    {id: "gravity-worm", name: "Gravity Worm"},
     {id: "gu-dan-qiang-shou", name: "孤胆枪手"},
     {id: "hui-mie-tan-ke", name: "毁灭坦克", nameEn: "Mass Destruction"},
     {id: "hun-dun-ji-jia-2", name: "混沌机甲2", nameEn: "Bedlam"},
+    {id: "hyppyheikkien-sumopaini", name: "Hyppyheikkien Sumopaini"},
     {id: "ka-tong-kuai-da-sp", name: "卡通快打SP"},
+    {id: "kommando-rusinat", name: "Kommando Rusinat"},
     {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
-    {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
-    {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
   ],
 };
 

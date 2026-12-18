@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "feng-kuang-xiao-lv-shu-2", name: "疯狂小旅鼠2", nameEn: "Lemmings 2: The Tribes"},
-    {id: "feng-kuang-xiao-ya", name: "疯狂小鸭", nameEn: "Ducks"},
+    {id: "goody", name: "Goody"},
     {id: "han-bao-zhan-zheng", name: "汉堡战争", nameEn: "Hamburger War"},
     {id: "hao-hua-dan-zhu-tai", name: "豪华弹珠台", nameEn: "Pinball Dreams Deluxe"},
+    {id: "holiday-lemmings", name: "Holiday Lemmings"},
+    {id: "hoyle-classic-card-games", name: "Hoyle Classic Card Games"},
     {id: "huan-xiang-dan-zhu-tai", name: "幻象弹珠台", nameEn: "Pinball Illusions"},
     {id: "ji-xian-dan-zhu-tai", name: "极限弹珠台", nameEn: "Extreme Pinball"},
     {id: "jie-ji-zhuo-qiu", name: "街机桌球", nameEn: "Arcade Pool"},
-    {id: "jue-jin-zhe-2", name: "掘金者2", nameEn: "Extractors"},
   ],
 };
 

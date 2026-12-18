@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
     {id: "powermonger-demo", name: "Powermonger (demo)"},
     {id: "hoosier-city-arcade-game-mvp-software", name: "Hoosier City arcade game. MVP Software"},
     {id: "diggers", name: "Diggers"},
-    {id: "jin-ping-mei-zhi-tou-qing-bao-jian", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
-    {id: "plotz", name: "Plotz"},
-    {id: "microlink-s-crux-puzzle-strategy-game", name: "Microlink's Crux Puzzle Strategy Game"},
-    {id: "robix", name: "Robix"},
+    {id: "all-new-family-feud", name: "All New Family Feud"},
+    {id: "asterix-caesar-s-challenge", name: "Asterix - Caesar's Challenge"},
+    {id: "bedlam-2-absolute-bedlam", name: "Bedlam 2 - Absolute Bedlam"},
+    {id: "card-sharks", name: "Card Sharks"},
   ],
 };
 

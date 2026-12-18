@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-zu-mie-jue", name: "种族灭绝", nameEn: "Genocide"},
-    {id: "an-qi-sheng-shou", name: "暗棋圣手", nameEn: "Dark Chess Master"},
+    {id: "fuse", name: "Fuse"},
     {id: "gang-tie-zhi-lu-3", name: "钢铁之路3", nameEn: "Steel Panthers III: Brigade Commander"},
     {id: "pentris", name: "Pentris"},
+    {id: "potkulautaseikkailu-strataaripeli", name: "Potkulautaseikkailu strataaripeli"},
     {id: "sheng-zhan-wu-yu", name: "圣战物语", nameEn: "Duel Succession"},
     {id: "feng-yun-ba-zhu", name: "风云霸主", nameEn: "PowerMonger"},
     {id: "grenades", name: "Grenades"},

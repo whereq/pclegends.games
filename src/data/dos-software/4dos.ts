@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "4DOS is a DOS program in the WhereQ archive. The bundle's own files are dated 2009, which is when this copy was built. The copy is the program as it was distributed: 18 files, 784 KB, and an entry point of autoexec.bat."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “LICENSE.TXT: Copyright (c) 1989-2004 JP Software, Inc. 4DOS (including software, documents, or other related items) is being provided by JP Software under the following license. By obtaining, using and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions: Permission to use, copy, modify, and distribute this software and its documentation, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the software and …” The archive credits it to JP Software Inc.."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “LICENSE.TXT: Copyright (c) 1989-2004 JP Software, Inc. 4DOS (including software, documents, or other related items) is being provided by JP Software under the following license. By obtaining, using and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions: Permission to use, copy, modify, and distribute this software and its documentation, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the software and …” The archive credits it to JP Software Inc.."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -101,7 +101,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "4DOS 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2009，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：18 个文件，784 KB，启动文件是 autoexec.bat。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“LICENSE.TXT: Copyright (c) 1989-2004 JP Software, Inc. 4DOS (including software, documents, or other related items) is being provided by JP Software under the following license. By obtaining, using and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions: Permission to use, copy, modify, and distribute this software and its documentation, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the software and …”档案馆注明的作者是 JP Software Inc.。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“LICENSE.TXT: Copyright (c) 1989-2004 JP Software, Inc. 4DOS (including software, documents, or other related items) is being provided by JP Software under the following license. By obtaining, using and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions: Permission to use, copy, modify, and distribute this software and its documentation, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the software and …”档案馆注明的作者是 JP Software Inc.。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -160,10 +160,10 @@ const entry: AtlasEntry = {
     {id: "txt2htm-2", name: "TXT2HTM (2)"},
     {id: "vfpview", name: "VFPView"},
     {id: "htmstrip", name: "HTMSTRIP"},
+    {id: "freedos-edit", name: "FreeDOS Edit"},
     {id: "ktavkat", name: "Ktavkat - כתבקט"},
     {id: "wordstar", name: "Wordstar"},
     {id: "ux2dos-dos2ux", name: "ux2dos & dos2ux"},
-    {id: "captain-blackbeard", name: "Captain Blackbeard"},
   ],
 };
 

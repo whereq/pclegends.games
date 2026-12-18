@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Super Morse is a DOS program in the WhereQ archive. The bundle's own files are dated 1990, which is when this copy was built. The copy is the program as it was distributed: 31 files, 97 KB, and an entry point of SM.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Super Morse version 3.16 This is an earlier version of Super Morse than what is currently available online from http://www.hkra.org/koch/sm.html or https://archive.org/details/supermorse Copied from non-original floppy (I don't think it was ever actually sold on floppy) using Greaseweazle 4.1 / 1.22 Extract the ZIP file to a directory in a DOS system or Dosbox and run SM.EXE \"The Original Comprehensive Morse Code Training Program for the IBM PC and Compatibles\"” The archive credits it to Lee Murrah."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “Super Morse version 3.16 This is an earlier version of Super Morse than what is currently available online from http://www.hkra.org/koch/sm.html or https://archive.org/details/supermorse Copied from non-original floppy (I don't think it was ever actually sold on floppy) using Greaseweazle 4.1 / 1.22 Extract the ZIP file to a directory in a DOS system or Dosbox and run SM.EXE \"The Original Comprehensive Morse Code Training Program for the IBM PC and Compatibles\"” The archive credits it to Lee Murrah."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Super Morse 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1990，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：31 个文件，97 KB，启动文件是 SM.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Super Morse version 3.16 This is an earlier version of Super Morse than what is currently available online from http://www.hkra.org/koch/sm.html or https://archive.org/details/supermorse Copied from non-original floppy (I don't think it was ever actually sold on floppy) using Greaseweazle 4.1 / 1.22 Extract the ZIP file to a directory in a DOS system or Dosbox and run SM.EXE \"The Original Comprehensive Morse Code Training Program for the IBM PC and Compatibles\"”档案馆注明的作者是 Lee Murrah。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“Super Morse version 3.16 This is an earlier version of Super Morse than what is currently available online from http://www.hkra.org/koch/sm.html or https://archive.org/details/supermorse Copied from non-original floppy (I don't think it was ever actually sold on floppy) using Greaseweazle 4.1 / 1.22 Extract the ZIP file to a directory in a DOS system or Dosbox and run SM.EXE \"The Original Comprehensive Morse Code Training Program for the IBM PC and Compatibles\"”档案馆注明的作者是 Lee Murrah。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "w9cf-cw", name: "W9cf Cw"},
     {id: "autocw", name: "Autocw"},
     {id: "e13-morsetrainer", name: "E13 Morsetrainer"},
     {id: "procw", name: "Procw"},
+    {id: "prodigy-service-preview", name: "Prodigy Service Preview"},
     {id: "w1hkj-cw", name: "W1hkj Cw"},
     {id: "autoexam", name: "AutoExam"},
     {id: "morser-portugese", name: "Morser (Portugese)"},

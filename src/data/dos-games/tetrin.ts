@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "super-zzt", name: "Super Zzt"},
     {id: "t3tris", name: "T3tris"},
     {id: "telecards", name: "Telecards"},
+    {id: "tetcolor", name: "Tetcolor"},
     {id: "tetrill", name: "Tetrill"},
     {id: "tetris-3", name: "Tetris"},
     {id: "tribolo", name: "Tribolo"},

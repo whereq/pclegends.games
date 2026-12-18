@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tetris", name: "Tetris"},
+    {id: "pc-man", name: "Pc-man"},
     {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
     {id: "e-luo-si-pin-pan", name: "俄罗斯拼盘", nameEn: "Russian 6 Pak"},
     {id: "guo-ji-xiang-qi-mo-ri-shen-pan-ban", name: "国际象棋末日审判版"},

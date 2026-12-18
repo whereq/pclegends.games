@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "crystal-caves", name: "Crystal Caves"},
+    {id: "duke-nukem-extension-set-one", name: "Duke Nukem Extension Set One"},
     {id: "game-2", name: "Приключения пионерки Ксении"},
     {id: "huan-xiang-kong-jian-5", name: "幻想空间5", nameEn: "Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work"},
     {id: "hugo-ii", name: "Hugo II"},

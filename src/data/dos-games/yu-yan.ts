@@ -160,7 +160,7 @@ const entry: AtlasEntry = {
     {id: "yu-yan-2", name: "预言", nameEn: "Ween: The Prophecy"},
     {id: "yu-zhou-da-mao-xian", name: "宇宙大冒险"},
     {id: "zui-e-du-shi", name: "罪恶都市", nameEn: "Crime City"},
-    {id: "sha-la-na-zhi-jian", name: "沙拉那之剑", nameEn: "Shannara"},
+    {id: "martti-hemmink-inen-madeiralta-kotiin", name: "Martti Hemminkäinen: Madeiralta kotiin"},
   ],
 };
 

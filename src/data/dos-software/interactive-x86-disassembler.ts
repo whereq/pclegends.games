@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "javelin", name: "Javelin"},
+    {id: "breadbox-ensemble-lite", name: "Breadbox Ensemble Lite"},
     {id: "action-planner", name: "Action Planner"},
     {id: "acd-another-change-directory", name: "ACD (Another change directory)"},
     {id: "quickbasic", name: "QuickBASIC"},

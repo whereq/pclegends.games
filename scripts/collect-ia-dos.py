@@ -285,12 +285,20 @@ def clean_description(value: str) -> str:
 
 # ── step 1: metadata ───────────────────────────────────────────────────────
 
-def item_ids(collection: str) -> list[str]:
-    query = urllib.parse.urlencode({
-        'q': f'collection:{collection}', 'fl[]': 'identifier',
-        'rows': 30000, 'output': 'json',
-    })
-    docs = json.loads(fetch(f'{SEARCH}?{query}'))['response']['docs']
+def item_ids(collection: str, top: int = 0) -> list[str]:
+    """Every item in the collection — or, with `top`, the `top` most downloaded.
+
+    A library too big for the site (MS-DOS Games holds 8,940) is taken from
+    the top: the archive's download count is the plainest measure of what
+    people come looking for.
+    """
+    params = {
+        'q': f'collection:{collection} AND mediatype:software', 'fl[]': 'identifier',
+        'rows': top or 30000, 'output': 'json',
+    }
+    if top:
+        params['sort[]'] = 'downloads desc'
+    docs = json.loads(fetch(f'{SEARCH}?{urllib.parse.urlencode(params)}'))['response']['docs']
     return sorted(doc['identifier'] for doc in docs)
 
 
@@ -335,12 +343,12 @@ def save(path: str, items) -> None:
     os.replace(tmp, path)
 
 
-def collect_metadata(collection: str, out: str, workers: int) -> None:
+def collect_metadata(collection: str, out: str, workers: int, top: int = 0) -> None:
     path = os.path.join(out, 'manifest.json')
     manifest = {}
     if os.path.exists(path):
         manifest = {item['identifier']: item for item in json.load(open(path, encoding='utf-8'))}
-    ids = item_ids(collection)
+    ids = item_ids(collection, top)
     todo = [i for i in ids if i not in manifest]
     log(f'metadata: {len(ids)} items in {collection}, {len(todo)} still to read')
 
@@ -420,6 +428,12 @@ def entry_point(start: str, files: list[dict]):
 NAME_DASH_COLLECTIONS = {'softwarelibrary_msdos_apps'}
 
 
+# Collections that file a title as "Hobbit, The": the page says "The Hobbit".
+# Not the libraries published before this rule, for the same reason as above.
+ARTICLE_LAST_COLLECTIONS = {'softwarelibrary_msdos_games', 'fin-dos-games',
+                            'softwarelibrary_msdos_showcase'}
+
+
 def item_name(collection: str, item: dict) -> str:
     """The page's name: a hand-set `name` in the manifest, else the cleaned title."""
     if item.get('name'):
@@ -429,6 +443,14 @@ def item_name(collection: str, item: dict) -> str:
         head, tail = name.split(' - ', 1)
         if len(tail.split()) >= 4 and len(head) >= 2:
             name = head
+    if collection in ARTICLE_LAST_COLLECTIONS:
+        # "Hobbit, The" and "Ultimate DOOM, The - Thy Flesh" alike
+        name = re.sub(r'^(.+?), (The|A|An)\b(.*)$', r'\2 \1\3', name)
+        # "Tapper DOS version", "Pocahontas MS-DOS", "Altered Beast (MS-DOS)": every page here is DOS
+        name = re.sub(r'\s*[\(\[](?:ms-?dos|dos)\s*(?:version|edition)?[\)\]]', '', name, flags=re.I)
+        name = re.sub(r'\s*[\(\[](?:ms-?dos|dos)[^\)\]]*[\)\]]?\s*$', '', name, flags=re.I)
+        name = re.sub(r'\s+(?:-\s+|for\s+)?(?:ms-?)?dos(?: version| game| en)?$', '', name, flags=re.I).strip() or name
+        name = re.sub(r'\s*\((?:19|20)\d\d\)$', '', name)
     return name
 
 
@@ -454,6 +476,7 @@ def collect_facts(collection: str, out: str, workers: int) -> None:
             'description': clean_description(item['description']),
             'types': item.get('types') or categorise(item['kind'], item['title'], item['description']),
             'creator': item['creator'],
+            'browserPlay': bool(item.get('emulator')),
         })
     todo = [i for i in keep if i['identifier'] not in done]
     log(f'facts: {len(keep)} items to describe, {len(todo)} still to read')
@@ -487,6 +510,8 @@ def collect_facts(collection: str, out: str, workers: int) -> None:
             'file': item['bundle']['name'],
             'url': item['bundle']['url'],
             'page': item['page'],
+            # the archive runs it in the browser only when it has an emulator set up
+            'browserPlay': bool(item.get('emulator')),
             'screenshot': item['screenshot'],
         }
 
@@ -510,11 +535,13 @@ def main() -> int:
     parser.add_argument('--collection', default='softwarelibrary_msdos_shareware')
     parser.add_argument('--root', default=os.path.expanduser('~/git/dos/ia'))
     parser.add_argument('--workers', type=int, default=4)
+    parser.add_argument('--top', type=int, default=0,
+                        help='metadata: only the N most downloaded items of the collection')
     args = parser.parse_args()
     out = os.path.join(args.root, args.collection)
     os.makedirs(out, exist_ok=True)
     if args.step == 'metadata':
-        collect_metadata(args.collection, out, args.workers)
+        collect_metadata(args.collection, out, args.workers, args.top)
     else:
         collect_facts(args.collection, out, args.workers)
     return 0

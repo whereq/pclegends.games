@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "kong-zhong-xun-luo", name: "空中巡逻"},
     {id: "nba-jia-nian-hua", name: "NBA嘉年华", nameEn: "NBA Jam Tournament Edition"},
     {id: "zhu-ti-gong-yuan-guang-die-ban", name: "主题公园光碟版", nameEn: "Theme Park"},
+    {id: "lhx-attack-chopper", name: "LHX: Attack Chopper"},
     {id: "chou-you-sai-che", name: "臭鼬赛车", nameEn: "Skunny K"},
     {id: "hai-dao-huang-jin-ban", name: "海盗黄金版", nameEn: "Pirates! Gold"},
     {id: "mo-ni-da-lou", name: "模拟大楼", nameEn: "HR2 the Simulator"},
-    {id: "mo-ni-sheng-ming", name: "模拟生命", nameEn: "SimLife"},
   ],
 };
 

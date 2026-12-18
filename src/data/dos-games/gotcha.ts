@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "floatris", name: "Floatris"},
+    {id: "four-hills", name: "Four Hills"},
     {id: "gamma", name: "Gamma"},
     {id: "gao-su-lie-ren", name: "高速猎人", nameEn: "Highway Hunter"},
     {id: "ge-dou-quan-wang", name: "格斗拳王", nameEn: "Act of Fighter"},

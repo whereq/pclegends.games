@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tan-shi-she", name: "贪食蛇", nameEn: "Amazon Snake"},
-    {id: "tian-xia-wu-di", name: "天下无敌"},
     {id: "tian-xuan-di-zhuan", name: "天旋地转", nameEn: "Descent"},
+    {id: "turb-raketten", name: "Turbåraketten"},
+    {id: "ven-l-inen-ruletti", name: "Venäläinen ruletti"},
     {id: "wan-an-zuo-zhan", name: "湾岸作战", nameEn: "Desert Strike"},
     {id: "wu-jiang-zheng-ba-2", name: "武将争霸2", nameEn: "Sango Fighter 2"},
     {id: "x-ji-hua", name: "X计划", nameEn: "Project X"},

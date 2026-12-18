@@ -156,14 +156,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shuang-zi-xing-chuan-qi-2", name: "双子星传奇2", nameEn: "Twinsen's Odyssey"},
+    {id: "king-s-quest-ii-sci-pre-alpha", name: "King's Quest II SCI [pre-alpha]"},
     {id: "ren-mian-e", name: "人面蛾", nameEn: "Moth"},
     {id: "wu-jin-de-hei-an", name: "无尽的黑暗", nameEn: "The Last Half of Darkness"},
     {id: "xiao-chou-he-mi", name: "小丑荷米", nameEn: "Homey"},
     {id: "clyde-s-adventure", name: "Clyde's Adventure"},
     {id: "ecoquest-2-lost-secret-of-the-rainforest-demo", name: "EcoQuest 2: Lost Secret of the Rainforest (demo)"},
     {id: "framed", name: "Framed"},
-    {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
+    {id: "in-vacanza-con-sylvia", name: "In vacanza con Sylvia"},
   ],
 };
 

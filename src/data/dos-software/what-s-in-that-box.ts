@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "math-made-easy", name: "Math Made Easy"},
+    {id: "pc-globe", name: "PC Globe"},
     {id: "sean-s-math", name: "Sean's Math"},
     {id: "testpro", name: "TestPro"},
     {id: "weather-map", name: "Weather Map"},
+    {id: "babytype", name: "BabyType"},
     {id: "grade-book-power", name: "Grade Book Power"},
     {id: "math-practice", name: "Math practice"},
     {id: "pc-learn", name: "PC-Learn"},
-    {id: "the-chess-tutor", name: "The Chess Tutor"},
   ],
 };
 

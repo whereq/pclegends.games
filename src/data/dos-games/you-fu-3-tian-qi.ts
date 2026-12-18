@@ -155,8 +155,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "grenades", name: "Grenades"},
     {id: "luo-ma-quan-li-zhi-lu", name: "罗马权利之路", nameEn: "Rome: Pathway to Power"},
+    {id: "mato-kai-risku", name: "Mato (Kai Risku)"},
     {id: "ran-shao-shi-ke", name: "燃烧时刻"},
     {id: "xin-shi-jie-zheng-fu-zhe", name: "新世界征服者", nameEn: "Conquest of the New World"},
     {id: "di-guo-hao-hua-ban", name: "帝国豪华版", nameEn: "Empire Deluxe"},

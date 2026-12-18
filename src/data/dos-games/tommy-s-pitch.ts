@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},
     {id: "shu-xue-da-zuo-zhan", name: "数学大作战", nameEn: "Mega Math"},
     {id: "si-chuan-sheng-3", name: "四川省3", nameEn: "Sichuan Province3"},
+    {id: "the-even-more-incredible-machine", name: "The Even More Incredible Machine"},
     {id: "tommy-s-clobby-klaberjass-card-game", name: "Tommy's Clobby Klaberjass Card Game"},
     {id: "word-challenge", name: "Word Challenge"},
     {id: "yi-bu-zhi-yao", name: "一步之遥", nameEn: "One Step Beyond"},

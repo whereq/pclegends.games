@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "bei-duo-fen-er-shi-quan", name: "贝多芬二世犬", nameEn: "Beethoven the 2nd"},
-    {id: "bing-yu-huo", name: "冰与火", nameEn: "Fire & Ice"},
-    {id: "can-ku-shi-jie", name: "残酷世界", nameEn: "Cruel World"},
-    {id: "can-sha-xing-dong", name: "残杀行动", nameEn: "Carnage"},
+    {id: "captain-comic-ii-fractured-reality", name: "Captain Comic II - Fractured Reality"},
+    {id: "champ-centiped-em", name: "Champ Centiped-em"},
+    {id: "champ-kong", name: "CHAMP Kong"},
+    {id: "championship-manager-97-98", name: "Championship Manager 97-98"},
     {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
-    {id: "crazy-drake", name: "Crazy Drake"},
-    {id: "cyril-cyberpunk-cyberboard-kid", name: "Cyril Cyberpunk / Cyberboard Kid"},
-    {id: "deep-fortress", name: "Deep Fortress"},
+    {id: "charlie-the-duck", name: "Charlie the Duck"},
+    {id: "chickens", name: "Chickens"},
+    {id: "click-the-color", name: "Click the Color"},
   ],
 };
 

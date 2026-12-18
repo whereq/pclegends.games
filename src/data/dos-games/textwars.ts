@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "super-blast", name: "Super Blast"},
     {id: "tank-wars", name: "Tank Wars"},
     {id: "tanks-game-program", name: "Tanks Game Program"},
     {id: "teetris", name: "Teetris"},
+    {id: "terminator-ii", name: "Terminator II"},
     {id: "the-orion-odyssey", name: "The Orion Odyssey"},
     {id: "tie-chui-nan-hai", name: "铁锤男孩", nameEn: "Hammer Boy"},
     {id: "tiny-little-rubik-s-cube-game", name: "Tiny Little Rubik's Cube Game"},

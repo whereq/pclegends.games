@@ -161,9 +161,9 @@ const entry: AtlasEntry = {
     {id: "ke-xue-guai-ren", name: "科学怪人", nameEn: "Frankenstein"},
     {id: "kentris", name: "Kentris"},
     {id: "kosynka-2", name: "Kosynka"},
+    {id: "lameduke", name: "LameDuke"},
     {id: "lan-chong-da-zhan", name: "懒虫大战", nameEn: "H.U.R.L."},
     {id: "leaper", name: "Leaper"},
-    {id: "lei-dian", name: "雷电", nameEn: "Raiden"},
   ],
 };
 

@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dou-shen-chuan", name: "斗神传", nameEn: "Battle Arena Toshinden"},
-    {id: "drilling-billy", name: "Drilling Billy"},
+    {id: "dstroy", name: "Dstroy"},
     {id: "du-pin-zhan-zheng", name: "毒品战争", nameEn: "Drug Wars"},
     {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
-    {id: "fang-she-bo-shi-de-cheng-bao", name: "放射博士的城堡", nameEn: "The Fortress of Dr. Radiaki"},
-    {id: "fx-zhan-shi", name: "FX战士", nameEn: "FX Fighter"},
-    {id: "gang-tie-zhi-xue", name: "钢铁之血", nameEn: "Iron Blood"},
-    {id: "ge-ming-li-liang", name: "革命力量", nameEn: "Revolution Force"},
+    {id: "duck-hunt", name: "Duck Hunt"},
+    {id: "duke-assault", name: "Duke Assault"},
+    {id: "duke-caribbean-life-s-a-beach", name: "Duke Caribbean - Life's A Beach"},
+    {id: "duke-it-out-in-d-c", name: "Duke it out in D.C"},
+    {id: "duke-zone-ii", name: "Duke!ZONE II"},
   ],
 };
 

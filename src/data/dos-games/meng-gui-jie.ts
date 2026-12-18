@@ -148,10 +148,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "e-mo-cheng", name: "恶魔城", nameEn: "Castlevania"},
     {id: "galaga-clone", name: "Galaga Clone"},
     {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
     {id: "hu-ren-dui-kai-er-te-ren", name: "湖人对凯尔特人", nameEn: "Lakers versus Celtics and the NBA Playoffs"},
+    {id: "mah-jongg-v-g-a", name: "Mah Jongg -V-G-A"},
     {id: "pang-zi-zhi-nu", name: "胖子之怒", nameEn: "Tongue of the Fatman"},
     {id: "planet-wars", name: "Planet Wars"},
     {id: "railroad-tracks", name: "Railroad Tracks"},

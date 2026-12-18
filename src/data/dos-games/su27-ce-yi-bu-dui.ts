@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shang-di", name: "上帝", nameEn: "God"},
-    {id: "shi-jie-quan-ji-jing-li", name: "世界拳击经理", nameEn: "World Championship Boxing Manager"},
-    {id: "shi-zhong-jian-de-fu-chou", name: "石中剑的复仇", nameEn: "Vengeance of Excalibur"},
-    {id: "shou-xi-zhi-xing-guan", name: "首席执行官", nameEn: "A4 Networks"},
+    {id: "star-wars-x-wing", name: "Star Wars X-Wing"},
+    {id: "starball", name: "Starball"},
+    {id: "stargate", name: "Stargate"},
+    {id: "stormovik-su-25-soviet-attack-fighter", name: "Stormovik - SU-25 Soviet Attack Fighter"},
+    {id: "sub-battle-simulator", name: "Sub Battle Simulator"},
+    {id: "superman-the-man-of-steel", name: "Superman - The Man of Steel"},
     {id: "tai-ping-yang-gong-jue", name: "太平洋公爵"},
     {id: "tai-ping-yang-wang-pai-fei-xing-yuan", name: "太平洋王牌飞行员", nameEn: "Ace of the Pacific"},
-    {id: "tai-ping-yang-wang-pai-fei-xing-yuan-zi-liao-pian", name: "太平洋王牌飞行员+资料片", nameEn: "Ace of the Pacific"},
-    {id: "tian-lu-sai-che", name: "天路赛车"},
   ],
 };
 

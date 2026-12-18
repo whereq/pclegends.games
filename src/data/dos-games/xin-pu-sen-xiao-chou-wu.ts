@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "xiao-yao-jing", name: "小妖精"},
     {id: "wan-pi-mao", name: "顽皮猫", nameEn: "Alley Cat"},
     {id: "feng-kuang-da-hui-mie", name: "疯狂大毁灭", nameEn: "Rampage"},
-    {id: "xiao-gui-dang-jia-2", name: "小鬼当家2", nameEn: "Home Alone 2"},
-    {id: "fleet-sweep-by-morse-associates", name: "Fleet Sweep By Morse Associates"},
+    {id: "ghostbusters", name: "Ghostbusters"},
+    {id: "personal-nightmare", name: "Personal Nightmare"},
   ],
 };
 

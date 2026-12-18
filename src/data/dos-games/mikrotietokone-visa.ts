@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ka-tong-kuai-da-sp", name: "卡通快打SP"},
     {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
     {id: "kuang-bao-yi-xing", name: "狂暴异形", nameEn: "Alien Rampage"},
     {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
-    {id: "risti-molla", name: "Risti Molla"},
-    {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
-    {id: "six-pac-3d", name: "Six-Pac 3D"},
-    {id: "slicks-n-slide", name: "Slicks 'n' Slide"},
+    {id: "mercenary-sniper", name: "Mercenary Sniper"},
+    {id: "mtrblast", name: "MTRblast"},
+    {id: "nibbles-qbasic", name: "Nibbles Qbasic"},
+    {id: "oikeutta-el-imille", name: "Oikeutta Eläimille"},
+    {id: "pets-petoel-in-rex", name: "Pets \"Petoeläin\" Rex"},
   ],
 };
 

@@ -146,14 +146,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "cong-lin-li-xian-ji", name: "丛林历险记", nameEn: "Hugo III: Jungle of Doom!"},
     {id: "da-di-zhi-nu", name: "大地之怒", nameEn: "Wrath of Earth"},
     {id: "da-ma-nong-fu", name: "大麻农夫"},
     {id: "di-5-ri-long-ji-tu-ji", name: "第5日龙机突击", nameEn: "The Day 5: Assault Dragon"},
+    {id: "dig-dogs-dumm-gelaufen", name: "Dig-Dogs: Dumm gelaufen?"},
     {id: "dun-ru-hei-an", name: "遁入黑暗", nameEn: "Fade to Black"},
+    {id: "elite-fighters", name: "Elite Fighters"},
+    {id: "escape-del-castillo-de-la-fisica", name: "Escape del Castillo de la Fisica"},
     {id: "fei-hu-dui", name: "飞虎队", nameEn: "Flying Tigers"},
-    {id: "fei-hu-dui-2", name: "飞虎队2", nameEn: "Flying Tigers II"},
-    {id: "feng-yun-tian-xia-san-guo-pian", name: "风云天下三国篇"},
   ],
 };
 

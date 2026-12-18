@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zu-ye-lv-xing", name: "卒业旅行"},
     {id: "guan-neng-xi-jiao", name: "官能习教"},
+    {id: "microsoft-adventure", name: "Microsoft Adventure"},
     {id: "tian-can-bian", name: "天蚕变", nameEn: "Silk"},
     {id: "ai-zhi-wu-yu", name: "爱之物语", nameEn: "Invitation from Fantastic Stories"},
     {id: "ai-zhi-wu-yu-2", name: "爱之物语2", nameEn: "Invitation from Fantastic Stories 2"},

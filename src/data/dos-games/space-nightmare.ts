@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "skunny-save-our-pizzas", name: "Skunny: Save Our Pizzas"},
     {id: "slick", name: "Slick"},
     {id: "snackman", name: "Snackman"},
     {id: "snake", name: "Snake"},
+    {id: "space-hulk", name: "Space Hulk"},
     {id: "spispopd", name: "Spispopd"},
     {id: "star-hammer", name: "Star Hammer"},
     {id: "starfire", name: "Starfire"},

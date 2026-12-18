@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "lan-se-tian-shi", name: "蓝色天使", nameEn: "Blue Angel 69"},
     {id: "shui-guan-gong", name: "水管工", nameEn: "Pipe Dream"},
     {id: "the-noid-game", name: "The Noid Game"},
+    {id: "timo-salmi-games", name: "Timo Salmi Games"},
     {id: "trivia-game", name: "Trivia Game"},
-    {id: "yi-xing-fang-kuai", name: "异形方块", nameEn: "Alien Block"},
-    {id: "yotto", name: "Yotto"},
+    {id: "wheel-of-fortune-golden-edition", name: "Wheel of Fortune - Golden Edition"},
   ],
 };
 

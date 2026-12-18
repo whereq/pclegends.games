@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
     {id: "meng-huan-guo-du", name: "梦幻国度"},
     {id: "mo-fa-huang-guan", name: "魔法皇冠", nameEn: "Royal Blood"},
     {id: "ti-du-zhi-jue-duan-2", name: "提督之决断2"},
+    {id: "tylli", name: "Tylli"},
     {id: "xiang-liu-ji", name: "项刘记", nameEn: "Rise of the Phoenix"},
     {id: "xin-zhang-zhi-ye-wang-2", name: "信长之野望2", nameEn: "Nobunaga's Ambition 2"},
-    {id: "yin-he-ba-zhu-lie-hu-zuo-zhi-wang", name: "银河霸主(猎户座之王)", nameEn: "Master of Orion"},
   ],
 };
 

@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "he-neng-wu-shi", name: "核能武士"},
     {id: "luo-te-zhan-ji", name: "罗特战机", nameEn: "Rotor"},
     {id: "shen-ru-hu-xue", name: "深入虎穴"},
+    {id: "battle-hawks-1942", name: "Battle Hawks 1942"},
     {id: "chang-qiang-ying-xiong", name: "长枪英雄", nameEn: "Goldmoon"},
-    {id: "ega-games-from-las-vegas", name: "Ega Games From Las Vegas"},
   ],
 };
 

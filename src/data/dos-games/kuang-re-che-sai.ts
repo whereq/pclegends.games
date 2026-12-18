@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jiu-jin-shan-jing-che-da-sai", name: "旧金山警车大赛", nameEn: "Cisco Heat"},
+    {id: "jump-jet", name: "Jump Jet"},
     {id: "kai-qiu-96", name: "开球96", nameEn: "Kick Off 96"},
     {id: "kong-long-gong-yuan-da-heng", name: "恐龙公园大亨", nameEn: "DinoPark Tycoon"},
     {id: "kong-zhong-jue-dou", name: "空中决斗", nameEn: "Fighter Duel"},

@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "xiang-jiao-ju-le-bu", name: "香蕉俱乐部", nameEn: "Kouryaku Banana"},
     {id: "xiao-hui-de-xing-zhi-shi", name: "小惠的性知识"},
     {id: "yao-ji-dui", name: "妖击队"},
+    {id: "the-great-managerointi", name: "The Great Managerointi"},
     {id: "xing-gan-ji-qi", name: "性感机器", nameEn: "Sexy Droids"},
     {id: "hei-zhi-duan-zhang", name: "黑之断章", nameEn: "The Literary Fragment"},
     {id: "hong-lou-meng-zhi-shi-er-jin-chai", name: "红楼梦之十二金钗", nameEn: "Dream of the Red Chamber"},
-    {id: "mei-li-you-xi", name: "魅力游戏", nameEn: "Fascination"},
   ],
 };
 

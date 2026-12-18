@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
     {id: "trek-trivia-vol-1", name: "Trek Trivia Vol.1"},
     {id: "axoru", name: "AxorU"},
     {id: "wan-pi-xiao-jing-ling", name: "顽皮小精灵", nameEn: "Gobliiins"},
+    {id: "dyna-blaster-bomberman", name: "Dyna Blaster (Bomberman)"},
+    {id: "la-abad-a-del-crimen", name: "La Abadía del Crimen"},
     {id: "wan-pi-xiao-jing-ling-2", name: "顽皮小精灵2", nameEn: "Gobliins 2"},
-    {id: "adventure-math-epic-s-new-educational-game", name: "ADVENTURE MATH: Epic's New Educational Game"},
-    {id: "bei-lian-hu-sha-ren-shi-jian", name: "悲恋湖杀人事件", nameEn: "Sad Lake"},
   ],
 };
 

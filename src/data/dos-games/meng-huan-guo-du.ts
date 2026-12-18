@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "mo-fa-huang-guan", name: "魔法皇冠", nameEn: "Royal Blood"},
     {id: "qi-da-huang-jin-zhi-cheng", name: "七大黄金之城", nameEn: "Seven Cities of Gold"},
     {id: "ti-du-zhi-jue-duan-2", name: "提督之决断2"},
-    {id: "xiang-liu-ji", name: "项刘记", nameEn: "Rise of the Phoenix"},
+    {id: "tylli", name: "Tylli"},
   ],
 };
 

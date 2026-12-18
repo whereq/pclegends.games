@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Procw is a DOS program in the WhereQ archive. The bundle's own files are dated 1990, which is when this copy was built. The copy is the program as it was distributed: 4 files, 22 KB, and an entry point of PROCW.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “PRO-CW The Professional CW Keyboard Software Welcome to PRO-CW, the CW keyboard software for the casual ham as well as those who enjoy contesting. PRO-CW was written by a ham and incorporates the features most needed for a CW keyboard, both for casual CW work, and use in contests (specifically designed with the ARRL Sweepstakes in mind). Also included is the ability to decode morse from the receiver and display text on the screen. This program does, however require some minimal hardware to interface to your ham gear. Details of this interface are given later. The major features of the program …” The archive credits it to Andrew C. Manti Jr.."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “PRO-CW The Professional CW Keyboard Software Welcome to PRO-CW, the CW keyboard software for the casual ham as well as those who enjoy contesting. PRO-CW was written by a ham and incorporates the features most needed for a CW keyboard, both for casual CW work, and use in contests (specifically designed with the ARRL Sweepstakes in mind). Also included is the ability to decode morse from the receiver and display text on the screen. This program does, however require some minimal hardware to interface to your ham gear. Details of this interface are given later. The major features of the program …” The archive credits it to Andrew C. Manti Jr.."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Procw 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1990，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：4 个文件，22 KB，启动文件是 PROCW.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“PRO-CW The Professional CW Keyboard Software Welcome to PRO-CW, the CW keyboard software for the casual ham as well as those who enjoy contesting. PRO-CW was written by a ham and incorporates the features most needed for a CW keyboard, both for casual CW work, and use in contests (specifically designed with the ARRL Sweepstakes in mind). Also included is the ability to decode morse from the receiver and display text on the screen. This program does, however require some minimal hardware to interface to your ham gear. Details of this interface are given later. The major features of the program …”档案馆注明的作者是 Andrew C. Manti Jr.。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“PRO-CW The Professional CW Keyboard Software Welcome to PRO-CW, the CW keyboard software for the casual ham as well as those who enjoy contesting. PRO-CW was written by a ham and incorporates the features most needed for a CW keyboard, both for casual CW work, and use in contests (specifically designed with the ARRL Sweepstakes in mind). Also included is the ability to decode morse from the receiver and display text on the screen. This program does, however require some minimal hardware to interface to your ham gear. Details of this interface are given later. The major features of the program …”档案馆注明的作者是 Andrew C. Manti Jr.。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "w9cf-cw", name: "W9cf Cw"},
     {id: "autocw", name: "Autocw"},
     {id: "e13-morsetrainer", name: "E13 Morsetrainer"},
+    {id: "prodigy-service-preview", name: "Prodigy Service Preview"},
     {id: "super-morse-2", name: "Super Morse"},
     {id: "w1hkj-cw", name: "W1hkj Cw"},
     {id: "autoexam", name: "AutoExam"},
-    {id: "morser-portugese", name: "Morser (Portugese)"},
   ],
 };
 

@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
     {id: "tk-tapan-kaikki", name: "TK - Tapan Kaikki"},
     {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
+    {id: "ultra-deluxe-pallo-zone", name: "Ultra Deluxe Pallo Zone"},
     {id: "visadisu", name: "Visadisu"},
+    {id: "wararena", name: "Wararena"},
     {id: "wings", name: "Wings"},
-    {id: "worm-wars", name: "Worm Wars"},
-    {id: "worm-zone", name: "Worm Zone"},
   ],
 };
 

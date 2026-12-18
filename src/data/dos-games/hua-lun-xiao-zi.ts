@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hai-tan-dou-ren-zhe", name: "海滩斗忍者", nameEn: "Surf Ninjas"},
     {id: "he-jin-zhuang-bei-2", name: "合金装备2", nameEn: "Metal Gear 2: Solid Snake"},
     {id: "heng-sao", name: "横扫", nameEn: "Strife"},
     {id: "hong-liu-jian-ke", name: "洪流剑客", nameEn: "Zyclunt"},
+    {id: "hovertank", name: "Hovertank"},
     {id: "hua-lun-xiao-zi-2", name: "滑轮小子2", nameEn: "Rolling Ronny 2"},
     {id: "huan-xiang-huo-yan", name: "幻想火焰", nameEn: "Illusion Blaze"},
     {id: "huan-xiang-lei-dian", name: "幻象雷电", nameEn: "Mirage Thunder"},

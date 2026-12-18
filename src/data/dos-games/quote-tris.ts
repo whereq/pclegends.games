@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kong-long-yi-zhi-wen-da", name: "恐龙益智问答", nameEn: "Dinosaur Adventure 3D"},
     {id: "mei-nv-zong-yi", name: "美女综艺"},
     {id: "pin-zi-you-xi", name: "拼字游戏", nameEn: "Phonics Plus"},
+    {id: "potti", name: "Potti"},
     {id: "que-zhi-ta", name: "雀之塔", nameEn: "Tower of Mahjong"},
     {id: "school-mom", name: "School Mom"},
     {id: "sheng-wu-you-xi", name: "生物游戏", nameEn: "Life"},

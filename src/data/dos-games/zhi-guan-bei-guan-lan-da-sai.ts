@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "zhen-ren-kuai-da-3", name: "真人快打3", nameEn: "Mortal Kombat 3"},
     {id: "zhong-ji-kuai-da", name: "终极快打", nameEn: "Ultimate Body Blows"},
     {id: "zuo-luo", name: "佐罗", nameEn: "Zorro"},
-    {id: "3d-yun-shi", name: "3D陨石", nameEn: "Astro3D"},
-    {id: "3d-zha-dan-ren", name: "3D炸弹人", nameEn: "3D Bomber"},
+    {id: "1-ton", name: "1 Ton"},
+    {id: "1st-person-pinball", name: "1st Person Pinball"},
   ],
 };
 

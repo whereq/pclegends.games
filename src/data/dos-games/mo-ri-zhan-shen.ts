@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
     {id: "mo-fa-shi-lian", name: "魔法试炼", nameEn: "Trial by Magic"},
     {id: "mo-ri-zhi-niu", name: "末日之牛", nameEn: "Apocalypse Cow"},
     {id: "mo-tuo-che-yue-ye-sai", name: "摩托车越野赛", nameEn: "Action SuperCross"},
-    {id: "mu-xue-zu-zhou", name: "墓穴诅咒", nameEn: "Curse of the Catacombs"},
-    {id: "orb-wars", name: "Orb Wars"},
+    {id: "mole-machines", name: "Mole Machines"},
+    {id: "monty-python-s-flying-circus", name: "Monty Python's Flying Circus"},
   ],
 };
 

@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "guitar-teacher", name: "Guitar Teacher"},
     {id: "math-flashcards", name: "Math Flashcards"},
     {id: "math-made-easy", name: "Math Made Easy"},
+    {id: "pc-globe", name: "PC Globe"},
     {id: "sean-s-math", name: "Sean's Math"},
-    {id: "testpro", name: "TestPro"},
   ],
 };
 

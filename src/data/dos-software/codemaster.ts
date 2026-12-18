@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Codemaster is a DOS program in the WhereQ archive. The bundle's own files are dated 1986, which is when this copy was built. The copy is the program as it was distributed: 9 files, 63 KB, and an entry point of CODEMAST.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Codemaster v3.10 Morse Code training package by Marshall G Emm, call sign: N1FN CODEMASTER is a full-featured Morse Code training package for the IBM PC and compatibles. It is designed to improve Morse Code \"copying\" skills by providing varying forms of code practice with fully adjustable parameters. The program is written in compiled Microsoft QuickBASIC and runs under the PC-DOS Disk Operating System. CODEMASTER is menu-driven and provides full instructions on screen. The key to increasing Morse speed is practice. To some degree practice is generally available on the HF bands, and on …” The archive credits it to Marshall G. Emm."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “Codemaster v3.10 Morse Code training package by Marshall G Emm, call sign: N1FN CODEMASTER is a full-featured Morse Code training package for the IBM PC and compatibles. It is designed to improve Morse Code \"copying\" skills by providing varying forms of code practice with fully adjustable parameters. The program is written in compiled Microsoft QuickBASIC and runs under the PC-DOS Disk Operating System. CODEMASTER is menu-driven and provides full instructions on screen. The key to increasing Morse speed is practice. To some degree practice is generally available on the HF bands, and on …” The archive credits it to Marshall G. Emm."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -99,7 +99,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Codemaster 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1986，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：9 个文件，63 KB，启动文件是 CODEMAST.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Codemaster v3.10 Morse Code training package by Marshall G Emm, call sign: N1FN CODEMASTER is a full-featured Morse Code training package for the IBM PC and compatibles. It is designed to improve Morse Code \"copying\" skills by providing varying forms of code practice with fully adjustable parameters. The program is written in compiled Microsoft QuickBASIC and runs under the PC-DOS Disk Operating System. CODEMASTER is menu-driven and provides full instructions on screen. The key to increasing Morse speed is practice. To some degree practice is generally available on the HF bands, and on …”档案馆注明的作者是 Marshall G. Emm。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“Codemaster v3.10 Morse Code training package by Marshall G Emm, call sign: N1FN CODEMASTER is a full-featured Morse Code training package for the IBM PC and compatibles. It is designed to improve Morse Code \"copying\" skills by providing varying forms of code practice with fully adjustable parameters. The program is written in compiled Microsoft QuickBASIC and runs under the PC-DOS Disk Operating System. CODEMASTER is menu-driven and provides full instructions on screen. The key to increasing Morse speed is practice. To some degree practice is generally available on the HF bands, and on …”档案馆注明的作者是 Marshall G. Emm。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "autocw", name: "Autocw"},
     {id: "e13-morsetrainer", name: "E13 Morsetrainer"},
     {id: "procw", name: "Procw"},
+    {id: "prodigy-service-preview", name: "Prodigy Service Preview"},
     {id: "super-morse-2", name: "Super Morse"},
     {id: "w1hkj-cw", name: "W1hkj Cw"},
-    {id: "autoexam", name: "AutoExam"},
   ],
 };
 

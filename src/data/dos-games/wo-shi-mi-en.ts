@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tu-xi-zhi-yi", name: "突袭之翼", nameEn: "Assault Wing"},
-    {id: "u-visa", name: "U-Visa"},
-    {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
+    {id: "war-inc", name: "War Inc"},
+    {id: "warlords-ii-deluxe", name: "Warlords II Deluxe"},
     {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
+    {id: "williams-arcade-classics", name: "Williams Arcade Classics"},
+    {id: "word-rescue", name: "Word Rescue"},
+    {id: "world-karate-championship", name: "World Karate Championship"},
+    {id: "wormeli", name: "Wormeli"},
     {id: "wu-mo-tian-jing-2", name: "巫魔天境2", nameEn: "Witchaven II"},
-    {id: "wu-zhuang-huan-ji", name: "武装还击"},
-    {id: "x-ren-wu", name: "X任务", nameEn: "XQuest"},
-    {id: "xian-xing-yi-xing", name: "氙星异形", nameEn: "Xenon"},
   ],
 };
 

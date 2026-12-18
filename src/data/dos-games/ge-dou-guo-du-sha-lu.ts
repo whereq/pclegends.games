@@ -146,14 +146,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "fa-lan-ke-feng-kuang-fu-chou", name: "法兰克疯狂复仇", nameEn: "Franko: The Crazy Revenge"},
     {id: "fei-lang-tu-ji-dui", name: "飞狼突击队", nameEn: "Armor Alley"},
     {id: "fen-qi-lie-hen", name: "分歧:裂痕"},
+    {id: "fight-2", name: "Fight 2"},
     {id: "gao-lu-ying-xiong-zhuan", name: "高卢英雄传", nameEn: "Asterix at the Olympic Games"},
+    {id: "gravity-worm", name: "Gravity Worm"},
     {id: "gu-dan-qiang-shou", name: "孤胆枪手"},
     {id: "hui-mie-tan-ke", name: "毁灭坦克", nameEn: "Mass Destruction"},
     {id: "hun-dun-ji-jia-2", name: "混沌机甲2", nameEn: "Bedlam"},
-    {id: "hun-zhan-zhi-yi", name: "混战之翼", nameEn: "Wings"},
   ],
 };
 

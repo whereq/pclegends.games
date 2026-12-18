@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "vesa-test", name: "VESA Test"},
     {id: "neopaint-2", name: "NeoPaint"},
     {id: "vr386", name: "vr386"},
-    {id: "dazzle-ega-vga-super-kaleidoscope-screen-saver", name: "Dazzle Ega/vga Super-kaleidoscope Screen Saver"},
+    {id: "electric-crayon-3-1-super-mario-bros-friends-when-i-grow-up", name: "Electric Crayon 3.1 - Super Mario Bros & Friends - When I Grow Up"},
   ],
 };
 

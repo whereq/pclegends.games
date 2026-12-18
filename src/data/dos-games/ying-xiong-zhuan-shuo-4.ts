@@ -158,14 +158,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ai-wei-la-2", name: "艾薇拉2", nameEn: "Elvira II: The Jaws of Cerberus"},
-    {id: "chuang-shi-ji-wai-zhuan-1-huang-wu-di-guo", name: "创世纪外传1荒芜帝国", nameEn: "The Savage Empire"},
     {id: "yi-zhao-lv-xing-zhe-1", name: "亿兆旅行者1", nameEn: "MegaTraveller 1: The Zhodani Conspiracy"},
     {id: "ying-xiong-zhuan-shuo-2", name: "英雄传说2", nameEn: "The Legend Of Heroes 2"},
+    {id: "rogue", name: "Rogue"},
+    {id: "j-r-r-tolkien-s-the-lord-of-the-rings-vol-1", name: "J.R.R. Tolkien's The Lord of the Rings Vol 1"},
+    {id: "acid-tetris", name: "Acid Tetris"},
+    {id: "catacomb-3-d", name: "Catacomb 3-D"},
+    {id: "gauntlet-ii", name: "Gauntlet II"},
     {id: "san-jie-yu-bang-pei-zhi-mi", name: "三界谕：邦沛之迷"},
-    {id: "mei-shao-nv-meng-gong-chang-2", name: "美少女梦工厂 2"},
-    {id: "noctis-i", name: "Noctis I"},
-    {id: "tun-shi-tian-di-1", name: "吞食天地1", nameEn: "Sango Fighter"},
   ],
 };
 

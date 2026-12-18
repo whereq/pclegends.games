@@ -150,8 +150,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "e-mo-jin-di", name: "恶魔禁地", nameEn: "Veil of Darkness"},
-    {id: "hou-dao-xiao-ying-xiong-2", name: "猴岛小英雄2", nameEn: "Monkey Island 2"},
+    {id: "king-s-quest-i-original-pcjr-version", name: "King's Quest I - Original PCjr Version"},
+    {id: "the-varginha-incident", name: "The Varginha Incident"},
     {id: "wei-en-de-yu-yan", name: "韦恩的预言", nameEn: "Ween: The Prophecy"},
     {id: "yi-gong-de-jia-qi", name: "伊贡的假期", nameEn: "Igor: Objective Uikokahonia"},
     {id: "zhi-huan-wang-2", name: "指环王2", nameEn: "The Lord of the Rings, Volume Two: The Two Towers"},

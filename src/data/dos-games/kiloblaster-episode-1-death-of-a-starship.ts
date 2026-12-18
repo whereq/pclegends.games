@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "threat", name: "Threat"},
     {id: "ultima-underworld-demo", name: "Ultima Underworld (demo)"},
     {id: "xmas-lemmings", name: "Xmas Lemmings"},
     {id: "bounce", name: "Bounce"},
-    {id: "ai-wei-la-dong-zuo-ban", name: "艾薇拉动作版", nameEn: "Elvira: Mistress of the Dark"},
-    {id: "de-jun-zong-bu-mod-carven", name: "德军总部MOD-CARVEN", nameEn: "Romanstein Caverns"},
-    {id: "de-jun-zong-bu-mod-doom-ban", name: "德军总部MOD-DOOM版", nameEn: "Gloomstein"},
-    {id: "de-jun-zong-bu-mod-li-ming", name: "德军总部MOD-黎明", nameEn: "Wolfenstein 3D Dawn"},
+    {id: "die-siedler-2-gold-edition", name: "Die Siedler 2 – Gold Edition"},
+    {id: "gobble-man-unlimited-version", name: "Gobble Man (Unlimited Version)"},
+    {id: "thomas-the-tank-engine-and-friends-pinball", name: "Thomas the Tank Engine and Friends Pinball"},
+    {id: "trucks", name: "Trucks"},
+    {id: "carmageddon-max-pack", name: "Carmageddon Max Pack"},
   ],
 };
 

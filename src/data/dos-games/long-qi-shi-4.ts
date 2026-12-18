@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
+    {id: "miscellaneous-finnish-dos-games", name: "Miscellaneous Finnish DOS games"},
     {id: "pruebas", name: "Pruebas"},
     {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
     {id: "yu-pu-tuan", name: "玉蒲团"},
     {id: "ba-nv-shen-wu-yu-2", name: "八女神物语2", nameEn: "EIGHT2"},
-    {id: "shu-fu-zhi-guan", name: "束缚之馆", nameEn: "Kinbaku"},
-    {id: "hua-li-ren-sheng-2", name: "华丽人生2"},
-    {id: "ma-jiang-qing-qu-wu-2", name: "麻将情趣屋2", nameEn: "Mahjong House 2"},
+    {id: "air-traffic-controller", name: "Air Traffic Controller"},
+    {id: "amnesia", name: "Amnesia"},
+    {id: "hamurabi", name: "Hamurabi"},
   ],
 };
 

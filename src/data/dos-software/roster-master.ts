@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mathmatics-tutor", name: "Mathmatics Tutor"},
+    {id: "ibm-touch-typing-for-beginners", name: "IBM Touch Typing for Beginners"},
     {id: "professor-weissman-s-statistics-tutorials", name: "Professor Weissman's Statistics Tutorials"},
     {id: "abc-talk", name: "Abc-talk"},
     {id: "master-tester", name: "Master Tester"},

@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yes-hg", name: "YES！HG", nameEn: "YES!HG"},
-    {id: "ying-hua-de-ji-jie", name: "樱花的季节"},
     {id: "jin-ping-mei-zhi-tou-qing-bao-jian-2", name: "金瓶梅之偷情宝鉴", nameEn: "Golden Jug"},
+    {id: "spurgux", name: "SpurguX"},
     {id: "zu-ye-lv-xing", name: "卒业旅行"},
+    {id: "macgyver", name: "MacGyver"},
+    {id: "microsoft-adventure", name: "Microsoft Adventure"},
     {id: "tian-can-bian", name: "天蚕变", nameEn: "Silk"},
     {id: "ai-zhi-wu-yu", name: "爱之物语", nameEn: "Invitation from Fantastic Stories"},
     {id: "ai-zhi-wu-yu-3", name: "爱之物语3", nameEn: "Invitation from Fantastic Stories 3"},
-    {id: "ai-zhi-wu-yu-2", name: "爱之物语2", nameEn: "Invitation from Fantastic Stories 2"},
   ],
 };
 

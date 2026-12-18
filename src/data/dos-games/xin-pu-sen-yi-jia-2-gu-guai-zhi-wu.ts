@@ -154,9 +154,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ding-ding-li-xian-ji-tai-yang-zhi-zui", name: "丁丁历险记太阳之罪", nameEn: "Tintin: Prisoners of the Sun"},
-    {id: "feng-shen-chuan-cheng", name: "风神传承", nameEn: "Stormbringer"},
     {id: "paranoid", name: "Paranoid"},
+    {id: "pixelworm", name: "PixelWorm"},
+    {id: "super-angelo", name: "Super Angelo"},
     {id: "ti-er-zhan-ji-2000", name: "提尔战机2000", nameEn: "Tyrian 2000"},
     {id: "yue-qiu-xun-luo", name: "月球巡逻", nameEn: "Moon Patrol"},
     {id: "zhan-ji-tu-xi", name: "战机突袭", nameEn: "JetStrike"},

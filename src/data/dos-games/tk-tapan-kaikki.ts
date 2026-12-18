@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "six-pac-3d", name: "Six-Pac 3D"},
-    {id: "slicks-n-slide", name: "Slicks 'n' Slide"},
+    {id: "tapan-kaikki", name: "Tapan Kaikki"},
+    {id: "the-trooper", name: "The Trooper"},
     {id: "the-ultimate-virtuaventti", name: "The Ultimate VirtuaVENTTI"},
     {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
     {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},
     {id: "typingmaster-five-games-pack", name: "TypingMaster Five Games Pack"},
+    {id: "ultra-deluxe-pallo-zone", name: "Ultra Deluxe Pallo Zone"},
     {id: "visadisu", name: "Visadisu"},
-    {id: "wings", name: "Wings"},
   ],
 };
 

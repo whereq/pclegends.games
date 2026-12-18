@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "mo-fa-zhi-jing", name: "魔法之镜", nameEn: "Mirror Magic"},
     {id: "nero-5-blitz-chess", name: "NERO 5 Blitz (Chess)"},
     {id: "nero-5-chess", name: "NERO 5 (Chess)"},
+    {id: "xirtrix", name: "Xirtrix"},
     {id: "lunchtime-of-the-damned-reality-on-the-norm-1", name: "Lunchtime of the Damned - Reality On The Norm 1"},
     {id: "abc-formula-dutch", name: "ABC-Formula (Dutch)"},
     {id: "first-degree-equations-dutch", name: "First Degree Equations (Dutch)"},

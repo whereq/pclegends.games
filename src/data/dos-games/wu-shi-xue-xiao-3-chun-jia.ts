@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zui-e-du-shi", name: "罪恶都市", nameEn: "Crime City"},
+    {id: "martti-hemmink-inen-madeiralta-kotiin", name: "Martti Hemminkäinen: Madeiralta kotiin"},
     {id: "sha-la-na-zhi-jian", name: "沙拉那之剑", nameEn: "Shannara"},
     {id: "shi-kong-mi-hang", name: "时空迷航", nameEn: "Lost"},
     {id: "tong-meng-shi-hun-ye-mi-er-cheng", name: "童梦失魂夜/迷儿城"},
     {id: "yin-di-an-na-qiong-si-ya-te-lan-di-si", name: "印第安那琼斯亚特兰蒂斯", nameEn: "Indiana Jones and the Fate of Atlantis"},
     {id: "zhong-guo-zhi-xin", name: "中国之心", nameEn: "Heart of China"},
+    {id: "bomberman-clone", name: "Bomberman Clone"},
     {id: "cendric-s-quest", name: "Cendric's Quest"},
-    {id: "e-mo-jin-di", name: "恶魔禁地", nameEn: "Veil of Darkness"},
   ],
 };
 

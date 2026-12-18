@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "ai-shang-luo-man-shi", name: "哀伤罗曼史"},
     {id: "lie-hu-zuo-yin-mou", name: "猎户座阴谋", nameEn: "The Orion Conspiracy"},
     {id: "shuang-zi-xing-chuan-qi-2", name: "双子星传奇2", nameEn: "Twinsen's Odyssey"},
-    {id: "ren-mian-e", name: "人面蛾", nameEn: "Moth"},
+    {id: "king-s-quest-ii-sci-pre-alpha", name: "King's Quest II SCI [pre-alpha]"},
   ],
 };
 

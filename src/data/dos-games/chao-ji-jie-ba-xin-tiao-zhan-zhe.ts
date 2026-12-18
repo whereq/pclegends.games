@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "abuse", name: "Abuse"},
+    {id: "avaruusromu", name: "Avaruusromu"},
     {id: "backlash", name: "Backlash"},
     {id: "baryon", name: "Baryon"},
     {id: "bei-ji-xing-dong", name: "北极行动"},

@@ -159,8 +159,8 @@ const entry: AtlasEntry = {
     {id: "gu-bao-zhi-yan", name: "古堡之宴", nameEn: "Uninvited"},
     {id: "huan-xiang-kong-jian-2", name: "幻想空间2", nameEn: "Leisure Suit Larry II"},
     {id: "jing-cha-gu-shi-2", name: "警察故事2", nameEn: "Police Quest 2: The Vengeance"},
+    {id: "sparola", name: "Sparola"},
     {id: "yi-xing-da-jin-ji", name: "异形大进击", nameEn: "Zak McKracken and the Alien Mindbenders"},
-    {id: "huan-xiang-kong-jian-3", name: "幻想空间3", nameEn: "Leisure Suit Larry III: Passionate Patti in Pursuit of the Pulsating Pectorals"},
   ],
 };
 

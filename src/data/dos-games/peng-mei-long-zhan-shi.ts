@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jie-long-777", name: "接龙777"},
     {id: "li-ti-e-luo-si", name: "立体俄罗斯", nameEn: "3-D Pitfall"},
     {id: "ma-jiang-zheng-ba", name: "麻将争霸"},
+    {id: "math-circus-act-1", name: "Math Circus - Act 1"},
     {id: "mo-gui-tui-xiao-yuan", name: "魔鬼推销员", nameEn: "King of Sales"},
     {id: "rival-chess", name: "Rival Chess"},
     {id: "shui-guo-da-heng", name: "水果大亨", nameEn: "King of Fruit"},
     {id: "tao-jin-zhe", name: "淘金者", nameEn: "Lode Runner: The Legend Returns"},
-    {id: "tian-cai-bao-bao-da-jin-ji", name: "天才宝宝大进击", nameEn: "Genius"},
+    {id: "tetrix", name: "Tetrix"},
   ],
 };
 

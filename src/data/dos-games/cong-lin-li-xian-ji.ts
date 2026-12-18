@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "da-di-zhi-nu", name: "大地之怒", nameEn: "Wrath of Earth"},
     {id: "da-ma-nong-fu", name: "大麻农夫"},
     {id: "di-5-ri-long-ji-tu-ji", name: "第5日龙机突击", nameEn: "The Day 5: Assault Dragon"},
-    {id: "du-shi-fei-ya", name: "都市飞鸭"},
+    {id: "dig-dogs-dumm-gelaufen", name: "Dig-Dogs: Dumm gelaufen?"},
   ],
 };
 

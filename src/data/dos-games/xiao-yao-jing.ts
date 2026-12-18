@@ -153,7 +153,7 @@ const entry: AtlasEntry = {
     {id: "xin-pu-sen-xiao-chou-wu", name: "辛普森小丑屋", nameEn: "The Krusty Super Fun House"},
     {id: "wan-pi-mao", name: "顽皮猫", nameEn: "Alley Cat"},
     {id: "feng-kuang-da-hui-mie", name: "疯狂大毁灭", nameEn: "Rampage"},
-    {id: "xiao-gui-dang-jia-2", name: "小鬼当家2", nameEn: "Home Alone 2"},
+    {id: "ghostbusters", name: "Ghostbusters"},
   ],
 };
 

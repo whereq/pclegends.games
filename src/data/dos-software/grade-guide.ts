@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "the-chess-tutor", name: "The Chess Tutor"},
     {id: "speaking-of-jews", name: "Speaking of Jews"},
+    {id: "soyuz-tma-display-simulator", name: "Soyuz TMA display simulator"},
     {id: "computer-tutor", name: "Computer Tutor"},
     {id: "flags-of-every-nation-under-the-sun", name: "Flags of Every Nation Under the Sun"},
     {id: "mathmatics-tutor", name: "Mathmatics Tutor"},
-    {id: "professor-weissman-s-statistics-tutorials", name: "Professor Weissman's Statistics Tutorials"},
-    {id: "abc-talk", name: "Abc-talk"},
-    {id: "master-tester", name: "Master Tester"},
+    {id: "dosbox-mariotyping", name: "Dosbox Mariotyping"},
+    {id: "storybook-weaver", name: "Storybook Weaver"},
+    {id: "jumpstart-kindergarten", name: "Jumpstart Kindergarten"},
   ],
 };
 

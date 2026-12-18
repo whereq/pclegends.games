@@ -162,8 +162,8 @@ const entry: AtlasEntry = {
     {id: "pencil-and-paper-activity-maker", name: "Pencil and Paper Activity Maker"},
     {id: "3d-workshop-lite", name: "3D Workshop Lite"},
     {id: "check-pronto-plus-vers-o-5-4c", name: "CHECK-PRONTO PLUS versão 5.4C"},
+    {id: "checkit-3-0-pc-diagnose-programm", name: "CheckIt 3.0 - PC Diagnose Programm"},
     {id: "neobook-professional", name: "NeoBook Professional"},
-    {id: "ucdos-7-0-xi-wang-han-zi-xi-tong", name: "UCDOS 7.0 (希望汉字系统)"},
   ],
 };
 

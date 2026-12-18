@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "risti-molla", name: "Risti Molla"},
-    {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
     {id: "six-pac-3d", name: "Six-Pac 3D"},
     {id: "slicks-n-slide", name: "Slicks 'n' Slide"},
+    {id: "tapan-kaikki", name: "Tapan Kaikki"},
+    {id: "the-trooper", name: "The Trooper"},
     {id: "tie-xue-nong-fu-1", name: "铁血农夫1", nameEn: "Redneck Rampage"},
     {id: "tk-tapan-kaikki", name: "TK - Tapan Kaikki"},
     {id: "tu-ji-shi-bing", name: "突击士兵", nameEn: "Assault Trooper"},

@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "CAL2 is a DOS program in the WhereQ archive. The bundle's own files are dated 1998, which is when this copy was built. The copy is the program as it was distributed: 4 files, 59 KB, and an entry point of CAL2.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “A yearly calendar (range 1899-2031) with page break characters separating months (good for printing a no-frills, boxed ASCII calendar). BAS source included. This file is originally from the Free DOS Software list. Original description from Free DOS Software: CAL2 Yearly calendar with page breaks (for printing or display). unrated [added 2000-10-10] A yearly calendar (range 1899-2031) with page break characters separating months (good for printing a no-frills, boxed ASCII calendar). BAS source included. Author: Erik Jon Oredson (1998). 1998-11-24: v1.0.” The archive credits it to Erik Jon Oredson."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “A yearly calendar (range 1899-2031) with page break characters separating months (good for printing a no-frills, boxed ASCII calendar). BAS source included. This file is originally from the Free DOS Software list. Original description from Free DOS Software: CAL2 Yearly calendar with page breaks (for printing or display). unrated [added 2000-10-10] A yearly calendar (range 1899-2031) with page break characters separating months (good for printing a no-frills, boxed ASCII calendar). BAS source included. Author: Erik Jon Oredson (1998). 1998-11-24: v1.0.” The archive credits it to Erik Jon Oredson."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "CAL2 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1998，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：4 个文件，59 KB，启动文件是 CAL2.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“A yearly calendar (range 1899-2031) with page break characters separating months (good for printing a no-frills, boxed ASCII calendar). BAS source included. This file is originally from the Free DOS Software list. Original description from Free DOS Software: CAL2 Yearly calendar with page breaks (for printing or display). unrated [added 2000-10-10] A yearly calendar (range 1899-2031) with page break characters separating months (good for printing a no-frills, boxed ASCII calendar). BAS source included. Author: Erik Jon Oredson (1998). 1998-11-24: v1.0.”档案馆注明的作者是 Erik Jon Oredson。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“A yearly calendar (range 1899-2031) with page break characters separating months (good for printing a no-frills, boxed ASCII calendar). BAS source included. This file is originally from the Free DOS Software list. Original description from Free DOS Software: CAL2 Yearly calendar with page breaks (for printing or display). unrated [added 2000-10-10] A yearly calendar (range 1899-2031) with page break characters separating months (good for printing a no-frills, boxed ASCII calendar). BAS source included. Author: Erik Jon Oredson (1998). 1998-11-24: v1.0.”档案馆注明的作者是 Erik Jon Oredson。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "database-based-on-most-recent-medical-research", name: "Database, Based On Most Recent Medical Research"},
     {id: "knife-collectors-database", name: "Knife Collectors Database"},
     {id: "perfectview-2", name: "PerfectView"},
+    {id: "presentation-harvard-graphics", name: "Presentation: Harvard Graphics"},
     {id: "ns-reisplanner-1994-1995-dos", name: "NS Reisplanner 1994-1995 (DOS)"},
     {id: "ns-reisplanner-1995-1996-dos", name: "NS Reisplanner 1995-1996 (DOS)"},
     {id: "0-qa-1", name: "0 QA 1"},

@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
     {id: "kentris", name: "Kentris"},
     {id: "knibbel", name: "Knibbel"},
     {id: "kosynka-2", name: "Kosynka"},
-    {id: "lan-chong-da-zhan", name: "懒虫大战", nameEn: "H.U.R.L."},
+    {id: "lameduke", name: "LameDuke"},
   ],
 };
 

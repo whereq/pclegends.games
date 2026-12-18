@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dun-ru-hei-an", name: "遁入黑暗", nameEn: "Fade to Black"},
+    {id: "escape-del-castillo-de-la-fisica", name: "Escape del Castillo de la Fisica"},
     {id: "fei-hu-dui", name: "飞虎队", nameEn: "Flying Tigers"},
     {id: "fei-hu-dui-2", name: "飞虎队2", nameEn: "Flying Tigers II"},
     {id: "feng-yun-tian-xia-san-guo-pian", name: "风云天下三国篇"},

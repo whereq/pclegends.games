@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tanks-game-program", name: "Tanks Game Program"},
     {id: "teetris", name: "Teetris"},
+    {id: "terminator-ii", name: "Terminator II"},
     {id: "textwars", name: "Textwars"},
     {id: "the-orion-odyssey", name: "The Orion Odyssey"},
     {id: "tiny-little-rubik-s-cube-game", name: "Tiny Little Rubik's Cube Game"},
     {id: "tou-gu-yu-ku-lou-shi-zi", name: "头骨与骷髅十字", nameEn: "Skull and Crossbones"},
     {id: "ungaria", name: "Ungaria"},
-    {id: "vga-muck-men", name: "VGA Muck Men"},
+    {id: "uss-john-young-2", name: "USS John Young 2"},
   ],
 };
 

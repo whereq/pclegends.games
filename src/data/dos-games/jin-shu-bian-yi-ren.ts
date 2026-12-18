@@ -154,7 +154,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "feng-kuang-da-hui-mie", name: "疯狂大毁灭", nameEn: "Rampage"},
+    {id: "personal-nightmare", name: "Personal Nightmare"},
     {id: "xiao-gui-dang-jia-2", name: "小鬼当家2", nameEn: "Home Alone 2"},
     {id: "fleet-sweep-by-morse-associates", name: "Fleet Sweep By Morse Associates"},
     {id: "hui-tian-mie-di", name: "毁天灭地"},

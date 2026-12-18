@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "gang-tie-zhi-xin", name: "钢铁之心", nameEn: "IronSeed"},
     {id: "gao-bao-chou-zhan-jiang", name: "高报酬战将", nameEn: "High Reward"},
     {id: "gui-zu", name: "贵族", nameEn: "The Patrician"},
     {id: "hang-hai-shi-ji", name: "航海世纪", nameEn: "Voyage Century"},
-    {id: "ming-yun-zhi-zhan", name: "命运之战"},
-    {id: "mo-fa-fu-ji", name: "魔法伏击", nameEn: "Ambush at Sorinor"},
-    {id: "mo-huan-jiang-jun", name: "魔幻将军", nameEn: "Fantasy General"},
-    {id: "mo-yan-xie-shen", name: "魔眼邪神", nameEn: "Celtic Tales - Balor of Evil Eye"},
+    {id: "hexxagon-2", name: "Hexxagon 2"},
+    {id: "isle-wars", name: "Isle Wars"},
+    {id: "jrr-tolkien-s-riders-of-rohan", name: "JRR Tolkien's Riders of Rohan"},
+    {id: "jrr-tolkien-s-war-in-middle-earth", name: "JRR Tolkien's War in Middle Earth"},
+    {id: "knight-force", name: "Knight Force"},
   ],
 };
 

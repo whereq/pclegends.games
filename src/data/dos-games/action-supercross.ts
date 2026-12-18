@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "arcy-2", name: "Arcy 2"},
-    {id: "rally-sport", name: "Rally-Sport"},
-    {id: "bike-racing", name: "Bike Racing"},
-    {id: "dogtrack", name: "Dogtrack"},
+    {id: "world-rally-fever-born-on-the-road", name: "World Rally Fever - Born on the Road"},
+    {id: "wreckin-crew", name: "Wreckin Crew"},
+    {id: "terep-2-a-k-a-deformers-plus-1", name: "Terep 2 (a.k.a. Deformers, plus 1)"},
+    {id: "pc-basket", name: "PC Basket"},
+    {id: "conflict-middle-east-political-simulator", name: "Conflict: Middle East Political Simulator"},
+    {id: "uefa-champions-league-1996-97", name: "UEFA Champions League 1996-97"},
+    {id: "doom-engine", name: "DOOM Engine"},
     {id: "o-r-b-y", name: "O.r.b.y"},
-    {id: "battle-ground", name: "Battle Ground"},
-    {id: "tai-hai-fang-wei-zhan", name: "台海防卫战"},
-    {id: "da-ming-ying-xiong-zhuan", name: "大明英雄传", nameEn: "Da Ming Ying Xiong Zhuan - Long Teng Tian Xia"},
   ],
 };
 

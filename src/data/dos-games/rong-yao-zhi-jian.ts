@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "qiu-yin-ji-mu-2", name: "蚯蚓吉姆2", nameEn: "Earthworm Jim 2"},
-    {id: "re-neng-zhan-ji", name: "热能战机", nameEn: "Pyrotechnica"},
+    {id: "redneck-rampage-rides-again", name: "Redneck Rampage Rides Again"},
     {id: "ren-zhe-long-jian-chuan-1", name: "忍者龙剑传1", nameEn: "Ninja Gaiden"},
     {id: "ren-zhe-tu", name: "忍者兔", nameEn: "Ninja Rabbits"},
+    {id: "robocop", name: "RoboCop"},
+    {id: "saboteur-ii", name: "Saboteur II"},
     {id: "sai-er-da-jing-dian-ban", name: "赛尔达经典版", nameEn: "Zelda Classic"},
-    {id: "sha-bao", name: "沙暴", nameEn: "Sand Storm"},
-    {id: "sha-ke-lang", name: "沙克狼", nameEn: "Shakii the Wolf"},
-    {id: "sha-lu-ji-qi", name: "杀戮机器", nameEn: "Amok"},
+    {id: "santa-s-xmas-caper", name: "Santa's Xmas Caper"},
+    {id: "save-larisa", name: "Save Larisa"},
   ],
 };
 

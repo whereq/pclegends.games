@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "gang-tie-zhi-lu-3", name: "钢铁之路3", nameEn: "Steel Panthers III: Brigade Commander"},
     {id: "pentris", name: "Pentris"},
+    {id: "potkulautaseikkailu-strataaripeli", name: "Potkulautaseikkailu strataaripeli"},
     {id: "shang-gu-ying-xiong-zhuan", name: "上古英雄传", nameEn: "King War"},
     {id: "sheng-zhan-wu-yu", name: "圣战物语", nameEn: "Duel Succession"},
     {id: "grenades", name: "Grenades"},
     {id: "luo-ma-quan-li-zhi-lu", name: "罗马权利之路", nameEn: "Rome: Pathway to Power"},
+    {id: "mato-kai-risku", name: "Mato (Kai Risku)"},
     {id: "ran-shao-shi-ke", name: "燃烧时刻"},
-    {id: "xin-shi-jie-zheng-fu-zhe", name: "新世界征服者", nameEn: "Conquest of the New World"},
   ],
 };
 

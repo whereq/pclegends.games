@@ -163,10 +163,10 @@ const entry: AtlasEntry = {
     {id: "peng-mei-long-zhan-shi", name: "碰美龙战士", nameEn: "Legend of Pong Long Fighter Sunnyna"},
     {id: "rival-chess", name: "Rival Chess"},
     {id: "shui-guo-da-heng", name: "水果大亨", nameEn: "King of Fruit"},
+    {id: "tetrix", name: "Tetrix"},
     {id: "tian-cai-bao-bao-da-jin-ji", name: "天才宝宝大进击", nameEn: "Genius"},
+    {id: "tietovisa", name: "Tietovisa"},
     {id: "xi-xiao-chun-qiu", name: "嬉笑春秋"},
-    {id: "xi-yang-tiao-qi-gong-xiang-ban", name: "西洋跳棋(共享版)", nameEn: "Argo Checkers"},
-    {id: "xiang-qi-e-luo-si", name: "象棋俄罗斯", nameEn: "Chetris"},
   ],
 };
 

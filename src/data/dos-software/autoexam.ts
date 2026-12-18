@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "AutoExam is a DOS program in the WhereQ archive. The bundle's own files are dated 1991, which is when this copy was built. The copy is the program as it was distributed: 15 files, 227 KB, and an entry point of GO.BAT."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “AutoExam v0.00.06 by Rich Bono, call sign: NM1D This version of AutoExam is being released before the question pools are completed. The missing items from the question pools are diagrams that are difficult to reproduce with character graphics. Instead of waiting for me to find the time to complete the development of the routines to handle the graphics, I have decided to release this package as is. To use this package effectively, please reference one of the printed study guides that are available from several sources (i.e.: ARRL License manuals). The missing diagrams will be referenced to by …” The archive credits it to Rich Bono."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “AutoExam v0.00.06 by Rich Bono, call sign: NM1D This version of AutoExam is being released before the question pools are completed. The missing items from the question pools are diagrams that are difficult to reproduce with character graphics. Instead of waiting for me to find the time to complete the development of the routines to handle the graphics, I have decided to release this package as is. To use this package effectively, please reference one of the printed study guides that are available from several sources (i.e.: ARRL License manuals). The missing diagrams will be referenced to by …” The archive credits it to Rich Bono."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -99,7 +99,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "AutoExam 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1991，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：15 个文件，227 KB，启动文件是 GO.BAT。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“AutoExam v0.00.06 by Rich Bono, call sign: NM1D This version of AutoExam is being released before the question pools are completed. The missing items from the question pools are diagrams that are difficult to reproduce with character graphics. Instead of waiting for me to find the time to complete the development of the routines to handle the graphics, I have decided to release this package as is. To use this package effectively, please reference one of the printed study guides that are available from several sources (i.e.: ARRL License manuals). The missing diagrams will be referenced to by …”档案馆注明的作者是 Rich Bono。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“AutoExam v0.00.06 by Rich Bono, call sign: NM1D This version of AutoExam is being released before the question pools are completed. The missing items from the question pools are diagrams that are difficult to reproduce with character graphics. Instead of waiting for me to find the time to complete the development of the routines to handle the graphics, I have decided to release this package as is. To use this package effectively, please reference one of the printed study guides that are available from several sources (i.e.: ARRL License manuals). The missing diagrams will be referenced to by …”档案馆注明的作者是 Rich Bono。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "e13-morsetrainer", name: "E13 Morsetrainer"},
     {id: "procw", name: "Procw"},
+    {id: "prodigy-service-preview", name: "Prodigy Service Preview"},
     {id: "super-morse-2", name: "Super Morse"},
     {id: "w1hkj-cw", name: "W1hkj Cw"},
     {id: "morser-portugese", name: "Morser (Portugese)"},

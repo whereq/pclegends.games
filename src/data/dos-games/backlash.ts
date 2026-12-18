@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhen-ren-kuai-da-2", name: "真人快打2", nameEn: "Mortal Kombat II"},
-    {id: "zhong-duan-kong-ju", name: "终端恐惧"},
     {id: "zou-lang-yi-xing-ru-qin", name: "走廊:异形入侵"},
     {id: "abuse", name: "Abuse"},
+    {id: "auts", name: "Auts"},
+    {id: "avaruusromu", name: "Avaruusromu"},
     {id: "baryon", name: "Baryon"},
     {id: "bei-ji-xing-dong", name: "北极行动"},
     {id: "chao-ji-jie-ba-xin-tiao-zhan-zhe", name: "超级街霸新挑战者", nameEn: "Super Street Fighter II"},

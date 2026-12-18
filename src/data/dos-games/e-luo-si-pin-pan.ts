@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "quizzle", name: "Quizzle"},
-    {id: "tubes", name: "Tubes"},
-    {id: "tetris", name: "Tetris"},
+    {id: "mario-s-early-years", name: "Mario's Early Years"},
+    {id: "monte-carlo-2", name: "Monte Carlo"},
+    {id: "pc-man", name: "Pc-man"},
     {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
     {id: "guo-ji-xiang-qi-mo-ri-shen-pan-ban", name: "国际象棋末日审判版"},
     {id: "ke-lai-de-fu-chou", name: "克莱德复仇", nameEn: "Clyde's Revenge"},

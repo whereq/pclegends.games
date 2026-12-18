@@ -153,8 +153,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "qi-da-huang-jin-zhi-cheng", name: "七大黄金之城", nameEn: "Seven Cities of Gold"},
     {id: "ti-du-zhi-jue-duan-2", name: "提督之决断2"},
+    {id: "tylli", name: "Tylli"},
     {id: "xiang-liu-ji", name: "项刘记", nameEn: "Rise of the Phoenix"},
     {id: "xin-zhang-zhi-ye-wang-2", name: "信长之野望2", nameEn: "Nobunaga's Ambition 2"},
     {id: "zhan-3-ri-wen", name: "斩3(日文)", nameEn: "Zan"},

@@ -162,10 +162,10 @@ const entry: AtlasEntry = {
     {id: "ba-nv-shen-wu-yu", name: "八女神物语", nameEn: "EIGHT"},
     {id: "long-qi-shi-3", name: "龙骑士3", nameEn: "Knights of Xentar"},
     {id: "jian-mang-luo-man-shi", name: "剑芒罗曼史", nameEn: "The Last Crusader"},
-    {id: "xia-ji-sheng-ri", name: "下级生(日)", nameEn: "Kakyuusei"},
-    {id: "jin-duan-zhi-xue-zu", name: "禁断之血族", nameEn: "Gloria"},
-    {id: "pruebas", name: "Pruebas"},
-    {id: "ni-yu-wang", name: "逆玉王", nameEn: "Wedding Errantry"},
+    {id: "beyond-zork-the-coconut-of-quendor", name: "Beyond Zork - The Coconut of Quendor"},
+    {id: "dnd", name: "DND"},
+    {id: "eamon", name: "Eamon"},
+    {id: "the-wizard-s-castle", name: "The Wizard's Castle"},
   ],
 };
 

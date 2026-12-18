@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "zhan-zheng-zhi-ren", name: "战争之人", nameEn: "Man of War"},
     {id: "zhen-bao-te-qian-dui", name: "镇暴特遣队"},
     {id: "empire-deluxe-demo", name: "Empire Deluxe (demo)"},
-    {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
-    {id: "long-ba-tian-xia", name: "龙霸天下"},
+    {id: "arkanoid", name: "Arkanoid"},
+    {id: "computer-risk", name: "Computer RISK"},
   ],
 };
 

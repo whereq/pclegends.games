@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yue-qiu-zhi-hui-guan", name: "月球指挥官", nameEn: "Lunar Commander"},
-    {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
-    {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
+    {id: "operation-frog", name: "Operation Frog"},
+    {id: "shadowgate", name: "Shadowgate"},
     {id: "noctis-iv", name: "Noctis IV"},
+    {id: "the-oregon-trail-deluxe-pc-speaker", name: "The Oregon Trail Deluxe (PC Speaker)"},
     {id: "bugs-alive", name: "Bugs Alive"},
     {id: "one-arm-bandit", name: "One Arm Bandit"},
     {id: "plague", name: "Plague"},
-    {id: "ye-ren-sheng-cun", name: "野人生存", nameEn: "Clonk"},
+    {id: "american-gladiators", name: "American Gladiators"},
   ],
 };
 

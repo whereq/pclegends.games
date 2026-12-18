@@ -152,9 +152,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xian-suo", name: "线索", nameEn: "The Clue!"},
     {id: "xiao-fei-xia", name: "小飞侠", nameEn: "Peter Pan"},
     {id: "ying-yan-chuan-shuo-lun-dun", name: "鹰眼传说:伦敦"},
+    {id: "antarctic-adventure", name: "Antarctic Adventure"},
     {id: "chu-liu-xiang-chuan-qi", name: "楚留香传奇"},
     {id: "di-wu-ge-huo-qiang-shou", name: "第五个火枪手", nameEn: "The Fifth Musketeer"},
     {id: "guan-jian-ren-wu", name: "关键任务", nameEn: "Mission Critical"},

@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "pao-hui-you-ming-xiao-bing-li-da-gong", name: "炮灰(又名小兵立大功)", nameEn: "Cannon Fodder"},
     {id: "pc-yuan-ren-2", name: "PC原人2", nameEn: "Prehistorik 2"},
     {id: "pinocle", name: "Pinocle"},
-    {id: "san-bing-da-zhan", name: "伞兵大战", nameEn: "Night Raid"},
+    {id: "putt-putt-goes-to-the-moon", name: "Putt-Putt Goes to the Moon"},
   ],
 };
 

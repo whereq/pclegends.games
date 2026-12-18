@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "ke-man-qi-2", name: "科曼奇2", nameEn: "Comanche"},
     {id: "kong-zhan-hei-qi-shi", name: "空战黑骑士", nameEn: "Black Knight"},
     {id: "ma-chang-da-heng", name: "马场大亨"},
-    {id: "ming-ri-zhi-xing", name: "明日之星", nameEn: "Star Maker"},
+    {id: "magic-carpet-plus", name: "Magic Carpet Plus"},
   ],
 };
 

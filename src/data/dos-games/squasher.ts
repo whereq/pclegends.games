@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "planet-wars", name: "Planet Wars"},
     {id: "railroad-tracks", name: "Railroad Tracks"},
     {id: "re-xue-ying-pai", name: "热血硬派", nameEn: "Renegade"},
+    {id: "sega-outrun-pc", name: "Sega Outrun PC"},
     {id: "shui-xian-hai-le-tu-zi-luo-jie", name: "谁陷害了兔子罗杰", nameEn: "Who Framed Roger Rabbit"},
     {id: "wei-xian-de-li-ke-1", name: "危险的里克1", nameEn: "Rick Dangerous"},
     {id: "wesp", name: "Wesp"},

@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xing-qiu-da-zhan-guo-ji-xiang-qi", name: "星球大战国际象棋", nameEn: "Star Wars Chess"},
-    {id: "xu-ni-zhuo-qiu", name: "虚拟桌球", nameEn: "Virtual Pool"},
-    {id: "zhan-di-da-heng", name: "战地大亨", nameEn: "King-Men"},
-    {id: "boppin-wu-li-you-xi", name: "BOPPIN物理游戏", nameEn: "Boppin'"},
-    {id: "e-luo-si-fang-kuai-jing-dian-ban", name: "俄罗斯方块经典版", nameEn: "Tetris Classic"},
-    {id: "feng-kuang-xiao-lv-shu-2", name: "疯狂小旅鼠2", nameEn: "Lemmings 2: The Tribes"},
-    {id: "feng-kuang-xiao-ya", name: "疯狂小鸭", nameEn: "Ducks"},
-    {id: "han-bao-zhan-zheng", name: "汉堡战争", nameEn: "Hamburger War"},
+    {id: "bubble-pop", name: "Bubble Pop"},
+    {id: "bumpy-s-arcade-fantasy", name: "Bumpy's Arcade Fantasy"},
+    {id: "bust-a-move", name: "Bust-A-Move"},
+    {id: "catacomb", name: "Catacomb"},
+    {id: "classic-concentration-2nd-edition", name: "Classic Concentration - 2nd Edition"},
+    {id: "commander-keen-1-marooned-on-mars", name: "Commander Keen 1 - Marooned on Mars"},
+    {id: "dangerous-dave-in-the-deserted-pirate-s-hideout", name: "Dangerous Dave in the Deserted Pirate's Hideout"},
+    {id: "disney-s-beauty-and-the-beast-be-our-guest", name: "Disney's Beauty and the Beast - Be Our Guest"},
   ],
 };
 

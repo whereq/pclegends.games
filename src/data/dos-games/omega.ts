@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "nova-03", name: "Nova 03"},
     {id: "nukem", name: "Nukem"},
     {id: "oktavian", name: "Oktavian"},
+    {id: "omena-olttu", name: "Omena Olttu"},
     {id: "osmosis-2", name: "Osmosis"},
     {id: "out-of-this-world-demo", name: "Out Of This World (demo)"},
     {id: "overkill", name: "Overkill"},
-    {id: "pao-hui-2", name: "炮灰2", nameEn: "Cannon Fodder 2"},
   ],
 };
 

@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "da-fu-weng-3", name: "大富翁3", nameEn: "Rich Man 3"},
+    {id: "grandmaster-chess", name: "Grandmaster Chess"},
     {id: "yi-xian-sheng-ji", name: "一线生机", nameEn: "Danger Zone"},
     {id: "mo-shou-da-zhan-lve", name: "魔兽大战略"},
     {id: "san-guo-yan-yi-1-jia-qiang-ban", name: "三国演义1加强版", nameEn: "Romance of the Three Kingdoms"},

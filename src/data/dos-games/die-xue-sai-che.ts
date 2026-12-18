@@ -146,7 +146,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yin-ka-zhan-ji-2", name: "因卡战机2"},
+    {id: "zaxxon", name: "Zaxxon"},
     {id: "zhong-ji-su-du", name: "终极速度", nameEn: "Terminal Velocity"},
     {id: "zhuang-zhi-ling-yun", name: "壮志凌云", nameEn: "Top Gun: Fire at Will"},
     {id: "ban-qiu-97", name: "板球97", nameEn: "Cricket 97"},

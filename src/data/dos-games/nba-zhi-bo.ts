@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "nv-shen-xue-yuan", name: "女神学院"},
     {id: "re-li-che-sai", name: "热力车赛", nameEn: "Ignition"},
     {id: "si-wang-fei-che", name: "死亡飞车", nameEn: "Carmageddon"},
-    {id: "wang-qiu-xun-lian", name: "网球训练", nameEn: "Tennis Elbow"},
+    {id: "virtuaventti", name: "VirtuaVentti"},
   ],
 };
 

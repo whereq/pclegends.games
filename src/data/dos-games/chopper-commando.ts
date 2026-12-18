@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "connect-the-dots", name: "Connect The Dots"},
     {id: "craps", name: "Craps"},
     {id: "dangerous-dave", name: "Dangerous Dave"},
-    {id: "di-si-ni-duo-bao-qi-bing", name: "迪斯尼夺宝奇兵", nameEn: "DuckTales: The Quest for Gold"},
+    {id: "deluxe-moposota", name: "Deluxe Moposota"},
   ],
 };
 

@@ -163,10 +163,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "worm-wars", name: "Worm Wars"},
     {id: "worm-zone", name: "Worm Zone"},
     {id: "wormup", name: "WORMup"},
     {id: "x-0", name: "X-0"},
+    {id: "x-0-2", name: "X-0"},
     {id: "xiao-mi-feng", name: "小蜜蜂", nameEn: "Galaxia"},
     {id: "xiao-peng-you-qi-da-jiao", name: "小朋友齐打交"},
     {id: "xin-pu-sen-da-zhan-wai-xing-ren", name: "辛普森大战外星人", nameEn: "The Simpsons: Bart vs. the Space Mutants"},

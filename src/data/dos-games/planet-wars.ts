@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hu-dan-miao-suan", name: "虎胆妙算", nameEn: "Impossible Mission II"},
     {id: "hu-ren-dui-kai-er-te-ren", name: "湖人对凯尔特人", nameEn: "Lakers versus Celtics and the NBA Playoffs"},
+    {id: "mah-jongg-v-g-a", name: "Mah Jongg -V-G-A"},
     {id: "meng-gui-jie", name: "猛鬼街", nameEn: "A Nightmare on Elm Street"},
     {id: "pang-zi-zhi-nu", name: "胖子之怒", nameEn: "Tongue of the Fatman"},
     {id: "railroad-tracks", name: "Railroad Tracks"},
     {id: "re-xue-ying-pai", name: "热血硬派", nameEn: "Renegade"},
+    {id: "sega-outrun-pc", name: "Sega Outrun PC"},
     {id: "shui-xian-hai-le-tu-zi-luo-jie", name: "谁陷害了兔子罗杰", nameEn: "Who Framed Roger Rabbit"},
-    {id: "squasher", name: "Squasher"},
   ],
 };
 

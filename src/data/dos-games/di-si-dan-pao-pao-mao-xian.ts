@@ -157,14 +157,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "crazy-drake", name: "Crazy Drake"},
-    {id: "cyril-cyberpunk-cyberboard-kid", name: "Cyril Cyberpunk / Cyberboard Kid"},
+    {id: "dalek-attack", name: "Dalek Attack"},
+    {id: "dave-goes-nutz", name: "Dave Goes Nutz"},
     {id: "deep-fortress", name: "Deep Fortress"},
     {id: "di-4-ri-yi-ka-luo-si", name: "第4日伊卡洛斯", nameEn: "Icarus 4"},
     {id: "di-yu-fu-fei-zhi-lv", name: "地狱付费之旅", nameEn: "Hell to Pay"},
     {id: "di-yu-huo", name: "地狱火", nameEn: "Hellfire Zone"},
     {id: "dian-zi-xia", name: "电子侠", nameEn: "Electro Man"},
-    {id: "ding-ding-zai-xi-zang", name: "丁丁在西藏", nameEn: "Tintin in Tibet"},
+    {id: "die-hard", name: "Die Hard"},
   ],
 };
 

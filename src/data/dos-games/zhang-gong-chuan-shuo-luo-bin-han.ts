@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "bao-li-bao-qi-qi-shi", name: "宝里宝气骑士", nameEn: "Eric the Unready"},
     {id: "crystal-quest", name: "Crystal Quest"},
     {id: "fu-er-mo-sha", name: "福尔摩莎", nameEn: "Formosa in China"},
-    {id: "gui-wu-mo-ying", name: "鬼屋魔影", nameEn: "Alone in the Dark"},
+    {id: "gauntlet", name: "Gauntlet"},
   ],
 };
 

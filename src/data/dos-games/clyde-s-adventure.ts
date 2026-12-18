@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
     {id: "bajoran-mercenary-adventure", name: "Bajoran Mercenary Adventure"},
     {id: "ecoquest-2-lost-secret-of-the-rainforest-demo", name: "EcoQuest 2: Lost Secret of the Rainforest (demo)"},
     {id: "framed", name: "Framed"},
-    {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
-    {id: "feng-gou-wei-lian-de-di-xia-cheng-zhi-lv", name: "疯狗威廉的地下城之旅", nameEn: "The Adventures of Maddog Williams in the Dungeons of Duridian"},
+    {id: "in-vacanza-con-sylvia", name: "In vacanza con Sylvia"},
+    {id: "3-d-body-adventure", name: "3-D Body Adventure"},
   ],
 };
 

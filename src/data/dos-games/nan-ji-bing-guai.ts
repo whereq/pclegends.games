@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "kai-tang-shou-jie-ke", name: "开膛手杰克", nameEn: "Ripper"},
     {id: "shao-nian-zhen-tan", name: "少年侦探", nameEn: "Teen Agent"},
     {id: "shi-kong-bei-lun", name: "时空悖论", nameEn: "Time Paradox"},
-    {id: "bian-tai-sha-shou", name: "变态杀手", nameEn: "Psycho Killer"},
-    {id: "bu-gei-tang-jiu-dao-dan", name: "不给糖就捣蛋", nameEn: "Trick or Treat"},
+    {id: "aldo-s-adventure", name: "Aldo's Adventure"},
+    {id: "alf-the-first-adventure", name: "ALF - The First Adventure"},
   ],
 };
 

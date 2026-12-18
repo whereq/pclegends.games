@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xiao-yao-jing", name: "小妖精"},
-    {id: "xin-pu-sen-xiao-chou-wu", name: "辛普森小丑屋", nameEn: "The Krusty Super Fun House"},
     {id: "wan-pi-mao", name: "顽皮猫", nameEn: "Alley Cat"},
     {id: "feng-kuang-da-hui-mie", name: "疯狂大毁灭", nameEn: "Rampage"},
+    {id: "ghostbusters", name: "Ghostbusters"},
+    {id: "personal-nightmare", name: "Personal Nightmare"},
     {id: "fleet-sweep-by-morse-associates", name: "Fleet Sweep By Morse Associates"},
     {id: "hui-tian-mie-di", name: "毁天灭地"},
     {id: "jin-shu-bian-yi-ren", name: "金属变异人", nameEn: "Metal Mutant"},

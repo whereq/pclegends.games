@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "pirates", name: "Pirates"},
     {id: "pod", name: "POD"},
     {id: "pong-kombat", name: "Pong Kombat"},
     {id: "pref-club", name: "Pref Club"},
+    {id: "putt-putt-joins-the-parade", name: "Putt-Putt Joins the Parade"},
     {id: "qi-xi-xiao-zi", name: "七喜小子", nameEn: "Cool Spot"},
     {id: "qu-guai-xiao-wu-shi", name: "趣怪小巫师", nameEn: "Hocus Pocus"},
     {id: "quadro", name: "Quadro"},

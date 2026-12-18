@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "zhong-guo-zhi-xin", name: "中国之心", nameEn: "Heart of China"},
-    {id: "cendric-s-quest", name: "Cendric's Quest"},
     {id: "e-mo-jin-di", name: "恶魔禁地", nameEn: "Veil of Darkness"},
     {id: "hou-dao-xiao-ying-xiong-2", name: "猴岛小英雄2", nameEn: "Monkey Island 2"},
+    {id: "king-s-quest-i-original-pcjr-version", name: "King's Quest I - Original PCjr Version"},
+    {id: "the-varginha-incident", name: "The Varginha Incident"},
     {id: "yi-gong-de-jia-qi", name: "伊贡的假期", nameEn: "Igor: Objective Uikokahonia"},
     {id: "yu-zhou-chuan-qi-7", name: "宇宙传奇7", nameEn: "Space Quest V"},
     {id: "zhi-huan-wang-2", name: "指环王2", nameEn: "The Lord of the Rings, Volume Two: The Two Towers"},

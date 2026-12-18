@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "sha-zhi-zhan-xian", name: "沙之战线", nameEn: "A Line in the Sand"},
-    {id: "shi-zi-jun-quan-li-zhi-zhan", name: "十字军权利之战", nameEn: "Crusade"},
     {id: "si-da-lin-ge-lei", name: "斯大林格勒", nameEn: "Stalingrad"},
+    {id: "sid-meier-s-civilization", name: "Sid Meier's Civilization"},
+    {id: "the-cival-war", name: "The Cival War"},
     {id: "tie-jia-zhan-jian", name: "铁甲战舰", nameEn: "ATRA"},
-    {id: "wan-mei-jiang-jun-2", name: "完美将军2", nameEn: "Perfect General 2"},
-    {id: "wu-jin-de-ye-xin", name: "无尽的野心", nameEn: "Inordinate Desire"},
-    {id: "wu-jin-kong-jian", name: "无尽空间", nameEn: "Ultimate Domain"},
-    {id: "xin-di-jia-zhan-zheng", name: "辛迪加战争", nameEn: "Syndicate Wars"},
+    {id: "transarctica", name: "Transarctica"},
+    {id: "tunneler", name: "Tunneler"},
+    {id: "v-for-victory-d-day-utah-beach", name: "V for Victory - D-Day Utah Beach"},
+    {id: "vga-miner", name: "VGA Miner"},
   ],
 };
 

@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "diamond-dash", name: "Diamond Dash"},
     {id: "electron-havoc-2", name: "Electron Havoc"},
     {id: "endless-horror", name: "Endless Horror"},
+    {id: "epic-pinball-shareware", name: "Epic Pinball shareware"},
     {id: "evil-crypt", name: "Evil Crypt"},
+    {id: "fatty-bear-s-birthday-surprise", name: "Fatty Bear's Birthday Surprise"},
     {id: "feng-gou", name: "疯狗", nameEn: "Mad Dog McCree"},
     {id: "fu-lu-shuang-ba-tian-2", name: "福禄双霸天2", nameEn: "The Blues Brothers II"},
     {id: "game", name: "Поле чудес"},
-    {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
   ],
 };
 

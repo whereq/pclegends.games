@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ecoquest-2-lost-secret-of-the-rainforest-demo", name: "EcoQuest 2: Lost Secret of the Rainforest (demo)"},
-    {id: "framed", name: "Framed"},
+    {id: "loser", name: "Loser"},
+    {id: "chao-adventure", name: "Chao Adventure"},
     {id: "di-yu-sai-bo-peng-ke", name: "地狱赛博朋克", nameEn: "Hell: A Cyberpunk Thriller"},
     {id: "feng-gou-wei-lian-de-di-xia-cheng-zhi-lv", name: "疯狗威廉的地下城之旅", nameEn: "The Adventures of Maddog Williams in the Dungeons of Duridian"},
     {id: "huan-shi-jie", name: "环世界", nameEn: "Ringworld"},

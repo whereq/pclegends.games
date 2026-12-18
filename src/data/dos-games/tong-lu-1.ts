@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shi-luo-de-wang-guo", name: "失落的王国"},
-    {id: "shou-mo-lie-ren", name: "狩魔猎人"},
-    {id: "tao-li-feng-ren-yuan", name: "逃离疯人院", nameEn: "Escape from Delirium"},
+    {id: "the-elf-s-christmas-adventure", name: "The Elf's Christmas Adventure"},
+    {id: "the-games-summer-challenge", name: "The Games - Summer Challenge"},
+    {id: "the-jetsons-the-computer-game", name: "The Jetsons - The Computer Game"},
     {id: "tie-gou-chuan-zhang", name: "铁钩船长", nameEn: "Hook"},
+    {id: "ultima-worlds-of-adventure-2-martian-dreams", name: "Ultima: Worlds of Adventure 2 - Martian Dreams"},
     {id: "xi-xue-gui-zhi-ta", name: "吸血鬼之塔", nameEn: "Vampiric Tower"},
     {id: "xiao-e-mo", name: "小恶魔", nameEn: "Little Devil"},
     {id: "xing-ji-mi-hang-cai-jue-yi-shi", name: "星际迷航裁决仪式", nameEn: "Star Trek: Judgment Rites"},
-    {id: "xue-chao", name: "血巢", nameEn: "BloodNet"},
   ],
 };
 

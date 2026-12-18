@@ -152,10 +152,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "pune", name: "Pune"},
     {id: "quake", name: "Quake"},
     {id: "r-t-f-r-radiation-threat-from-russia", name: "R.T.F.R - Radiation Threat From Russia"},
     {id: "rags-to-riches-demo", name: "Rags to Riches (demo)"},
+    {id: "retro-city-rampage-dx", name: "Retro City Rampage - DX"},
     {id: "rocket-chase", name: "Rocket Chase"},
     {id: "stargunner", name: "Stargunner"},
     {id: "stelcon-2469", name: "Stelcon 2469"},

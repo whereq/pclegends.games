@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "amortz", name: "Amortz"},
     {id: "credit-card-information-database-manager", name: "Credit Card Information Database Manager"},
     {id: "home-inventory-system-by-ots-development", name: "Home Inventory System By Ots Development"},
     {id: "charts-unlimited", name: "Charts Unlimited"},
+    {id: "banner-mania", name: "Banner Mania"},
     {id: "image-3d", name: "Image-3D"},
     {id: "instacal", name: "Instacal"},
     {id: "painter-s-apprentice", name: "Painter's Apprentice"},

@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "feng-kuang-ke-xue-ji-qi", name: "疯狂科学机器", nameEn: "Wild Science Arcade"},
     {id: "ji-yi-ce-yan", name: "记忆测验", nameEn: "Flasher II"},
     {id: "jie-long-777", name: "接龙777"},
+    {id: "katetris", name: "Katetris"},
     {id: "li-ti-e-luo-si", name: "立体俄罗斯", nameEn: "3-D Pitfall"},
-    {id: "ma-jiang-zheng-ba", name: "麻将争霸"},
   ],
 };
 

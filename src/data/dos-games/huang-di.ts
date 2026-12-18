@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "sanguo-yingjie-zhuan", name: "三国志英杰传", nameEn: "Romance of the Three Kingdoms Heroic Legend"},
-    {id: "tai-ge-li-zhi-chuan", name: "太阁立志传", nameEn: "Taikō Risshiden"},
-    {id: "yan-long-qi-shi-tuan-ii-huang-jin-cheng-zhi-mi", name: "炎龙骑士团II‧黄金城之谜", nameEn: "Flame Dragon 2: Legend of Golden Castle"},
+    {id: "2400-ad", name: "2400 AD"},
+    {id: "birthright-the-gorgon-s-alliance", name: "Birthright - The Gorgon's Alliance"},
+    {id: "burntime", name: "Burntime"},
     {id: "chuang-shi-ji-wai-zhuan-2-huo-xing-zhi-lv", name: "创世纪外传2火星之旅", nameEn: "Worlds of Ultima: Martian Dreams"},
     {id: "jin-yong-qun-xia-chuan", name: "金庸群侠传", nameEn: "All Heros of Kam Gung Storys"},
+    {id: "mission-impossible", name: "Mission Impossible"},
     {id: "psy-you-ji", name: "PSY幽记", nameEn: "Manji"},
     {id: "wu-shu-2", name: "巫术2", nameEn: "Wizardry II: The Knight of Diamonds"},
-    {id: "a-ka-ni-ya-zhi-di-li-wa-yin-ying", name: "阿卡尼亚之地莉娃阴影", nameEn: "Realms of Arkania III: Shadows Over Riva"},
   ],
 };
 

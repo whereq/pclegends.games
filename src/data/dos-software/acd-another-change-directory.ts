@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "ACD (Another change directory) is a DOS program in the WhereQ archive. The bundle's own files are dated 1999, which is when this copy was built. The copy is the program as it was distributed: 7 files, 71 KB, and an entry point of ACD_CFG.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “No one should be without this utility - or one of its several look-alikes. ACD lets you change to any directory with one short command. ACD pops up a \"quick pick\" list of possible matches if you type a partial / inexact directory name or path. ACD changes to hidden directories as well - one reason I prefer it over some alternatives. Create / delete / rename directory capability with auto-updating of directory tree database. Network and substituted drives support. Because of its rich option suite, Win9x support, and high degree of configurability, ACD remains one of the most popular DOS …” The archive credits it to Arjen Merckens."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “No one should be without this utility - or one of its several look-alikes. ACD lets you change to any directory with one short command. ACD pops up a \"quick pick\" list of possible matches if you type a partial / inexact directory name or path. ACD changes to hidden directories as well - one reason I prefer it over some alternatives. Create / delete / rename directory capability with auto-updating of directory tree database. Network and substituted drives support. Because of its rich option suite, Win9x support, and high degree of configurability, ACD remains one of the most popular DOS …” The archive credits it to Arjen Merckens."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -98,7 +98,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "ACD (Another change directory) 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1999，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：7 个文件，71 KB，启动文件是 ACD_CFG.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“No one should be without this utility - or one of its several look-alikes. ACD lets you change to any directory with one short command. ACD pops up a \"quick pick\" list of possible matches if you type a partial / inexact directory name or path. ACD changes to hidden directories as well - one reason I prefer it over some alternatives. Create / delete / rename directory capability with auto-updating of directory tree database. Network and substituted drives support. Because of its rich option suite, Win9x support, and high degree of configurability, ACD remains one of the most popular DOS …”档案馆注明的作者是 Arjen Merckens。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“No one should be without this utility - or one of its several look-alikes. ACD lets you change to any directory with one short command. ACD pops up a \"quick pick\" list of possible matches if you type a partial / inexact directory name or path. ACD changes to hidden directories as well - one reason I prefer it over some alternatives. Create / delete / rename directory capability with auto-updating of directory tree database. Network and substituted drives support. Because of its rich option suite, Win9x support, and high degree of configurability, ACD remains one of the most popular DOS …”档案馆注明的作者是 Arjen Merckens。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -150,9 +150,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "0-qa-1", name: "0 QA 1"},
     {id: "pro-football-edge", name: "Pro Football Edge"},
     {id: "javelin", name: "Javelin"},
+    {id: "breadbox-ensemble-lite", name: "Breadbox Ensemble Lite"},
     {id: "action-planner", name: "Action Planner"},
     {id: "quickbasic", name: "QuickBASIC"},
     {id: "interactive-x86-disassembler", name: "Interactive X86 Disassembler"},

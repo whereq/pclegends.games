@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "yi-zuo-ri", name: "遗作(日）"},
     {id: "zhuan-xiao-sheng", name: "转校生", nameEn: "Tenkou"},
     {id: "zhuan-xiao-sheng-tian-shi-men-de-wu-hou", name: "转校生-天使们的午后"},
-    {id: "yes-hg", name: "YES！HG", nameEn: "YES!HG"},
+    {id: "adventure-in-serenia", name: "Adventure in Serenia"},
   ],
 };
 

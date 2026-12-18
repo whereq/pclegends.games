@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "dunjax", name: "Dunjax"},
     {id: "guzzle", name: "Guzzle"},
     {id: "jie-tou-ba-wang-1", name: "街头霸王1", nameEn: "Street Fighter"},
+    {id: "l-pi", name: "Läpi"},
     {id: "luo-te-si-ji-xie-ren", name: "罗特斯机械人", nameEn: "RotoscapE"},
     {id: "rs2", name: "RS2", nameEn: "RS2"},
-    {id: "wu-zi-xu", name: "伍子胥"},
   ],
 };
 

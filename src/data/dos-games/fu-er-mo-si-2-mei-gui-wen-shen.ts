@@ -155,7 +155,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "cong-qian-you-pian-lin", name: "从前有片林", nameEn: "Once Upon a Forest"},
+    {id: "dick-tracy", name: "Dick Tracy"},
     {id: "die-xing-shi-jie-2", name: "碟形世界2", nameEn: "Discworld II"},
     {id: "escape-from-delirium", name: "Escape From Delirium"},
     {id: "feng-yu-he-an-liu", name: "风语河岸柳", nameEn: "Winds in the Willows"},

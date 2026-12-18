@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "xiao-peng-you-qi-da-jiao", name: "小朋友齐打交"},
     {id: "xin-pu-sen-da-zhan-wai-xing-ren", name: "辛普森大战外星人", nameEn: "The Simpsons: Bart vs. the Space Mutants"},
     {id: "yin-di-an-na-qiong-si-atlantisact", name: "印第安那琼斯AtlantisAct", nameEn: "Indiana Jones and the Fate of Atlantis: The Action Game"},
+    {id: "zombies-mindless-slaughter", name: "Zombies - Mindless Slaughter"},
     {id: "zui-hou-de-wu-shi", name: "最后的武士"},
+    {id: "amstrasoft-reaction-test", name: "AmstraSoft Reaction Test"},
     {id: "bert-higgins-the-man-from-hell", name: "Bert Higgins: The Man From Hell"},
-    {id: "ji-an-na-jie-mei", name: "吉安娜姐妹", nameEn: "Giana Sisters 32K"},
-    {id: "pen-qi-bei-bao", name: "喷气背包", nameEn: "Jetpack"},
   ],
 };
 

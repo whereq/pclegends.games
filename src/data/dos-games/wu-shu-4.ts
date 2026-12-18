@@ -168,7 +168,7 @@ const entry: AtlasEntry = {
     {id: "wu-shu-5", name: "巫术5", nameEn: "Wizardry V: Heart of the Maelstrom"},
     {id: "wu-shu-6", name: "巫术6", nameEn: "Wizardry VI: Bane of the Cosmic Forge"},
     {id: "wu-ye-ling-zhu", name: "午夜领主", nameEn: "Midnight Lord"},
-    {id: "xian-jian-qi-xia-chuan-guang-pan-ban", name: "仙剑奇侠传光盘版", nameEn: "The Legend of Sword and Fairy"},
+    {id: "x-men-2-the-fall-of-the-mutants", name: "X-Men 2 - The Fall of the Mutants"},
   ],
 };
 

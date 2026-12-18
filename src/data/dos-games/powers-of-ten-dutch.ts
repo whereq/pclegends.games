@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "powers-of-ten-spanish", name: "Powers of Ten (Spanish)"},
     {id: "shi-yu-zuan", name: "石与钻", nameEn: "Rocks'n'Diamonds"},
     {id: "bu-ke-si-yi-de-ji-qi-tuo-zhan-bao", name: "不可思议的机器拓展包", nameEn: "The Incredible Machine: Even More Contraptions"},
-    {id: "ren-lei-jin-hua-3", name: "人类进化3", nameEn: "Evolution"},
+    {id: "monika-s-tic-tac-toe", name: "Monika's Tic Tac Toe"},
   ],
 };
 

@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
     {id: "ns-reisplanner-1995-1996-dos", name: "NS Reisplanner 1995-1996 (DOS)"},
     {id: "0-qa-1", name: "0 QA 1"},
     {id: "javelin", name: "Javelin"},
+    {id: "breadbox-ensemble-lite", name: "Breadbox Ensemble Lite"},
     {id: "action-planner", name: "Action Planner"},
     {id: "acd-another-change-directory", name: "ACD (Another change directory)"},
-    {id: "quickbasic", name: "QuickBASIC"},
   ],
 };
 

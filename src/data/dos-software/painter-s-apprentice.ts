@@ -156,7 +156,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "charts-unlimited", name: "Charts Unlimited"},
+    {id: "banner-mania", name: "Banner Mania"},
     {id: "easy-presentation-graphics", name: "Easy Presentation Graphics"},
     {id: "image-3d", name: "Image-3D"},
     {id: "instacal", name: "Instacal"},

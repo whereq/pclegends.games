@@ -157,7 +157,7 @@ const entry: AtlasEntry = {
     {id: "credit-card-information-database-manager", name: "Credit Card Information Database Manager"},
     {id: "home-inventory-system-by-ots-development", name: "Home Inventory System By Ots Development"},
     {id: "charts-unlimited", name: "Charts Unlimited"},
-    {id: "easy-presentation-graphics", name: "Easy Presentation Graphics"},
+    {id: "banner-mania", name: "Banner Mania"},
   ],
 };
 

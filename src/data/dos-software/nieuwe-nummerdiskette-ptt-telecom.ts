@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "Nieuwe Nummerdiskette PTT Telecom is a DOS program in the WhereQ archive. The bundle's own files are dated 1994, which is when this copy was built. The copy is the program as it was distributed: 17 files, 286 KB, and an entry point of PRIVE.EXE."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “Software to recompute Dutch phone numbers as part of Operatie Decibel in 1995, which changed all phone numbers in the Netherlands to use 10 digits. From the manual: Dutch Deze diskette is een hulpmiddel bij de grootschalige wijziging van telefoonnummers van 10 oktober 1995. Een telefoonnummer maakt onderdeel uit van de opgedragen telefoondienst en de nummerwijziging wordt dan ook uitgevoerd in overeenstemming met het bepaalde in artikel 6 lid 5 van de 'Algemene voorwaarden voor de opgedragen diensten en vaste verbindingen' van PTT Telecom. Op deze diskette vindt u de nummervertaling voor de …” The archive credits it to PTT Telecom."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “Software to recompute Dutch phone numbers as part of Operatie Decibel in 1995, which changed all phone numbers in the Netherlands to use 10 digits. From the manual: Dutch Deze diskette is een hulpmiddel bij de grootschalige wijziging van telefoonnummers van 10 oktober 1995. Een telefoonnummer maakt onderdeel uit van de opgedragen telefoondienst en de nummerwijziging wordt dan ook uitgevoerd in overeenstemming met het bepaalde in artikel 6 lid 5 van de 'Algemene voorwaarden voor de opgedragen diensten en vaste verbindingen' van PTT Telecom. Op deze diskette vindt u de nummervertaling voor de …” The archive credits it to PTT Telecom."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -100,7 +100,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "Nieuwe Nummerdiskette PTT Telecom 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1994，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：17 个文件，286 KB，启动文件是 PRIVE.EXE。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“Software to recompute Dutch phone numbers as part of Operatie Decibel in 1995, which changed all phone numbers in the Netherlands to use 10 digits. From the manual: Dutch Deze diskette is een hulpmiddel bij de grootschalige wijziging van telefoonnummers van 10 oktober 1995. Een telefoonnummer maakt onderdeel uit van de opgedragen telefoondienst en de nummerwijziging wordt dan ook uitgevoerd in overeenstemming met het bepaalde in artikel 6 lid 5 van de 'Algemene voorwaarden voor de opgedragen diensten en vaste verbindingen' van PTT Telecom. Op deze diskette vindt u de nummervertaling voor de …”档案馆注明的作者是 PTT Telecom。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“Software to recompute Dutch phone numbers as part of Operatie Decibel in 1995, which changed all phone numbers in the Netherlands to use 10 digits. From the manual: Dutch Deze diskette is een hulpmiddel bij de grootschalige wijziging van telefoonnummers van 10 oktober 1995. Een telefoonnummer maakt onderdeel uit van de opgedragen telefoondienst en de nummerwijziging wordt dan ook uitgevoerd in overeenstemming met het bepaalde in artikel 6 lid 5 van de 'Algemene voorwaarden voor de opgedragen diensten en vaste verbindingen' van PTT Telecom. Op deze diskette vindt u de nummervertaling voor de …”档案馆注明的作者是 PTT Telecom。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -159,9 +159,9 @@ const entry: AtlasEntry = {
     {id: "jvc-parts-price-inquiry-system", name: "JVC Parts Price Inquiry System"},
     {id: "md5sum", name: "MD5SUM"},
     {id: "terminate-character-selector-t-char-non-tsr-ascii-chart", name: "Terminate Character Selector (T-CHAR) - Non-TSR ASCII chart"},
+    {id: "executor-2-0", name: "Executor 2.0"},
     {id: "syschk-46-7-beta", name: "SysChk 46; 7 Beta"},
     {id: "ymark2000", name: "YMARK2000"},
-    {id: "d2", name: "D2"},
   ],
 };
 

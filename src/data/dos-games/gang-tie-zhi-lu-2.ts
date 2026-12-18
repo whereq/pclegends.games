@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "dui-kang-zhan-zheng", name: "对抗战争", nameEn: "Earthsiege"},
+    {id: "edward-grabowski-s-the-blue-the-gray", name: "Edward Grabowski's The Blue & The Gray"},
     {id: "fei-zhou-tan-xian-2", name: "非洲探险2", nameEn: "Crazy Adventure in Africa2"},
     {id: "feng-bao-ling-zhu", name: "风暴领主", nameEn: "Storm Master"},
     {id: "gang-tie-shi-zi", name: "钢铁十字", nameEn: "Iron Cross"},

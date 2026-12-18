@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "feng-kuang-xiao-ya", name: "疯狂小鸭", nameEn: "Ducks"},
-    {id: "han-bao-zhan-zheng", name: "汉堡战争", nameEn: "Hamburger War"},
     {id: "hao-hua-dan-zhu-tai", name: "豪华弹珠台", nameEn: "Pinball Dreams Deluxe"},
+    {id: "holiday-lemmings", name: "Holiday Lemmings"},
     {id: "hong-lou-meng-ma-jiang", name: "红楼梦麻将"},
+    {id: "hoyle-classic-card-games", name: "Hoyle Classic Card Games"},
     {id: "ji-xian-dan-zhu-tai", name: "极限弹珠台", nameEn: "Extreme Pinball"},
     {id: "jie-ji-zhuo-qiu", name: "街机桌球", nameEn: "Arcade Pool"},
-    {id: "jue-jin-zhe-2", name: "掘金者2", nameEn: "Extractors"},
-    {id: "ka-men-shi-kong-zhi-lv", name: "卡门时空之旅", nameEn: "Where in Time Is Carmen Sandiego?"},
+    {id: "joshua-and-the-battle-of-jericho", name: "Joshua and the Battle of Jericho"},
+    {id: "jr-pac-man", name: "Jr. Pac-Man"},
   ],
 };
 

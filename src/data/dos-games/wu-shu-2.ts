@@ -156,14 +156,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "chuang-shi-ji-wai-zhuan-2-huo-xing-zhi-lv", name: "创世纪外传2火星之旅", nameEn: "Worlds of Ultima: Martian Dreams"},
     {id: "huang-di", name: "皇帝", nameEn: "Emperor"},
     {id: "jin-yong-qun-xia-chuan", name: "金庸群侠传", nameEn: "All Heros of Kam Gung Storys"},
+    {id: "mission-impossible", name: "Mission Impossible"},
     {id: "psy-you-ji", name: "PSY幽记", nameEn: "Manji"},
     {id: "a-ka-ni-ya-zhi-di-li-wa-yin-ying", name: "阿卡尼亚之地莉娃阴影", nameEn: "Realms of Arkania III: Shadows Over Riva"},
     {id: "qq-san-guo-zhi", name: "QQ三国志"},
+    {id: "the-elder-scrolls-adventures-redguard", name: "The Elder Scrolls Adventures - Redguard"},
     {id: "tun-shi-tian-di-4", name: "吞食天地4", nameEn: "Devour World 4"},
-    {id: "jiang-nan-cai-zi-tang-bo-hu", name: "江南才子唐伯虎", nameEn: "JiangNan talent TANG BOHU"},
   ],
 };
 

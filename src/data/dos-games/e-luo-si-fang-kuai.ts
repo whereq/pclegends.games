@@ -157,14 +157,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ou-zhou-nv-huang-pu-ke", name: "欧洲女皇扑克", nameEn: "Emile"},
-    {id: "peng-peng-qiu", name: "碰碰球", nameEn: "Hitball"},
+    {id: "snipes", name: "Snipes"},
+    {id: "math-blaster", name: "Math Blaster"},
     {id: "shu-xue-da-mao-xian", name: "数学大冒险"},
     {id: "pcchess", name: "Pcchess"},
     {id: "mei-shao-nv-pu-ke", name: "美少女扑克", nameEn: "Girl Pocker"},
     {id: "scrabble-game", name: "Scrabble Game"},
-    {id: "ega-poker-solitaire", name: "EGA Poker Solitaire"},
-    {id: "huan-le-jie-long", name: "欢乐接龙", nameEn: "Poker Relay"},
+    {id: "tetris-for-ibm-pc", name: "Tetris For IBM PC"},
+    {id: "nero-2000", name: "Nero 2000"},
   ],
 };
 

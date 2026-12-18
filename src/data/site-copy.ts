@@ -344,7 +344,7 @@ const en: SiteCopy = {
     eyebrow: 'The DOS software shelf',
     heading: 'Everything else that runs on DOS',
     lead: (programs) =>
-      `Not every DOS program was a game. The shelf holds ${programs} programs from three of the Internet Archive’s MS-DOS libraries — shareware, applications and text editors: the disk tools, editors, compilers, checkbooks, paint programs, terminals and music trackers of the era. Every one has a page: the files inside, the year they were built, the command it starts with, and a download straight from the archive. A-DOS and WhereQ-DOSBox run them the same way they run the games.`,
+      `Not every DOS program was a game. The shelf holds ${programs} programs from four of the Internet Archive’s MS-DOS libraries — shareware, applications, text editors and the programs filed among its games: the disk tools, editors, compilers, checkbooks, paint programs, terminals and music trackers of the era. Every one has a page: the files inside, the year they were built, the command it starts with, and a download straight from the archive. A-DOS and WhereQ-DOSBox run them the same way they run the games.`,
     tallyOne: 'program',
     tallyMany: 'programs',
     tallyCategories: (count) => ` in ${count} categor${count === 1 ? 'y' : 'ies'}`,
@@ -429,7 +429,7 @@ const en: SiteCopy = {
         paragraphs: [
           'Every bundle here is collected from the public archives that preserve DOS software. None of it is hosted by PC Legends: the download button on a page points straight at the external archive the page was generated from, so the file travels from that archive to you and never passes through this site. The SHA-256 printed on the page is that archive’s own checksum, so the copy you fetch can be checked against what the page describes rather than taken on trust.',
           'Those same archives are where the facts come from — the dates, the file list, the entry point and the category are read from what each collection already records, not guessed. The archives a game is drawn from may grow and change over time; a page always links at wherever its copy lives today, and says nothing about it beyond what that source does.',
-          'Two shelves make up the archive today. The first is the Chinese DOS collection gathered by [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) and served from dos-bin.zczc.cz — the games filed under their Chinese names. The second is the [Internet Archive’s MS-DOS Shareware library](https://archive.org/details/softwarelibrary_msdos_shareware): the games of the shareware era, made to be copied and passed on. Their pages are written from what the Internet Archive publishes about each one — its record, and its own listing of the files inside the zip — and the download goes straight to archive.org. The same library’s other programs, the disk tools, editors, checkbooks and paint programs, are on a shelf of their own: [DOS software](/dos-software/), together with the Internet Archive’s [MS-DOS applications](https://archive.org/details/softwarelibrary_msdos_apps) and [text editors](https://archive.org/details/softwarelibrary_msdos_texteditors) — the word processors, compilers, terminals and Morse code trainers. Only what runs on DOS itself is there: the programs that need Windows, and the operating systems themselves, are left out.',
+          'Two shelves make up the archive today. The first is the Chinese DOS collection gathered by [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) and served from dos-bin.zczc.cz — the games filed under their Chinese names. The second is the [Internet Archive’s MS-DOS Shareware library](https://archive.org/details/softwarelibrary_msdos_shareware): the games of the shareware era, made to be copied and passed on. Beside it now stand three more of its collections: the [MS-DOS Games](https://archive.org/details/softwarelibrary_msdos_games) library, whose most-downloaded titles are here, the [MS-DOS Showcase](https://archive.org/details/softwarelibrary_msdos_showcase), and [Finnish DOS games](https://archive.org/details/fin-dos-games), the games made at home in Finland. Their pages are written from what the Internet Archive publishes about each one — its record, and its own listing of the files inside the zip — and the download goes straight to archive.org. The same library’s other programs, the disk tools, editors, checkbooks and paint programs, are on a shelf of their own: [DOS software](/dos-software/), together with the Internet Archive’s [MS-DOS applications](https://archive.org/details/softwarelibrary_msdos_apps) and [text editors](https://archive.org/details/softwarelibrary_msdos_texteditors) — the word processors, compilers, terminals and Morse code trainers. Only what runs on DOS itself is there: the programs that need Windows, and the operating systems themselves, are left out.',
         ],
       },
       {
@@ -736,6 +736,14 @@ const en: SiteCopy = {
     lead:
       'The site is a working thing, and this is the record of the working: what changed, when it changed, and where it changed. Newest first, from the day the archive opened.',
     entries: [
+      {
+        date: '2026-12-18',
+        dateLabel: '18 Dec 2026',
+        title: '990 more games: the classics, the Finnish homebrew and the Showcase',
+        body:
+          'The game shelf grows from 2,603 to 3,593. The new pages come from three more of the Internet Archive’s collections. From its MS-DOS Games library come the most-downloaded titles that were not here yet: The Secret of Monkey Island, Full Throttle, Sid Meier’s Civilization and Pirates!, SimCity Classic, Transport Tycoon Deluxe, Dungeon Keeper, X-Wing and TIE Fighter, Zork I to III, Phantasmagoria and the Carmen Sandiego games. From Finnish DOS games come 123 games made at home in Finland, Tapan Kaikki and Pekka Kana among them. The rest come from the MS-DOS Showcase. Sports gets the biggest lift, from 37 games to 216. Every title was read before it went in: games already on the site, Windows-only items, adult titles, and fan copies of other companies’ characters were left out. Thirty-four programs filed among the games, such as Norton Commander, Kid Pix and Mavis Beacon Teaches Typing, went to the software shelf. The Finnish games have no emulator set up at the archive, so their pages offer the download and the Android players, not the browser. One fix comes with them: the applications and text-editor pages had said they came from the Shareware library, and every page now names the collection it really comes from.',
+        link: {label: 'Open the sports shelf', href: '/dos-games/#sports'},
+      },
       {
         date: '2026-12-18',
         dateLabel: '18 Dec 2026',
@@ -1126,7 +1134,7 @@ const zhCN: SiteCopy = {
     eyebrow: 'DOS 软件架',
     heading: '其他能在 DOS 上运行的一切',
     lead: (programs) =>
-      `并不是每个 DOS 程序都是游戏。这一架收了 ${programs} 款程序，来自互联网档案馆的三个 MS-DOS 库——共享软件、应用程序和文本编辑器：那个年代的磁盘工具、编辑器、编译器、记账软件、绘图程序、终端程序和音乐编辑器。每一款都有自己的页面：里面有哪些文件、它们是哪一年构建的、用哪条命令启动，以及直接从档案馆下载的链接。A-DOS 和 WhereQ-DOSBox 运行它们的方式，和运行游戏一样。`,
+      `并不是每个 DOS 程序都是游戏。这一架收了 ${programs} 款程序，来自互联网档案馆的四个 MS-DOS 库——共享软件、应用程序、文本编辑器，以及混在游戏库里的程序：那个年代的磁盘工具、编辑器、编译器、记账软件、绘图程序、终端程序和音乐编辑器。每一款都有自己的页面：里面有哪些文件、它们是哪一年构建的、用哪条命令启动，以及直接从档案馆下载的链接。A-DOS 和 WhereQ-DOSBox 运行它们的方式，和运行游戏一样。`,
     tallyOne: '款程序',
     tallyMany: '款程序',
     tallyCategories: (count) => `，共 ${count} 个分类`,
@@ -1215,7 +1223,7 @@ const zhCN: SiteCopy = {
         paragraphs: [
           '这里的每一个游戏包，都收集自那些保存着 DOS 软件的公共归档。它们都不由 PC Legends 托管：页面上的下载按钮直接指向生成该页的那个外部归档，文件是从那个归档直接传到你这里，从不经过本站。页面印出的 SHA-256 是那个归档自己的校验和，因此你取到的副本可以与页面所述相核对，而不必被凭空信任。',
           '这些事实也同样来自那些归档——日期、文件清单、入口文件和分类，都是从每个归档已经记录的内容里读出来的，而不是猜测。一款游戏所取自的归档，可能会随时间增长或变化；页面始终链接到它的副本如今所在之处，对它的陈述不会超出那个来源本身所说的范围。',
-          '如今这个归档由两部分组成。第一部分是 [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) 收集、由 dos-bin.zczc.cz 提供下载的中文 DOS 游戏合集——这些游戏以中文名归档。第二部分是[互联网档案馆的 MS-DOS 共享软件库](https://archive.org/details/softwarelibrary_msdos_shareware)：共享软件时代的游戏，当年就允许自由复制、传给别人；它们的页面根据互联网档案馆对每一款公开的信息写成——它的条目记录，以及档案馆自己对 zip 内文件的清单——下载则直接指向 archive.org。同一个库里的其他程序，磁盘工具、编辑器、记账软件和绘图程序，放在另一架上：[DOS 软件](/dos-software/)，和互联网档案馆的 [MS-DOS 应用程序库](https://archive.org/details/softwarelibrary_msdos_apps)、[文本编辑器库](https://archive.org/details/softwarelibrary_msdos_texteditors)放在一起——文字处理器、编译器、终端程序和摩尔斯电码练习程序。只收直接在 DOS 上运行的程序：需要 Windows 的程序，以及操作系统本身，都没有收。',
+          '如今这个归档由两部分组成。第一部分是 [rwv/chinese-dos-games](https://github.com/rwv/chinese-dos-games) 收集、由 dos-bin.zczc.cz 提供下载的中文 DOS 游戏合集——这些游戏以中文名归档。第二部分是[互联网档案馆的 MS-DOS 共享软件库](https://archive.org/details/softwarelibrary_msdos_shareware)：共享软件时代的游戏，当年就允许自由复制、传给别人。旁边如今又多了档案馆的另外三个合集：[MS-DOS Games](https://archive.org/details/softwarelibrary_msdos_games) 库（这里收的是其中下载最多的游戏）、[MS-DOS Showcase](https://archive.org/details/softwarelibrary_msdos_showcase)，以及芬兰人自己做的游戏合集 [Finnish DOS games](https://archive.org/details/fin-dos-games)。它们的页面根据互联网档案馆对每一款公开的信息写成——它的条目记录，以及档案馆自己对 zip 内文件的清单——下载则直接指向 archive.org。同一个库里的其他程序，磁盘工具、编辑器、记账软件和绘图程序，放在另一架上：[DOS 软件](/dos-software/)，和互联网档案馆的 [MS-DOS 应用程序库](https://archive.org/details/softwarelibrary_msdos_apps)、[文本编辑器库](https://archive.org/details/softwarelibrary_msdos_texteditors)放在一起——文字处理器、编译器、终端程序和摩尔斯电码练习程序。只收直接在 DOS 上运行的程序：需要 Windows 的程序，以及操作系统本身，都没有收。',
         ],
       },
       {
@@ -1522,6 +1530,14 @@ const zhCN: SiteCopy = {
     lead:
       '这个站点是一件一直在做的事，而这里是做这件事的记录：改了什么、什么时候改的、改在了哪里。从档案馆开张那天起，最新的排在最前。',
     entries: [
+      {
+        date: '2026-12-18',
+        dateLabel: '2026年12月18日',
+        title: '又添 990 款游戏：经典名作、芬兰自制游戏和 Showcase 精选',
+        body:
+          '游戏架从 2,603 款增加到 3,593 款。新页面来自互联网档案馆的另外三个合集。MS-DOS Games 库里下载最多、本站还没有的游戏这次都收进来了：The Secret of Monkey Island（猴岛小英雄）、Full Throttle、Sid Meier’s Civilization（文明）和 Pirates!、SimCity Classic、Transport Tycoon Deluxe、Dungeon Keeper、X-Wing 和 TIE Fighter、Zork 一至三代、Phantasmagoria，还有 Carmen Sandiego 系列。Finnish DOS games 合集带来了 123 款芬兰人自己做的游戏，其中有 Tapan Kaikki 和 Pekka Kana。其余的来自 MS-DOS Showcase。体育类增加得最多，从 37 款变成 216 款。每一款收进来之前都看过一遍：本站已有的游戏、只能在 Windows 上运行的、成人内容，以及借用别家公司角色的同人仿作，都没有收。混在游戏里的 34 个程序，比如 Norton Commander、Kid Pix 和 Mavis Beacon Teaches Typing，放到了软件架上。芬兰游戏在档案馆没有配置模拟器，所以它们的页面提供下载和 Android 上的运行方式，不提供浏览器内游玩。顺带修正了一处错误：应用程序和文本编辑器的页面原先都说自己来自共享软件库，现在每一页写的都是它真正所在的合集。',
+        link: {label: '打开体育类', href: '/dos-games/#sports'},
+      },
       {
         date: '2026-12-18',
         dateLabel: '2026年12月18日',

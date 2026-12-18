@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "zhan-zheng-you-xi", name: "战争游戏", nameEn: "Airborn"},
     {id: "zhong-zu-mie-jue", name: "种族灭绝", nameEn: "Genocide"},
     {id: "an-qi-sheng-shou", name: "暗棋圣手", nameEn: "Dark Chess Master"},
-    {id: "gang-tie-zhi-lu-3", name: "钢铁之路3", nameEn: "Steel Panthers III: Brigade Commander"},
-    {id: "pentris", name: "Pentris"},
+    {id: "down-by-the-laituri", name: "Down by the Laituri"},
+    {id: "firmat", name: "Firmat"},
   ],
 };
 

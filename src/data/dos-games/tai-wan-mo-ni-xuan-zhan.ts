@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
     {id: "lei-tai-mei-shao-nv-tian-shi-shuai-jiao", name: "擂台美少女/天使摔角"},
     {id: "speculator", name: "Speculator"},
     {id: "speculator-tm-a-game-of-land-acquisition", name: "Speculator(tm) - A Game of Land Acquisition"},
-    {id: "ye-ren-sheng-cun-2", name: "野人生存2", nameEn: "Clonk A.P.E."},
-    {id: "zhong-guo", name: "中国", nameEn: "Everlasting Empire"},
-    {id: "zhong-guo-min-hang", name: "中国民航"},
-    {id: "crystal-pixels", name: "Crystal Pixels"},
+    {id: "1830-railroads-robber-barons", name: "1830 Railroads & Robber Barons"},
+    {id: "advanced-tactical-air-command", name: "Advanced Tactical Air Command"},
+    {id: "balance-of-power", name: "Balance of Power"},
+    {id: "bat-2-the-koshan-conspiracy", name: "BAT 2 - The Koshan Conspiracy"},
   ],
 };
 

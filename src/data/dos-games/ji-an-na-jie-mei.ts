@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yin-di-an-na-qiong-si-atlantisact", name: "印第安那琼斯AtlantisAct", nameEn: "Indiana Jones and the Fate of Atlantis: The Action Game"},
-    {id: "zenero", name: "Zenero"},
-    {id: "zui-hou-de-wu-shi", name: "最后的武士"},
+    {id: "amstrasoft-reaction-test", name: "AmstraSoft Reaction Test"},
     {id: "bert-higgins-the-man-from-hell", name: "Bert Higgins: The Man From Hell"},
-    {id: "pen-qi-bei-bao", name: "喷气背包", nameEn: "Jetpack"},
-    {id: "ren-jian-dao-shao-nian-yan-chi-xia", name: "人间道少年燕赤霞", nameEn: "Tao"},
-    {id: "tou-jin-zi", name: "偷金子", nameEn: "Lode Runner"},
-    {id: "tresh-3d", name: "Tresh 3D"},
+    {id: "die-siedler-von-catan", name: "Die Siedler von Catan"},
+    {id: "finan-i", name: "Finan$$i"},
+    {id: "joe", name: "Joe"},
+    {id: "kaima", name: "Kaima"},
+    {id: "koiratappelu", name: "Koiratappelu"},
+    {id: "lihonacochi", name: "Lihonacochi"},
   ],
 };
 

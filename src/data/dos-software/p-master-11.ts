@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "animotive", name: "Animotive"},
     {id: "bg-pro", name: "BG Pro"},
     {id: "citydisc-amsterdam", name: "CityDisc Amsterdam"},
     {id: "gallery", name: "Gallery"},
+    {id: "motorola-rss-r05-00-00", name: "Motorola RSS R05.00.00"},
+    {id: "pcf-cheats-1995", name: "PCF Cheats 1995"},
     {id: "control-lab-online-danish", name: "Control lab online danish"},
     {id: "norton-tools-chinese-edition", name: "Norton Tools Chinese Edition"},
     {id: "numero", name: "numero"},
-    {id: "ultradeck-1-6-magic-the-gathering", name: "UltraDeck 1.6 Magic: The Gathering"},
   ],
 };
 

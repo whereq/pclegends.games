@@ -152,9 +152,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "lan-se-guai-mo", name: "蓝色怪魔", nameEn: "Demon Blue"},
     {id: "luo-te-zhan-ji", name: "罗特战机", nameEn: "Rotor"},
     {id: "shen-ru-hu-xue", name: "深入虎穴"},
+    {id: "battle-hawks-1942", name: "Battle Hawks 1942"},
     {id: "chang-qiang-ying-xiong", name: "长枪英雄", nameEn: "Goldmoon"},
     {id: "hei-jie-feng-yun", name: "黑街风云", nameEn: "Bad Street Brawler"},
     {id: "huo-yan-zhi-li", name: "火焰之力", nameEn: "Firepower"},

@@ -160,8 +160,8 @@ const entry: AtlasEntry = {
     {id: "ai-wei-la", name: "艾薇拉", nameEn: "Elvira: Mistress of the Dark"},
     {id: "di-xia-chuang-shi-ji", name: "地下创世纪", nameEn: "Ultima Underworld: The Stygian Abyss"},
     {id: "a-ka-ni-ya-zhi-di-ming-yun-zhi-ren", name: "阿卡尼亚之地命运之刃", nameEn: "Realms of Arkania: Blade of Destiny"},
+    {id: "mick", name: "Mick"},
     {id: "an-zhi-wen-zhang", name: "暗之纹章", nameEn: "Menzoberranzan"},
-    {id: "mo-fa-gong-zhu", name: "魔法公主", nameEn: "Princess Mononoke Adventure"},
   ],
 };
 

@@ -148,9 +148,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "chao-yue-shen-yuan", name: "超越深渊", nameEn: "Beyond the Abyss"},
-    {id: "crazy-drake", name: "Crazy Drake"},
     {id: "cyril-cyberpunk-cyberboard-kid", name: "Cyril Cyberpunk / Cyberboard Kid"},
+    {id: "dalek-attack", name: "Dalek Attack"},
+    {id: "dave-goes-nutz", name: "Dave Goes Nutz"},
     {id: "deep-fortress", name: "Deep Fortress"},
     {id: "di-si-dan-pao-pao-mao-xian", name: "蒂斯蛋泡泡冒险", nameEn: "Bubble Dizzy"},
     {id: "di-yu-fu-fei-zhi-lv", name: "地狱付费之旅", nameEn: "Hell to Pay"},

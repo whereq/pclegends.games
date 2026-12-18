@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "circumspace", name: "Circumspace"},
     {id: "cliff-diver-p-i-case-2", name: "Cliff Diver, P.I. Case 2"},
     {id: "crusher-castle-ii", name: "Crusher Castle II"},
     {id: "dani-squares", name: "Dani Squares"},
+    {id: "das-telekommando-kehrt-zur-ck", name: "Das Telekommando kehrt zurück"},
+    {id: "duke-nukum", name: "Duke Nukum"},
     {id: "electron-havoc-2", name: "Electron Havoc"},
     {id: "endless-horror", name: "Endless Horror"},
-    {id: "evil-crypt", name: "Evil Crypt"},
-    {id: "farkle", name: "Farkle"},
+    {id: "epic-pinball-shareware", name: "Epic Pinball shareware"},
   ],
 };
 

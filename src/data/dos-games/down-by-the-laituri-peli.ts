@@ -152,8 +152,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "cyber-antero", name: "Cyber Antero"},
     {id: "cyber-duel-ii", name: "Cyber Duel II"},
+    {id: "da-mbnet-chatsim", name: "Da MBnet ChatSim"},
     {id: "di-dong-shan-yao", name: "地动山摇", nameEn: "Quiver"},
     {id: "dian-zi-bo-dong", name: "电子波动", nameEn: "Electronic Popple"},
     {id: "drugworm", name: "Drugworm"},

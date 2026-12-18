@@ -155,14 +155,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "guan-lan-jin-gang", name: "灌篮金刚", nameEn: "King Kong 10"},
-    {id: "guo-du-sha-lu-92", name: "过度杀戮92", nameEn: "Overkill"},
     {id: "guo-ji-ren-zhe-tu", name: "国际忍者兔"},
+    {id: "h-zone", name: "H!Zone"},
     {id: "hai-tan-dou-ren-zhe", name: "海滩斗忍者", nameEn: "Surf Ninjas"},
+    {id: "hard-hat-mack", name: "Hard Hat Mack"},
     {id: "heng-sao", name: "横扫", nameEn: "Strife"},
     {id: "hong-liu-jian-ke", name: "洪流剑客", nameEn: "Zyclunt"},
+    {id: "hovertank", name: "Hovertank"},
     {id: "hua-lun-xiao-zi", name: "滑轮小子", nameEn: "Rolling Ronny"},
-    {id: "hua-lun-xiao-zi-2", name: "滑轮小子2", nameEn: "Rolling Ronny 2"},
   ],
 };
 

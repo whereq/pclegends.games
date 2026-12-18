@@ -152,9 +152,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "flags-of-every-nation-under-the-sun", name: "Flags of Every Nation Under the Sun"},
-    {id: "grade-guide", name: "Grade Guide"},
-    {id: "mathmatics-tutor", name: "Mathmatics Tutor"},
+    {id: "storybook-weaver", name: "Storybook Weaver"},
+    {id: "jumpstart-kindergarten", name: "Jumpstart Kindergarten"},
+    {id: "ibm-touch-typing-for-beginners", name: "IBM Touch Typing for Beginners"},
     {id: "professor-weissman-s-statistics-tutorials", name: "Professor Weissman's Statistics Tutorials"},
     {id: "master-tester", name: "Master Tester"},
     {id: "roster-master", name: "Roster Master"},

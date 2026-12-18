@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "speculator", name: "Speculator"},
     {id: "speculator-tm-a-game-of-land-acquisition", name: "Speculator(tm) - A Game of Land Acquisition"},
     {id: "tai-wan-mo-ni-xuan-zhan", name: "台湾模拟选战"},
-    {id: "ye-ren-sheng-cun-2", name: "野人生存2", nameEn: "Clonk A.P.E."},
+    {id: "1830-railroads-robber-barons", name: "1830 Railroads & Robber Barons"},
   ],
 };
 

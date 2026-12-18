@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "mo-shu-cai-qiu", name: "魔术彩球", nameEn: "X-ROCK"},
     {id: "ou-zhou-nv-huang-pu-ke", name: "欧洲女皇扑克", nameEn: "Emile"},
     {id: "peng-peng-qiu", name: "碰碰球", nameEn: "Hitball"},
-    {id: "shu-xue-da-mao-xian", name: "数学大冒险"},
-    {id: "pcchess", name: "Pcchess"},
+    {id: "snipes", name: "Snipes"},
+    {id: "math-blaster", name: "Math Blaster"},
   ],
 };
 

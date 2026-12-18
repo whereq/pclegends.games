@@ -154,8 +154,8 @@ const entry: AtlasEntry = {
     {id: "xing-cheng-lv-zhou-ji-hua", name: "星城绿洲计划", nameEn: "OASIS Project"},
     {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
     {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
-    {id: "noctis-iv", name: "Noctis IV"},
-    {id: "martian-colony-water-simulator", name: "Martian Colony Water Simulator"},
+    {id: "skyworker", name: "Skyworker"},
+    {id: "alter-ego", name: "Alter Ego"},
   ],
 };
 

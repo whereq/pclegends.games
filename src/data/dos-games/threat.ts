@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
     {id: "ultima-underworld-demo", name: "Ultima Underworld (demo)"},
     {id: "xmas-lemmings", name: "Xmas Lemmings"},
     {id: "bounce", name: "Bounce"},
-    {id: "kiloblaster-episode-1-death-of-a-starship", name: "Kiloblaster Episode 1- Death of a Starship"},
+    {id: "die-siedler-2-gold-edition", name: "Die Siedler 2 – Gold Edition"},
   ],
 };
 

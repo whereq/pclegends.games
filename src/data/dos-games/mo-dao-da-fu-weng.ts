@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ma-jiang-da-shi", name: "麻将大师", nameEn: "Mahjong Master"},
-    {id: "ma-li-ao-you-xi-zhan", name: "马里奥游戏展", nameEn: "Mario's Game Gallery"},
-    {id: "mang-zhan", name: "盲战", nameEn: "Blind Wars"},
-    {id: "mei-shao-nv-zhan-ji", name: "美少女战记", nameEn: "Beauty Girl"},
+    {id: "mickey-s-abc-a-day-at-the-fair", name: "Mickey's ABC - A Day at the Fair"},
+    {id: "mickey-s-colors-shapes", name: "Mickey's Colors & Shapes"},
+    {id: "mickey-s-jigsaw-puzzles", name: "Mickey's Jigsaw Puzzles"},
+    {id: "mighty-bombjack", name: "Mighty Bombjack"},
+    {id: "ms-pac-man", name: "Ms. Pac-Man"},
+    {id: "night-stalker", name: "Night Stalker"},
+    {id: "number-munchers", name: "Number Munchers"},
     {id: "nv-huang-du-chang", name: "女皇赌场", nameEn: "4 Queens Computer Casino"},
-    {id: "sen-lin-xiao-jing-ling", name: "森林小精灵"},
-    {id: "shen-jing-dan-zhu-tai", name: "神经弹珠台", nameEn: "Psycho Pinball"},
-    {id: "sheng-dan-xiao-lv-shu", name: "圣诞小旅鼠", nameEn: "Xmas Lemmings"},
   ],
 };
 

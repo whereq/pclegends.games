@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tie-xue-zhan-shi-2", name: "铁血战士2", nameEn: "Predator 2"},
-    {id: "tietop", name: "Tietopää"},
-    {id: "tietoviisas-1996", name: "Tietoviisas 1996"},
+    {id: "toad", name: "Toad"},
+    {id: "tom-jerry", name: "Tom & Jerry"},
+    {id: "toppler", name: "Toppler"},
     {id: "triplane-turmoil", name: "Triplane Turmoil"},
+    {id: "tunnel-b1", name: "Tunnel B1"},
     {id: "u-visa", name: "U-Visa"},
-    {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
-    {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
-    {id: "wo-shi-mi-en", name: "我是米恩", nameEn: "I.M. Meen"},
+    {id: "ugh", name: "Ugh"},
+    {id: "ultima-0-akalabeth", name: "Ultima 0 - Akalabeth"},
   ],
 };
 

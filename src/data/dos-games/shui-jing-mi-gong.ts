@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "sen-lin-xiao-jing-ling", name: "森林小精灵"},
+    {id: "shariki", name: "Shariki"},
     {id: "shen-jing-dan-zhu-tai", name: "神经弹珠台", nameEn: "Psycho Pinball"},
     {id: "sheng-dan-xiao-lv-shu", name: "圣诞小旅鼠", nameEn: "Xmas Lemmings"},
     {id: "shi-qi-shi-dai", name: "石器时代", nameEn: "Stone Age"},
-    {id: "xi-yi-chao-ren", name: "蜥蜴超人", nameEn: "L-Man"},
-    {id: "xiao-yuan-da-fu-weng", name: "校园大富翁"},
-    {id: "xiong-mao-da-jin-ji", name: "熊猫大进击", nameEn: "Panda- Go Home!"},
-    {id: "yin-se-dan-qiu-95", name: "银色弹球95", nameEn: "Silverball"},
+    {id: "sid-al-s-incredible-toons", name: "Sid & Al's Incredible Toons"},
+    {id: "soko-ban", name: "Soko-Ban"},
+    {id: "solitaire-royale", name: "Solitaire Royale"},
+    {id: "supaplex", name: "Supaplex"},
   ],
 };
 

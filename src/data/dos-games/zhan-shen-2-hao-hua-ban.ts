@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "you-fu-3-tian-qi-guang-die-ban", name: "幽浮3天启光碟版", nameEn: "X-COM: Apocalypse"},
+    {id: "zee-artillery", name: "Zee Artillery"},
     {id: "zhan-dou-qi-si", name: "战斗起司", nameEn: "Battle Cheese"},
     {id: "zhan-guo-shi-dai", name: "战国时代"},
     {id: "zhan-li-pin", name: "战利品", nameEn: "Conquestador"},

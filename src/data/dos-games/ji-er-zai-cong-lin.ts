@@ -157,10 +157,10 @@ const entry: AtlasEntry = {
     {id: "hui-mie-gong-jue-2", name: "毁灭公爵2", nameEn: "Duke Nukem II"},
     {id: "interactive-word-search", name: "Interactive Word Search"},
     {id: "ji-du-xing-jing", name: "缉毒刑警", nameEn: "Narco Police"},
+    {id: "ke-anka", name: "Åke Anka"},
     {id: "kong-long-gui-lai", name: "恐龙归来"},
     {id: "kuai-da-zhi-zun", name: "快打至尊", nameEn: "Super Fighter"},
     {id: "long-zhan-ji-x", name: "龙战记X", nameEn: "Xargon"},
-    {id: "mao-he-lao-shu-2", name: "猫和老鼠2", nameEn: "Tom and Jerry 2"},
   ],
 };
 

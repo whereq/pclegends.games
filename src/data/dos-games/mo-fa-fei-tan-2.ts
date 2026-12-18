@@ -155,9 +155,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "men-in-war", name: "Men In War"},
-    {id: "men-wai-shi-jie-san-bu-qu", name: "门外世界三部曲", nameEn: "GateWorld"},
     {id: "meng-you-xiao-zi", name: "梦游小子", nameEn: "Sleepwalker"},
+    {id: "mikrobitti-1996-mbnet-ohjelmat", name: "MikroBitti 1996 - MBnet-ohjelmat"},
+    {id: "mine-bombers", name: "Mine Bombers"},
     {id: "ming-yun-zhi-mao-zhong-zhi-ban", name: "命运之矛重制版", nameEn: "Spear Resurrection"},
     {id: "mo-fa-fei-tan-plus", name: "魔法飞毯PLUS", nameEn: "Magic Carpet"},
     {id: "mo-fa-shi-lian", name: "魔法试炼", nameEn: "Trial by Magic"},

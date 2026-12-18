@@ -158,14 +158,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "jin-ji-guan-tou", name: "紧急关头", nameEn: "Extrémis"},
-    {id: "jue-dou-shi", name: "角斗士", nameEn: "Gladiator"},
-    {id: "ken-de-mi-gong", name: "肯的迷宫", nameEn: "Ken's Labyrinth"},
-    {id: "kong-long-kuai-da", name: "恐龙快打", nameEn: "Fighting Dragon"},
+    {id: "krypton-egg", name: "Krypton Egg"},
+    {id: "ksp", name: "KSP"},
+    {id: "lada-the-ultimate-challenge", name: "Lada - The Ultimate Challenge"},
+    {id: "lagaf-les-aventures-de-moktar-vol-1-la-zoubida", name: "Lagaf - Les Aventures de Moktar - Vol 1 - La Zoubida"},
+    {id: "little-fighter", name: "Little Fighter"},
+    {id: "major-stryker", name: "Major Stryker"},
+    {id: "master-levels-for-doom-ii", name: "Master Levels for DOOM II"},
     {id: "men-in-war", name: "Men In War"},
-    {id: "men-wai-shi-jie-san-bu-qu", name: "门外世界三部曲", nameEn: "GateWorld"},
-    {id: "meng-you-xiao-zi", name: "梦游小子", nameEn: "Sleepwalker"},
-    {id: "ming-yun-zhi-mao-zhong-zhi-ban", name: "命运之矛重制版", nameEn: "Spear Resurrection"},
   ],
 };
 

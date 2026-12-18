@@ -150,10 +150,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "pen-qi-bei-bao", name: "喷气背包", nameEn: "Jetpack"},
-    {id: "ren-jian-dao-shao-nian-yan-chi-xia", name: "人间道少年燕赤霞", nameEn: "Tao"},
-    {id: "tou-jin-zi", name: "偷金子", nameEn: "Lode Runner"},
     {id: "tresh-3d", name: "Tresh 3D"},
+    {id: "tyhm-peli-rossska", name: "Tyhmä peli / rossska"},
+    {id: "ufohippa", name: "Ufohippa"},
+    {id: "ultimate-tapan-kaikki-3", name: "Ultimate Tapan Kaikki 3"},
     {id: "wu-xian-zhi-lei-tai-sai", name: "无限制擂台赛"},
     {id: "xue-ji", name: "血祭", nameEn: "Blood"},
     {id: "bai-zhan-di-chong", name: "百战地虫", nameEn: "Liero"},

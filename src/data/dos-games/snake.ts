@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "skunny-save-our-pizzas", name: "Skunny: Save Our Pizzas"},
     {id: "slick", name: "Slick"},
     {id: "snackman", name: "Snackman"},
+    {id: "space-hulk", name: "Space Hulk"},
     {id: "space-nightmare", name: "Space Nightmare"},
     {id: "spispopd", name: "Spispopd"},
     {id: "star-hammer", name: "Star Hammer"},
-    {id: "starfire", name: "Starfire"},
   ],
 };
 

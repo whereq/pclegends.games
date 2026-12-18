@@ -156,8 +156,8 @@ const entry: AtlasEntry = {
     {id: "amortz", name: "Amortz"},
     {id: "home-inventory-system-by-ots-development", name: "Home Inventory System By Ots Development"},
     {id: "charts-unlimited", name: "Charts Unlimited"},
+    {id: "banner-mania", name: "Banner Mania"},
     {id: "easy-presentation-graphics", name: "Easy Presentation Graphics"},
-    {id: "image-3d", name: "Image-3D"},
   ],
 };
 

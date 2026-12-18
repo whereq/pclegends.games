@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hu-ren-dui-kai-er-te-ren", name: "湖人对凯尔特人", nameEn: "Lakers versus Celtics and the NBA Playoffs"},
+    {id: "mah-jongg-v-g-a", name: "Mah Jongg -V-G-A"},
     {id: "meng-gui-jie", name: "猛鬼街", nameEn: "A Nightmare on Elm Street"},
     {id: "pang-zi-zhi-nu", name: "胖子之怒", nameEn: "Tongue of the Fatman"},
     {id: "planet-wars", name: "Planet Wars"},
     {id: "re-xue-ying-pai", name: "热血硬派", nameEn: "Renegade"},
+    {id: "sega-outrun-pc", name: "Sega Outrun PC"},
     {id: "shui-xian-hai-le-tu-zi-luo-jie", name: "谁陷害了兔子罗杰", nameEn: "Who Framed Roger Rabbit"},
     {id: "squasher", name: "Squasher"},
-    {id: "wei-xian-de-li-ke-1", name: "危险的里克1", nameEn: "Rick Dangerous"},
   ],
 };
 

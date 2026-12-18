@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tie-lu-da-heng-hao-hua-ban", name: "铁路大亨豪华版", nameEn: "Railroad Tycoon"},
+    {id: "virtual-squadron", name: "Virtual Squadron"},
     {id: "wai-tai-kong", name: "外太空", nameEn: "Outer Ridge"},
     {id: "wai-xing-ao-lin-pi-ke", name: "外星奥林匹克", nameEn: "Alien Olympics"},
     {id: "wei-ruan-fei-xing-mo-ni-3-ge-zi-liao-pian", name: "微软飞行模拟+3个资料片", nameEn: "Microsoft Flight Simulator 5.0"},

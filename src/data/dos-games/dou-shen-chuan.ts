@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "di-yu-fu-fei-zhi-lv", name: "地狱付费之旅", nameEn: "Hell to Pay"},
     {id: "di-yu-huo", name: "地狱火", nameEn: "Hellfire Zone"},
     {id: "dian-zi-xia", name: "电子侠", nameEn: "Electro Man"},
+    {id: "die-hard", name: "Die Hard"},
     {id: "ding-ding-zai-xi-zang", name: "丁丁在西藏", nameEn: "Tintin in Tibet"},
     {id: "drilling-billy", name: "Drilling Billy"},
+    {id: "dstroy", name: "Dstroy"},
     {id: "du-pin-zhan-zheng", name: "毒品战争", nameEn: "Drug Wars"},
     {id: "du-tu-zai-zi", name: "毒兔崽子", nameEn: "Toxic Bunny"},
-    {id: "dui-shou", name: "对手", nameEn: "Antagony"},
   ],
 };
 

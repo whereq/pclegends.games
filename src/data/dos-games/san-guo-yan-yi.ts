@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "ships", name: "Ships"},
     {id: "slime", name: "Slime"},
     {id: "taktix", name: "Taktix"},
-    {id: "warships", name: "Warships"},
+    {id: "the-castle-linna", name: "The Castle / Linna"},
   ],
 };
 

@@ -148,8 +148,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "craps", name: "Craps"},
     {id: "dangerous-dave", name: "Dangerous Dave"},
+    {id: "deluxe-moposota", name: "Deluxe Moposota"},
     {id: "di-si-ni-duo-bao-qi-bing", name: "迪斯尼夺宝奇兵", nameEn: "DuckTales: The Quest for Gold"},
     {id: "dress-me-up", name: "Dress Me Up"},
     {id: "fbi", name: "FBI"},

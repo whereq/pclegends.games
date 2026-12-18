@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "si-chuan-sheng-3", name: "四川省3", nameEn: "Sichuan Province3"},
+    {id: "the-even-more-incredible-machine", name: "The Even More Incredible Machine"},
     {id: "tommy-s-clobby-klaberjass-card-game", name: "Tommy's Clobby Klaberjass Card Game"},
     {id: "tommy-s-pitch", name: "Tommy's Pitch"},
     {id: "word-challenge", name: "Word Challenge"},

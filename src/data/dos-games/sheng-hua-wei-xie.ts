@@ -162,7 +162,7 @@ const entry: AtlasEntry = {
     {id: "zhong-cai-zhe", name: "仲裁者", nameEn: "Interpose"},
     {id: "mampfi-man-1", name: "Mampfi Man 1"},
     {id: "xiao-mo-xing-zhi-zhu-kong-ju-zheng", name: "小魔星/蜘蛛恐惧症"},
-    {id: "ge-dou-han-jiang", name: "格斗悍将", nameEn: "Tough Guy"},
+    {id: "cheops-pyramid", name: "Cheops Pyramid"},
   ],
 };
 

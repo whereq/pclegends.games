@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "shui-guan-gong", name: "水管工", nameEn: "Pipe Dream"},
-    {id: "tetris-2", name: "Tetris"},
     {id: "the-noid-game", name: "The Noid Game"},
+    {id: "timo-salmi-games", name: "Timo Salmi Games"},
     {id: "trivia-game", name: "Trivia Game"},
+    {id: "wheel-of-fortune-golden-edition", name: "Wheel of Fortune - Golden Edition"},
     {id: "yotto", name: "Yotto"},
     {id: "zhan-qi-1-guo-ji-xiang-qi", name: "战棋1-国际象棋", nameEn: "Battle Chess"},
     {id: "20th-century-faro", name: "20th Century Faro"},

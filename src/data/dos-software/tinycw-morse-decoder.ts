@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "TINYCW (Morse decoder) is a DOS program in the WhereQ archive. The bundle's own files are dated 2019, which is when this copy was built. The copy is the program as it was distributed: 1 files, 235 bytes, and an entry point of TINYCW.COM."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “tinycw The smallest morse program in the world It is the smallest program in the world that decodes morse audio signals. The mouse button is used to decode the audio, along with a small interface of a transistor and a capacitor to activate the button. It is programmed in C--, which is a mixture of C language and assembler. The program only occupies 81 bytes. https://github.com/rpsubc8/tinycw” The archive credits it to EA1HLX."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “tinycw The smallest morse program in the world It is the smallest program in the world that decodes morse audio signals. The mouse button is used to decode the audio, along with a small interface of a transistor and a capacitor to activate the button. It is programmed in C--, which is a mixture of C language and assembler. The program only occupies 81 bytes. https://github.com/rpsubc8/tinycw” The archive credits it to EA1HLX."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -99,7 +99,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "TINYCW (Morse decoder) 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 2019，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：1 个文件，235 bytes，启动文件是 TINYCW.COM。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“tinycw The smallest morse program in the world It is the smallest program in the world that decodes morse audio signals. The mouse button is used to decode the audio, along with a small interface of a transistor and a capacitor to activate the button. It is programmed in C--, which is a mixture of C language and assembler. The program only occupies 81 bytes. https://github.com/rpsubc8/tinycw”档案馆注明的作者是 EA1HLX。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“tinycw The smallest morse program in the world It is the smallest program in the world that decodes morse audio signals. The mouse button is used to decode the audio, along with a small interface of a transistor and a capacitor to activate the button. It is programmed in C--, which is a mixture of C language and assembler. The program only occupies 81 bytes. https://github.com/rpsubc8/tinycw”档案馆注明的作者是 EA1HLX。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {

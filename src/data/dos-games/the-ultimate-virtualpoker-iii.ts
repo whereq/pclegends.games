@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "huan-le-ma-jiang", name: "欢乐麻将", nameEn: "Happy Mahjong"},
     {id: "sao-lei", name: "扫雷", nameEn: "Minerva"},
+    {id: "taso", name: "Taso"},
     {id: "taso-130", name: "Taso 130"},
     {id: "the-ultimate-virtuakeno", name: "The Ultimate VirtuaKENO"},
+    {id: "tomaatti-sota", name: "Tomaatti Sota"},
     {id: "wei-qi-da-zhan", name: "围棋大战"},
     {id: "wei-qi-jing-hua", name: "围棋精华", nameEn: "Nemesis"},
     {id: "yiff", name: "Yiff"},
-    {id: "zheng-zong-tai-wan-16-zhang-ma-jiang-2", name: "正宗台湾16张麻将2", nameEn: "Taiwan Mahjong 2"},
   ],
 };
 

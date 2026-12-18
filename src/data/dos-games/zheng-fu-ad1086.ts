@@ -150,7 +150,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "empire-deluxe-demo", name: "Empire Deluxe (demo)"},
+    {id: "die-geheimnisse-von-monkey-island", name: "Die Geheimnisse von Monkey Island"},
     {id: "gang-tie-chong-tu-wei-lai-ban", name: "钢铁冲突未来版", nameEn: "Clash of Steel"},
     {id: "long-ba-tian-xia", name: "龙霸天下"},
     {id: "yin-he-ying-xiong-zhuan-shuo-4ex", name: "银河英雄传说4EX", nameEn: "Space War Simulation 4 EX"},

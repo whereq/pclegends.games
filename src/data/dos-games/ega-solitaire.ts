@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "computer-chess", name: "Computer Chess"},
     {id: "crypto-mania", name: "Crypto-Mania"},
     {id: "domino", name: "Domino"},
+    {id: "fintris", name: "Fintris"},
     {id: "fu-jia-tian-xia", name: "富甲天下", nameEn: "The Millionaire of Three Kingdoms"},
     {id: "gemma", name: "Gemma"},
     {id: "ginrummy", name: "GinRummy"},
-    {id: "guo-ji-xiang-qi-wu-shu-dui-jue", name: "国际象棋巫术对决", nameEn: "Archon Ultra"},
   ],
 };
 

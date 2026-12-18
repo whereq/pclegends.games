@@ -153,14 +153,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "hun-dun-ji-jia-2", name: "混沌机甲2", nameEn: "Bedlam"},
-    {id: "hun-zhan-zhi-yi", name: "混战之翼", nameEn: "Wings"},
+    {id: "hyppyheikkien-sumopaini", name: "Hyppyheikkien Sumopaini"},
     {id: "ka-tong-kuai-da-sp", name: "卡通快打SP"},
+    {id: "kommando-rusinat", name: "Kommando Rusinat"},
     {id: "ku-nan-ju-chang", name: "苦难剧场", nameEn: "Theatre of Pain"},
     {id: "long-zhi-chuan-qi", name: "龙之传奇", nameEn: "The Legend of Dragon"},
+    {id: "mercenary-sniper", name: "Mercenary Sniper"},
     {id: "mikrotietokone-visa", name: "Mikrotietokone Visa"},
-    {id: "risti-molla", name: "Risti Molla"},
-    {id: "sai-bo-zhan-jing", name: "赛博战警", nameEn: "Cyber Law"},
+    {id: "mtrblast", name: "MTRblast"},
   ],
 };
 

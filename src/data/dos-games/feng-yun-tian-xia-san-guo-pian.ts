@@ -146,8 +146,8 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "du-shi-fei-ya", name: "都市飞鸭"},
-    {id: "dun-ru-hei-an", name: "遁入黑暗", nameEn: "Fade to Black"},
+    {id: "elite-fighters", name: "Elite Fighters"},
+    {id: "escape-del-castillo-de-la-fisica", name: "Escape del Castillo de la Fisica"},
     {id: "fei-hu-dui", name: "飞虎队", nameEn: "Flying Tigers"},
     {id: "fei-hu-dui-2", name: "飞虎队2", nameEn: "Flying Tigers II"},
     {id: "hong-huang-ge-dou", name: "洪荒格斗", nameEn: "Primal Rage"},

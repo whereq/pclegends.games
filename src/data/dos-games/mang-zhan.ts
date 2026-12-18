@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ka-men-shi-kong-zhi-lv", name: "卡门时空之旅", nameEn: "Where in Time Is Carmen Sandiego?"},
     {id: "ma-ji-zhi-huan", name: "玛吉之环", nameEn: "Rings of the Magi"},
     {id: "ma-jiang-da-shi", name: "麻将大师", nameEn: "Mahjong Master"},
     {id: "ma-li-ao-you-xi-zhan", name: "马里奥游戏展", nameEn: "Mario's Game Gallery"},
+    {id: "mach-3", name: "Mach 3"},
+    {id: "math-blaster-plus", name: "Math Blaster Plus"},
+    {id: "math-rescue", name: "Math Rescue"},
     {id: "mei-shao-nv-zhan-ji", name: "美少女战记", nameEn: "Beauty Girl"},
-    {id: "mo-dao-da-fu-weng", name: "魔岛大富翁", nameEn: "Evil Island's Richman"},
-    {id: "nv-huang-du-chang", name: "女皇赌场", nameEn: "4 Queens Computer Casino"},
-    {id: "sen-lin-xiao-jing-ling", name: "森林小精灵"},
+    {id: "mickey-s-abc-a-day-at-the-fair", name: "Mickey's ABC - A Day at the Fair"},
   ],
 };
 

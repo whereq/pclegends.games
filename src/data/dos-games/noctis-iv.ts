@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xing-cheng-lv-zhou-ji-hua", name: "星城绿洲计划", nameEn: "OASIS Project"},
-    {id: "yue-qiu-zhi-hui-guan", name: "月球指挥官", nameEn: "Lunar Commander"},
-    {id: "tian-lu-sai-che-sheng-dan-ban", name: "天路赛车圣诞版"},
-    {id: "1942-te-zhong-bu-dui", name: "1942特种部队", nameEn: "Task Force 1942"},
+    {id: "jetfighter-the-adventure", name: "JetFighter The Adventure"},
+    {id: "objection", name: "Objection"},
+    {id: "operation-frog", name: "Operation Frog"},
+    {id: "shadowgate", name: "Shadowgate"},
+    {id: "the-oregon-trail-deluxe-pc-speaker", name: "The Oregon Trail Deluxe (PC Speaker)"},
     {id: "martian-colony-water-simulator", name: "Martian Colony Water Simulator"},
     {id: "bugs-alive", name: "Bugs Alive"},
     {id: "one-arm-bandit", name: "One Arm Bandit"},
-    {id: "plague", name: "Plague"},
   ],
 };
 

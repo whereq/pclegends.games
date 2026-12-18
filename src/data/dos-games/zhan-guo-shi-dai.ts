@@ -152,9 +152,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "yin-he-ba-zhu-2", name: "银河霸主2", nameEn: "Master of Orion II"},
-    {id: "ying-lun-ba-zhu-2-zi-liao-pian", name: "英伦霸主2+资料片", nameEn: "Lords of the Realm 2"},
     {id: "you-fu-3-tian-qi-guang-die-ban", name: "幽浮3天启光碟版", nameEn: "X-COM: Apocalypse"},
+    {id: "z", name: "Z"},
+    {id: "zee-artillery", name: "Zee Artillery"},
     {id: "zhan-dou-qi-si", name: "战斗起司", nameEn: "Battle Cheese"},
     {id: "zhan-li-pin", name: "战利品", nameEn: "Conquestador"},
     {id: "zhan-shen-2-hao-hua-ban", name: "战神2豪华版", nameEn: "Warlords II"},

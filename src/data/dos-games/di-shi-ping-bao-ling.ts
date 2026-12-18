@@ -148,14 +148,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "80-nian-kong-zhong-ji-dou", name: "80年空中激斗", nameEn: "Dogfight: 80 Years of Aerial Warfare"},
-    {id: "bing-qiu-lian-sai-97", name: "冰球联赛97", nameEn: "NHL 97"},
-    {id: "cba-jia-nian-hua", name: "CBA嘉年华", nameEn: "College Slam"},
-    {id: "chao-ji-hua-xue-zhuan-ye-ban", name: "超级滑雪专业版", nameEn: "Super Ski Pro"},
+    {id: "coaster", name: "Coaster"},
+    {id: "deluxe-ski-jump", name: "Deluxe Ski Jump"},
+    {id: "descent-anniversary-edition", name: "Descent Anniversary Edition"},
+    {id: "deus", name: "Deus"},
+    {id: "f-14-tomcat", name: "F-14 Tomcat"},
+    {id: "f-15-strike-eagle", name: "F-15 Strike Eagle"},
     {id: "f1-sai-che-jing-li", name: "F1赛车经理", nameEn: "F1 Manager"},
     {id: "feng-bao-zhi-yan", name: "风暴之眼", nameEn: "Eye of the Storm"},
-    {id: "gan-lan-qiu-shi-jie-bei-95", name: "橄榄球世界杯95", nameEn: "Rugby World Cup 95"},
-    {id: "guan-jun-zu-qiu-jing-li-2", name: "冠军足球经理2", nameEn: "Championship Manager 2"},
   ],
 };
 

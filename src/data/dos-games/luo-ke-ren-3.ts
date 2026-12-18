@@ -163,10 +163,10 @@ const entry: AtlasEntry = {
     {id: "kong-zhong-tu-ji-18", name: "空中突击18", nameEn: "18th Airborne"},
     {id: "kosynka", name: "Kosynka"},
     {id: "llamatron-2112", name: "Llamatron 2112"},
+    {id: "major-stryker-beta", name: "Major Stryker beta"},
     {id: "mech-war", name: "Mech War"},
     {id: "menace-of-dr-spoil-sport", name: "Menace of Dr. Spoil Sport"},
     {id: "mice-men-2", name: "Mice Men"},
-    {id: "micro-s-dilemma-ii", name: "Micro's Dilemma II"},
   ],
 };
 

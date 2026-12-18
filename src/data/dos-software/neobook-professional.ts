@@ -150,14 +150,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "pencil-and-paper-activity-maker", name: "Pencil and Paper Activity Maker"},
     {id: "return-to-zork-demo", name: "Return to Zork (demo)"},
     {id: "3d-workshop-lite", name: "3D Workshop Lite"},
     {id: "check-pronto-plus-vers-o-5-4c", name: "CHECK-PRONTO PLUS versão 5.4C"},
+    {id: "checkit-3-0-pc-diagnose-programm", name: "CheckIt 3.0 - PC Diagnose Programm"},
     {id: "ucdos-7-0-xi-wang-han-zi-xi-tong", name: "UCDOS 7.0 (希望汉字系统)"},
     {id: "tedi", name: "Tedi"},
-    {id: "classical-mechanics-simulations", name: "Classical Mechanics Simulations"},
-    {id: "electricity-and-magnetism-simulations", name: "Electricity and Magnetism Simulations"},
+    {id: "norton-commander-5-0", name: "Norton Commander 5.0"},
+    {id: "adobe-acrobat-reader", name: "Adobe Acrobat Reader"},
   ],
 };
 

@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "game", name: "Поле чудес"},
     {id: "guo-ji-quan-ji-sai", name: "国际拳击赛"},
+    {id: "halloween-harry", name: "Halloween Harry"},
     {id: "howitzer", name: "Howitzer"},
     {id: "hui-mie-gong-jue-2", name: "毁灭公爵2", nameEn: "Duke Nukem II"},
     {id: "ji-du-xing-jing", name: "缉毒刑警", nameEn: "Narco Police"},
     {id: "ji-er-zai-cong-lin", name: "吉尔在丛林", nameEn: "Jill of the Jungle"},
+    {id: "ke-anka", name: "Åke Anka"},
     {id: "kong-long-gui-lai", name: "恐龙归来"},
-    {id: "kuai-da-zhi-zun", name: "快打至尊", nameEn: "Super Fighter"},
   ],
 };
 

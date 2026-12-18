@@ -159,7 +159,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "noctis-i", name: "Noctis I"},
+    {id: "pools-of-darkness", name: "Pools of Darkness"},
     {id: "tun-shi-tian-di-1", name: "吞食天地1", nameEn: "Sango Fighter"},
     {id: "tun-shi-tian-di-qing-shan-ban", name: "吞食天地青衫版", nameEn: "Sango Fighter"},
     {id: "an-ying-zhi-di", name: "暗影之地", nameEn: "Shadowlands"},

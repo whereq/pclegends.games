@@ -152,14 +152,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "v-zi-zhan-ji", name: "V字战机", nameEn: "V-Wing"},
-    {id: "wei-ji-te-qin-zu", name: "危机特勤组", nameEn: "A.D Cop"},
-    {id: "wo-shi-mi-en", name: "我是米恩", nameEn: "I.M. Meen"},
+    {id: "word-rescue", name: "Word Rescue"},
+    {id: "world-karate-championship", name: "World Karate Championship"},
+    {id: "wormeli", name: "Wormeli"},
     {id: "wu-mo-tian-jing-2", name: "巫魔天境2", nameEn: "Witchaven II"},
+    {id: "wwf-european-rampage", name: "WWF European Rampage"},
     {id: "x-ren-wu", name: "X任务", nameEn: "XQuest"},
+    {id: "xi-you-ji-2", name: "Xi You Ji"},
     {id: "xian-xing-yi-xing", name: "氙星异形", nameEn: "Xenon"},
-    {id: "xiao-mi-feng-chu-dai", name: "小蜜蜂初代"},
-    {id: "xin-lang-ren-mo-tian-lou", name: "新狼人摩天楼"},
   ],
 };
 

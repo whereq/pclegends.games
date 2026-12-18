@@ -148,7 +148,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "ji-er-zai-cong-lin", name: "吉尔在丛林", nameEn: "Jill of the Jungle"},
+    {id: "ke-anka", name: "Åke Anka"},
     {id: "kong-long-gui-lai", name: "恐龙归来"},
     {id: "kuai-da-zhi-zun", name: "快打至尊", nameEn: "Super Fighter"},
     {id: "long-zhan-ji-x", name: "龙战记X", nameEn: "Xargon"},

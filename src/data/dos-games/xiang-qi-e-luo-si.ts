@@ -154,14 +154,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "tao-jin-zhe", name: "淘金者", nameEn: "Lode Runner: The Legend Returns"},
     {id: "tian-cai-bao-bao-da-jin-ji", name: "天才宝宝大进击", nameEn: "Genius"},
+    {id: "tietovisa", name: "Tietovisa"},
     {id: "xi-xiao-chun-qiu", name: "嬉笑春秋"},
     {id: "xi-yang-tiao-qi-gong-xiang-ban", name: "西洋跳棋(共享版)", nameEn: "Argo Checkers"},
     {id: "xing-qiu-da-zhan-guo-ji-xiang-qi", name: "星球大战国际象棋", nameEn: "Star Wars Chess"},
     {id: "xu-ni-zhuo-qiu", name: "虚拟桌球", nameEn: "Virtual Pool"},
     {id: "zhan-di-da-heng", name: "战地大亨", nameEn: "King-Men"},
-    {id: "boppin-wu-li-you-xi", name: "BOPPIN物理游戏", nameEn: "Boppin'"},
+    {id: "100-000-pyramid", name: "$100,000 Pyramid"},
   ],
 };
 

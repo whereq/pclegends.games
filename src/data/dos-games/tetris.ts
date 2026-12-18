@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "animated-memory", name: "Animated Memory"},
     {id: "quizzle", name: "Quizzle"},
     {id: "tubes", name: "Tubes"},
-    {id: "da-fu-weng-zong-dong-yuan", name: "大富翁总动员"},
-    {id: "e-luo-si-pin-pan", name: "俄罗斯拼盘", nameEn: "Russian 6 Pak"},
-    {id: "guo-ji-xiang-qi-mo-ri-shen-pan-ban", name: "国际象棋末日审判版"},
-    {id: "ke-lai-de-fu-chou", name: "克莱德复仇", nameEn: "Clyde's Revenge"},
+    {id: "yogi-bear-visits-the-national-parks", name: "Yogi Bear visits the National Parks"},
+    {id: "bolo", name: "Bolo"},
+    {id: "tetris-gold-professional", name: "Tetris Gold Professional"},
+    {id: "bart-vs-the-space-mutants", name: "Bart vs. the Space Mutants"},
   ],
 };
 

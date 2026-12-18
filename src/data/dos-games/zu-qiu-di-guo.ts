@@ -153,9 +153,9 @@ const entry: AtlasEntry = {
     {id: "zhen-shi-zu-qiu", name: "真实足球", nameEn: "VR Soccer '96"},
     {id: "zhi-ming-che-sai", name: "致命车赛", nameEn: "Fatal Racing"},
     {id: "80-nian-kong-zhong-ji-dou", name: "80年空中激斗", nameEn: "Dogfight: 80 Years of Aerial Warfare"},
-    {id: "bing-qiu-lian-sai-97", name: "冰球联赛97", nameEn: "NHL 97"},
-    {id: "cba-jia-nian-hua", name: "CBA嘉年华", nameEn: "College Slam"},
-    {id: "chao-ji-hua-xue-zhuan-ye-ban", name: "超级滑雪专业版", nameEn: "Super Ski Pro"},
+    {id: "a-10-tank-killer", name: "A-10 Tank Killer"},
+    {id: "ace-2", name: "ACE 2"},
+    {id: "ace-of-aces", name: "Ace of Aces"},
   ],
 };
 

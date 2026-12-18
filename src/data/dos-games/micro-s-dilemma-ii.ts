@@ -152,7 +152,7 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "luo-ke-ren-3", name: "洛克人3", nameEn: "Mega Man 3"},
+    {id: "major-stryker-beta", name: "Major Stryker beta"},
     {id: "mech-war", name: "Mech War"},
     {id: "menace-of-dr-spoil-sport", name: "Menace of Dr. Spoil Sport"},
     {id: "mice-men-2", name: "Mice Men"},

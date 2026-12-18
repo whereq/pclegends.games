@@ -158,8 +158,8 @@ const entry: AtlasEntry = {
     {id: "ye-lang-xing-dong", name: "野狼行动", nameEn: "Operation Wolf"},
     {id: "zhuo-gui-gan-si-dui-2", name: "捉鬼敢死队2", nameEn: "Ghostbusters II"},
     {id: "3weighs", name: "3Weighs"},
+    {id: "altered-beast", name: "Altered Beast"},
     {id: "amazing-mystifying-card-trick", name: "Amazing, Mystifying Card Trick"},
-    {id: "bag-of-marbles", name: "Bag Of Marbles"},
   ],
 };
 

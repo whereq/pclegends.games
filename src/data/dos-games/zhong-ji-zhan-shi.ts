@@ -157,9 +157,9 @@ const entry: AtlasEntry = {
     {id: "shen-hai-tai-tan-ni-ke", name: "深海泰坦尼克"},
     {id: "zhi-hui-guan-ji-en-9-min-jian-ban", name: "指挥官基恩9民间版", nameEn: "Commander Keen 9"},
     {id: "commander-keen-xmas-2010", name: "Commander Keen Xmas 2010"},
+    {id: "space-invaders", name: "Space Invaders"},
     {id: "the-3d-kit-game", name: "The 3D Kit Game"},
-    {id: "3d-cyberblaster", name: "3D CyberBlaster"},
-    {id: "alien-rampage", name: "Alien Rampage"},
+    {id: "tony-friends-in-kelloggs-land-promo-game", name: "Tony & Friends in Kelloggs Land - Promo Game"},
   ],
 };
 

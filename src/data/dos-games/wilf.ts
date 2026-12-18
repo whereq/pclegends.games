@@ -154,10 +154,10 @@ const entry: AtlasEntry = {
     {id: "uno-the-card-game", name: "Uno The Card Game"},
     {id: "valgus-2", name: "Valgus^2"},
     {id: "vga-solitaire", name: "VGA Solitaire"},
+    {id: "word-munchers", name: "Word Munchers"},
     {id: "xword", name: "Xword"},
     {id: "bu-ke-si-yi-de-ji-qi", name: "不可思议的机器", nameEn: "The Incredible Machine"},
     {id: "chi-lun-you-xi", name: "齿轮游戏", nameEn: "Gear"},
-    {id: "chu-da-di-2", name: "锄大地2", nameEn: "Spade 2"},
   ],
 };
 

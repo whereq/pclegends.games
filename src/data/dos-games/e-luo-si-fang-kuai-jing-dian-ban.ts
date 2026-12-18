@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "xu-ni-zhuo-qiu", name: "虚拟桌球", nameEn: "Virtual Pool"},
-    {id: "zhan-di-da-heng", name: "战地大亨", nameEn: "King-Men"},
-    {id: "boppin-wu-li-you-xi", name: "BOPPIN物理游戏", nameEn: "Boppin'"},
-    {id: "chuang-shi-dan-zhu-tai", name: "创世弹珠台", nameEn: "Tsumera"},
+    {id: "dangerous-dave-in-the-deserted-pirate-s-hideout", name: "Dangerous Dave in the Deserted Pirate's Hideout"},
+    {id: "disney-s-beauty-and-the-beast-be-our-guest", name: "Disney's Beauty and the Beast - Be Our Guest"},
+    {id: "donald-duck-s-playground", name: "Donald Duck's Playground"},
+    {id: "donald-s-alphabet-chase", name: "Donald's Alphabet Chase"},
+    {id: "electric-crayon-deluxe-teenage-mutant-ninja-turtles-world-tour", name: "Electric Crayon Deluxe - Teenage Mutant Ninja Turtles - World Tour"},
     {id: "feng-kuang-xiao-lv-shu-2", name: "疯狂小旅鼠2", nameEn: "Lemmings 2: The Tribes"},
     {id: "feng-kuang-xiao-ya", name: "疯狂小鸭", nameEn: "Ducks"},
-    {id: "han-bao-zhan-zheng", name: "汉堡战争", nameEn: "Hamburger War"},
-    {id: "hao-hua-dan-zhu-tai", name: "豪华弹珠台", nameEn: "Pinball Dreams Deluxe"},
+    {id: "floppy-frenzy", name: "Floppy Frenzy"},
   ],
 };
 

@@ -159,14 +159,14 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "lian-yu-fei-xing", name: "炼狱飞行", nameEn: "Inferno"},
     {id: "lu-fu-de-mi-mi-wu-qi", name: "卢夫的秘密武器", nameEn: "Secret Weapons of the Luftwaffe"},
     {id: "man-lian-chuan-qi", name: "曼联传奇", nameEn: "Manchester United: The Double"},
+    {id: "mechwarrior", name: "MechWarrior"},
     {id: "mei-gui-qi-shi", name: "玫瑰骑士", nameEn: "Rose Knight"},
+    {id: "mig-29-deadly-adversary-of-falcon", name: "MiG-29 - Deadly Adversary of Falcon"},
+    {id: "mig-29m-super-fulcrum", name: "MiG-29M Super Fulcrum"},
     {id: "mo-ni-cheng-shi-2000-zeng-qiang-ban", name: "模拟城市2000增强版", nameEn: "SimCity 2000"},
-    {id: "nuo-man-ji-hua-93", name: "诺曼计划93", nameEn: "Nomad"},
-    {id: "ou-zhou-zu-qiu-96", name: "欧洲足球96", nameEn: "Eurochamp 96"},
-    {id: "sen-lin-jiu-huo-yuan", name: "森林救火员", nameEn: "Firestorm"},
+    {id: "moonbase", name: "Moonbase"},
   ],
 };
 

@@ -160,9 +160,9 @@ const entry: AtlasEntry = {
     {id: "one-must-fall", name: "One Must Fall"},
     {id: "pao-hui-you-ming-xiao-bing-li-da-gong", name: "炮灰(又名小兵立大功)", nameEn: "Cannon Fodder"},
     {id: "pinocle", name: "Pinocle"},
+    {id: "putt-putt-goes-to-the-moon", name: "Putt-Putt Goes to the Moon"},
     {id: "san-bing-da-zhan", name: "伞兵大战", nameEn: "Night Raid"},
     {id: "shan-hui-zhui-xun-ji-yi-zhi-lv", name: "闪回-追寻记忆之旅", nameEn: "Flashback"},
-    {id: "shi-luo-de-wei-jing-ren", name: "失落的维京人", nameEn: "The Lost Vikings"},
   ],
 };
 

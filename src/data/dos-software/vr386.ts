@@ -42,7 +42,7 @@ const entry: AtlasEntry = {
       title: "What it is",
       blocks: [
         {kind: "paragraph", text: "vr386 is a DOS program in the WhereQ archive. The bundle's own files are dated 1994, which is when this copy was built. The copy is the program as it was distributed: 536 files, 1.4 MB, and an entry point of cd."},
-        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS Shareware library — software that was made to be copied and passed on. The archive describes it this way: “The VR386 virtual world toolkit (descended from REND386), source and sample worlds, from http://devilmaster.altervista.org/rend386.html List of worlds to try (just type the name, and it will run the .bat file): akdemo checdem chess chopper dactyl ncad pool prims rides sample sega3d sq x29a” The archive credits it to Dave Stampe and Bernie Roehl."},
+        {kind: "paragraph", text: "The Internet Archive keeps it in its MS-DOS applications library — the working software of the DOS years. The archive describes it this way: “The VR386 virtual world toolkit (descended from REND386), source and sample worlds, from http://devilmaster.altervista.org/rend386.html List of worlds to try (just type the name, and it will run the .bat file): akdemo checdem chess chopper dactyl ncad pool prims rides sample sega3d sq x29a” The archive credits it to Dave Stampe and Bernie Roehl."},
         {kind: "paragraph", text: "This page is generated from the bundle itself: the file list, the dates and the checksum below are read out of the archive, not written from memory. The hand-written pages on this shelf — the ones with a drawn card mark — are the ones that have been played through on an emulator."},
       ]},
     {
@@ -99,7 +99,7 @@ const entry: AtlasEntry = {
       title: "这是一款什么软件",
       blocks: [
         {kind: "paragraph", text: "vr386 是 WhereQ 归档中的一款 DOS 软件。 软件包内的文件日期是 1994，也正是这份拷贝构建的时间。 这份拷贝就是当年发行的程序：536 个文件，1.4 MB，启动文件是 cd。"},
-        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 共享软件库里——这是当年就允许自由复制、传给别人的软件。档案馆对它的介绍（英文原文）是：“The VR386 virtual world toolkit (descended from REND386), source and sample worlds, from http://devilmaster.altervista.org/rend386.html List of worlds to try (just type the name, and it will run the .bat file): akdemo checdem chess chopper dactyl ncad pool prims rides sample sega3d sq x29a”档案馆注明的作者是 Dave Stampe and Bernie Roehl。"},
+        {kind: "paragraph", text: "互联网档案馆把它收在 MS-DOS 应用程序库里——DOS 年代人们拿来干活的软件。档案馆对它的介绍（英文原文）是：“The VR386 virtual world toolkit (descended from REND386), source and sample worlds, from http://devilmaster.altervista.org/rend386.html List of worlds to try (just type the name, and it will run the .bat file): akdemo checdem chess chopper dactyl ncad pool prims rides sample sega3d sq x29a”档案馆注明的作者是 Dave Stampe and Bernie Roehl。"},
         {kind: "paragraph", text: "本页由软件包本身生成：下面的文件列表、日期与校验和都读自归档，而不是凭记忆写下的。这一架上手写的页面——也就是那些带着手绘卡片标记的——是真正在模拟器上通关过的。"},
       ]},
     {
@@ -156,10 +156,10 @@ const entry: AtlasEntry = {
     {id: "make-a-mess", name: "Make A Mess"},
     {id: "vesa-test", name: "VESA Test"},
     {id: "neopaint-2", name: "NeoPaint"},
+    {id: "electric-crayon-3-1-super-mario-bros-friends-when-i-grow-up", name: "Electric Crayon 3.1 - Super Mario Bros & Friends - When I Grow Up"},
     {id: "dazzle-ega-vga-super-kaleidoscope-screen-saver", name: "Dazzle Ega/vga Super-kaleidoscope Screen Saver"},
     {id: "sensor", name: "Sensor"},
-    {id: "pc-paintbrush", name: "PC Paintbrush"},
-    {id: "pc-paintbrush-5", name: "PC Paintbrush 5+"},
+    {id: "eaz-flower-visuals", name: "EAZ Flower Visuals"},
   ],
 };
 

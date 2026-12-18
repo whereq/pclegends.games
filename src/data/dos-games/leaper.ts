@@ -152,9 +152,9 @@ const entry: AtlasEntry = {
       ]},
   ],
   similar: [
-    {id: "kentris", name: "Kentris"},
     {id: "knibbel", name: "Knibbel"},
     {id: "kosynka-2", name: "Kosynka"},
+    {id: "lameduke", name: "LameDuke"},
     {id: "lan-chong-da-zhan", name: "懒虫大战", nameEn: "H.U.R.L."},
     {id: "lei-dian", name: "雷电", nameEn: "Raiden"},
     {id: "ludo", name: "Ludo"},
